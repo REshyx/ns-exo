@@ -1,0 +1,84 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --ntasks=30
+#SBATCH --ntasks-per-node=30
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --partition=normal
+#SBATCH --time=03:00:00
+#SBATCH --output=runs/work7-%j.out
+#SBATCH --error=runs/work7-%j.err
+
+set -euo pipefail
+suite=$(pwd -P)/recipes/work7
+source "$suite/common.sh"
+mode="${1:?supply capture, pilot, replay or coarse-error}"
+subject="${2:?supply reference step count or source run}"
+steps="${3:?supply comma-separated step indices}"
+shift 3
+[[ "$steps" =~ ^[0-9]+(,[0-9]+)*$ ]]
+
+run="$project/runs/$SLURM_JOB_ID"
+mkdir -- "$run"
+cp -p -- "${BENCH_EXE:-$project/ns_fem}" "$run/solver"
+export BENCH_EXE="$run/solver"
+export BENCH_COMPOSITION="${BENCH_COMPOSITION:-multiplicative}" BENCH_COARSE_WEIGHT=1
+python="${BENCH_PYTHON:-python3}"
+sha256sum -- "$BENCH_EXE" "$suite"/{run.sh,common.sh,snapshot.job} \
+  "$fine" "$hand" "$graph" "$boundary" > "$run/inputs.sha256"
+
+case "$mode" in
+  capture|pilot)
+    [[ "$subject" =~ ^[1-9][0-9]*$ ]]
+    source_run="$run"
+    mkdir -- "$run/systems"
+    BENCH_PHASE=transient BENCH_SUITE="$run/reference" "$suite/run.sh" centerline "$SLURM_NTASKS" "$@" \
+      -ts_max_steps "$subject" -bench_snapshot_dir "$run/systems" -bench_snapshot_steps "$steps"
+    "$python" "$suite/summarize.py" "$run/reference/centerline.log" > "$run/reference.csv"
+    if [[ "$mode" = capture ]]; then exit 0; fi
+    ;;
+  replay|coarse-error)
+    if [[ "$subject" =~ ^[0-9]+$ ]]; then
+      source_run="$project/runs/$subject"
+    elif [[ "$subject" = /* ]]; then
+      source_run="$subject"
+    else
+      printf 'Supply a source job ID or absolute run directory.\n' >&2
+      exit 2
+    fi
+    ;;
+  *) printf 'Unknown snapshot mode %s\n' "$mode" >&2; exit 2 ;;
+esac
+
+reference="$source_run/reference/centerline.log"
+snapshots="$source_run/systems"
+IFS=, read -ra sample_steps <<< "$steps"
+for step in "${sample_steps[@]}"; do
+  grep -q "^BENCH snapshot_write step=$step " "$reference"
+  test -s "$snapshots/step_$step.bin"
+done
+replay=(-bench_replay -bench_snapshot_dir "$snapshots" -bench_snapshot_steps "$steps")
+export BENCH_PHASE=linear
+if [[ "$mode" = coarse-error ]]; then
+  export BENCH_COMPOSITION=multiplicative BENCH_SUITE="$run/diagnostic"
+  mkdir -- "$run/shared"
+  for method in centerline hand; do
+    "$suite/run.sh" "$method" "$SLURM_NTASKS" "$@" "${replay[@]}" \
+      -bench_error_dir "$run/shared" -bench_error_graph "$graph" \
+      -ksp_rtol 1e-11 -ksp_atol 1e-13 -ksp_max_it 900
+  done
+  "$python" "$suite/coarse-error-results.py" "$steps" "$BENCH_SUITE/centerline.log" "$BENCH_SUITE/hand.log" > "$run/coarse-error.csv"
+  exit 0
+fi
+
+read -ra methods <<< "${STUDY_METHODS:-centerline hand parmmg asm}"
+export BENCH_SUITE="$run/replay"
+status=0
+for method in "${methods[@]}"; do
+  code=0
+  "$suite/run.sh" "$method" "$SLURM_NTASKS" "$@" "${replay[@]}" || code=$?
+  if (( code > 2 || code == 1 )); then exit "$code"; fi
+  if (( code )); then status=$code; fi
+done
+"$python" "$suite/snapshot-results.py" "$reference" "$BENCH_SUITE/"*.log > "$run/snapshots.csv"
+exit "$status"

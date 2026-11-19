@@ -1,0 +1,128 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/ablation-sampling-%j.out
+#SBATCH --error=runs/ablation-sampling-%j.err
+set -euo pipefail
+project=$(pwd -P)
+archive="$project/baseline/ablation-sampling"
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+mode=${1:?supply ablation, fields or regression}
+fixture=${2:-y30}
+run="$project/runs/$SLURM_JOB_ID"
+mkdir -- "$run"
+printf "%s\n" "$fixture" > "$run/fixture.txt"
+cp -p -- "${ABLATION_SAMPLING_SOLVER:-$project/ns_fem}" "$run/ns_fem-candidate"
+cp -p -- "$archive/reference/ns_fem" "$run/ns_fem-before"
+sha256sum "$run/ns_fem-candidate" "$run/ns_fem-before" > "$run/binaries.sha256"
+if [[ "$mode" = ablation ]]; then
+  cp -p -- "$archive/reference/ablation/ns_fem" "$run/ns_fem-reference"
+  sha256sum "$run/ns_fem-reference" >> "$run/binaries.sha256"
+  export BENCH_CASE="$fixture" BENCH_PHASE=linear BENCH_COMPOSITION=compare
+  for search in bvh bin24; do
+    for basis in nodal segment; do
+      name="$search-$basis"
+      for version in reference candidate; do
+        export BENCH_EXE="$run/ns_fem-$version" BENCH_SUITE="$run/$name/$version"
+        flags=(-centerline_diagnostic)
+        if [[ "$version" = reference ]]; then
+          flags+=(-centerline_legacy_search "$([[ "$search" = bin24 ]] && echo true || echo false)"
+                  -centerline_legacy_velocity "$([[ "$basis" = segment ]] && echo true || echo false)")
+        else
+          flags+=(-centerline_search "$search" -centerline_velocity_basis "$basis")
+        fi
+        rc=0
+        /usr/bin/timeout -k 15s 600s bash "$project/recipes/work7/run.sh" centerline "$SLURM_NTASKS" \
+          ${flags[@]+"${flags[@]}"} </dev/null || rc=$?
+        printf 'Process exit=%s\n' "$rc" >> "$BENCH_SUITE/centerline.log"
+      done
+    done
+  done
+elif [[ "$mode" = transfer ]]; then
+  export BENCH_CASE="$fixture"
+  source "$project/recipes/work7/common.sh"
+  for search in bvh bin24; do
+    for basis in nodal segment; do
+      name="$search-$basis"
+      for version in reference candidate; do
+        mkdir -p "$run/$name/$version"
+        binary="$archive/reference/transfer-probe"
+        flags=(-centerline_legacy_search "$([[ "$search" = bin24 ]] && echo true || echo false)"
+               -centerline_legacy_velocity "$([[ "$basis" = segment ]] && echo true || echo false)")
+        if [[ "$version" = candidate ]]; then
+          binary="$archive/stage/transfer-probe"
+          flags=(-centerline_search "$search" -centerline_velocity_basis "$basis")
+        fi
+        /usr/bin/timeout -k 10s 300s mpiexec -n "$SLURM_NTASKS" "$binary"           -mesh "$fine" -bc_config "$boundary" -outlet_bc traction           -petscpartitioner_type parmetis -dm_plex_hash_location -mesh_fine_overlap 1           -vel_petscspace_degree 1 -pres_petscspace_degree 1 -stabilization true           -parmmg_coarsen_levels 0 -centerline "$graph" -centerline_galerkin -centerline_setup_only           "${flags[@]}" -audit_transfer_mat_view "binary:$run/$name/$version/E.bin"           </dev/null > "$run/$name/$version/solver.log" 2>&1
+      done
+      mpiexec -n 2 "$archive/stage/compare-transfer" "$run/$name/reference/E.bin" "$run/$name/candidate/E.bin"         </dev/null > "$run/$name/comparison.txt" 2>&1
+      cat "$run/$name/comparison.txt"
+    done
+  done
+elif [[ "$mode" = fields ]]; then
+  cp -p "$archive/stage/field-probe" "$run/field-probe"
+  cp -p "$archive/reference/work6/field-probe" "$run/field-probe-work6"
+  cp -p "$archive/reference/field-probe-before" "$run/field-probe-before"
+  cp -p "$archive/reference/work6/ns_exo" "$run/work6"
+  for flavor in idw2 single node; do
+    flags=()
+    [[ "$flavor" != single ]] || flags+=(-probe_single)
+    ref=field-probe-work6
+    [[ "$flavor" != node ]] || ref=field-probe-before
+    /usr/bin/timeout -k 10s 120s mpiexec -n "$SLURM_NTASKS" "$run/$ref" ${flags[@]+"${flags[@]}"} </dev/null > "$run/$flavor-reference.log" 2>&1
+    policy=idw2
+    [[ "$flavor" != node ]] || policy=node
+    /usr/bin/timeout -k 10s 120s mpiexec -n "$SLURM_NTASKS" "$run/field-probe" -bc_field_sampling "$policy" ${flags[@]+"${flags[@]}"} </dev/null > "$run/$flavor-candidate.log" 2>&1
+  done
+  for space in p3p2 p2p2 p1p1; do
+    velocity=3
+    pressure=2
+    policy=auto
+    [[ "$space" != p2p2 ]] || velocity=2
+    if [[ "$space" = p1p1 ]]; then velocity=1; pressure=1; policy=idw2; fi
+    for version in reference candidate; do
+      mkdir -p "$run/$space/$version"
+      (
+        cd "$run/$space/$version"
+        binary="$run/work6"
+        options=(-inlet1_scale_file "$project/cases/boundary/y30/inlet.dat")
+        if [[ "$version" = candidate ]]; then
+          binary="$run/ns_fem-candidate"
+          options=(-bc_config "$archive/inputs/boundary.json" -bc_field_sampling "$policy")
+        fi
+        rc=0
+        /usr/bin/timeout -k 10s 120s mpiexec -n 2 "$binary" -mesh "$project/cases/boundary/y30/fine.e"           ${options[@]+"${options[@]}"} -physics ns -nu 0.03 -dt 0.01 -outlet_bc dirichlet           -vel_petscspace_degree "$velocity" -pres_petscspace_degree "$pressure" -stabilization false           -parmmg_coarsen_levels 0 -petscpartitioner_type parmetis -dm_distribute_overlap 1           -ts_type bdf -ts_adapt_type none -ts_max_steps 1 -ts_max_snes_failures 1           -ts_error_if_step_fails false -snes_max_it 0 -snes_monitor_short -snes_converged_reason           -vtk_monitor false </dev/null > solver.log 2>&1 || rc=$?
+        printf 'Process exit=%s\n' "$rc" >> solver.log
+      )
+    done
+  done
+  for option in centerline_legacy_search centerline_legacy_velocity; do
+    rc=0
+    /usr/bin/timeout -k 5s 20s mpiexec -n 2 "$run/ns_fem-candidate" "-$option" false </dev/null > "$run/$option.log" 2>&1 || rc=$?
+    printf 'Process exit=%s\n' "$rc" >> "$run/$option.log"
+    test "$rc" -eq 62
+  done
+elif [[ "$mode" = regression ]]; then
+  cp -p "$archive/inputs/$fixture.args" "$run/arguments.txt"
+  mapfile -t options < "$run/arguments.txt"
+  for version in reference candidate; do
+    mkdir -p "$run/$version"
+    (
+      cd "$run/$version"
+      binary="$run/ns_fem-before"
+      extra=()
+      if [[ "$version" = candidate ]]; then
+        binary="$run/ns_fem-candidate"
+        [[ "$fixture" != p2p1 ]] || extra=(-bc_field_sampling idw2)
+      fi
+      rc=0
+      /usr/bin/timeout -k 15s 1200s mpiexec -n "$SLURM_NTASKS" "$binary" ${options[@]+"${options[@]}"} ${extra[@]+"${extra[@]}"} </dev/null > solver.log 2>&1 || rc=$?
+      printf 'Process exit=%s\n' "$rc" >> solver.log
+    )
+  done
+else
+  exit 2
+fi
+/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python "$project/verify/check-ablation-sampling.py" "$run" "$mode" | tee "$run/comparison.txt"

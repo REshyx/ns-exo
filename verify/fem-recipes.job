@@ -1,0 +1,88 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --ntasks-per-node=8
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/fem-recipes-%A_%a.out
+#SBATCH --error=runs/fem-recipes-%A_%a.err
+
+set -euo pipefail
+project=$(pwd -P)
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+
+baseline="$project/baseline/fem-recipes"
+candidate_root="$project"
+case "${1:-}" in
+  "") ;;
+  retired) candidate_root="$project/baseline/retired-options/stage" ;;
+  *) printf 'Unknown FEM recipe replay %s\n' "$1" >&2; exit 2 ;;
+esac
+row=$(sed -n "${SLURM_ARRAY_TASK_ID}p" "$baseline/representatives.tsv")
+IFS=$'\t' read -r category series recipe pc <<< "$row"
+test -n "$pc"
+run="$project/runs/${SLURM_ARRAY_JOB_ID}_${SLURM_ARRAY_TASK_ID}"
+mkdir -- "$run"
+printf '%s\n' "$row" > "$run/recipe.tsv"
+mesh="$baseline/inputs/clipAndRemeshCoarse1_petsc.e"
+if [[ "$series" = work6 ]]; then mesh="$baseline/inputs/clipAndRemeshCoarse1_cm.e"; fi
+overrides=(
+  -mesh "$mesh" -vtk_monitor false -ts_max_steps 1 -snes_max_it 1 -ksp_max_it 3
+  -ts_max_snes_failures 1 -ts_max_step_rejections 0 -ts_error_if_step_fails false
+  -ksp_monitor_true_residual -ksp_view
+)
+if [[ "$series/$category" = work5/06_geo_dd_coarse ]]; then
+  overrides+=(-mesh_hierarchy_vtk_dir "")
+fi
+# Scale the target edge length to the smaller Coarse1 validation fixture.
+if [[ "$pc" = mg ]]; then
+  hsiz=3.0
+  if [[ "$series" = work6 ]]; then hsiz=0.30; fi
+  overrides+=(-mesh_coarsen_hsiz "$hsiz")
+fi
+sha256sum "$mesh" "$baseline/reference/$series/ns_exo" "$candidate_root/ns_fem" > "$run/inputs.sha256"
+
+# The legacy finalizer accepts a boolean. Route its diagnostic table to the log.
+cat > "$run/reference-options.bash" <<'BASH'
+mpiexec() {
+  local -a args=()
+  while (( $# )); do
+    args+=("$1")
+    if [[ "$1" = -options_view && "${2:-}" = :* ]]; then shift; fi
+    shift
+  done
+  command mpiexec "${args[@]}"
+}
+BASH
+
+for version in reference candidate; do
+  work="$run/$version"
+  suite="$work/recipes/$series"
+  mkdir -p -- "$suite/$category"
+  if [[ "$version" = reference ]]; then
+    source_suite="$baseline/reference/$series"
+    binary="$suite/ns_exo"
+    ln -s -- "$source_suite/ns_exo" "$binary"
+  else
+    source_suite="$candidate_root/recipes/$series"
+    binary="$work/ns_fem"
+    ln -s -- "$candidate_root/ns_fem" "$binary"
+    ln -s -- "$project/dawn-env.sh" "$project/baseline" "$project/cases" "$work/"
+    cp -p -- "$source_suite/boundary.json" "$suite/"
+  fi
+  cp -p -- "$source_suite/common.sh" "$suite/"
+  cp -p -- "$source_suite/$category/run.sh" "$suite/$category/"
+  ln -s -- "$project/recipes/$series/"*.dat "$suite/"
+  ldd "$binary" > "$work/libraries.txt"
+  grep -F "=> $PETSC_DIR/$PETSC_ARCH/lib/libpetsc.so.3.025 " "$work/libraries.txt"
+  cd -- "$suite/$category"
+  code=0
+  if [[ "$version" = reference ]]; then
+    BASH_ENV="$run/reference-options.bash" bash ./run.sh "$recipe" "$SLURM_NTASKS" "${overrides[@]}" || code=$?
+  else
+    bash ./run.sh "$recipe" "$SLURM_NTASKS" "${overrides[@]}" || code=$?
+  fi
+  printf '%s\n' "$code" > "$work/exit.txt"
+done

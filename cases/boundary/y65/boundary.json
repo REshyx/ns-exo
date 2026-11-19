@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "mesh_length_unit": "cm",
+  "fields": {
+    "normal": [
+      "Normal_x",
+      "Normal_y",
+      "Normal_z"
+    ]
+  },
+  "inlets": [
+    {
+      "side_set": "inlet1",
+      "id": 11,
+      "number": 1,
+      "scale_file": "inlet.dat"
+    }
+  ],
+  "walls": [
+    {
+      "side_set": "wall",
+      "id": 21
+    }
+  ],
+  "outlet": {
+    "model": "rc",
+    "parameters": "outlets.csv",
+    "pv": 0
+  }
+}

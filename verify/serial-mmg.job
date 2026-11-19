@@ -1,0 +1,92 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/serial-mmg-%j.out
+#SBATCH --error=runs/serial-mmg-%j.err
+
+set -euo pipefail
+project=$(pwd -P)
+archive="$project/baseline/serial-mmg"
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+fixture=${1:?supply y30 or work5}
+mode=${2:-all}
+solver=${SERIAL_MMG_SOLVER:-$project/ns_fem}
+fvm=${SERIAL_MMG_FVM:-$project/ns_fvm}
+run="$project/runs/$SLURM_JOB_ID"
+mkdir -- "$run"
+cp -p -- "$solver" "$run/ns_fem"
+cp -p -- "$fvm" "$run/ns_fvm"
+sha256sum "$run/"{ns_fem,ns_fvm} > "$run/binaries.sha256"
+printf '%s\n' "$fixture" > "$run/fixture.txt"
+case "$fixture" in
+  y30)
+    mesh="$project/cases/boundary/y30/fine.e"
+    boundary="$project/cases/boundary/y30/boundary.json"
+    fvm_boundary="$archive/inputs/y30-fvm.json"
+    metric=(-mesh_coarsen_hsiz 0.18 -mesh_coarsen_hmin_frac 0.65)
+    limit=120
+    ;;
+  work5)
+    mesh="$project/recipes/work5/mesh/clipAndRemesh_petsc.e"
+    boundary="$project/recipes/work5/boundary.json"
+    fvm_boundary="$project/cases/boundary/schur-amg/boundary.json"
+    metric=(-mesh_coarsen_hsiz 0 -mesh_coarsen_ratio 0.005 -mesh_coarsen_hsiz_growth 1.4
+      -mesh_coarsen_hmin_frac 0.80 -dm_plex_metric_h_min 0.40 -dm_plex_metric_h_max 5.0
+      -dm_plex_metric_hausdorff_number 1.6)
+    limit=4500
+    ;;
+  *) exit 2 ;;
+esac
+common=(-mesh "$mesh" -bc_config "$boundary" -outlet_bc traction -petscpartitioner_type parmetis
+  -dm_plex_hash_location -mesh_fine_overlap 1 -mesh_coarse_overlap 1
+  -parmmg_coarsen_levels 1 -mesh_coarsen_profile standard "${metric[@]}"
+  -dm_plex_metric_num_iterations 1 -dm_plex_metric_nobalancing true
+  -vel_petscspace_degree 1 -pres_petscspace_degree 1 -stabilization -mesh_interp_probe)
+sha256sum "$mesh" "$boundary" > "$run/inputs.sha256"
+probe() {
+  local name=$1 binary=$2 ranks=$3
+  shift 3
+  mkdir -- "$run/$name"
+  (
+    cd "$run/$name"
+    local args=(mpiexec -n "$ranks" "$binary" "${common[@]}" "$@")
+    printf 'Command' > solver.log
+    printf ' %q' "${args[@]}" >> solver.log
+    printf '\n' >> solver.log
+    /usr/bin/timeout -k 15s "$limit" "${args[@]}" </dev/null >> solver.log 2>&1
+    printf 'Process exit=0\n' >> solver.log
+    grep -Fq 'interp_probe: interpolation OK' solver.log
+    printf 'PASS %s\n' "$name" | tee -a "$run/result.txt"
+  )
+}
+serial_parmetis() { probe serial-parmetis "$run/ns_fem" "$SLURM_NTASKS" -mesh_coarsen_serial_first; }
+serial_wrap() { probe serial-wrap "$run/ns_fem" "$SLURM_NTASKS" -mesh_coarsen_serial_first -mesh_coarse_repart wrap; }
+locked() {
+  probe locked-reference "$archive/reference/ns_fem" "$SLURM_NTASKS"
+  probe locked "$run/ns_fem" "$SLURM_NTASKS"
+}
+case "$mode" in
+  all)
+    serial_parmetis
+    serial_wrap
+    locked
+    probe serial-two-level "$run/ns_fem" "$SLURM_NTASKS" -mesh_coarsen_serial_first -parmmg_coarsen_levels 2
+    probe serial-no-surf "$run/ns_fem" "$SLURM_NTASKS" -mesh_coarsen_serial_first -mesh_coarse_repart wrap -dm_plex_metric_no_surf
+    mkdir -- "$run/fvm-serial"
+    cd "$run/fvm-serial"
+    /usr/bin/timeout -k 15s "$limit" mpiexec -n "$SLURM_NTASKS" "$run/ns_fvm" -mesh "$mesh" \
+      -bc_config "$fvm_boundary" -mesh_coarsen_serial_first -parmmg_coarsen_levels 2 \
+      -mesh_coarsen_hsiz 0.18 -dm_plex_metric_num_iterations 1 -dm_plex_hash_location -mesh_coarsen_only \
+      </dev/null > solver.log 2>&1
+    printf 'Process exit=0\n' >> solver.log
+    grep -Fq 'Serial MMG completed on rank zero with PETSC_COMM_SELF' solver.log
+    printf 'PASS fvm-serial\n' | tee -a "$run/result.txt"
+    ;;
+  serial-parmetis) serial_parmetis ;;
+  serial-wrap) serial_wrap ;;
+  locked) locked ;;
+  *) exit 2 ;;
+esac
+/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python "$project/verify/check-serial-mmg.py" "$run" | tee "$run/comparison.txt"

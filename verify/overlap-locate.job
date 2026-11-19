@@ -1,0 +1,17 @@
+#!/bin/bash
+#SBATCH -J nsx-overlap11
+#SBATCH -p debug,normal
+#SBATCH -N 1
+#SBATCH -n 8
+#SBATCH --ntasks-per-node=8
+#SBATCH --mem=28G
+#SBATCH -t 00:20:00
+#SBATCH --time-min=00:05:00
+#SBATCH -A siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH -o runs/overlap11-%A_%a.out
+#SBATCH -e runs/overlap11-%A_%a.err
+set -euo pipefail
+source ./dawn-env.sh
+export HYDRA_LAUNCHER=fork OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+"$BENCH_PYTHON" baseline/overlap-locate-20261119/run-comparison.py --project "$(pwd -P)"

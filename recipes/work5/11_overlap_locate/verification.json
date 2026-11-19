@@ -1,0 +1,202 @@
+{
+  "groups": 18,
+  "named_mode_variants": 72,
+  "ordered_argument_comparisons": 148,
+  "ranks": {
+    "main": 8,
+    "serial_parmetis_retry": 30
+  },
+  "fixture": "geometry/patient/mm/clipAndRemeshCoarse1_petsc.e",
+  "metric": "original R200 defaults; ratio=0.005, hsiz=0; explicit hand mesh bypasses coarsening",
+  "reference": "verified ns_fem frozen before this recipe migration, driven by translated original command order",
+  "frozen_solver_sha256": "a97872a680a8f715c9159ea4f46d0fdc84e751632658e3c603c2d5ad55c7a0c7",
+  "array_job": "23261504",
+  "serial_parmetis_retry_job": "23261685_4",
+  "initial_attempts": {
+    "serial_parmetis": "Both frozen reference and candidate exceeded the eight-rank probe deadline; replaced by a 30-rank comparison.",
+    "hand_wrap": "The initial strict checker rejected two interior transfer means. Repeated identical frozen runs demonstrate inherited repeat variation; only the documented reference envelope is accepted."
+  },
+  "cases": [
+    {
+      "recipe": "base_f1c1_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "28308"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": 15
+    },
+    {
+      "recipe": "f1c0_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "28308"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": 6
+    },
+    {
+      "recipe": "f0c0_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "28376"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": 6
+    },
+    {
+      "recipe": "unlock_parmetis_f1c1_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "27984"
+        ]
+      ],
+      "linear": [],
+      "ranks": 30,
+      "inherited_transfer_variation": null,
+      "legacy_exit": null
+    },
+    {
+      "recipe": "unlock_wrap_f1c1_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "27984"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": null
+    },
+    {
+      "recipe": "unlock_wrap_f0c0_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "27984"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": null
+    },
+    {
+      "recipe": "hand_wrap_f1c1_probe",
+      "fixture": "y30-hand",
+      "dimensions": [
+        [
+          "4432",
+          "670"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": {
+        "classification": "inherited frozen-binary repeat variation; full transfer equality not claimed",
+        "reference_means": [
+          1.07544,
+          1.07544
+        ],
+        "candidate_means": [
+          1.07434,
+          1.07434
+        ],
+        "measured_frozen_envelope": [
+          1.07397,
+          1.07544
+        ],
+        "evidence": [
+          "23261504_7",
+          "23261647_7"
+        ]
+      },
+      "legacy_exit": null
+    },
+    {
+      "recipe": "pmat_nobc_f1c1_probe",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [
+        [
+          "71611",
+          "90552"
+        ]
+      ],
+      "linear": [],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": 6
+    },
+    {
+      "recipe": "base_f1c1",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [],
+      "linear": [
+        [
+          "CONVERGED_ITS",
+          "3"
+        ]
+      ],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": null
+    },
+    {
+      "recipe": "pmat_nobc_f1c1",
+      "fixture": "patient-coarse1-mm",
+      "dimensions": [],
+      "linear": [
+        [
+          "CONVERGED_ITS",
+          "3"
+        ]
+      ],
+      "ranks": 8,
+      "inherited_transfer_variation": null,
+      "legacy_exit": null
+    }
+  ],
+  "solver_limits": {
+    "TS_steps": 1,
+    "SNES_iterations": 1,
+    "KSP_iterations": 3
+  },
+  "solve_acceptance": "Compare the initial native PCMG hierarchy, residual trace and solver decisions under the explicit caps. CONVERGED_ITS at three iterations is cap acceptance, not full residual convergence.",
+  "long_60_100_step_runs_submitted": false,
+  "on_demand_groups": [
+    "f0c1",
+    "f2c0",
+    "f1c2",
+    "f2c1",
+    "rebal_f1c1",
+    "niter3_f1c1",
+    "niter3_rebal_f1c1",
+    "repart_coarse_f1c1",
+    "repart_both_f1c1",
+    "unlock_wrap_f1c0"
+  ],
+  "validated_modes": [
+    "selected interpolation probes",
+    "selected bounded unsuffixed solves"
+  ]
+}

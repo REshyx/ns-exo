@@ -1,0 +1,40 @@
+/baseline/
+/build/
+/runs/
+/ns_fem
+/ns_fvm
+/dist/
+
+# Generated output and local caches, including recipe outputs.
+**/logs/
+**/vtk/
+**/__pycache__/
+*.py[cod]
+*.o
+*.d
+*.log
+*.logview
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.tmp
+*.swp
+
+# Current large input files (at least 10 MiB).
+# Keep small meshes, metadata, wave tables and relative input symlinks in Git.
+/geometry/patient/cm/clipAndRemeshCoarse1_cm.e
+/geometry/patient/cm/clipAndRemeshFine1_cm.e
+/geometry/patient/cm/clipAndRemesh_petsc_cm.e
+/geometry/patient/mm/clipAndRemesh.e
+/geometry/patient/mm/clipAndRemeshCoarse1.e
+/geometry/patient/mm/clipAndRemeshCoarse1_petsc.e
+/geometry/patient/mm/clipAndRemeshCourse.e
+/geometry/patient/mm/clipAndRemeshCourseSurfaceChange.e
+/geometry/patient/mm/clipAndRemeshCourse_petsc.e
+/geometry/patient/mm/clipAndRemeshFine.e
+/geometry/patient/mm/clipAndRemeshFine1.e
+/geometry/patient/mm/clipAndRemeshFine1_petsc.e
+/geometry/patient/mm/clipAndRemesh_petsc.e
+/geometry/round-tube/Tube_ref_fluid3_ns_petsc.exo

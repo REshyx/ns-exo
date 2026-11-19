@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "mesh_length_unit": "cm",
+  "fields": {
+    "normal": [
+      "BoundaryRadialValueNormal_x",
+      "BoundaryRadialValueNormal_y",
+      "BoundaryRadialValueNormal_z"
+    ]
+  },
+  "inlet_scale": 1.0,
+  "inlets": [
+    {
+      "side_set": "inlet1",
+      "id": 64,
+      "number": 1,
+      "scale_file": "inlet_1.dat"
+    },
+    {
+      "side_set": "inlet2",
+      "id": 65,
+      "number": 2,
+      "scale_file": "inlet_2.dat"
+    },
+    {
+      "side_set": "inlet3",
+      "id": 66,
+      "number": 3,
+      "scale_file": "inlet_3.dat"
+    },
+    {
+      "side_set": "inlet4",
+      "id": 67,
+      "number": 4,
+      "scale_file": "inlet_4.dat"
+    }
+  ],
+  "walls": [
+    {
+      "side_set": "wall",
+      "id": 63
+    }
+  ],
+  "outlet": {
+    "model": "rcrl",
+    "parameters": "../../cases/boundary/outlets.csv",
+    "pv": 0.0
+  }
+}

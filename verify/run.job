@@ -1,0 +1,74 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/slurm-%j.out
+#SBATCH --error=runs/slurm-%j.err
+
+set -euo pipefail
+project=$(pwd -P)
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork
+
+case "${1:?supply fem or fvm}" in
+  fem)
+    reference=23137592
+    target=ns_fem
+    ranks=30
+    log=centerline.log
+    replay=fine1
+    export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+    ;;
+  fvm)
+    reference=23137786
+    target=ns_fvm
+    ranks=16
+    log=fvm.log
+    replay=schur-amg
+    ;;
+  *)
+    printf 'Unknown verification target %s\n' "$1" >&2
+    exit 2
+    ;;
+esac
+
+test "$SLURM_NTASKS" -eq "$ranks"
+dir="$project/runs/$SLURM_JOB_ID"
+baseline="$project/baseline/$reference"
+mkdir -- "$dir"
+cp -p -- "$project/$target" "$dir/solver"
+cp -p -- "$project/baseline/retired-options/replays/$replay/config.args" "$dir/arguments.txt"
+(cd "$baseline" && sha256sum -c files.sha256) > "$dir/baseline-check.txt"
+
+cd -- "$dir"
+ldd ./solver > libraries.txt
+if grep -q 'not found' libraries.txt; then
+  cat libraries.txt >&2
+  exit 1
+fi
+grep -F "=> $PETSC_DIR/$PETSC_ARCH/lib/libpetsc.so.3.025 " libraries.txt
+sha256sum solver arguments.txt "$PETSC_DIR/$PETSC_ARCH/lib/libpetsc.so.3.025" > inputs.sha256
+
+mapfile -t args < arguments.txt
+if [[ "$target" = ns_fvm ]]; then mkdir -- vtk; fi
+command=(mpiexec -n "$ranks" ./solver "${args[@]}")
+printf 'Run %s, reference %s, ranks %s, host %s, job %s\n' "$target" "$reference" "$ranks" "$(hostname)" "$SLURM_JOB_ID"
+{
+  if [[ "$target" = ns_fem ]]; then
+    args_hash=$(sha256sum arguments.txt)
+    printf 'BENCH run method=centerline phase=transient composition=additive ranks=%s host=%s job=%s coarse_weight=1 parmmg_hsiz=0.08 shared_sha256=%s\n' \
+      "$ranks" "$(hostname)" "$SLURM_JOB_ID" "${args_hash%% *}"
+  fi
+  printf 'Command'
+  printf ' %q' "${command[@]}"
+  printf '\n'
+} > "$log"
+
+rc=0
+/usr/bin/time -f 'BENCH process wall_s=%e launcher_maxrss_kb=%M' "${command[@]}" >> "$log" 2>&1 || rc=$?
+printf 'BENCH exit code=%s\n' "$rc" >> "$log"
+if [[ "$target" = ns_fem ]]; then
+  python="/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python"
+  "$python" "$baseline/original/summarize.py" "$log" > summary.csv
+fi
+exit "$rc"

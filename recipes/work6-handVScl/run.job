@@ -1,0 +1,47 @@
+#!/bin/bash
+#SBATCH -J w6hvcl
+#SBATCH -p long
+#SBATCH -N 1
+#SBATCH -n 30
+#SBATCH --ntasks-per-node=30
+#SBATCH -t 24:00:00
+#SBATCH -A siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH -o logs/slurm_%j.out
+#SBATCH -e logs/slurm_%j.err
+
+set -u
+
+echo "Start time: $(date -Is)"
+echo "hostname: $(hostname)"
+echo "SLURM_JOB_ID: ${SLURM_JOB_ID}"
+echo "SLURM_JOB_NODELIST: ${SLURM_JOB_NODELIST}"
+echo "SLURM_NNODES: ${SLURM_NNODES}"
+echo "SLURM_NTASKS: ${SLURM_NTASKS}"
+echo "SLURM_JOB_PARTITION: ${SLURM_JOB_PARTITION}"
+echo "----- node mem -----"
+free -h || true
+
+NS_EXO_PROJECT="$(cd -- ../.. && pwd -P)"
+source "${NS_EXO_PROJECT}/dawn-env.sh"
+export HYDRA_LAUNCHER=fork
+
+echo "PETSC_DIR=${PETSC_DIR}"
+echo "which mpiexec: $(command -v mpiexec)"
+mpiexec -n 1 hostname
+
+if [ "${1:-}" = "--" ]; then
+  shift
+fi
+RECIPE="${1:-asm}"
+NP="${SLURM_NTASKS:-30}"
+echo "CASE=$(pwd) RECIPE=${RECIPE} NP=${NP}"
+rc=0
+./run.sh "${RECIPE}" "${NP}" "${@:2}" || rc=$?
+
+echo "----- exit=${rc} -----"
+echo "End time: $(date -Is)"
+if [ "${rc}" -ne 0 ]; then
+  exit 1
+fi
+echo "done"

@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --ntasks=30
+#SBATCH --ntasks-per-node=30
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --partition=normal
+#SBATCH --time=00:30:00
+#SBATCH --output=runs/work7-%j.out
+#SBATCH --error=runs/work7-%j.err
+
+set -euo pipefail
+suite=$(pwd -P)/recipes/work7
+source "$suite/common.sh"
+method="${1:?supply asm, hand, centerline or parmmg}"
+shift
+run="$project/runs/$SLURM_JOB_ID"
+mkdir -- "$run"
+cp -p -- "${BENCH_EXE:-$project/ns_fem}" "$run/solver"
+export BENCH_EXE="$run/solver" BENCH_SUITE="$run"
+status=0
+"$suite/run.sh" "$method" "$SLURM_NTASKS" "$@" || status=$?
+python="${BENCH_PYTHON:-python3}"
+"$python" "$suite/summarize.py" "$run/$method.log" > "$run/summary.csv"
+exit "$status"

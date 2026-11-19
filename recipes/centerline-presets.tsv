@@ -1,0 +1,19 @@
+directory	name	pc	ksp	dt	steps	coarse_weight	coarse_factor_solver	centerline	mesh
+recipes/work5/12_cl_vs_hand	cl_probe			0.001			petsc_default	$PROJECT/recipes/work5/mesh/centerline_graph.txt	$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	cl	asm	fgmres	0.001	20		petsc_default	$PROJECT/recipes/work5/mesh/centerline_graph.txt	$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	cl_dt01	asm	fgmres	0.01	100		petsc_default	$PROJECT/recipes/work5/mesh/centerline_graph.txt	$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	hand_probe			0.001					$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	hand	mg	fgmres	0.001	20				$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	hand_dt01	mg	fgmres	0.01	100				$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	asm	asm	fgmres	0.001	20				$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work5/12_cl_vs_hand	asm_dt01	asm	fgmres	0.01	100				$PROJECT/recipes/work5/mesh/clipAndRemeshFine1_petsc.e
+recipes/work6-handVScl	asm	asm	fgmres	0.001	20				$PROJECT/recipes/work6-handVScl/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-handVScl	cl	asm	fgmres	0.001	20		petsc_default	$PROJECT/recipes/work6-handVScl/mesh/centerline_graph.txt	$PROJECT/recipes/work6-handVScl/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-handVScl	hand	mg	fgmres	0.001	20				$PROJECT/recipes/work6-handVScl/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	asm	asm	fgmres	0.001	20				$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	cl	asm	fgmres	0.001	20		petsc_default	$PROJECT/recipes/work6-centerline-repro/mesh/centerline_graph.txt	$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	cl-paper	asm	gmres	0.005	20	0.001	petsc_default	$PROJECT/recipes/work6-centerline-repro/mesh/centerline_graph.txt	$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	cl-residual	asm	fgmres	0.001	20		petsc_default	$PROJECT/recipes/work6-centerline-repro/mesh/centerline_graph.txt	$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	cl-galerkin	asm	fgmres	0.001	20		petsc_default	$PROJECT/recipes/work6-centerline-repro/mesh/centerline_graph.txt	$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	cl-galerkin-residual	asm	fgmres	0.001	20		petsc_default	$PROJECT/recipes/work6-centerline-repro/mesh/centerline_graph.txt	$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e
+recipes/work6-centerline-repro	hand	mg	fgmres	0.001	20				$PROJECT/recipes/work6-centerline-repro/mesh/clipAndRemeshFine1_cm.e

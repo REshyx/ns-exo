@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#SBATCH -J nsx-bifurcation
+#SBATCH -p normal
+#SBATCH -N 1
+#SBATCH -n 4
+#SBATCH --ntasks-per-node=4
+#SBATCH -t 02:00:00
+#SBATCH -A siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH -o runs/hand-study-%j.out
+#SBATCH -e runs/hand-study-%j.err
+
+set -euo pipefail
+[[ -f ./dawn-env.sh ]] || { echo "Submit this job from the ns-exo root" >&2; exit 2; }
+exec bash ./recipes/work7/hand-study/run.sh bifurcation "$@"

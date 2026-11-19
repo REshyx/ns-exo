@@ -1,0 +1,53 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --ntasks-per-node=8
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/fvm-recipes-%A_%a.out
+#SBATCH --error=runs/fvm-recipes-%A_%a.err
+set -euo pipefail
+project=$(pwd -P)
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+baseline="$project/baseline/fvm-recipes"
+candidate=${FVM_RECIPES_ROOT:-$project}
+task=${SLURM_ARRAY_TASK_ID:?supply a category array task}
+row=$(sed -n "${task}p" "$baseline/representatives.tsv")
+IFS=$'\t' read -r category recipe pc <<< "$row"
+run="$project/runs/${SLURM_ARRAY_JOB_ID}_$task"
+mkdir -- "$run"
+printf '%s\n' "$row" > "$run/recipe.tsv"
+mesh=${FVM_RECIPES_MESH:-$baseline/inputs/coarse1.e}
+overrides=(-mesh "$mesh" -vtk_monitor false -ts_max_steps 1 -snes_max_it 1 -ksp_max_it 3
+ -ts_max_snes_failures 1 -ts_max_step_rejections 0 -ts_error_if_step_fails false
+ -ksp_monitor_true_residual -ksp_view)
+if [[ "$pc" = mg ]]; then overrides+=(-mesh_coarsen_hsiz "${FVM_RECIPES_HSIZ:-3.0}"); fi
+sha256sum "$mesh" "$baseline/reference/ns_exo" "$candidate/ns_fvm" > "$run/inputs.sha256"
+for version in reference candidate; do
+ work="$run/$version"
+ suite="$work/recipes/work5-FVM"
+ mkdir -p "$suite/$category"
+ if [[ "$version" = reference ]]; then
+  source_suite="$baseline/reference/work5-FVM"
+  binary="$suite/ns_exo"
+  cp -p "$baseline/reference/ns_exo" "$binary"
+ else
+  source_suite="$candidate/recipes/work5-FVM"
+  binary="$work/ns_fvm"
+  cp -p "$candidate/ns_fvm" "$binary"
+  ln -s "$project/dawn-env.sh" "$project/baseline" "$work/"
+  cp -p "$source_suite/boundary.json" "$suite/"
+ fi
+ cp -p "$source_suite/common.sh" "$suite/"
+ cp -p "$source_suite/$category/run.sh" "$suite/$category/"
+ cp -p "$baseline/reference/work5-FVM/"inlet_*.dat "$suite/"
+ (
+  cd "$suite/$category"
+  rc=0
+  /usr/bin/timeout -k 15s 900s bash ./run.sh "$recipe" "$SLURM_NTASKS" "${overrides[@]}" </dev/null || rc=$?
+  printf '%s\n' "$rc" > "$work/exit.txt"
+ )
+done
+/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python "$project/verify/check-fvm-recipes.py" "$run" \
+ | tee "$run/comparison.txt"

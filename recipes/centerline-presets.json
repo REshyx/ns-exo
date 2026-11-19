@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "suites": [
+    {
+      "directory": "recipes/work5/12_cl_vs_hand",
+      "names": [
+        "cl_probe",
+        "cl",
+        "cl_dt01",
+        "hand_probe",
+        "hand",
+        "hand_dt01",
+        "asm",
+        "asm_dt01"
+      ],
+      "default": "cl_probe",
+      "jobs": [
+        "run.job"
+      ],
+      "boundary_model": "traction",
+      "unit": "mm"
+    },
+    {
+      "directory": "recipes/work6-handVScl",
+      "names": [
+        "asm",
+        "cl",
+        "hand"
+      ],
+      "default": "asm",
+      "jobs": [
+        "run.job",
+        "run.onestep.job"
+      ],
+      "boundary_model": "rc",
+      "unit": "cm"
+    },
+    {
+      "directory": "recipes/work6-centerline-repro",
+      "names": [
+        "asm",
+        "cl",
+        "cl-paper",
+        "cl-residual",
+        "cl-galerkin",
+        "cl-galerkin-residual",
+        "hand"
+      ],
+      "default": "asm",
+      "jobs": [
+        "run.onestep.job"
+      ],
+      "boundary_model": "rc",
+      "unit": "cm"
+    }
+  ],
+  "centerline_model": "current corrected model; historical Work5 matrix intentionally excluded",
+  "interface_changes": [
+    "Retired inlet/Windkessel file flags are represented by boundary.json and outlets.csv.",
+    "The implicit historical coarse LU selection is explicit as -coarse_factor_solver petsc_default, before caller overrides.",
+    "-centerline_weight 0.001 is expressed as -bench_coarse_weight 0.001.",
+    "The repro TS rejection control uses -ts_max_step_rejections 0 in the same position."
+  ],
+  "numerical_validation_requested": false,
+  "numerical_jobs_submitted": [],
+  "intentionally_excluded": [
+    "historical Work5 centerline matrix",
+    "old visualization website",
+    "additional numerical baseline and long-run matrix"
+  ],
+  "checks": {
+    "ordered_centerline_launches": 72,
+    "recorded_study_commands": 34,
+    "shell_syntax_files": 16,
+    "python_syntax_files": 5,
+    "tool_help_entries": 2,
+    "new_numerical_jobs_submitted": []
+  }
+}

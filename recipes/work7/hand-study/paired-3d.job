@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#SBATCH -J nsx-paired3d
+#SBATCH -p normal
+#SBATCH -N 1
+#SBATCH -n 16
+#SBATCH --ntasks-per-node=16
+#SBATCH -t 01:15:00
+#SBATCH -A siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH -o runs/hand-study-%j.out
+#SBATCH -e runs/hand-study-%j.err
+
+set -euo pipefail
+[[ -f ./dawn-env.sh ]] || { echo "Submit this job from the ns-exo root" >&2; exit 2; }
+exec bash ./recipes/work7/hand-study/run.sh paired "$@"

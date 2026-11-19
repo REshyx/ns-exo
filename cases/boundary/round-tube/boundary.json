@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "mesh_length_unit": "native",
+  "fields": {
+    "normal": [
+      "BoundaryRadialValueNormal_x",
+      "BoundaryRadialValueNormal_y",
+      "BoundaryRadialValueNormal_z"
+    ],
+    "amplitude": "BoundaryVariable1",
+    "pressure": "BoundaryVariable2"
+  },
+  "inlet_scale": 1.0,
+  "inlets": [
+    {
+      "side_set": "inlet",
+      "id": 13,
+      "number": 1
+    }
+  ],
+  "walls": [
+    {
+      "side_set": "wall",
+      "id": 11
+    }
+  ],
+  "outlet": {
+    "model": "traction",
+    "side_sets": [
+      {
+        "side_set": "outlet",
+        "id": 14
+      }
+    ]
+  },
+  "inlet_scale_file": "inlet_scale.dat"
+}

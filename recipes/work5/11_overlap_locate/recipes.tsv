@@ -1,0 +1,19 @@
+name	distribute_overlap	fine_overlap	coarse_overlap	serial_first	coarse_repart	repart_both	metric_iterations	nobalancing	coarse_skip_bc	mesh_coarse	coarsen_levels	ratio	hsiz
+base_f1c1	1	1	1	false	default	false	1	true	false		1	0.005	0
+f0c0	0	0	0	false	default	false	1	true	false		1	0.005	0
+f1c0	1	1	0	false	default	false	1	true	false		1	0.005	0
+f0c1	0	0	1	false	default	false	1	true	false		1	0.005	0
+f2c0	2	2	0	false	default	false	1	true	false		1	0.005	0
+f1c2	1	1	2	false	default	false	1	true	false		1	0.005	0
+f2c1	2	2	1	false	default	false	1	true	false		1	0.005	0
+rebal_f1c1	1	1	1	false	default	false	1	0	false		1	0.005	0
+niter3_f1c1	1	1	1	false	default	false	3	true	false		1	0.005	0
+niter3_rebal_f1c1	1	1	1	false	default	false	3	0	false		1	0.005	0
+repart_coarse_f1c1	1	1	1	false	parmetis	false	1	true	false		1	0.005	0
+repart_both_f1c1	1	1	1	false	default	true	1	true	false		1	0.005	0
+unlock_parmetis_f1c1	1	1	1	true	default	false	1	true	false		1	0.005	0
+unlock_wrap_f1c1	1	1	1	true	wrap	false	1	true	false		1	0.005	0
+unlock_wrap_f1c0	1	1	0	true	wrap	false	1	true	false		1	0.005	0
+unlock_wrap_f0c0	0	0	0	true	wrap	false	1	true	false		1	0.005	0
+pmat_nobc_f1c1	1	1	1	false	default	false	1	true	true		1	0.005	0
+hand_wrap_f1c1	1	1	1	false	wrap	false	1	true	false	$SERIES/mesh/clipAndRemeshCourse_petsc.e	1	0.005	0

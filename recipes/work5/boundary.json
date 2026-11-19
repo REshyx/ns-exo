@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "mesh_length_unit": "mm",
+  "fields": {
+    "normal": [
+      "BoundaryRadialValueNormal_x",
+      "BoundaryRadialValueNormal_y",
+      "BoundaryRadialValueNormal_z"
+    ]
+  },
+  "inlet_scale": 1.0,
+  "inlets": [
+    {
+      "side_set": "inlet1",
+      "id": 64,
+      "number": 1,
+      "scale_file": "inlet_1.dat"
+    },
+    {
+      "side_set": "inlet2",
+      "id": 65,
+      "number": 2,
+      "scale_file": "inlet_2.dat"
+    },
+    {
+      "side_set": "inlet3",
+      "id": 66,
+      "number": 3,
+      "scale_file": "inlet_3.dat"
+    },
+    {
+      "side_set": "inlet4",
+      "id": 67,
+      "number": 4,
+      "scale_file": "inlet_4.dat"
+    }
+  ],
+  "walls": [
+    {
+      "side_set": "wall",
+      "id": 63
+    }
+  ],
+  "outlet": {
+    "model": "traction",
+    "side_sets": [
+      {
+        "side_set": "side5",
+        "id": 68
+      },
+      {
+        "side_set": "side6",
+        "id": 69
+      },
+      {
+        "side_set": "side7",
+        "id": 70
+      },
+      {
+        "side_set": "side8",
+        "id": 71
+      },
+      {
+        "side_set": "side9",
+        "id": 72
+      },
+      {
+        "side_set": "side10",
+        "id": 73
+      },
+      {
+        "side_set": "side11",
+        "id": 74
+      },
+      {
+        "side_set": "side12",
+        "id": 75
+      },
+      {
+        "side_set": "side13",
+        "id": 76
+      },
+      {
+        "side_set": "side14",
+        "id": 77
+      },
+      {
+        "side_set": "side15",
+        "id": 78
+      },
+      {
+        "side_set": "side16",
+        "id": 79
+      },
+      {
+        "side_set": "side17",
+        "id": 80
+      },
+      {
+        "side_set": "side18",
+        "id": 81
+      },
+      {
+        "side_set": "side19",
+        "id": 82
+      },
+      {
+        "side_set": "side20",
+        "id": 83
+      },
+      {
+        "side_set": "side21",
+        "id": 84
+      },
+      {
+        "side_set": "side22",
+        "id": 85
+      },
+      {
+        "side_set": "side23",
+        "id": 86
+      },
+      {
+        "side_set": "side24",
+        "id": 87
+      },
+      {
+        "side_set": "side25",
+        "id": 88
+      },
+      {
+        "side_set": "side26",
+        "id": 89
+      },
+      {
+        "side_set": "side27",
+        "id": 90
+      },
+      {
+        "side_set": "side28",
+        "id": 91
+      },
+      {
+        "side_set": "side29",
+        "id": 92
+      },
+      {
+        "side_set": "side30",
+        "id": 93
+      },
+      {
+        "side_set": "side31",
+        "id": 94
+      },
+      {
+        "side_set": "side32",
+        "id": 95
+      },
+      {
+        "side_set": "side33",
+        "id": 96
+      },
+      {
+        "side_set": "side34",
+        "id": 97
+      },
+      {
+        "side_set": "side35",
+        "id": 98
+      },
+      {
+        "side_set": "side36",
+        "id": 99
+      },
+      {
+        "side_set": "side37",
+        "id": 100
+      },
+      {
+        "side_set": "side38",
+        "id": 101
+      },
+      {
+        "side_set": "side39",
+        "id": 102
+      },
+      {
+        "side_set": "side40",
+        "id": 103
+      },
+      {
+        "side_set": "side41",
+        "id": 104
+      },
+      {
+        "side_set": "side42",
+        "id": 105
+      },
+      {
+        "side_set": "side43",
+        "id": 106
+      },
+      {
+        "side_set": "side44",
+        "id": 107
+      },
+      {
+        "side_set": "side45",
+        "id": 108
+      },
+      {
+        "side_set": "side46",
+        "id": 109
+      },
+      {
+        "side_set": "side47",
+        "id": 110
+      },
+      {
+        "side_set": "side48",
+        "id": 111
+      },
+      {
+        "side_set": "side49",
+        "id": 112
+      },
+      {
+        "side_set": "side50",
+        "id": 113
+      },
+      {
+        "side_set": "side51",
+        "id": 114
+      },
+      {
+        "side_set": "side52",
+        "id": 115
+      },
+      {
+        "side_set": "side53",
+        "id": 116
+      },
+      {
+        "side_set": "side54",
+        "id": 117
+      },
+      {
+        "side_set": "side55",
+        "id": 118
+      },
+      {
+        "side_set": "side56",
+        "id": 119
+      },
+      {
+        "side_set": "side57",
+        "id": 120
+      },
+      {
+        "side_set": "side58",
+        "id": 121
+      },
+      {
+        "side_set": "side59",
+        "id": 122
+      },
+      {
+        "side_set": "side60",
+        "id": 123
+      }
+    ],
+    "pressure": 0
+  }
+}

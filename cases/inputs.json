@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "cases": {
+    "round-tube": {
+      "unit": "native",
+      "files": {
+        "mesh": "cases/boundary/round-tube/mesh.exo",
+        "boundary": "cases/boundary/round-tube/boundary.json"
+      }
+    },
+    "cl-paper": {
+      "unit": "cm",
+      "files": {
+        "mesh": "cases/boundary/cl-paper/mesh.e",
+        "graph": "geometry/patient/cm/centerline_graph.txt",
+        "boundary": "cases/boundary/cl-paper/boundary.json"
+      }
+    },
+    "work6-rcrl": {
+      "unit": "cm",
+      "files": {
+        "mesh": "cases/boundary/work6-rcrl/mesh.e",
+        "boundary": "cases/boundary/work6-rcrl/boundary.json"
+      }
+    },
+    "schur-amg": {
+      "unit": "mm",
+      "files": {
+        "mesh": "cases/boundary/schur-amg/mesh.e",
+        "boundary": "cases/boundary/schur-amg/boundary.json"
+      }
+    },
+    "medium": {
+      "unit": "cm",
+      "files": {
+        "mesh": "geometry/patient/cm/clipAndRemesh_petsc_cm.e",
+        "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+        "graph": "geometry/patient/cm/centerline_graph.txt",
+        "boundary": "cases/boundary/cl-paper/boundary.json"
+      }
+    },
+    "fine1": {
+      "unit": "cm",
+      "files": {
+        "mesh": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+        "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+        "graph": "geometry/patient/cm/centerline_graph.txt",
+        "boundary": "cases/boundary/cl-paper/boundary.json"
+      }
+    },
+    "y30": {
+      "unit": "cm",
+      "files": {
+        "mesh": "geometry/y30/fine.e",
+        "graph": "geometry/y30/graph.txt",
+        "boundary": "cases/boundary/y30/boundary.json",
+        "coarse-on": "geometry/y30/coarse-on.e",
+        "coarse-off": "geometry/y30/coarse-off.e",
+        "coarse-off-matched": "geometry/y30/coarse-off-matched.e"
+      }
+    },
+    "y65": {
+      "unit": "cm",
+      "files": {
+        "mesh": "geometry/y65/fine.e",
+        "graph": "geometry/y65/graph.txt",
+        "boundary": "cases/boundary/y65/boundary.json",
+        "coarse-on": "geometry/y65/coarse-on.e",
+        "coarse-off": "geometry/y65/coarse-off.e",
+        "coarse-off-matched": "geometry/y65/coarse-off-matched.e"
+      }
+    }
+  }
+}

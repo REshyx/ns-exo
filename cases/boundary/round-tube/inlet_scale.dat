@@ -1,0 +1,14 @@
+# Inlet velocity multiplier vs time.
+# Format:  time  scale
+#   u_inlet(t) = exo_profile * (-inlet_scale) * scale(t)
+# Linear interpolation; clamp outside the table.
+#
+# HiBFlow-like ramp: scale = min(t, 1)
+# At dt=0.001 the first solve sees t=0.001 -> scale=0.001
+# (same order as the old fixed -inlet_scale 0.001 test).
+# Edit this file to change the ramp; no rebuild needed.
+
+0.0     0.0
+0.05    1.0
+0.1     1.0
+1.0     10.0

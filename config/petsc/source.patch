@@ -1,0 +1,649 @@
+diff --git a/src/dm/impls/plex/adaptors/parmmg/parmmgadapt.c b/src/dm/impls/plex/adaptors/parmmg/parmmgadapt.c
+index c8b4c97..df9cc19 100644
+--- a/src/dm/impls/plex/adaptors/parmmg/parmmgadapt.c
++++ b/src/dm/impls/plex/adaptors/parmmg/parmmgadapt.c
+@@ -355,6 +355,18 @@ PETSC_EXTERN PetscErrorCode DMAdaptMetric_ParMmg_Plex(DM dm, Vec vertexMetric, D
+   PetscCallMMG_NONSTANDARD(PMMG_Set_iparameter, parmesh, PMMG_IPARAM_verbose, verbosity);
+   PetscCallMMG_NONSTANDARD(PMMG_Set_iparameter, parmesh, PMMG_IPARAM_globalNum, 1);
+   PetscCallMMG_NONSTANDARD(PMMG_Set_iparameter, parmesh, PMMG_IPARAM_niter, numIter);
++  {
++    PetscBool nobalancing = PETSC_FALSE, setLayers = PETSC_FALSE;
++    PetscInt  ifcLayers   = 0;
++
++    /* Last ParMMG iteration graph-rebalances unless nobalancing is set.
++       That independent cut is what misaligns fine/coarse partitions. */
++    PetscCall(PetscOptionsGetBool(NULL, NULL, "-dm_plex_metric_nobalancing", &nobalancing, NULL));
++    PetscCall(PetscOptionsGetInt(NULL, NULL, "-dm_plex_metric_ifc_layers", &ifcLayers, &setLayers));
++    if (nobalancing) PetscCallMMG_NONSTANDARD(PMMG_Set_iparameter, parmesh, PMMG_IPARAM_nobalancing, 1);
++    if (setLayers) PetscCallMMG_NONSTANDARD(PMMG_Set_iparameter, parmesh, PMMG_IPARAM_ifcLayers, ifcLayers);
++    PetscCall(PetscInfo(dm, "ParMMG niter=%" PetscInt_FMT " nobalancing=%d ifcLayers=%" PetscInt_FMT " (set=%d)\n", numIter, (int)nobalancing, ifcLayers, (int)setLayers));
++  }
+   PetscCallMMG_NONSTANDARD(PMMG_Set_dparameter, parmesh, PMMG_DPARAM_hgrad, gradationFactor);
+   PetscCallMMG_NONSTANDARD(PMMG_Set_dparameter, parmesh, PMMG_DPARAM_hausd, hausdorffNumber);
+   PetscCallMMG_NONSTANDARD(PMMG_Set_vertices, parmesh, vertices, verTags);
+diff --git a/src/dm/impls/plex/plex.c b/src/dm/impls/plex/plex.c
+index f96e82b..13bd2be 100644
+--- a/src/dm/impls/plex/plex.c
++++ b/src/dm/impls/plex/plex.c
+@@ -116,8 +116,6 @@ PetscErrorCode DMPlexGetSimplexOrBoxCells(DM dm, PetscInt height, PeOp PetscInt
+   }
+   if (!Nct || !found) cS = cE = 0;
+   PetscCall(ISDestroy(&valueIS));
+-  // Reset label for fast lookup
+-  PetscCall(DMLabelMakeAllInvalid_Internal(ctLabel));
+   if (cStart) *cStart = cS;
+   if (cEnd) *cEnd = cE;
+   PetscFunctionReturn(PETSC_SUCCESS);
+diff --git a/src/dm/impls/plex/plexfem.c b/src/dm/impls/plex/plexfem.c
+index 3c245f1..ef1aacd 100644
+--- a/src/dm/impls/plex/plexfem.c
++++ b/src/dm/impls/plex/plexfem.c
+@@ -3184,19 +3184,29 @@ PetscErrorCode DMPlexComputeMassMatrixNested(DM dmc, DM dmf, Mat mass, PetscCtx
+ @*/
+ PetscErrorCode DMPlexComputeInterpolatorGeneral(DM dmc, DM dmf, Mat In, PetscCtx ctx)
+ {
+-  DM_Plex     *mesh = (DM_Plex *)dmf->data;
+-  const char  *name = "Interpolator";
+-  PetscDS      prob;
+-  Mat          interp;
+-  PetscSection fsection, globalFSection;
+-  PetscSection csection, globalCSection;
+-  PetscInt     locRows, locCols;
+-  PetscReal   *x, *v0, *J, *invJ, detJ;
+-  PetscReal   *v0c, *Jc, *invJc, detJc;
+-  PetscScalar *elemMat;
+-  PetscInt     dim, Nf, field, totDim, cStart, cEnd, cell, ccell, s;
++  DM_Plex         *mesh = (DM_Plex *)dmf->data;
++  const char      *name = "Interpolator";
++  PetscDS          prob;
++  Mat              interp;
++  PetscSection     fsection, globalFSection;
++  PetscSection     csection, globalCSection;
++  PetscInt         locRows, locCols;
++  PetscReal       *x, *v0, *J, *invJ, detJ;
++  PetscReal       *v0c, *Jc, *invJc, detJc;
++  PetscScalar     *elemMat, *pV = NULL;
++  PetscInt         dim, Nf, field, totDim, cStart, cEnd, cell, ccell, s;
++  PetscInt         ncells, totalNpts = 0, numLocated = 0, n, i, d, q;
++  PetscInt        *nptsField = NULL, *fpdimField = NULL, *offField = NULL, *cpdimField = NULL, *NcField = NULL, *fieldBase = NULL, *located = NULL;
++  PetscInt       **dualOffField = NULL;
++  PetscObject     *objField     = NULL;
++  PetscClassId    *idField      = NULL;
++  PetscDualSpace  *QField       = NULL;
++  Vec              pointVec     = NULL;
++  PetscSF          coarseCellSF = NULL;
++  const PetscSFNode *coarseCells = NULL;
+ 
+   PetscFunctionBegin;
++  (void)ctx;
+   PetscCall(PetscLogEventBegin(DMPLEX_InterpolatorFEM, dmc, dmf, 0, 0));
+   PetscCall(DMGetCoordinateDim(dmc, &dim));
+   PetscCall(DMGetDS(dmc, &prob));
+@@ -3211,6 +3221,87 @@ PetscErrorCode DMPlexComputeInterpolatorGeneral(DM dmc, DM dmf, Mat In, PetscCtx
+   PetscCall(DMPlexGetSimplexOrBoxCells(dmf, 0, &cStart, &cEnd));
+   PetscCall(PetscDSGetTotalDimension(prob, &totDim));
+   PetscCall(PetscMalloc1(totDim, &elemMat));
++  PetscCall(PetscArrayzero(elemMat, totDim));
++  ncells = PetscMax(cEnd - cStart, (PetscInt)0);
++
++  PetscCall(PetscCalloc1(Nf, &nptsField));
++  PetscCall(PetscCalloc1(Nf, &fpdimField));
++  PetscCall(PetscCalloc1(Nf, &offField));
++  PetscCall(PetscCalloc1(Nf, &cpdimField));
++  PetscCall(PetscCalloc1(Nf, &NcField));
++  PetscCall(PetscCalloc1(Nf, &fieldBase));
++  PetscCall(PetscCalloc1(Nf, &dualOffField));
++  PetscCall(PetscCalloc1(Nf, &objField));
++  PetscCall(PetscCalloc1(Nf, &idField));
++  PetscCall(PetscCalloc1(Nf, &QField));
++  for (field = 0; field < Nf; ++field) {
++    PetscQuadrature  fun;
++    const PetscReal *qpoints, *qweights;
++    PetscInt         qNc, Np, npts = 0;
++
++    PetscCall(PetscDSGetFieldOffset(prob, field, &offField[field]));
++    PetscCall(PetscDSGetDiscretization(prob, field, &objField[field]));
++    PetscCall(PetscObjectGetClassId(objField[field], &idField[field]));
++    if (idField[field] == PETSCFE_CLASSID) {
++      PetscFE fe = (PetscFE)objField[field];
++
++      PetscCall(PetscFEGetDualSpace(fe, &QField[field]));
++      PetscCall(PetscFEGetNumComponents(fe, &NcField[field]));
++      PetscCall(PetscFEGetDimension(fe, &cpdimField[field]));
++    } else if (idField[field] == PETSCFV_CLASSID) {
++      PetscCall(PetscFVGetDualSpace((PetscFV)objField[field], &QField[field]));
++      NcField[field]    = 1;
++      cpdimField[field] = 1;
++    } else SETERRQ(PetscObjectComm((PetscObject)dmc), PETSC_ERR_ARG_WRONG, "Unknown discretization type for field %" PetscInt_FMT, field);
++    PetscCall(PetscDualSpaceGetDimension(QField[field], &fpdimField[field]));
++    PetscCall(PetscMalloc1(fpdimField[field], &dualOffField[field]));
++    for (i = 0; i < fpdimField[field]; ++i) {
++      PetscCall(PetscDualSpaceGetFunctional(QField[field], i, &fun));
++      PetscCall(PetscQuadratureGetData(fun, NULL, &qNc, &Np, &qpoints, &qweights));
++      PetscCheck(qNc == NcField[field], PETSC_COMM_SELF, PETSC_ERR_ARG_WRONG, "Number of components in quadrature %" PetscInt_FMT " does not match coarse field %" PetscInt_FMT, qNc, NcField[field]);
++      dualOffField[field][i] = npts;
++      npts += Np;
++    }
++    nptsField[field]  = npts;
++    fieldBase[field]  = totalNpts;
++    totalNpts        += npts * ncells;
++  }
++
++  /* One LocatePoints for all fine cells / fields. Hash and PetscSF are then built
++     once instead of once per cell (and the s=0/s=1 passes share the result). */
++  if (totalNpts > 0) {
++    PetscCall(VecCreateSeq(PETSC_COMM_SELF, totalNpts * dim, &pointVec));
++    PetscCall(VecSetBlockSize(pointVec, dim));
++    PetscCall(VecGetArray(pointVec, &pV));
++    for (field = 0; field < Nf; ++field) {
++      PetscQuadrature  fun;
++      const PetscReal *qpoints;
++
++      for (n = 0, cell = cStart; cell < cEnd; ++cell, ++n) {
++        PetscCall(DMPlexComputeCellGeometryFEM(dmf, cell, NULL, v0, J, invJ, &detJ));
++        for (i = 0; i < fpdimField[field]; ++i) {
++          PetscCall(PetscDualSpaceGetFunctional(QField[field], i, &fun));
++          PetscCall(PetscQuadratureGetData(fun, NULL, NULL, &q, &qpoints, NULL));
++          for (d = 0; d < q; ++d) {
++            const PetscReal xi0[3] = {-1., -1., -1.};
++            PetscInt        pidx   = fieldBase[field] + n * nptsField[field] + dualOffField[field][i] + d;
++            PetscInt        dd;
++
++            CoordinatesRefToReal(dim, dim, xi0, v0, J, &qpoints[d * dim], x);
++            for (dd = 0; dd < dim; ++dd) pV[pidx * dim + dd] = x[dd];
++          }
++        }
++      }
++    }
++    PetscCall(VecRestoreArray(pointVec, &pV));
++    PetscCall(DMLocatePoints(dmc, pointVec, DM_POINTLOCATION_NEAREST, &coarseCellSF));
++    PetscCall(PetscSFGetGraph(coarseCellSF, NULL, &numLocated, NULL, &coarseCells));
++    PetscCheck(numLocated == totalNpts, PETSC_COMM_SELF, PETSC_ERR_PLIB, "Not all interpolator points located (%" PetscInt_FMT " != %" PetscInt_FMT ")", numLocated, totalNpts);
++    PetscCall(PetscMalloc1(totalNpts, &located));
++    for (n = 0; n < totalNpts; ++n) located[n] = coarseCells[n].index;
++    PetscCall(PetscSFDestroy(&coarseCellSF));
++  }
++  PetscCall(PetscInfo(dmc, "DMPlexComputeInterpolatorGeneral batched LocatePoints ncells=%" PetscInt_FMT " nfields=%" PetscInt_FMT " npts=%" PetscInt_FMT "\n", ncells, Nf, totalNpts));
+ 
+   PetscCall(MatGetLocalSize(In, &locRows, &locCols));
+   PetscCall(MatCreate(PetscObjectComm((PetscObject)In), &interp));
+@@ -3218,110 +3309,61 @@ PetscErrorCode DMPlexComputeInterpolatorGeneral(DM dmc, DM dmf, Mat In, PetscCtx
+   PetscCall(MatSetSizes(interp, locRows, locCols, PETSC_DETERMINE, PETSC_DETERMINE));
+   PetscCall(MatSetUp(interp));
+   for (s = 0; s < 2; ++s) {
++    if (s && pointVec) PetscCall(VecGetArray(pointVec, &pV));
+     for (field = 0; field < Nf; ++field) {
+-      PetscObject      obj;
+-      PetscClassId     id;
+-      PetscDualSpace   Q = NULL;
+       PetscTabulation  T = NULL;
+-      PetscQuadrature  f;
+-      const PetscReal *qpoints, *qweights;
+-      PetscInt         Nc, qNc, Np, fpdim, off, i, d;
+-
+-      PetscCall(PetscDSGetFieldOffset(prob, field, &off));
+-      PetscCall(PetscDSGetDiscretization(prob, field, &obj));
+-      PetscCall(PetscObjectGetClassId(obj, &id));
+-      if (id == PETSCFE_CLASSID) {
+-        PetscFE fe = (PetscFE)obj;
++      PetscQuadrature  fun;
++      const PetscReal *qweights;
++      PetscInt         qNc, Np;
+ 
+-        PetscCall(PetscFEGetDualSpace(fe, &Q));
+-        PetscCall(PetscFEGetNumComponents(fe, &Nc));
+-        if (s) PetscCall(PetscFECreateTabulation(fe, 1, 1, x, 0, &T));
+-      } else if (id == PETSCFV_CLASSID) {
+-        PetscFV fv = (PetscFV)obj;
+-
+-        PetscCall(PetscFVGetDualSpace(fv, &Q));
+-        Nc = 1;
+-      } else SETERRQ(PetscObjectComm((PetscObject)dmc), PETSC_ERR_ARG_WRONG, "Unknown discretization type for field %" PetscInt_FMT, field);
+-      PetscCall(PetscDualSpaceGetDimension(Q, &fpdim));
+-      /* For each fine grid cell */
+-      for (cell = cStart; cell < cEnd; ++cell) {
++      if (s && idField[field] == PETSCFE_CLASSID) PetscCall(PetscFECreateTabulation((PetscFE)objField[field], 1, 1, x, 0, &T));
++      for (n = 0, cell = cStart; cell < cEnd; ++cell, ++n) {
+         PetscInt *findices, *cindices;
+         PetscInt  numFIndices, numCIndices;
+ 
+         PetscCall(DMPlexGetClosureIndices(dmf, fsection, globalFSection, cell, PETSC_FALSE, &numFIndices, &findices, NULL, NULL));
+-        PetscCall(DMPlexComputeCellGeometryFEM(dmf, cell, NULL, v0, J, invJ, &detJ));
+         PetscCheck(numFIndices == totDim, PETSC_COMM_SELF, PETSC_ERR_ARG_WRONG, "Number of fine indices %" PetscInt_FMT " != %" PetscInt_FMT " dual basis vecs", numFIndices, totDim);
+-        for (i = 0; i < fpdim; ++i) {
+-          Vec                pointVec;
+-          PetscScalar       *pV;
+-          PetscSF            coarseCellSF = NULL;
+-          const PetscSFNode *coarseCells;
+-          PetscInt           numCoarseCells, cpdim, row = findices[i + off], q, c, j;
+-
+-          /* Get points from the dual basis functional quadrature */
+-          PetscCall(PetscDualSpaceGetFunctional(Q, i, &f));
+-          PetscCall(PetscQuadratureGetData(f, NULL, &qNc, &Np, &qpoints, &qweights));
+-          PetscCheck(qNc == Nc, PETSC_COMM_SELF, PETSC_ERR_ARG_WRONG, "Number of components in quadrature %" PetscInt_FMT " does not match coarse field %" PetscInt_FMT, qNc, Nc);
+-          PetscCall(VecCreateSeq(PETSC_COMM_SELF, Np * dim, &pointVec));
+-          PetscCall(VecSetBlockSize(pointVec, dim));
+-          PetscCall(VecGetArray(pointVec, &pV));
+-          for (q = 0; q < Np; ++q) {
+-            const PetscReal xi0[3] = {-1., -1., -1.};
+-
+-            /* Transform point to real space */
+-            CoordinatesRefToReal(dim, dim, xi0, v0, J, &qpoints[q * dim], x);
+-            for (d = 0; d < dim; ++d) pV[q * dim + d] = x[d];
+-          }
+-          PetscCall(VecRestoreArray(pointVec, &pV));
+-          /* Get set of coarse cells that overlap points (would like to group points by coarse cell) */
+-          /* OPT: Read this out from preallocation information */
+-          PetscCall(DMLocatePoints(dmc, pointVec, DM_POINTLOCATION_NEAREST, &coarseCellSF));
+-          /* Update preallocation info */
+-          PetscCall(PetscSFGetGraph(coarseCellSF, NULL, &numCoarseCells, NULL, &coarseCells));
+-          PetscCheck(numCoarseCells == Np, PETSC_COMM_SELF, PETSC_ERR_PLIB, "Not all closure points located");
+-          PetscCall(VecGetArray(pointVec, &pV));
+-          for (ccell = 0; ccell < numCoarseCells; ++ccell) {
+-            PetscReal       pVReal[3];
+-            const PetscReal xi0[3] = {-1., -1., -1.};
++        for (i = 0; i < fpdimField[field]; ++i) {
++          const PetscInt row = findices[i + offField[field]];
+ 
+-            PetscCall(DMPlexGetClosureIndices(dmc, csection, globalCSection, coarseCells[ccell].index, PETSC_FALSE, &numCIndices, &cindices, NULL, NULL));
+-            if (id == PETSCFE_CLASSID) PetscCall(PetscFEGetDimension((PetscFE)obj, &cpdim));
+-            else cpdim = 1;
++          PetscCall(PetscDualSpaceGetFunctional(QField[field], i, &fun));
++          PetscCall(PetscQuadratureGetData(fun, NULL, &qNc, &Np, NULL, &qweights));
++          for (q = 0; q < Np; ++q) {
++            PetscInt pidx = fieldBase[field] + n * nptsField[field] + dualOffField[field][i] + q;
++            PetscInt ccol, j;
+ 
++            ccell = located[pidx];
++            PetscCall(DMPlexGetClosureIndices(dmc, csection, globalCSection, ccell, PETSC_FALSE, &numCIndices, &cindices, NULL, NULL));
+             if (s) {
+-              /* Transform points from real space to coarse reference space */
+-              PetscCall(DMPlexComputeCellGeometryFEM(dmc, coarseCells[ccell].index, NULL, v0c, Jc, invJc, &detJc));
+-              for (d = 0; d < dim; ++d) pVReal[d] = PetscRealPart(pV[ccell * dim + d]);
+-              CoordinatesRealToRef(dim, dim, xi0, v0c, invJc, pVReal, x);
++              PetscReal       pVReal[3];
++              const PetscReal xi0[3] = {-1., -1., -1.};
+ 
+-              if (id == PETSCFE_CLASSID) {
+-                /* Evaluate coarse basis on contained point */
+-                PetscCall(PetscFEComputeTabulation((PetscFE)obj, 1, x, 0, T));
+-                PetscCall(PetscArrayzero(elemMat, cpdim));
+-                /* Get elemMat entries by multiplying by weight */
+-                for (j = 0; j < cpdim; ++j) {
+-                  for (c = 0; c < Nc; ++c) elemMat[j] += T->T[0][j * Nc + c] * qweights[ccell * qNc + c];
++              PetscCall(DMPlexComputeCellGeometryFEM(dmc, ccell, NULL, v0c, Jc, invJc, &detJc));
++              for (d = 0; d < dim; ++d) pVReal[d] = PetscRealPart(pV[pidx * dim + d]);
++              CoordinatesRealToRef(dim, dim, xi0, v0c, invJc, pVReal, x);
++              PetscCall(PetscArrayzero(elemMat, cpdimField[field]));
++              if (idField[field] == PETSCFE_CLASSID) {
++                PetscCall(PetscFEComputeTabulation((PetscFE)objField[field], 1, x, 0, T));
++                for (j = 0; j < cpdimField[field]; ++j) {
++                  for (ccol = 0; ccol < NcField[field]; ++ccol) elemMat[j] += T->T[0][j * NcField[field] + ccol] * qweights[q * qNc + ccol];
+                 }
+               } else {
+-                for (j = 0; j < cpdim; ++j) {
+-                  for (c = 0; c < Nc; ++c) elemMat[j] += 1.0 * qweights[ccell * qNc + c];
++                for (j = 0; j < cpdimField[field]; ++j) {
++                  for (ccol = 0; ccol < NcField[field]; ++ccol) elemMat[j] += 1.0 * qweights[q * qNc + ccol];
+                 }
+               }
+               if (mesh->printFEM > 1) PetscCall(DMPrintCellMatrix(cell, name, 1, numCIndices, elemMat));
+             }
+-            /* Update interpolator */
+             PetscCheck(numCIndices == totDim, PETSC_COMM_SELF, PETSC_ERR_PLIB, "Number of element matrix columns %" PetscInt_FMT " != %" PetscInt_FMT, numCIndices, totDim);
+-            PetscCall(MatSetValues(interp, 1, &row, cpdim, &cindices[off], elemMat, INSERT_VALUES));
+-            PetscCall(DMPlexRestoreClosureIndices(dmc, csection, globalCSection, coarseCells[ccell].index, PETSC_FALSE, &numCIndices, &cindices, NULL, NULL));
++            PetscCall(MatSetValues(interp, 1, &row, cpdimField[field], &cindices[offField[field]], elemMat, INSERT_VALUES));
++            PetscCall(DMPlexRestoreClosureIndices(dmc, csection, globalCSection, ccell, PETSC_FALSE, &numCIndices, &cindices, NULL, NULL));
+           }
+-          PetscCall(VecRestoreArray(pointVec, &pV));
+-          PetscCall(PetscSFDestroy(&coarseCellSF));
+-          PetscCall(VecDestroy(&pointVec));
+         }
+         PetscCall(DMPlexRestoreClosureIndices(dmf, fsection, globalFSection, cell, PETSC_FALSE, &numFIndices, &findices, NULL, NULL));
+       }
+-      if (s && id == PETSCFE_CLASSID) PetscCall(PetscTabulationDestroy(&T));
++      if (T) PetscCall(PetscTabulationDestroy(&T));
+     }
++    if (s && pointVec) PetscCall(VecRestoreArray(pointVec, &pV));
+     if (!s) {
+       PetscCall(MatAssemblyBegin(interp, MAT_FINAL_ASSEMBLY));
+       PetscCall(MatAssemblyEnd(interp, MAT_FINAL_ASSEMBLY));
+@@ -3330,6 +3372,19 @@ PetscErrorCode DMPlexComputeInterpolatorGeneral(DM dmc, DM dmf, Mat In, PetscCtx
+       interp = In;
+     }
+   }
++  PetscCall(VecDestroy(&pointVec));
++  PetscCall(PetscFree(located));
++  for (field = 0; field < Nf; ++field) PetscCall(PetscFree(dualOffField[field]));
++  PetscCall(PetscFree(dualOffField));
++  PetscCall(PetscFree(nptsField));
++  PetscCall(PetscFree(fpdimField));
++  PetscCall(PetscFree(offField));
++  PetscCall(PetscFree(cpdimField));
++  PetscCall(PetscFree(NcField));
++  PetscCall(PetscFree(fieldBase));
++  PetscCall(PetscFree(objField));
++  PetscCall(PetscFree(idField));
++  PetscCall(PetscFree(QField));
+   PetscCall(PetscFree3(v0, J, invJ));
+   PetscCall(PetscFree3(v0c, Jc, invJc));
+   PetscCall(PetscFree(elemMat));
+@@ -4638,6 +4693,7 @@ PetscErrorCode DMPlexComputeJacobian_Patch_Internal(DM dm, PetscSection section,
+   PetscSection    sectionAux = NULL;
+   Vec             A;
+   DMField         coordField;
++  DMLabel         ghostLabel = NULL;
+   PetscFEGeom    *cgeomFEM;
+   PetscQuadrature qGeom = NULL;
+   Mat             J = Jac, JP = JacP;
+@@ -4652,6 +4708,7 @@ PetscErrorCode DMPlexComputeJacobian_Patch_Internal(DM dm, PetscSection section,
+   PetscCall(ISGetPointRange(cellIS, &cStart, &cEnd, &cells));
+   PetscCall(PetscLogEventBegin(DMPLEX_JacobianFEM, dm, 0, 0, 0));
+   PetscCall(DMGetDS(dm, &prob));
++  PetscCall(DMGetLabel(dm, "ghost", &ghostLabel));
+   PetscCall(DMGetAuxiliaryVec(dm, NULL, 0, 0, &A));
+   if (A) {
+     PetscCall(VecGetDM(A, &dmAux));
+@@ -4787,7 +4844,11 @@ PetscErrorCode DMPlexComputeJacobian_Patch_Internal(DM dm, PetscSection section,
+     }
+     /* Insert values into matrix */
+     for (PetscInt c = 0; c < Ncell; ++c) {
+-      const PetscInt cell = cells ? cells[c + offCell] : c + offCell;
++      const PetscInt cell     = cells ? cells[c + offCell] : c + offCell;
++      PetscInt       ghostVal = -1;
++
++      if (ghostLabel) PetscCall(DMLabelGetValue(ghostLabel, cell, &ghostVal));
++      if (ghostVal > 0) continue;
+       if (mesh->printFEM > 1) {
+         if (hasJac) PetscCall(DMPrintCellMatrix(cell, name, totDim, totDim, &elemMat[(c - cStart) * totDim * totDim]));
+         if (hasPrec) PetscCall(DMPrintCellMatrix(cell, nameP, totDim, totDim, &elemMatP[(c - cStart) * totDim * totDim]));
+@@ -6216,6 +6277,7 @@ PetscErrorCode DMPlexComputeJacobianByKey(DM dm, PetscFormKey key, IS cellIS, Pe
+   DMField         coordField;
+   PetscDS         prob, probAux = NULL;
+   PetscSection    section, globalSection, sectionAux;
++  DMLabel         ghostLabel = NULL;
+   PetscScalar    *elemMat, *elemMatP, *elemMatD, *u, *u_t, *a = NULL;
+   const PetscInt *cells;
+   PetscInt        Nf, fieldI, fieldJ;
+@@ -6226,6 +6288,7 @@ PetscErrorCode DMPlexComputeJacobianByKey(DM dm, PetscFormKey key, IS cellIS, Pe
+   PetscCall(PetscLogEventBegin(DMPLEX_JacobianFEM, dm, 0, 0, 0));
+   PetscCall(DMGetLocalSection(dm, &section));
+   PetscCall(DMGetGlobalSection(dm, &globalSection));
++  PetscCall(DMGetLabel(dm, "ghost", &ghostLabel));
+   PetscCall(DMGetAuxiliaryVec(dm, key.label, key.value, key.part, &A));
+   if (A) {
+     PetscCall(VecGetDM(A, &dmAux));
+@@ -6378,7 +6441,10 @@ PetscErrorCode DMPlexComputeJacobianByKey(DM dm, PetscFormKey key, IS cellIS, Pe
+   for (c = cStart; c < cEnd; ++c) {
+     const PetscInt cell = cells ? cells[c] : c;
+     const PetscInt cind = c - cStart;
++    PetscInt       ghostVal = -1;
+ 
++    if (ghostLabel) PetscCall(DMLabelGetValue(ghostLabel, cell, &ghostVal));
++    if (ghostVal > 0) continue;
+     /* Transform to global basis before insertion in Jacobian */
+     if (transform) PetscCall(DMPlexBasisTransformPointTensor_Internal(dm, tdm, tv, cell, PETSC_TRUE, totDim, &elemMat[cind * totDim * totDim]));
+     if (hasPrec) {
+diff --git a/src/dm/impls/plex/plexgeometry.c b/src/dm/impls/plex/plexgeometry.c
+index d035f12..3052cbf 100644
+--- a/src/dm/impls/plex/plexgeometry.c
++++ b/src/dm/impls/plex/plexgeometry.c
+@@ -590,6 +590,36 @@ static PetscErrorCode DMPlexLocatePoint_Simplex_3D_Internal(DM dm, const PetscSc
+   PetscFunctionReturn(PETSC_SUCCESS);
+ }
+ 
++static PetscErrorCode DMPlexClosestPoint_Simplex_3D_Internal(DM dm, const PetscScalar point[], PetscInt c, PetscReal cpoint[])
++{
++  const PetscInt embedDim = 3;
++  PetscReal      v0[3], J[9], invJ[9], detJ;
++  PetscReal      x = PetscRealPart(point[0]);
++  PetscReal      y = PetscRealPart(point[1]);
++  PetscReal      z = PetscRealPart(point[2]);
++  PetscReal      xi, eta, zeta, r;
++
++  PetscFunctionBegin;
++  PetscCall(DMPlexComputeCellGeometryFEM(dm, c, NULL, v0, J, invJ, &detJ));
++  xi   = invJ[0 * embedDim + 0] * (x - v0[0]) + invJ[0 * embedDim + 1] * (y - v0[1]) + invJ[0 * embedDim + 2] * (z - v0[2]);
++  eta  = invJ[1 * embedDim + 0] * (x - v0[0]) + invJ[1 * embedDim + 1] * (y - v0[1]) + invJ[1 * embedDim + 2] * (z - v0[2]);
++  zeta = invJ[2 * embedDim + 0] * (x - v0[0]) + invJ[2 * embedDim + 1] * (y - v0[1]) + invJ[2 * embedDim + 2] * (z - v0[2]);
++
++  xi   = PetscMax(xi, 0.0);
++  eta  = PetscMax(eta, 0.0);
++  zeta = PetscMax(zeta, 0.0);
++  if (xi + eta + zeta > 2.0) {
++    r = (xi + eta + zeta) / 2.0;
++    xi /= r;
++    eta /= r;
++    zeta /= r;
++  }
++  cpoint[0] = J[0 * embedDim + 0] * xi + J[0 * embedDim + 1] * eta + J[0 * embedDim + 2] * zeta + v0[0];
++  cpoint[1] = J[1 * embedDim + 0] * xi + J[1 * embedDim + 1] * eta + J[1 * embedDim + 2] * zeta + v0[1];
++  cpoint[2] = J[2 * embedDim + 0] * xi + J[2 * embedDim + 1] * eta + J[2 * embedDim + 2] * zeta + v0[2];
++  PetscFunctionReturn(PETSC_SUCCESS);
++}
++
+ static PetscErrorCode DMPlexLocatePoint_Hex_3D_Linear_Internal(DM dm, const PetscScalar point[], PetscInt c, PetscInt *cell)
+ {
+   const PetscScalar *array;
+@@ -929,14 +959,9 @@ static PetscErrorCode DMPlexClosestPoint_Internal(DM dm, PetscInt dim, const Pet
+   case DM_POLYTOPE_TRIANGLE:
+     PetscCall(DMPlexClosestPoint_Simplex_2D_Internal(dm, point, cell, cpoint));
+     break;
+-#if 0
+-    case DM_POLYTOPE_QUADRILATERAL:
+-    PetscCall(DMPlexClosestPoint_General_2D_Internal(dm, point, cell, cpoint));break;
+-    case DM_POLYTOPE_TETRAHEDRON:
+-    PetscCall(DMPlexClosestPoint_Simplex_3D_Internal(dm, point, cell, cpoint));break;
+-    case DM_POLYTOPE_HEXAHEDRON:
+-    PetscCall(DMPlexClosestPoint_General_3D_Internal(dm, point, cell, cpoint));break;
+-#endif
++  case DM_POLYTOPE_TETRAHEDRON:
++    PetscCall(DMPlexClosestPoint_Simplex_3D_Internal(dm, point, cell, cpoint));
++    break;
+   default:
+     SETERRQ(PetscObjectComm((PetscObject)dm), PETSC_ERR_ARG_OUTOFRANGE, "No closest point location for cell %" PetscInt_FMT " with type %s", cell, DMPolytopeTypes[ct]);
+   }
+@@ -1297,7 +1322,7 @@ PetscErrorCode DMLocatePoints_Plex(DM dm, Vec v, DMPointLocationType ltype, Pets
+       }
+     }
+   }
+-  PetscCall(DMGetBoundingBox(dm, gmin, gmax));
++  PetscCall(DMGetLocalBoundingBox(dm, gmin, gmax));
+   if (hash) {
+     if (!mesh->lbox) {
+       PetscCall(PetscInfo(dm, "Initializing grid hashing\n"));
+@@ -1326,7 +1351,7 @@ PetscErrorCode DMLocatePoints_Plex(DM dm, Vec v, DMPointLocationType ltype, Pets
+         break;
+       }
+     }
+-    if (point_outside_domain) {
++    if (point_outside_domain && ltype != DM_POINTLOCATION_NEAREST) {
+       cells[p].rank  = 0;
+       cells[p].index = DMLOCATEPOINT_POINT_NOT_FOUND;
+       terminating_query_type[0]++;
+@@ -1394,36 +1419,79 @@ PetscErrorCode DMLocatePoints_Plex(DM dm, Vec v, DMPointLocationType ltype, Pets
+       if (!found) terminating_query_type[0]++;
+     }
+   }
+-  if (hash) PetscCall(ISRestoreIndices(mesh->lbox->cells, &boxCells));
+   if (ltype == DM_POINTLOCATION_NEAREST && hash && numFound < numPoints) {
++    const PetscInt *hn = mesh->lbox->n;
++
+     for (PetscInt p = 0; p < numPoints; p++) {
+       const PetscScalar *point     = &a[p * bs];
+       PetscReal          cpoint[3] = {0, 0, 0}, diff[3], best[3] = {PETSC_MAX_REAL, PETSC_MAX_REAL, PETSC_MAX_REAL}, dist, distMax = PETSC_MAX_REAL;
+-      PetscInt           dbin[3] = {-1, -1, -1}, bin, cellOffset, bestc = -1;
++      PetscInt           dbin[3] = {0, 0, 0}, bin, cellOffset, bestc = -1;
++      PetscBool          found_box = PETSC_FALSE;
+ 
+-      if (cells[p].index < 0) {
+-        PetscCall(PetscGridHashGetEnclosingBox(mesh->lbox, 1, point, dbin, &bin));
+-        PetscCall(PetscSectionGetDof(mesh->lbox->cellSection, bin, &numCells));
+-        PetscCall(PetscSectionGetOffset(mesh->lbox->cellSection, bin, &cellOffset));
+-        for (PetscInt c = cellOffset; c < cellOffset + numCells; ++c) {
+-          PetscCall(DMPlexClosestPoint_Internal(dm, cdim, point, boxCells[c], cpoint));
+-          for (PetscInt d = 0; d < cdim; ++d) diff[d] = cpoint[d] - PetscRealPart(point[d]);
+-          dist = DMPlex_NormD_Internal(cdim, diff);
+-          if (dist < distMax) {
+-            for (PetscInt d = 0; d < cdim; ++d) best[d] = cpoint[d];
+-            bestc   = boxCells[c];
+-            distMax = dist;
+-          }
++      if (cells[p].index >= 0) continue;
++      PetscCall(PetscGridHashGetEnclosingBoxQuery(mesh->lbox, mesh->lbox->cellSection, 1, point, dbin, &bin, &found_box));
++      if (!found_box) {
++        /* Clamp to the local hash grid when the point sits just outside the bbox (wall vertices). */
++        for (PetscInt d = 0; d < cdim; ++d) {
++          PetscInt dbox = PetscFloorReal((PetscRealPart(point[d]) - mesh->lbox->lower[d]) / mesh->lbox->h[d]);
++
++          if (dbox < 0) dbox = 0;
++          if (dbox >= hn[d]) dbox = hn[d] - 1;
++          dbin[d] = dbox;
+         }
+-        if (distMax < PETSC_MAX_REAL) {
+-          ++numFound;
+-          cells[p].rank  = 0;
+-          cells[p].index = bestc;
+-          for (PetscInt d = 0; d < cdim; ++d) a[p * bs + d] = best[d];
++        for (PetscInt d = cdim; d < 3; ++d) dbin[d] = 0;
++      }
++      {
++        PetscInt bStart, bEnd, maxrad = 0;
++
++        PetscCall(PetscSectionGetChart(mesh->lbox->cellSection, &bStart, &bEnd));
++        for (PetscInt d = 0; d < cdim; ++d) maxrad = PetscMax(maxrad, hn[d]);
++        /* Expand hash-bin radius until a cell is found. Do not scan every local cell:
++           that is O(ncells) per dual point and stalls non-nested interpolation. */
++        for (PetscInt rad = 0; rad < maxrad && distMax >= PETSC_MAX_REAL; ++rad) {
++          for (PetscInt dk = -rad; dk <= rad; ++dk) {
++            const PetscInt k = dbin[2] + ((cdim > 2) ? dk : 0);
++
++            if (cdim > 2 && (k < 0 || k >= hn[2])) continue;
++            for (PetscInt dj = -rad; dj <= rad; ++dj) {
++              const PetscInt j = dbin[1] + ((cdim > 1) ? dj : 0);
++
++              if (cdim > 1 && (j < 0 || j >= hn[1])) continue;
++              for (PetscInt di = -rad; di <= rad; ++di) {
++                const PetscInt i = dbin[0] + ((cdim > 0) ? di : 0);
++
++                if (rad > 0 && PetscAbsInt(di) < rad && PetscAbsInt(dj) < rad && PetscAbsInt(dk) < rad) continue;
++                if (cdim > 0 && (i < 0 || i >= hn[0])) continue;
++                bin = i;
++                if (cdim > 1) bin += j * hn[0];
++                if (cdim > 2) bin += k * hn[0] * hn[1];
++                if (bin < bStart || bin >= bEnd) continue;
++                PetscCall(PetscSectionGetDof(mesh->lbox->cellSection, bin, &numCells));
++                PetscCall(PetscSectionGetOffset(mesh->lbox->cellSection, bin, &cellOffset));
++                for (PetscInt c = cellOffset; c < cellOffset + numCells; ++c) {
++                  PetscCall(DMPlexClosestPoint_Internal(dm, cdim, point, boxCells[c], cpoint));
++                  for (PetscInt d = 0; d < cdim; ++d) diff[d] = cpoint[d] - PetscRealPart(point[d]);
++                  dist = DMPlex_NormD_Internal(cdim, diff);
++                  if (dist < distMax) {
++                    for (PetscInt d = 0; d < cdim; ++d) best[d] = cpoint[d];
++                    bestc   = boxCells[c];
++                    distMax = dist;
++                  }
++                }
++              }
++            }
++          }
+         }
+       }
++      if (distMax < PETSC_MAX_REAL) {
++        ++numFound;
++        cells[p].rank  = 0;
++        cells[p].index = bestc;
++        for (PetscInt d = 0; d < cdim; ++d) a[p * bs + d] = best[d];
++      }
+     }
+   }
++  if (hash) PetscCall(ISRestoreIndices(mesh->lbox->cells, &boxCells));
+   /* This code is only be relevant when interfaced to parallel point location */
+   /* Check for highest numbered proc that claims a point (do we care?) */
+   if (ltype == DM_POINTLOCATION_REMOVE && numFound < numPoints) {
+diff --git a/src/ksp/pc/impls/asm/asm.c b/src/ksp/pc/impls/asm/asm.c
+index 741eed0..86e4216 100644
+--- a/src/ksp/pc/impls/asm/asm.c
++++ b/src/ksp/pc/impls/asm/asm.c
+@@ -166,8 +166,6 @@ static PetscErrorCode PCSetUp_ASM(PC pc)
+ 
+   PetscFunctionBegin;
+   if (!pc->setupcalled) {
+-    PetscInt m;
+-
+     /* Note: if subdomains have been set either via PCASMSetTotalSubdomains() or via PCASMSetLocalSubdomains(), osm->n_local_true will not be PETSC_DECIDE */
+     if (osm->n_local_true == PETSC_DECIDE) {
+       /* no subdomains given */
+diff --git a/src/ksp/pc/impls/mg/mg.c b/src/ksp/pc/impls/mg/mg.c
+index 742c26f..27fbf71 100644
+--- a/src/ksp/pc/impls/mg/mg.c
++++ b/src/ksp/pc/impls/mg/mg.c
+@@ -1102,15 +1102,24 @@ PetscErrorCode PCSetUp_MG(PC pc)
+       if (mglevels[i]->smoothu && (mglevels[i]->smoothu != mglevels[i]->smoothd)) PetscCall(KSPSetFromOptions(mglevels[i]->smoothu));
+       if (mglevels[i]->cr) PetscCall(KSPSetFromOptions(mglevels[i]->cr));
+     }
+-    /* insure that if either interpolation or restriction is set the other one is set */
+     for (PetscInt i = 1; i < n; i++) {
+       PetscCall(PCMGGetInterpolation(pc, i, NULL));
+       PetscCall(PCMGGetRestriction(pc, i, NULL));
+     }
+     for (PetscInt i = 0; i < n - 1; i++) {
+       if (!mglevels[i]->b) {
+-        Vec *vec;
++        Vec           *vec;
++        PetscLogDouble t0, t1;
++        const char    *prefix = NULL;
++
++        PetscCall(PetscTime(&t0));
+         PetscCall(KSPCreateVecs(mglevels[i]->smoothd, 1, &vec, 0, NULL));
++        PetscCall(PetscTime(&t1));
++        if (t1 - t0 >= 1.0) {
++          PetscCall(KSPGetOptionsPrefix(mglevels[i]->smoothd, &prefix));
++          PetscCall(PetscPrintf(PetscObjectComm((PetscObject)pc), "        KSPCreateVecs %.3fs prefix=%s\n", (double)(t1 - t0), prefix && prefix[0] ? prefix : "-"));
++          PetscCall(PetscViewerFlush(PETSC_VIEWER_STDOUT_(PetscObjectComm((PetscObject)pc))));
++        }
+         PetscCall(PCMGSetRhs(pc, i, *vec));
+         PetscCall(VecDestroy(vec));
+         PetscCall(PetscFree(vec));
+@@ -1131,7 +1140,6 @@ PetscErrorCode PCSetUp_MG(PC pc)
+       }
+     }
+     if (n != 1 && !mglevels[n - 1]->r) {
+-      /* PCMGSetR() on the finest level if user did not supply it */
+       Vec *vec;
+ 
+       PetscCall(KSPCreateVecs(mglevels[n - 1]->smoothd, 1, &vec, 0, NULL));
+diff --git a/src/mat/interface/matrix.c b/src/mat/interface/matrix.c
+index 6128056..a5f9ec0 100644
+--- a/src/mat/interface/matrix.c
++++ b/src/mat/interface/matrix.c
+@@ -11544,7 +11544,11 @@ PetscErrorCode MatGalerkin(Mat restrct, Mat dA, Mat interpolate, MatReuse reuse,
+     PetscCall(MatCreateVecs(*A, &diag, NULL));
+     PetscCall(MatGetDiagonal(*A, diag));
+     PetscCall(VecISSet(diag, zerorows, 1.0));
++    /* Non-nested interpolation can leave coarse dofs with no fine dual, so PtAP
++       does not preallocate those diagonal entries. */
++    PetscCall(MatSetOption(*A, MAT_NEW_NONZERO_ALLOCATION_ERR, PETSC_FALSE));
+     PetscCall(MatDiagonalSet(*A, diag, INSERT_VALUES));
++    PetscCall(MatSetOption(*A, MAT_NEW_NONZERO_ALLOCATION_ERR, PETSC_TRUE));
+     PetscCall(VecDestroy(&diag));
+     PetscCall(ISDestroy(&zerorows));
+   }
+diff --git a/src/vec/is/sf/impls/basic/sfmpi.c b/src/vec/is/sf/impls/basic/sfmpi.c
+index 232c79a..4cd1dfd 100644
+--- a/src/vec/is/sf/impls/basic/sfmpi.c
++++ b/src/vec/is/sf/impls/basic/sfmpi.c
+@@ -33,8 +33,10 @@ static PetscErrorCode PetscSFLinkFinishCommunication_Default(PetscSF sf, PetscSF
+     }
+     PetscCall(PetscPrintf(PETSC_COMM_SELF, "---------------- End   %s communication -------------------\n\n", sfaction));
+   } else {
+-    if (bas->nrootreqs) PetscCallMPI(MPI_Waitall(bas->nrootreqs, link->rootreqs[direction][rootmtype_mpi][rootdirect_mpi], MPI_STATUSES_IGNORE));
+-    if (sf->nleafreqs) PetscCallMPI(MPI_Waitall(sf->nleafreqs, link->leafreqs[direction][leafmtype_mpi][leafdirect_mpi], MPI_STATUSES_IGNORE));
++    PetscMPIInt nroot = bas->nrootreqs, nleaf = sf->nleafreqs;
++
++    if (nroot) PetscCallMPI(MPI_Waitall(nroot, link->rootreqs[direction][rootmtype_mpi][rootdirect_mpi], MPI_STATUSES_IGNORE));
++    if (nleaf) PetscCallMPI(MPI_Waitall(nleaf, link->leafreqs[direction][leafmtype_mpi][leafdirect_mpi], MPI_STATUSES_IGNORE));
+   }
+ 
+   if (direction == PETSCSF_ROOT2LEAF) {

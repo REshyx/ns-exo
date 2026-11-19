@@ -1,0 +1,45 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/slurm-%j.out
+#SBATCH --error=runs/slurm-%j.err
+
+set -euo pipefail
+project=$(pwd -P)
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+
+case "${1:?supply round-tube, p2p1 or cl-paper}" in
+  round-tube|p2p1|cl-paper) baseline="$project/baseline/$1" ;;
+  *) printf 'Unknown comparison case %s\n' "$1" >&2; exit 2 ;;
+esac
+ranks=$(cat "$baseline/ranks.txt")
+test "$SLURM_NTASKS" -eq "$ranks"
+run="$project/runs/$SLURM_JOB_ID"
+mkdir -- "$run"
+(cd "$baseline" && sha256sum -c files.sha256) > "$run/baseline-check.txt"
+
+mapfile -t args < "$baseline/arguments.txt"
+mapfile -t candidate_args < "$baseline/candidate-arguments.txt"
+rc=0
+for version in reference candidate; do
+  mkdir -- "$run/$version"
+  cd -- "$run/$version"
+  cp -p -- "$baseline/$version" solver
+  flags=("${args[@]}")
+  if [[ "$version" = candidate && -s "$baseline/candidate-arguments.txt" ]]; then flags+=("${candidate_args[@]}"); fi
+  command=(mpiexec -n "$ranks" ./solver "${flags[@]}")
+  ldd ./solver > libraries.txt
+  grep -F "=> $PETSC_DIR/$PETSC_ARCH/lib/libpetsc.so.3.025 " libraries.txt
+  sha256sum solver "$PETSC_DIR/$PETSC_ARCH/lib/libpetsc.so.3.025" > binaries.sha256
+  printf 'Command' > solver.log
+  printf ' %q' "${command[@]}" >> solver.log
+  printf '\n' >> solver.log
+  code=0
+  "${command[@]}" >> solver.log 2>&1 || code=$?
+  printf 'Process exit=%s\n' "$code" >> solver.log
+  if [[ "$code" != 0 ]]; then rc=1; fi
+done
+exit "$rc"

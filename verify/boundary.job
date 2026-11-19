@@ -1,0 +1,68 @@
+#!/bin/bash
+#SBATCH --nodes=1
+#SBATCH --account=siat_crl_2
+#SBATCH --qos=user_siat_crl_2
+#SBATCH --output=runs/boundary-%j.out
+#SBATCH --error=runs/boundary-%j.err
+
+set -euo pipefail
+project=$(pwd -P)
+source "$project/dawn-env.sh"
+export HYDRA_LAUNCHER=fork OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+
+case_name=${1:?supply round-tube, work6-rcrl, cl-paper or schur-amg}
+case "$case_name" in
+  round-tube|work6-rcrl|cl-paper|schur-amg) ;;
+  *) echo "Unknown boundary case $case_name" >&2; exit 2 ;;
+esac
+baseline="$project/baseline/boundary-config"
+case_dir="$baseline/$case_name"
+versions=(legacy config)
+candidate="$baseline/candidate-final"
+checker="$project/verify/check-boundary.py"
+retirement="$project/baseline/retired-options"
+case "${2:-}" in
+  "") ;;
+  retired)
+    case_dir="$retirement/replays/$case_name"
+    candidate="$retirement/stage"
+    checker="$candidate/verify/check-boundary.py"
+    versions=(config)
+    ;;
+  *) printf 'Unknown boundary replay %s\n' "$2" >&2; exit 2 ;;
+esac
+grep -F "OK $case_name - " "$baseline/boundary-comparison.txt"
+read -r ranks < "$case_dir/ranks.txt"
+read -r target < "$case_dir/solver.txt"
+test "$SLURM_NTASKS" -eq "$ranks"
+
+run="$project/runs/$SLURM_JOB_ID"
+mkdir -- "$run"
+printf '%s\n' "$case_name" > "$run/case.txt"
+sha256sum -c "$baseline/reference.sha256" "$baseline/candidate-final.sha256" "$baseline/case-inputs.sha256" > "$run/input-check.txt"
+if [[ "${2:-}" = retired ]]; then
+  sha256sum -c "$retirement/stage.sha256" "$retirement/replays.sha256" >> "$run/input-check.txt"
+  mkdir -- "$run/legacy"
+  read -r reference_log < "$case_dir/reference-log.txt"
+  cp -p -- "$reference_log" "$run/legacy/solver.log"
+fi
+for version in "${versions[@]}"; do
+  dir="$run/$version"
+  mkdir -- "$dir" "$dir/vtk"
+  if [[ "$version" = legacy ]]; then binary="$baseline/reference/$target"; else binary="$candidate/$target"; fi
+  cp -p -- "$binary" "$dir/solver"
+  cp -- "$case_dir/$version.args" "$dir/arguments.txt"
+  cd -- "$dir"
+  mapfile -t args < arguments.txt
+  ldd ./solver > libraries.txt
+  if grep -q 'not found' libraries.txt; then cat libraries.txt >&2; exit 1; fi
+  grep -F "=> $PETSC_DIR/$PETSC_ARCH/lib/libpetsc.so.3.025 " libraries.txt
+  command=(mpiexec -n "$ranks" ./solver "${args[@]}")
+  printf 'Command' > solver.log
+  printf ' %q' "${command[@]}" >> solver.log
+  printf '\n' >> solver.log
+  code=0
+  "${command[@]}" >> solver.log 2>&1 || code=$?
+  printf 'Process exit=%s\n' "$code" >> solver.log
+done
+/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python "$checker" "$case_name" "$run" | tee "$run/comparison.txt"
