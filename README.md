@@ -2,6 +2,11 @@
 
 `ns_fem` uses the solver and centerline preconditioner from `work7-coarse-benchmark`. `ns_fvm` uses the cell-centered solver from `work5-FVM`. The two builds share the byte-identical `bc_data` sources. See `baseline/application-sources.sha256` for the imported source files.
 
+The shared GitHub repository is [REshyx/ns-exo](https://github.com/REshyx/ns-exo).
+See [Git synchronization and large-input handling](doc/git-workflow.md) for
+the local, Dawn and szcs workflow, and [the performance audit](doc/dawn-szcs-performance-20261119.md)
+for the controlled 16-rank comparison.
+
 ## Build
 
 ```bash
