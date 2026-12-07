@@ -1,37 +1,42 @@
 # AGENTS.md — ns-exo 多会话 / 多任务协作规范
 
-> 适用范围：所有在本仓库、szcs、Dawn 上动手的会话（人或 agent）。
+> 适用范围：所有在本仓库、T6、szcs、Dawn 上动手的会话（人或 agent）。
 > 事实源：本文件 + [`doc/ddconf-protocol-v1.md`](doc/ddconf-protocol-v1.md)。
-> 版本：v1，2026-11-25。改规则要改这份文件并说明影响了哪些历史结果。
+> 版本：v2，2026-12-07。v1 → v2 只改协作规则，不改历史结果；旧分支名保留在历史文档里。
 
 ---
 
-## 0. 三份代码，一个事实源
+## 0. 四份代码，一个事实源
 
 | 位置 | 角色 | 规则 |
 |---|---|---|
-| 本机 `C:\Users\18490\Documents\Codex\2026-11-17\dan\ns-exo` | **唯一权威**：编辑、提交、文档 | 只有这里的 commit 算数 |
-| szcs `/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo` | 执行端 | 只允许 fast-forward；**任何时候都必须干净** |
-| Dawn `/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo` | 执行端 | 同上；当前非交互不可达，见 §8 |
+| 本机 `C:\Users\18490\Documents\Github\ns-exo` | **唯一权威**：编辑、提交、文档 | 只有这里的 commit 算数 |
+| T6 `/public1/home/sch2579/ns-exo` | 执行端 | 只允许 fast-forward；**任何时候都必须干净** |
+| szcs `/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo` | 执行端 | 同上 |
+| Dawn `/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo` | 执行端 | 同上；靠 ControlMaster 访问 |
 
-**超算上的任何改动都不是成果，除非回到本机提交再同步下去。**
+所有机器日常检出 **`main`**。**超算上的任何改动都不是成果，除非回到本机提交再同步下去。**
 `/work1/.../work7-coarse-benchmark` 已退役（2026-11-25）：不得再用它的数字出表。
 
 ---
 
-## 1. 一任务 = 一分支 = 一工作区
+## 1. 一个集成分支，按主题开分支
 
-- 分支命名：`codex/ddconf-<task>`（小写、连字符、能看出任务）。
-- **唯一集成分支是 `codex/ddconf-rc-integration`**；本机与两台超算上的分支名必须一致。
-  历史上的 `codex/ddconf-integration` 已重命名并入（2026-11-25），不要在超算上再建同名分支。
-- `incoming-*` 只是 bundle 中转 ref，合并后立刻删除，不许当分支用。
+- **唯一集成分支 / 发布线：`main`**，每台机器同名、同 SHA。`codex/ddconf-rc-integration`
+  是 2026-12-07 前的历史名，已并入 `main`，不再使用。
+- **会话 / 功能分支：`<agent>/<topic>`**。`<agent>` 是会话或工具的短标识（例如 `dsh`、`codex`、
+  人名缩写），**不强制某个固定值**；人类会话可以省略，直接用 `<topic>`。分支名只要求能看出主题。
+- **对照实验分支：`exp/<topic>`**。必须从显式 base 拉出，并在第一条提交或租约表里记录 base SHA；
+  不参与日常同步，合并前必须 rebase 到 `main` 并跑 A/B。
+- `incoming-*` 只做 bundle 中转，合并后立即删除，不许当分支用。
+- 同一分支若要跨机使用，名字必须完全一致；日常只同步 `main`。
 - **每个并行会话开自己的 worktree**，不要共用一个目录：
 
   ```powershell
-  git worktree add ..\ns-exo-act2 codex/ddconf-rc-integration  # 新目录，独立 HEAD
+  git worktree add ..\ns-exo-act2 main  # 新目录，独立 HEAD
   ```
 
-- 一个会话只在自己的 worktree 里提交；合并回 `codex/ddconf-rc-integration` 由主线一次完成。
+- 一个会话只在自己的 worktree 里提交；合并回 `main` 由主线一次完成。
 - 禁止两个会话在同一工作区里 `git checkout` / `merge` / `stash`。
 
 ## 2. 提交纪律
@@ -43,25 +48,49 @@
 - 一次提交一件事；实验数据（`experiments/ddconf/evidence/*`、`doc/*.md`）可以和代码同分支，
   但**不要和无关的源码改动混在一次提交里**。
 - 不在实验运行期间提交（见 §5 的 `source_unchanged`）。
+- 提交前跑 `python3 verify/check-repo-hygiene.py`：它拒绝“被 `.gitignore` 忽略却仍被跟踪”的文件
+  和超过 8 MiB 的 tracked blob；失败先修，不绕过。
+- 不 force-add 被 `.gitignore` 忽略的文件。需要外部输入时，更新 `.gitignore` 和
+  `geometry/wholebody/EXTERNAL_INPUTS.md` 这类清单，并在集群上按 sha256 分发。
 
-## 3. 同步纪律（bundle，不走 GitHub）
+## 3. 同步纪律（bundle；GitHub 只做镜像）
+
+四台：本机、T6、szcs、Dawn。
 
 ```powershell
-# 1) 本机：只打包对方缺的部分
-git bundle create $env:TEMP\ns-exo-<task>.bundle <remote-HEAD>..HEAD
+# 1) 发送端：只打包对方缺的部分，记录 tip 与 sha256
+git bundle create $env:TEMP\ns-exo-<topic>-<日期>.bundle <target-HEAD>..main
 
-# 2) 送到超算（先传，再在校验里 fetch 到临时 ref）
-scp $env:TEMP\ns-exo-<task>.bundle szcs:/tmp/
+# 2) 送到目标机
+scp $env:TEMP\ns-exo-<topic>-<日期>.bundle <host>:/tmp/
 
-# 3) 超算：先确认干净，再快进
-cd <repo> && git status --porcelain      # 必须为空
-git fetch /tmp/ns-exo-<task>.bundle HEAD:refs/heads/incoming-<task>
-git merge --ff-only incoming-<task>
+# 3) 接收端：先确认干净，再快进
+cd <repo> && git status --porcelain      # 必须为空（忽略文件除外）
+git bundle verify /tmp/ns-exo-<topic>-<日期>.bundle
+git fetch /tmp/ns-exo-<topic>-<日期>.bundle HEAD:refs/heads/incoming-<topic>
+git merge --ff-only incoming-<topic>
+git update-ref -d refs/heads/incoming-<topic>
 ```
 
+- **同步前必须干净**（含未跟踪文件，忽略文件除外）。有未提交工作：提交到 `wip/<topic>`，
+  或生成 patch + `git stash push -u -m "<日期> <主题>"`，并在租约表记录 stash SHA 和 patch 路径。
+  **禁止“stash 完就走”**：12-04 的读取补丁就是因为只留在 stash，源码被 reset 后只能靠恢复。
 - **fast-forward 失败 = 立即中止**，不许继续提交作业（历史上这条没做，12 个作业跑在旧清单上）。
-- 提交作业前校验：目标 case 在 `experiments/ddconf/manifest.json` 里存在，且 `git rev-parse HEAD` 与预期一致。
-- 大网格（>10 MiB，`.gitignore` 规则）**bundle 带不过去**：单独 `scp` + `sha256sum` 比对，别信"fetch 成功了"。
+- 如果这次合并会删除一个被跟踪的外部输入（大网格等），先在盘上备份，合并后恢复并核对 sha256。
+- 合并后三项都记录：`git rev-parse HEAD`、`git status --porcelain`、`python3 verify/check-repo-hygiene.py`。
+- 提交作业前校验：目标 case 在 `experiments/ddconf/manifest.json` 里存在，且 HEAD 与预期一致。
+- 大网格（>10 MiB，`.gitignore` 规则）**bundle 带不过去**：单独 `scp` + `sha256sum` 比对，别信“fetch 成功了”。
+
+### 3.1 GitHub 是镜像，不是事实源
+
+- 本地 `main` 是唯一权威（完整历史）；GitHub 的 `main` 是**快照提交**（tree 相同、SHA 不同），
+  只用于浏览/发布。
+- 本地 `main` 不设置 `origin/main` upstream，不 `git pull`；远端 `main` 与本地历史不共享祖先，
+  pull 会生成混合提交。
+- 发布：在 `github/snapshot` 分支上加一个快照提交（tree 取当前 `main`），push 到 `origin main`；
+  下一次发布在它上面再加一个 commit。两条都是 fast-forward。
+- **永不 force-push、永不改写 `main` 历史**：receipt/证据绑定 commit SHA。
+- GitHub 单文件上限 100 MiB；外部输入 >=10 MiB 永不 force-add。
 
 ## 4. 构建与二进制身份
 
@@ -83,6 +112,8 @@ git merge --ff-only incoming-<task>
   这类参数只能走 `--coarse-weight`。
 - 参数只能来自：profile、manifest 的 case、`--composition` / `--coarse-weight`、以及
   记录在 argv 里的旋钮（如 `-centerline_gamma`）。**同一个数必须能复现出同样的六元组。**
+- **行为变更默认必须与旧结果逐位一致**；会改变归属/口径的实现只能做成显式开关，默认关闭，
+  合并前在 1024 rank 上与基线 A/B，记录 `|W|` / `reassigned` / `owned min/max`。
 
 ## 6. 目录与命名
 
@@ -112,16 +143,18 @@ git merge --ff-only incoming-<task>
 
 | 会话 | 任务 | 分支/worktree | 超算资源 | 预计释放 |
 |---|---|---|---|---|
-| （示例）act2-remesaure | 四方案复跑 | `codex/ddconf-act2` | szcs 1 节点 | 11-26 12:00 |
+| （示例）act2-remesaure | 四方案复跑 | `<agent>/ddconf-act2` | szcs 1 节点 | 11-26 12:00 |
 
-- Dawn 目前**只能靠遗留 ControlMaster 访问**；批处理直连会 `Permission denied`。
-  在恢复 key/连接之前，Dawn 相关任务一律标记为阻塞，不排期。
+- T6、szcs、Dawn 的登录节点会轮换，host key 会变：先核对指纹再更新 `known_hosts`，
+  不要长期用 `StrictHostKeyChecking=no` 绕过。
+- Dawn 靠遗留 ControlMaster socket 访问；socket 断了需要重新 `dawn up` 输一次验证码，
+  不要直接对登录节点做批处理。
 
 ## 9. 结果判定
 
 1. 只认**真残差**（`true_relative`），不认 KSP 估计残差。
-2. 单样本只能写"观察"，不能写"结论"；写结论要 ≥2 次重复或 ≥2 个独立布局。
-3. 跨幕比较必须同 profile / 同分区器 / 同组合；不同就标"不可比"。
+2. 单样本只能写“观察”，不能写“结论”；写结论要 ≥2 次重复或 ≥2 个独立布局。
+3. 跨幕比较必须同 profile / 同分区器 / 同组合；不同就标“不可比”。
 4. 失败、发散、超时原样进档，**不许重跑覆盖**。
 5. 交付物三件套：文档（`doc/`）+ 证据 JSON（`evidence/`）+ 运行目录（`runs/`）。缺一件不算完成。
 
@@ -133,3 +166,8 @@ git merge --ff-only incoming-<task>
 - ❌ 运行中提交源码（`source_unchanged` 会把作业判 failed）。
 - ❌ `git add -A` 卷进别人的半成品。
 - ❌ 同一工作区两个会话同时提交。
+- ❌ force-add 大文件，或改 `.gitignore` 绕过 `verify/check-repo-hygiene.py`。
+- ❌ 在超算上 `git stash` 后不记录就同步。
+- ❌ 在本地 `main` 上 `git pull origin main`（快照链）。
+- ❌ force-push / 改写 `main` 历史。
+- ❌ 删除被跟踪的外部输入前不备份。
