@@ -1,0 +1,491 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_sdk003_external_native_post_audit_readiness",
+  "passed": true,
+  "scope": "explicit SDK003 source/handshake/main-binding post-audit code and bounded synthetic controls; no actual hardware/native/PDE qualification",
+  "reviewed_utility_source_commit": "9510a763aaf57a3bc13bceb369609e26b3f261e5",
+  "reviewed_observer_source_commit": "9c12b5a2b14f29355421e3625f5c9270b2ef1a75",
+  "helper_controls": [
+    {
+      "error": null,
+      "handshake_accepted": true,
+      "name": "source-intent-UTF8-and-unsynchronized-host-clocks",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External observer must be explicitly paired with native-exclusive policy",
+      "handshake_accepted": false,
+      "name": "unknown-explicit-mode",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External observer must be explicitly paired with native-exclusive policy",
+      "handshake_accepted": false,
+      "name": "wrong-native-policy",
+      "passed": true
+    },
+    {
+      "error": "ValueError: This reviewed external wait budget is 90 seconds",
+      "handshake_accepted": false,
+      "name": "unreviewed-wait-budget",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Unreviewed login CLI content identity",
+      "handshake_accepted": false,
+      "name": "unreviewed-cli-content",
+      "passed": true
+    },
+    {
+      "error": "ValueError: New external mode requires an explicitly expected native account",
+      "handshake_accepted": false,
+      "name": "missing-predeclared-account",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External native request nonce/creation event missing",
+      "handshake_accepted": false,
+      "name": "request-short-nonce",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External native request nonce/creation event missing",
+      "handshake_accepted": false,
+      "name": "request-uppercase-nonce",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External native request nonce/creation event missing",
+      "handshake_accepted": false,
+      "name": "request-no-creation-event",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External request belongs to another job/layout",
+      "handshake_accepted": false,
+      "name": "request-other-job",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External request belongs to another job/layout",
+      "handshake_accepted": false,
+      "name": "request-other-P",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External request/config rank layout types are invalid",
+      "handshake_accepted": false,
+      "name": "request-boolean-N",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External request is not tied to the original own-job submission",
+      "handshake_accepted": false,
+      "name": "request-other-submission",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External pre-native source intent differs from final config",
+      "handshake_accepted": false,
+      "name": "wrong-intent-hash",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External pre-native source intent differs from final config",
+      "handshake_accepted": false,
+      "name": "intent-drift-not-hash-only",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External request/config rank layout types are invalid",
+      "handshake_accepted": false,
+      "name": "config-value-vs-type-drift",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External pre-native source intent differs from final config",
+      "handshake_accepted": false,
+      "name": "final-config-extra-native-field",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Actual external capture mode/policy/wait differs",
+      "handshake_accepted": false,
+      "name": "config-different-wait",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Missing/oversized runtime proof fingerprint",
+      "handshake_accepted": false,
+      "name": "config-missing-request-proof",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External query/response request/nonce/intent linkage differs",
+      "handshake_accepted": false,
+      "name": "query-nonce-mismatch",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External query/response request/nonce/intent linkage differs",
+      "handshake_accepted": false,
+      "name": "query-creation-mismatch",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External query/response request/nonce/intent linkage differs",
+      "handshake_accepted": false,
+      "name": "query-intent-mismatch",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External observer ran another native command",
+      "handshake_accepted": false,
+      "name": "query-different-command",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Login-host query/response event order is incomplete",
+      "handshake_accepted": false,
+      "name": "query-events-reversed-on-login",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Missing explicit external response/query mode",
+      "handshake_accepted": false,
+      "name": "response-old-mode",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External query/response request/nonce/intent linkage differs",
+      "handshake_accepted": false,
+      "name": "response-nonce-mismatch",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Login-host query/response event order is incomplete",
+      "handshake_accepted": false,
+      "name": "response-collected-before-query-end",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External observer identity changed within its response",
+      "handshake_accepted": false,
+      "name": "response-observer-source-drift",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External observer identity changed within its response",
+      "handshake_accepted": false,
+      "name": "response-other-observer-user",
+      "passed": true
+    },
+    {
+      "error": "ValueError: External observer identity changed within its response",
+      "handshake_accepted": false,
+      "name": "response-other-observer-PID",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Login observer incorrectly claims a compute-local interpreter observation",
+      "handshake_accepted": false,
+      "name": "response-local-interpreter-claim",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Login observer incorrectly claims a compute-local interpreter observation",
+      "handshake_accepted": false,
+      "name": "response-shared-inputs-missing",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Native raw query is not the observer's own RUNNING job",
+      "handshake_accepted": false,
+      "name": "native-other-owner",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Native raw query is not the observer's own RUNNING job",
+      "handshake_accepted": false,
+      "name": "native-other-job",
+      "passed": true
+    },
+    {
+      "error": "ValueError: Native raw query is not the observer's own RUNNING job",
+      "handshake_accepted": false,
+      "name": "native-was-not-running",
+      "passed": true
+    }
+  ],
+  "integrated_controls": [
+    {
+      "errors": [],
+      "name": "explicit-reviewed-sdk003-native-main-contract",
+      "passed": true,
+      "synthetic_contract_accepted": true,
+      "synthetic_performance_qualified": true
+    },
+    {
+      "errors": [],
+      "name": "observation-only-no-performance",
+      "passed": true,
+      "synthetic_contract_accepted": true,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Probe source implementation is incomplete or unreviewed"
+      ],
+      "name": "sdk003-not-auto-whitelisted-as-sdk002",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External observer must be explicitly paired with native-exclusive policy"
+      ],
+      "name": "external-policy-not-implicit",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External observer source is outside the selected immutable SDK"
+      ],
+      "name": "observer-declaration-source-drift",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Actual probe source implementation differs from declaration"
+      ],
+      "name": "unreviewed-producer",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External request belongs to another job/layout"
+      ],
+      "name": "request-other-native-job",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External query/response request/nonce/intent linkage differs"
+      ],
+      "name": "request-stale-fp-in-response",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External pre-native source intent differs from final config"
+      ],
+      "name": "request-source-intent-drift",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External pre-native source intent differs from final config"
+      ],
+      "name": "request-bad-canonical-sha",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Worker profile closure differs"
+      ],
+      "name": "worker-native-request-not-closed",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External query/response request/nonce/intent linkage differs"
+      ],
+      "name": "query-nonce-other-attempt",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External query/response request/nonce/intent linkage differs"
+      ],
+      "name": "query-created-event-other-attempt",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External observer identity changed within its response"
+      ],
+      "name": "query-other-observer-pid",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: External observer identity changed within its response"
+      ],
+      "name": "response-other-observer-user",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Native raw query is not the observer's own RUNNING job"
+      ],
+      "name": "raw-running-job-other-user",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Actual native observation command or owned cleanup did not pass"
+      ],
+      "name": "query-retained-owned-child",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Login observer incorrectly claims a compute-local interpreter observation"
+      ],
+      "name": "source-worker-python-scope-misreported",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Launcher does not belong to the same native allocation"
+      ],
+      "name": "main-another-allocation",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Main/probe runtime CPU migrated beyond its witnessed binding"
+      ],
+      "name": "main-unwitnessed-core",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Native actual P/N/core/memory allocation differs"
+      ],
+      "name": "native-known-affinity-conflict",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "errors": [
+        "ValueError: Native actual P/N/core/memory allocation differs"
+      ],
+      "name": "SDK3-missing-affResource-stays-rejected",
+      "passed": true,
+      "synthetic_contract_accepted": false,
+      "synthetic_performance_qualified": false
+    },
+    {
+      "name": "SDK002-not-relabelled-as-SDK003",
+      "passed": true
+    }
+  ],
+  "raw_reports": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\sdk003-handshake-ready-001.json",
+      "bytes": 7489,
+      "sha256": "cfaf6a86eb3b27d6c00ab64d49b6fc873986ecc045b1dffb355019383b5be512"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\sdk003-integration-ready-001.json",
+      "bytes": 7288,
+      "sha256": "5b485008be4776879781c65a1f24d0ad0cf88afb159dbacc21028f5af440cfc4"
+    }
+  ],
+  "sdk003_frozen_source_identity": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\fixtures\\runtime-probe-sdk003\\identity.json",
+    "bytes": 1202,
+    "sha256": "3bbf1f6dca47c381d72da311c3c0060377b5df2c0d25b57e0a70ca8cf439c65a"
+  },
+  "auditor_sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_runtime_audit.py",
+      "bytes": 43244,
+      "sha256": "0226ce71e7e3f52498f6a846c579ae93a8c4d74e81877d0736c110380192192a"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_external_native_audit.py",
+      "bytes": 10488,
+      "sha256": "795f8ea171946423912f578ac132757dced5a2fec9c3e94a875eb35dd09269b9"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_batch_audit.py",
+      "bytes": 12184,
+      "sha256": "405c4729b7a875c4c8b657b08e03217347aed739ddd67f3865dd696603f8f436"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-external-native-audit.py",
+      "bytes": 11716,
+      "sha256": "84dde9747e44b542dc4e890ec0f51ee64900ef029082322c1ff943e315c8f6b0"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-sdk003-runtime-audit.py",
+      "bytes": 6119,
+      "sha256": "4204918e0a2808972649fbd0852d0854f10555646c04457772cea2761739423f"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-runtime-audit.py",
+      "bytes": 39828,
+      "sha256": "8da7dfda1cc279c5b0d225d4a1b92da531384527c17591d1c2cdd21a31e0ffed"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\doc\\ddconf-final-runtime-audit.md",
+      "bytes": 10198,
+      "sha256": "462069f832984762e234ef046c01242384efadd099e12550fc0a599b17df61a3"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\.gitattributes",
+      "bytes": 259,
+      "sha256": "c2418c0a1944e2eb3dd416f818b177e2f75fd32466649f3419891d884a76a407"
+    }
+  ],
+  "new_native_queries": 0,
+  "new_MPI_or_PDE_executions": 0,
+  "actual_main_runs_qualified": 0,
+  "SDK2_default_changed": false,
+  "actual005_replacement_qualification": false,
+  "limitations": [
+    "Synthetic accepted records are not actual native or main solver acceptance.",
+    "Original SDK003/005 failed before workers and remains failed; its missing affResource is still rejected by SDK003 source branch.",
+    "The login interpreter descriptor is explicitly not the compute-node interpreter file.",
+    "Only same-login-host query event order is checked; cross-host clocks need not agree.",
+    "SDK004 resource representation support requires a separately reviewed exact source branch."
+  ]
+}

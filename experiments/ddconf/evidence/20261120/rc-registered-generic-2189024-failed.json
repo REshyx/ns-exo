@@ -1,0 +1,677 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_registered_generic_failed_audit",
+  "audit_closed": true,
+  "passed": false,
+  "job_id": 2189024,
+  "scope": "Failed standalone generic CPU-AIJ graph/PC-lifecycle pilot; no registered generic admission, PDE, constraint, or performance qualification",
+  "pde_or_constraint_qualified": false,
+  "performance_qualified": false,
+  "registered_generic_qualified": false,
+  "native": {
+    "terminal_original": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/controls-registered-generic-001/agent-observations-001/native-20261120T062204Z.stdout",
+      "bytes": 8478,
+      "sha256": "f40f2433d164bd120584b1aa925028b68e8c622df6755488ed75eae6792fe876"
+    },
+    "owner": "nsls_chenrl",
+    "name": "ddconf-rc-generic-001",
+    "state": "FAILED",
+    "job_exit_code": 1,
+    "system_exit_code": 10001,
+    "actual_node": "cn12134",
+    "native_timeout_seconds": 900,
+    "command_wall_seconds": 18,
+    "host_pre_hook_seconds": 11,
+    "native_total_utime": "0",
+    "native_total_stime": "4",
+    "native_total_max_mem": "0",
+    "native_accounting_scope": "Preserved native aggregate accounting fields; not a measured per-rank RSS or complete memory bound",
+    "end_time_station_local": "2026/11/20 14:21:11"
+  },
+  "requested_layouts": [
+    1,
+    2,
+    4
+  ],
+  "executed_layouts": [
+    1
+  ],
+  "completed_positive_cases": [
+    {
+      "ranks": 1,
+      "callback": 1,
+      "case": "inactive_base",
+      "independent_closed_model_check": {
+        "stored_entries": 16,
+        "explicit_zero_entries": 0,
+        "factor_event_deltas_per_rank": {
+          "reference": [
+            [
+              1,
+              1
+            ]
+          ],
+          "candidate": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "four_true_residuals": {
+          "reference_matrix_reference_solution": 4.550560269027492e-15,
+          "reference_matrix_candidate_solution": 4.550560269027492e-15,
+          "candidate_matrix_reference_solution": 4.550560269027492e-15,
+          "candidate_matrix_candidate_solution": 4.550560269027492e-15
+        },
+        "true_target": 1.3760400895776982e-10
+      },
+      "handler_check": {
+        "preflight_calls": 0,
+        "commit_calls": 0,
+        "summary": {
+          "pcs_seen": 0,
+          "unique_pcs": 0,
+          "operators_unset": 0,
+          "unassociated": 0,
+          "matched": 0,
+          "invalidated": 0,
+          "asm_domains_verified": 0,
+          "singleis_reapplied": false
+        },
+        "domain_contents_unchanged": true,
+        "singleis_scope": "approved setter acknowledgement, not a getter observation"
+      }
+    }
+  ],
+  "unexecuted_layouts": [
+    2,
+    4
+  ],
+  "unexecuted_layout_directories_absent": true,
+  "no_terminal_rank_result_files": true,
+  "no_retry_or_timeout_extension": true,
+  "failure": {
+    "ranks": 1,
+    "callback": 2,
+    "case": "activate_first",
+    "petsc_error_code": 73,
+    "message": "Cannot set MAT_SYMMETRY_ETERNAL without first setting MAT_SYMMETRIC to true or false\n ",
+    "child_launcher_exit_code": 255,
+    "checkpoint_snapshot_error": 0,
+    "factor_counts_before": [
+      2,
+      2
+    ],
+    "factor_counts_after": [
+      2,
+      2
+    ],
+    "preflight_calls": 1,
+    "commit_calls": 0,
+    "handler_plan_cleanup_error": 0,
+    "original_failure_preserved": true,
+    "candidate_stored_entries_before": 16,
+    "candidate_stored_entries_after": 22,
+    "added_explicit_zero_entries": 6,
+    "existing_numeric_values_preserved": true,
+    "before_object_id": 79,
+    "after_object_id": 178,
+    "before_object_state": 20,
+    "after_object_state": 21,
+    "before_nonzero_state": 2,
+    "after_nonzero_state": 2,
+    "before_metadata_refs": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "after_metadata_refs": [
+      2,
+      3,
+      3,
+      2,
+      2,
+      2
+    ],
+    "before_history_words": [
+      1,
+      79,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "after_history_words": [],
+    "mutation_scope": "Header replacement and partial metadata restoration have occurred; this is not a pre-mutation refusal. Metadata reference counts differ in the failure snapshot; no successful final cleanup or no-leak claim is made.",
+    "pc_invalidation_completed": false,
+    "pattern_changed_success_output": false,
+    "next_rc_numeric_insertion_not_reached": true
+  },
+  "controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/controls-registered-generic-001/matrix-result.json",
+    "bytes": 1846,
+    "sha256": "4eefaa6d0f80b45e7aeb07769fda75338b03400ae4c96ad5f9666c222371d319"
+  },
+  "run_result": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/result.json",
+    "bytes": 11572,
+    "sha256": "5302d4346e82e808a50e5490b2832b57cfd523b632e5607e3ac493c89fa866fb"
+  },
+  "launch_evidence": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/launch/launch-evidence.json",
+    "bytes": 25491,
+    "sha256": "77a144539f073eb47affbb31188c1e5b8758752b5a696a5316b4b22a646a361d"
+  },
+  "original_checkpoints": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/products/checkpoint-r000000-c001-after-ensure.json",
+      "bytes": 953,
+      "sha256": "acfe168cc8b0c64fac42852972d0f6713b9488de0a380f742df8e6b1f57fc1de"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/products/checkpoint-r000000-c001-before-ensure.json",
+      "bytes": 1118,
+      "sha256": "6ac2079d47831e413653bbce3fd703e27d799b3a05fcb4b100183090a16e5d58"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/products/checkpoint-r000000-c001-case-completed.json",
+      "bytes": 6405,
+      "sha256": "f575f68a011b1095baad5590f942fa79efcd83453af1aeb5ee8b616b3f882a07"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/products/checkpoint-r000000-c002-before-ensure.json",
+      "bytes": 1909,
+      "sha256": "9155c0ac14aefe1ae001522390a35bc9bb9c30177b0303d067e5faf85cad12f6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/rc-registered-p1-001/products/checkpoint-r000000-c002-ensure-failed.json",
+      "bytes": 3776,
+      "sha256": "b847dde7c8c6d9ae11f0e8ad95c22628d9317f4ddc92f19e00dc0467efc96369"
+    }
+  ],
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/source-index.json",
+    "bytes": 11775,
+    "sha256": "560b56ed84dee720d542356c43498c520d4b5c3937b331ae118b2e5e81402406"
+  },
+  "build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/build/rc-registered-001/build.json",
+    "bytes": 86604,
+    "sha256": "c4eea5ca7fa91659950fcb0aaec8bc7d9e7bd7eb731c44e3d72e04027e43cf53"
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/build/rc-registered-001/rc_graph_lifecycle",
+    "bytes": 223704,
+    "sha256": "817eb391c172da73cc498ba05b55e3236523e621ddece31b1e8e07d39301354e"
+  },
+  "source_after": {
+    "commit": "d18020766caed09c2eaa58279c1f4a61b82eeaba",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate_source_after": {
+    "commit": "0076dd957d7ef1f40cf4e5c7c400a57f6d765478",
+    "branch": "codex/ddconf-rc-registered-handler",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate_headers": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-0076dd9-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 27089,
+      "sha256": "9b4245deb8aa88b0f2cadfdd58eae107faf81cda356468d7b4c82d653fa824d1"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-0076dd9-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+      "bytes": 13247,
+      "sha256": "5a486afa8ea28d22c588e4cd3f46690016297885e00b2f1d411786ec457d2d25"
+    }
+  ],
+  "compiled_header_copies": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/build/rc-registered-001/wk_rc_graph_preallocation.hxx",
+      "bytes": 27089,
+      "sha256": "9b4245deb8aa88b0f2cadfdd58eae107faf81cda356468d7b4c82d653fa824d1"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/build/rc-registered-001/fine_pattern_pc.hxx",
+      "bytes": 13247,
+      "sha256": "5a486afa8ea28d22c588e4cd3f46690016297885e00b2f1d411786ec457d2d25"
+    }
+  ],
+  "compiler_header_count": 354,
+  "post_run_source_all_manifest_plan_build_dependency_pins_unchanged": true,
+  "actual_petsc": {
+    "bytes": 33054712,
+    "exists": true,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "source": "ldd",
+    "wall_seconds": 0.04985438194125891
+  },
+  "platform_profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "actual_binding_passed": true,
+  "actual_transport_delivered": true,
+  "actual_layout_count_passed": true,
+  "original_launcher_exit_passed": false,
+  "cleanup": {
+    "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+    "before": [],
+    "signals": [],
+    "remaining_running": [],
+    "known": [
+      {
+        "pid": 348813,
+        "ppid": 348166,
+        "session": 348813,
+        "start_ticks": 130954609,
+        "state": "R",
+        "depth": 0
+      },
+      {
+        "pid": 348819,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954619,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 348827,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954631,
+        "state": "S",
+        "depth": 1
+      },
+      {
+        "pid": 348828,
+        "ppid": 348827,
+        "session": 348813,
+        "start_ticks": 130954631,
+        "state": "S",
+        "depth": 2
+      },
+      {
+        "pid": 348829,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954637,
+        "state": "R",
+        "depth": 3
+      },
+      {
+        "pid": 348833,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954651,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348834,
+        "ppid": 348833,
+        "session": 348813,
+        "start_ticks": 130954656,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348835,
+        "ppid": 348833,
+        "session": 348813,
+        "start_ticks": 130954656,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348836,
+        "ppid": 348833,
+        "session": 348813,
+        "start_ticks": 130954656,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348844,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954667,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348845,
+        "ppid": 348844,
+        "session": 348813,
+        "start_ticks": 130954671,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348846,
+        "ppid": 348844,
+        "session": 348813,
+        "start_ticks": 130954671,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348847,
+        "ppid": 348844,
+        "session": 348813,
+        "start_ticks": 130954671,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348854,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954680,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348860,
+        "ppid": 348854,
+        "session": 348813,
+        "start_ticks": 130954685,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348888,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954696,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348896,
+        "ppid": 348888,
+        "session": 348813,
+        "start_ticks": 130954700,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348897,
+        "ppid": 348888,
+        "session": 348813,
+        "start_ticks": 130954700,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348898,
+        "ppid": 348888,
+        "session": 348813,
+        "start_ticks": 130954700,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348913,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954710,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348914,
+        "ppid": 348913,
+        "session": 348813,
+        "start_ticks": 130954714,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348915,
+        "ppid": 348913,
+        "session": 348813,
+        "start_ticks": 130954714,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348916,
+        "ppid": 348913,
+        "session": 348813,
+        "start_ticks": 130954714,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348935,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954726,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348936,
+        "ppid": 348935,
+        "session": 348813,
+        "start_ticks": 130954730,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348937,
+        "ppid": 348935,
+        "session": 348813,
+        "start_ticks": 130954730,
+        "state": "S",
+        "depth": 4
+      },
+      {
+        "pid": 348938,
+        "ppid": 348935,
+        "session": 348813,
+        "start_ticks": 130954730,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348955,
+        "ppid": 348828,
+        "session": 348813,
+        "start_ticks": 130954740,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 348976,
+        "ppid": 348955,
+        "session": 348813,
+        "start_ticks": 130954744,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348974,
+        "ppid": 348955,
+        "session": 348813,
+        "start_ticks": 130954744,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348975,
+        "ppid": 348955,
+        "session": 348813,
+        "start_ticks": 130954744,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 348979,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954755,
+        "state": "S",
+        "depth": 1
+      },
+      {
+        "pid": 348980,
+        "ppid": 348979,
+        "session": 348813,
+        "start_ticks": 130954756,
+        "state": "R",
+        "depth": 2
+      },
+      {
+        "pid": 348981,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954761,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 348982,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954770,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 348985,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954785,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 349074,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954817,
+        "state": "S",
+        "depth": 1
+      },
+      {
+        "pid": 349075,
+        "ppid": 349074,
+        "session": 348813,
+        "start_ticks": 130954818,
+        "state": "R",
+        "depth": 2
+      },
+      {
+        "pid": 349221,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954872,
+        "state": "S",
+        "depth": 1
+      },
+      {
+        "pid": 349233,
+        "ppid": 349221,
+        "session": 348813,
+        "start_ticks": 130954878,
+        "state": "S",
+        "depth": 2
+      },
+      {
+        "pid": 349235,
+        "ppid": 349233,
+        "session": 348813,
+        "start_ticks": 130954878,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 349237,
+        "ppid": 349235,
+        "session": 348813,
+        "start_ticks": 130954878,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 349286,
+        "ppid": 348813,
+        "session": 348813,
+        "start_ticks": 130954901,
+        "state": "S",
+        "depth": 1
+      }
+    ],
+    "tracking_errors": [],
+    "passed": true,
+    "remote_process_exit_independently_verified": false
+  },
+  "root_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/controls-registered-generic-001/root-final-review.json",
+    "bytes": 9275,
+    "sha256": "47974dbf27c73d074e6eac4708a60bd1c67533ef0b1cf27dd22f91701ad59384"
+  },
+  "submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/ns-exo/runs/ddconf/submissions/rc-registered-generic-001/submission.json",
+    "bytes": 2890,
+    "sha256": "b8bab9d4d0f4c35ccef43af0d694725aaceef680c283c3289c26e47525b46586"
+  },
+  "no_scheduler_query_performed_by_collector": true,
+  "collector_utc": "2026-11-20T06:24:03.577353+00:00",
+  "original_remote_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-007/controls-registered-generic-001/agent-terminal-001/terminal-audit.json",
+    "bytes": 18476,
+    "sha256": "f3acf0489c92d76ee02d5f6a7a00c9d37ae53f90ccf4e9c5f0718de8d9f62817"
+  },
+  "local_originals": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189024-terminal",
+    "files": 81,
+    "original_bytes": 939764,
+    "all_original_bytes_sha_reproduced": true,
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189024-terminal\\archive-index.json",
+      "bytes": 27101,
+      "sha256": "80a7b8a759d99ad1885912e5d8a36824994250c2c3bb8aee58c8bdf25e2f9ec8"
+    },
+    "archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189024-terminal.zip",
+      "bytes": 280753,
+      "sha256": "47d779c7cf4a79bb53ca08c35b2df21e328c24ec54c6ae0694a23327773b95c1"
+    },
+    "native_owner_name_id_exit_budget_independently_parsed": true
+  },
+  "independent_archived_code_replay": {
+    "passed": true,
+    "scope": "Exact archived deployed Python checker and original five checkpoint bytes; one complete first case and partial callback2 only; no solver/MPI/query",
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189024-replay-001\\replay-result.json",
+      "bytes": 2248,
+      "sha256": "a8715cbe0224a43772cab6fc66f3dd6c04afbb7a64705a07b5d68b7c1b9dbf1a"
+    },
+    "all_first_case_closed_numeric_factor_handler_fields_equal_to_remote_audit": true,
+    "original_partial_mutation_failure_confirmed": true,
+    "stdout": "PASS exact archived deployed checker + 5 checkpoint replay; first case verified, original partial-mutation failure retained\n",
+    "stderr": ""
+  }
+}

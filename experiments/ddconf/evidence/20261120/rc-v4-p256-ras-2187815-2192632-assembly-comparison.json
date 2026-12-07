@@ -1,0 +1,186 @@
+{
+  "kind": "ns_exo_same_layout_frozen_assembly_comparison",
+  "scope": "Observed first-callback and frozen-system assembly clocks; one job per build.",
+  "method": "ras",
+  "ranks": 256,
+  "matching_physical_inputs": {
+    "cases/boundary/cl-paper/boundary.json": [
+      834,
+      "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+    ],
+    "cases/boundary/cl-paper/inlet_1.dat": [
+      3613,
+      "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+    ],
+    "cases/boundary/cl-paper/inlet_2.dat": [
+      3613,
+      "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+    ],
+    "cases/boundary/cl-paper/inlet_3.dat": [
+      2069,
+      "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+    ],
+    "cases/boundary/cl-paper/inlet_4.dat": [
+      2069,
+      "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+    ],
+    "cases/boundary/outlets.csv": [
+      3694,
+      "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+    ],
+    "geometry/patient/cm/clipAndRemeshFine1_red1_cm.e": [
+      975748264,
+      "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    ]
+  },
+  "matching_cache_bytes_sha256": [
+    5650099066,
+    "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+  ],
+  "matching_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+  "matching_runtime_fingerprint": "630f685425f101fc3d02c962503f20fc04e436cfeb29b7351e4c7c1aa6f00fb8",
+  "baseline": {
+    "job": "2187815",
+    "state": "FAILED",
+    "exits": [
+      10001,
+      1
+    ],
+    "native_hosts": [
+      "cn12111",
+      "cn12134"
+    ],
+    "native_raw_sha256": "59c34c690b101f46aa1b22f620340cd76857a4deab519b52f29750c534f75682",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "executable": {
+      "source_path": "ns_fem",
+      "sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b"
+    },
+    "actual_process_exit": 255,
+    "originals": {
+      "run.json": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-004/run.json",
+        "bytes": 50216,
+        "sha256": "fde1429a5a73531f4e7d86def6bc271617ee50763c35c5f865fb63aecb092105"
+      },
+      "solve.log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-004/solve.log",
+        "bytes": 84042,
+        "sha256": "c11af2e8dc079c1630c1b18b2ebacd1fed5e7678a795f593f9b017bd0f00845d"
+      }
+    },
+    "mesh": {
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "coarse_cells": "0",
+      "coarse_dofs": "0",
+      "fine_layout": "807af72d70e48512"
+    },
+    "system": {
+      "t": "0.00050000000000000001",
+      "shift": "2000",
+      "rhs_norm": "0.4058848352590062",
+      "jacobian_probe_norm": "11.855368265105138",
+      "assembly_s": "1895.664884956"
+    },
+    "first_jacobian_seconds": 1875.929,
+    "frozen_assembly_seconds": 1895.664884956,
+    "graph_preallocation": [],
+    "linear": {
+      "composition": "none",
+      "solve": "1",
+      "iterations": "600",
+      "reason": "DIVERGED_ITS",
+      "rhs_norm": "0.4058848352590062",
+      "estimated_residual": "0.023071223871247035",
+      "true_residual": "0.023071223871246358",
+      "true_relative": "0.056841798133512381",
+      "target": "4.0588483525900625e-05",
+      "passed": "0",
+      "wall_s": "392.617086123"
+    },
+    "observed_true_residual_within_target": false
+  },
+  "preallocated": {
+    "job": "2192632",
+    "state": "FAILED",
+    "exits": [
+      10001,
+      1
+    ],
+    "native_hosts": [
+      "cn12153",
+      "cn12155"
+    ],
+    "native_raw_sha256": "a5210769885609b7bdf66b31d8ca53205d97075c08d138e06cd8948a4540bd59",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "executable": {
+      "source_path": "ns_fem",
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "actual_process_exit": 255,
+    "originals": {
+      "run.json": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-ras-001/run.json",
+        "bytes": 51839,
+        "sha256": "62877cb963b76e14eb36a417e12d4f686db413ff2a8103ac856491562bccabe0"
+      },
+      "solve.log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-ras-001/solve.log",
+        "bytes": 85337,
+        "sha256": "b0cdde090ffa0b7fa7053a6bd8f96470855aaafc92f24aaf47dc61e013a1d183"
+      }
+    },
+    "mesh": {
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "coarse_cells": "0",
+      "coarse_dofs": "0",
+      "fine_layout": "807af72d70e48512"
+    },
+    "system": {
+      "t": "0.00050000000000000001",
+      "shift": "2000",
+      "rhs_norm": "0.4058848352590062",
+      "jacobian_probe_norm": "11.855368265105138",
+      "assembly_s": "57.889666833"
+    },
+    "first_jacobian_seconds": 40.193,
+    "frozen_assembly_seconds": 57.889666833,
+    "graph_preallocation": [
+      {
+        "enabled": "1",
+        "callback": "1",
+        "matrix": "JacP",
+        "owned_row_visits": "18228",
+        "added_unique_entries": "5929110",
+        "union_performed": "1",
+        "elapsed_min_s": "1.783898595e+00",
+        "elapsed_max_s": "2.026556284e+00",
+        "policy": "controlled_real_cpu_aij_actual_graph_each_callback",
+        "malloc_counter_scope": "new_storage_after_header_replacement",
+        "hwm_available_all": "1",
+        "min_rank_hwm_bytes": "1443807232",
+        "max_rank_hwm_bytes": "1634373632",
+        "sum_rank_hwm_bytes": "397980405760",
+        "hwm_scope": "since_process_start_at_ensure_end"
+      }
+    ],
+    "linear": {
+      "composition": "none",
+      "solve": "1",
+      "iterations": "600",
+      "reason": "DIVERGED_ITS",
+      "rhs_norm": "0.4058848352590062",
+      "estimated_residual": "0.023071223871247035",
+      "true_residual": "0.023071223871246358",
+      "true_relative": "0.056841798133512381",
+      "target": "4.0588483525900625e-05",
+      "passed": "0",
+      "wall_s": "408.017665850"
+    },
+    "observed_true_residual_within_target": false
+  },
+  "observed_first_jacobian_time_ratio": 46.67302764162915,
+  "observed_frozen_assembly_time_ratio": 32.74617023491619
+}

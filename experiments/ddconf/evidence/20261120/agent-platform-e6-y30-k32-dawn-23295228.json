@@ -1,0 +1,2942 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_E6_y30_K32_closed_FE_evidence",
+  "small_FE_comparison_passed": true,
+  "large_PDE_qualified": false,
+  "performance_qualified": false,
+  "source": {
+    "APP_commit": "8256b5b437e8d7264873ec7c9696a386649cb120",
+    "numerical_sources_sha256": "1a1e0c186ebbea34cf380c27d9695b7f550df69db236c9dae4e97f0bc117f813",
+    "binary_sha256": "7240558721884af3a82dce59f0b6aebeb0b5ac146d349d654b272339d419100e",
+    "original_build_receipt": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/build/ddconf-build.json",
+      "bytes": 22450,
+      "sha256": "32a045df4c4b1cbc6f010a9ab0aec559b0c139bd29c3238b0950728b21993e02"
+    },
+    "controller_commit": "f2d02f5621700065d5011105d05b24ec9fae3da5",
+    "controller": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/controller.py",
+      "bytes": 23095,
+      "sha256": "fc8900644dbe68e966bfd293d9ef7deba20ae874355e65c7d8144a2ffcad8c93"
+    },
+    "Dawn_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+    "source_and_inputs_unchanged": true
+  },
+  "native": {
+    "job_id": "23295228",
+    "state": "COMPLETED",
+    "ExitCode": "0:0",
+    "actual_host": "g09r3n13",
+    "nodes": 1,
+    "NumCPUs": 4,
+    "NumTasks": 4,
+    "CPUs_per_Task": 1,
+    "memory": "8G",
+    "OverSubscribe": "OK",
+    "exclusive": false,
+    "native_limit_s": 2700,
+    "original": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/monitor-001/native-004.stdout",
+      "bytes": 1415,
+      "sha256": "f7a04fd172f793cf76090510a457e131a92a5c9a4b8c5040550fb994b04506f5"
+    },
+    "allocation": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/allocation.json",
+      "bytes": 1719,
+      "sha256": "ca3df27db9d50510c21d76bf0c8a17cff2987d131bc43141b20ac2637bcd5631"
+    },
+    "cpu_snapshot": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/cpu.stdout",
+      "bytes": 3195,
+      "sha256": "613eb7c1d54c49ee43d754818fdf960544821921bd46ac5c6bb8a6ae895f5251"
+    }
+  },
+  "execution": {
+    "original": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/result.json",
+      "bytes": 213127,
+      "sha256": "bccdc37e407c8dae27f70c546a7da45ffa8094e4d25c780cbcb8039833f2ee57"
+    },
+    "passed": true,
+    "wall_s": 150.62848457274958,
+    "MPI": 24,
+    "mesh_MPI": 3,
+    "transfer_MPI": 9,
+    "frozen_linear_MPI": 12,
+    "all_owned_cleanup_passed": true,
+    "source_closure_originals": {
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/controller.py": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/controller.py",
+        "bytes": 23095,
+        "sha256": "fc8900644dbe68e966bfd293d9ef7deba20ae874355e65c7d8144a2ffcad8c93"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/preparation.json": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/preparation.json",
+        "bytes": 26634,
+        "sha256": "72d2e0532a5281f530733b28462621a7cbf46ef4d30a5b4e6fcacb3187459ed0"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/projection.py": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/projection.py",
+        "bytes": 5448,
+        "sha256": "1b48c7d502c610ca642c9a36fb1d859fcbf959fd8494edb5facba1772d96dc3c"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/owner/runtime_probe_processes.py": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/owner/runtime_probe_processes.py",
+        "bytes": 5271,
+        "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/owner/runtime_probe_common.py": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/owner/runtime_probe_common.py",
+        "bytes": 23035,
+        "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/manifest.json": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/manifest.json",
+        "bytes": 5649,
+        "sha256": "296b3f32e1de2ed8ce02b5e367c3e28615d4356bf98520fbdc5f81ade9b4199d"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/closure.json": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/closure.json",
+        "bytes": 17490,
+        "sha256": "f04eec6fb571627681bd38050482bbb73fa9c82bcca87d54fef8f289b0523dea"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/original-coordinates.json": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/original-coordinates.json",
+        "bytes": 200235,
+        "sha256": "c623e9afdcdf920d2c07f12049c000c1cd2434c9668de391d2bedfc62096c3b9"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/ns_fem": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/ns_fem",
+        "bytes": 686000,
+        "sha256": "7240558721884af3a82dce59f0b6aebeb0b5ac146d349d654b272339d419100e"
+      },
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/build/ddconf-build.json": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/build/ddconf-build.json",
+        "bytes": 22450,
+        "sha256": "32a045df4c4b1cbc6f010a9ab0aec559b0c139bd29c3238b0950728b21993e02"
+      }
+    }
+  },
+  "geometry": {
+    "source_job_id": "2192519",
+    "source_index_sha256": "b1d61c9d12813ca74e9092aac91229f8e6639e62aae5b5cdc379f224e220dd77",
+    "input_closure": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/closure.json",
+      "bytes": 17490,
+      "sha256": "f04eec6fb571627681bd38050482bbb73fa9c82bcca87d54fef8f289b0523dea"
+    },
+    "rows": [
+      {
+        "method": "V",
+        "coarse_e": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/V/coarse.e",
+          "bytes": 173616,
+          "sha256": "967e3da5bd6e68907d4e6ac230de2eab0ba9a3470641df9c082d20dde2463708"
+        },
+        "construction": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/V/construction.json",
+          "bytes": 47319,
+          "sha256": "8b28cd5e1b2b3b731e6ce46c533f4abbcb6a5b8e7645498d2f4f242ece14d501"
+        },
+        "PLC_signature": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+        "surface_points": 1470,
+        "interior_points": 32,
+        "predicted_free_dof": 1736,
+        "actual_free_dof": 1736,
+        "actual_cells": "4753",
+        "nonnested_hat_witness": {
+          "center": [
+            0.29514347443299316,
+            0.25692175244515253,
+            -0.3019005585388581
+          ],
+          "coarse_cells": [
+            3266,
+            3296
+          ],
+          "coarse_face": [
+            2,
+            39,
+            87
+          ],
+          "coarse_hat_vertex": 1493,
+          "faces_examined": 9,
+          "fine_barycentric_left": [
+            0.034939745609333106,
+            0.1504685748582283,
+            0.6527156390350932,
+            0.1618760404973454
+          ],
+          "fine_barycentric_right": [
+            0.03459129308852016,
+            0.16566269802744196,
+            0.6442655446259556,
+            0.1554804642580823
+          ],
+          "fine_cell": 4751,
+          "found": true,
+          "hat_values_left_center_right": [
+            0.001207502004825891,
+            0.0,
+            0.0
+          ],
+          "left": [
+            0.29530074620895747,
+            0.2568741455745605,
+            -0.3013577438300305
+          ],
+          "midpoint_affinity_defect": 0.0006037510024129455,
+          "right": [
+            0.29498620265702885,
+            0.25696935931574455,
+            -0.3024433732476857
+          ],
+          "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+        }
+      },
+      {
+        "method": "P",
+        "coarse_e": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/P/coarse.e",
+          "bytes": 159072,
+          "sha256": "f7e35c7640f9fa00f076e22e4945d1d30d82d443b6edbe167d354831aa48d45c"
+        },
+        "construction": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/P/construction.json",
+          "bytes": 47693,
+          "sha256": "e2a7531633488c8867a62518d5ed72b2966a9ab0db7ccb3f31376897af5ad55f"
+        },
+        "PLC_signature": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+        "surface_points": 1470,
+        "interior_points": 32,
+        "predicted_free_dof": 1736,
+        "actual_free_dof": 1736,
+        "actual_cells": "3844",
+        "nonnested_hat_witness": {
+          "center": [
+            0.29514347443299316,
+            0.25692175244515253,
+            -0.3019005585388581
+          ],
+          "coarse_cells": [
+            973,
+            3266
+          ],
+          "coarse_face": [
+            2,
+            39,
+            87
+          ],
+          "coarse_hat_vertex": 680,
+          "faces_examined": 9,
+          "fine_barycentric_left": [
+            0.03459129308852016,
+            0.16566269802744196,
+            0.6442655446259556,
+            0.1554804642580823
+          ],
+          "fine_barycentric_right": [
+            0.034939745609333106,
+            0.1504685748582283,
+            0.6527156390350932,
+            0.1618760404973454
+          ],
+          "fine_cell": 4751,
+          "found": true,
+          "hat_values_left_center_right": [
+            0.010782503866488055,
+            0.0,
+            0.0
+          ],
+          "left": [
+            0.29498620265702885,
+            0.25696935931574455,
+            -0.3024433732476857
+          ],
+          "midpoint_affinity_defect": 0.005391251933244028,
+          "right": [
+            0.29530074620895747,
+            0.2568741455745605,
+            -0.3013577438300305
+          ],
+          "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+        }
+      },
+      {
+        "method": "E",
+        "coarse_e": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/E/coarse.e",
+          "bytes": 159072,
+          "sha256": "f7e35c7640f9fa00f076e22e4945d1d30d82d443b6edbe167d354831aa48d45c"
+        },
+        "construction": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-inputs-001/E/construction.json",
+          "bytes": 47694,
+          "sha256": "c731a6135dd2ec43abca1d3eecdb5e6372ef89e76e0b0b377f220f90992ccdd7"
+        },
+        "PLC_signature": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+        "surface_points": 1470,
+        "interior_points": 32,
+        "predicted_free_dof": 1736,
+        "actual_free_dof": 1736,
+        "actual_cells": "3844",
+        "nonnested_hat_witness": {
+          "center": [
+            0.29514347443299316,
+            0.25692175244515253,
+            -0.3019005585388581
+          ],
+          "coarse_cells": [
+            973,
+            3266
+          ],
+          "coarse_face": [
+            2,
+            39,
+            87
+          ],
+          "coarse_hat_vertex": 680,
+          "faces_examined": 9,
+          "fine_barycentric_left": [
+            0.03459129308852016,
+            0.16566269802744196,
+            0.6442655446259556,
+            0.1554804642580823
+          ],
+          "fine_barycentric_right": [
+            0.034939745609333106,
+            0.1504685748582283,
+            0.6527156390350932,
+            0.1618760404973454
+          ],
+          "fine_cell": 4751,
+          "found": true,
+          "hat_values_left_center_right": [
+            0.010782503866488055,
+            0.0,
+            0.0
+          ],
+          "left": [
+            0.29498620265702885,
+            0.25696935931574455,
+            -0.3024433732476857
+          ],
+          "midpoint_affinity_defect": 0.005391251933244028,
+          "right": [
+            0.29530074620895747,
+            0.2568741455745605,
+            -0.3013577438300305
+          ],
+          "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+        }
+      }
+    ],
+    "PE_mechanism": {
+      "PLC_signature": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "already_present_in_P": 31,
+      "mesh_edge_symmetric_difference": 0,
+      "newly_recovered_by_E": 0,
+      "prescribed_edges": 31,
+      "same_ordered_point_file": {
+        "bytes": 89560,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P-points.txt",
+        "sha256": "f4fcfdbbd4957eb32b8723ad05afb9879f163d08c343e5956018e5ccf321cb31"
+      },
+      "tet_symmetric_difference": 0,
+      "zero_connectivity_effect": true
+    }
+  },
+  "mesh": [
+    {
+      "method": "V",
+      "passed": true,
+      "actual": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "4753",
+        "coarse_dofs": "1736",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "public_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/mesh-e6-V-p1/result.json",
+        "bytes": 40955,
+        "sha256": "c1187d71e5fda1882e56cbd39494d482f1265b7ac38f0b3b62fcfd6efd866057"
+      }
+    },
+    {
+      "method": "P",
+      "passed": true,
+      "actual": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "public_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/mesh-e6-P-p1/result.json",
+        "bytes": 40955,
+        "sha256": "6b4407c0354976bca42b37e33995bb7757ff1f931c83dee2a5769afb2d62b150"
+      }
+    },
+    {
+      "method": "E",
+      "passed": true,
+      "actual": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "public_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/mesh-e6-E-p1/result.json",
+        "bytes": 40959,
+        "sha256": "0d651c12638c0d437d76f0a709cb862297561b4c8198888cced62c05b0c0b927"
+      }
+    }
+  ],
+  "transfer": [
+    {
+      "method": "V",
+      "ranks": 1,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 297,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 99,
+        "zero_velocity_rows": 297,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 297,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-9.5268994260318446e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "0",
+        "counts_logical_bytes": "0",
+        "comm_max_seconds": "0.000160842",
+        "total_max_seconds": "0.000209846",
+        "bbox_ranks": "1"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "297",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "297",
+          "max_error": "5.773159728050814e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12100,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 3.5566146649215975e-15,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/collected/result.json",
+          "bytes": 6081,
+          "sha256": "fc52507355eef616e542a4d9231573c004a2539fcbbb98af32d562ef95756df3"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-P.bin",
+            "bytes": 162944,
+            "sha256": "37161daa1a0aaac1786535f78ac12e64715f11104fa588e139bf49e7edfbe5db"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "d834e6f67bbec18c4e68b60bee7ce734827a7747b4d542189e44a76f30df4118"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "997aac0d57c4f1f36ae1221879487df88ccb1e377404cff31d1b173e13f8c318"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "9b0968ac05dee5c5a68358fd366175d8e4347a76171842d9fac5f27f16e014a4"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "b8d34a123deaf4138557982c01188379343455a9907f556209e891894d63f6ec"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "f97b0821d0831fa070b1b227ef58f608572eaf6f29122c1a1249d273d6ef2d97"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "78ad765be59d7e20d21794373e29392115e541876c31bd8bc24ec63ab8b67efd"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "59fbec7a653b0444f875d0ceee2c4955c1f103e89161fbfd5914c2ef96f269dd"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "6f8ca89d994ef70b3a730b2643118a097817f20921c06528ac27d9b0e7839a15"
+          }
+        },
+        "wall_seconds": 0.05958876293152571,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/collected/result.json",
+        "bytes": 6081,
+        "sha256": "fc52507355eef616e542a4d9231573c004a2539fcbbb98af32d562ef95756df3"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p1/launch/launch-evidence.json",
+        "bytes": 25176,
+        "sha256": "46a0c9e9e91aefc365be79fd6ce391f6adbd0cec490adb5b439bbf9b7519ffc0"
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 1,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 0,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 0,
+        "zero_velocity_rows": 0,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 0,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-1.4737723321333083e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "0",
+        "counts_logical_bytes": "0",
+        "comm_max_seconds": "0.000177472",
+        "total_max_seconds": "0.000237308",
+        "bbox_ranks": "1"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12094,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 8.95090418262362e-16,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/collected/result.json",
+          "bytes": 6075,
+          "sha256": "201817d0a88d009fc63f1481be4322fd87ceffa24b77f54aeab6bae7e54d789b"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-P.bin",
+            "bytes": 162872,
+            "sha256": "41551af36696faa1aacae0c2a4643372fd1f647bbd349e6102ee1809ff14d1e7"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "d834e6f67bbec18c4e68b60bee7ce734827a7747b4d542189e44a76f30df4118"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "997aac0d57c4f1f36ae1221879487df88ccb1e377404cff31d1b173e13f8c318"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "9b0968ac05dee5c5a68358fd366175d8e4347a76171842d9fac5f27f16e014a4"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "b8d34a123deaf4138557982c01188379343455a9907f556209e891894d63f6ec"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "165c9503a88a68f9e2b35ceb5d650db892fe0247410056b43cf23ab491c82145"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "eb9a661364dd128676699dbc90c8bc54e0570ef33d23315d6eaf7e79be5099f3"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "58980447df626ecb3bc7160e8efcd2ad0d444611756be8efca75323e27d20ebf"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "6f8ca89d994ef70b3a730b2643118a097817f20921c06528ac27d9b0e7839a15"
+          }
+        },
+        "wall_seconds": 0.05982759967446327,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/collected/result.json",
+        "bytes": 6075,
+        "sha256": "201817d0a88d009fc63f1481be4322fd87ceffa24b77f54aeab6bae7e54d789b"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p1/launch/launch-evidence.json",
+        "bytes": 25175,
+        "sha256": "8a12667afb1ec7109d361212138e2375ca4f1469dbf9f2eeb7058179a6268762"
+      }
+    },
+    {
+      "method": "E",
+      "ranks": 1,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 0,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 0,
+        "zero_velocity_rows": 0,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 0,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-1.4737723321333083e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "0",
+        "counts_logical_bytes": "0",
+        "comm_max_seconds": "0.000156971",
+        "total_max_seconds": "0.000205945",
+        "bbox_ranks": "1"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12094,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 8.95090418262362e-16,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/collected/result.json",
+          "bytes": 6075,
+          "sha256": "06e3faac2b3bd308ad4c6a396325c2ea7eea09fb117f72102db122be075c6279"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-P.bin",
+            "bytes": 162872,
+            "sha256": "41551af36696faa1aacae0c2a4643372fd1f647bbd349e6102ee1809ff14d1e7"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "d834e6f67bbec18c4e68b60bee7ce734827a7747b4d542189e44a76f30df4118"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "997aac0d57c4f1f36ae1221879487df88ccb1e377404cff31d1b173e13f8c318"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "9b0968ac05dee5c5a68358fd366175d8e4347a76171842d9fac5f27f16e014a4"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "b8d34a123deaf4138557982c01188379343455a9907f556209e891894d63f6ec"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "165c9503a88a68f9e2b35ceb5d650db892fe0247410056b43cf23ab491c82145"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "eb9a661364dd128676699dbc90c8bc54e0570ef33d23315d6eaf7e79be5099f3"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "58980447df626ecb3bc7160e8efcd2ad0d444611756be8efca75323e27d20ebf"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "6f8ca89d994ef70b3a730b2643118a097817f20921c06528ac27d9b0e7839a15"
+          }
+        },
+        "wall_seconds": 0.05830159783363342,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/collected/result.json",
+        "bytes": 6075,
+        "sha256": "06e3faac2b3bd308ad4c6a396325c2ea7eea09fb117f72102db122be075c6279"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p1/launch/launch-evidence.json",
+        "bytes": 25171,
+        "sha256": "fec4a4b3c0377d7202a9fb074d4845c4092395bda96ec1acc725faf5804f41a8"
+      }
+    },
+    {
+      "method": "V",
+      "ranks": 2,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 297,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 99,
+        "zero_velocity_rows": 297,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 297,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-9.5268994260318446e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "96",
+        "counts_logical_bytes": "8",
+        "comm_max_seconds": "0.000348147",
+        "total_max_seconds": "0.000390239",
+        "bbox_ranks": "2"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "297",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "297",
+          "max_error": "5.773159728050814e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12100,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 3.5566146649215975e-15,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/collected/result.json",
+          "bytes": 6920,
+          "sha256": "9055f52493793af0539113579e61fbed9db125767d8f30465c638e7d8fb69e9b"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-P.bin",
+            "bytes": 162944,
+            "sha256": "ab8b6bf832991cdbf2ae36ba18d15e3892bdfd3c92a2b529155465b87b6e4998"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "d00529f7a4da72426391e978b86d550f0087c9ca78b0c2c70063b1528f9b5304"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "596c75f86d270acb09046951cdf2e832517a41aafdd09c002a7344e3de995f64"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "27ccfefc7d5837742f5048af6e83a501f55504756850bc11885f76181b2d4f57"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "6c2a39b3f8c80f2ac0899ecadff00dfc564d56976f00d0cf0e4e312ba4b0954e"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "f0d2c332111e2a5ec5ab5c322cc98e356c9376fed8a744d8ca3f55a8763f0cd7"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "8259cef5271d5222a574937a6ad236ebfee13bf098ae249b76729c0d8e651370"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "879b0b4fe240f9c618b1412cf22365cad695cb41d3e422d26a7a2fc680936e18"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "f8e665783761f72a796f28da38c5331541ade48d66c3f2f726b42468fb1dba19"
+          }
+        },
+        "wall_seconds": 0.05889869900420308,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/collected/result.json",
+        "bytes": 6920,
+        "sha256": "9055f52493793af0539113579e61fbed9db125767d8f30465c638e7d8fb69e9b"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p2/launch/launch-evidence.json",
+        "bytes": 33420,
+        "sha256": "987363b09d0eabf2a9f4043838b9f701a746bca90b035359804afde66617d32b"
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 2,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 0,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 0,
+        "zero_velocity_rows": 0,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 0,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-1.4737723321333083e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "96",
+        "counts_logical_bytes": "8",
+        "comm_max_seconds": "0.000243969",
+        "total_max_seconds": "0.000278281",
+        "bbox_ranks": "2"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12094,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 8.95090418262362e-16,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/collected/result.json",
+          "bytes": 6911,
+          "sha256": "d69b307d8d062f94d1858c0110eae481d6944692b95529fd1279d0529621e293"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-P.bin",
+            "bytes": 162872,
+            "sha256": "8fa636c319516989b5148e79c7502f5dd757042f301349e8fc98517eb06bd785"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "d00529f7a4da72426391e978b86d550f0087c9ca78b0c2c70063b1528f9b5304"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "596c75f86d270acb09046951cdf2e832517a41aafdd09c002a7344e3de995f64"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "27ccfefc7d5837742f5048af6e83a501f55504756850bc11885f76181b2d4f57"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "6c2a39b3f8c80f2ac0899ecadff00dfc564d56976f00d0cf0e4e312ba4b0954e"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "04638446f54673a2cb60fc4914e69356b9155361d2240ea21d910b5a57dca949"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "6682a0682c00246be4a6b366012c48eb4572e0641fd0e04ff98d3aa43bb814ff"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "227981a5aee23739d178b077466ef10a08ea7a1076917ef3c8c34fca3b819c54"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "7e1d08c2048e533dc7b1f318f8ef9e73e25919fd7b8cb999c6bdb00c6806dcd9"
+          }
+        },
+        "wall_seconds": 0.06721654394641519,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/collected/result.json",
+        "bytes": 6911,
+        "sha256": "d69b307d8d062f94d1858c0110eae481d6944692b95529fd1279d0529621e293"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p2/launch/launch-evidence.json",
+        "bytes": 32421,
+        "sha256": "a21e2a21c7835d85d539c586a8d681f395f7ede019e3d2b7c7923d4dc6681d1b"
+      }
+    },
+    {
+      "method": "E",
+      "ranks": 2,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 0,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 0,
+        "zero_velocity_rows": 0,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 0,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-1.4737723321333083e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "96",
+        "counts_logical_bytes": "8",
+        "comm_max_seconds": "0.00026207",
+        "total_max_seconds": "0.000291931",
+        "bbox_ranks": "2"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12094,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 8.95090418262362e-16,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/collected/result.json",
+          "bytes": 6914,
+          "sha256": "19a4fa8080d719ced0a91e1a23202b140729dfd449fbd9d2b41262cd007729e6"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-P.bin",
+            "bytes": 162872,
+            "sha256": "8fa636c319516989b5148e79c7502f5dd757042f301349e8fc98517eb06bd785"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "d00529f7a4da72426391e978b86d550f0087c9ca78b0c2c70063b1528f9b5304"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "596c75f86d270acb09046951cdf2e832517a41aafdd09c002a7344e3de995f64"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "27ccfefc7d5837742f5048af6e83a501f55504756850bc11885f76181b2d4f57"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "6c2a39b3f8c80f2ac0899ecadff00dfc564d56976f00d0cf0e4e312ba4b0954e"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "04638446f54673a2cb60fc4914e69356b9155361d2240ea21d910b5a57dca949"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "6682a0682c00246be4a6b366012c48eb4572e0641fd0e04ff98d3aa43bb814ff"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "227981a5aee23739d178b077466ef10a08ea7a1076917ef3c8c34fca3b819c54"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "7e1d08c2048e533dc7b1f318f8ef9e73e25919fd7b8cb999c6bdb00c6806dcd9"
+          }
+        },
+        "wall_seconds": 0.05788357509300113,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/collected/result.json",
+        "bytes": 6914,
+        "sha256": "19a4fa8080d719ced0a91e1a23202b140729dfd449fbd9d2b41262cd007729e6"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p2/launch/launch-evidence.json",
+        "bytes": 32424,
+        "sha256": "1b36aac40eebeb10c5589b28ac3c3e76e49fe6d9799d7246ef3f4f46906641d1"
+      }
+    },
+    {
+      "method": "V",
+      "ranks": 4,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 297,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 99,
+        "zero_velocity_rows": 297,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 297,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-9.5268994260318446e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "576",
+        "counts_logical_bytes": "48",
+        "comm_max_seconds": "0.000197944",
+        "total_max_seconds": "0.000230827",
+        "bbox_ranks": "4"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "297",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "297",
+          "max_error": "5.773159728050814e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12100,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 3.5566146649215975e-15,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/collected/result.json",
+          "bytes": 8603,
+          "sha256": "78a1891277f813d7f44ddf4be66f4755e5e0c1bb3975d724b0036ea3f6d810c5"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-P.bin",
+            "bytes": 162944,
+            "sha256": "715012e9268e39a0bd05aa55c316da29141356bf3a8600dd7a6318d799f87dab"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "22d9e1562556a091f0b4e0590d667a130edb25b8080419590b33a69cb5ed61e4"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "57679f99cc12e2c0a73b1c72ce9f85303c79514782acb19df2b8db484fac6736"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "94b7e8ccf40fba6c5de67db10e81e710aec8e77a22fceea2bb98ebc8f4dbee63"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "426f23f8d2ace1bab9be5e3f21cbc6d3829b53cf76f457e8e058ff1e9c22871a"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "3402ade8ffb96da69d99f14f76ec778d6f3ad2341111ea8c5a604a5d0d1e51f9"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "981d6c362a80058ef0bfb1ca55dfb3125820984308b80a4db45e8ebaf2654a63"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "4817229598384df9630f2186043b7bee3f54e17e1528d870061e4bb70cc725e3"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "8e896586ad39831df0a41312d2231dc2c6f4d05d230c16f344c0ceb96c847bb2"
+          }
+        },
+        "wall_seconds": 0.05867282208055258,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/collected/result.json",
+        "bytes": 8603,
+        "sha256": "78a1891277f813d7f44ddf4be66f4755e5e0c1bb3975d724b0036ea3f6d810c5"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-V-p4/launch/launch-evidence.json",
+        "bytes": 46952,
+        "sha256": "a03d47ee341bf0d1e09adf2f03cf300404aa18e0e383dd071e8e95b4954b125c"
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 4,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 0,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 0,
+        "zero_velocity_rows": 0,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 0,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-1.1476676551390533e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "576",
+        "counts_logical_bytes": "48",
+        "comm_max_seconds": "0.000268149",
+        "total_max_seconds": "0.000314743",
+        "bbox_ranks": "4"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12094,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 8.95090418262362e-16,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/collected/result.json",
+          "bytes": 8598,
+          "sha256": "0be4c60e814257d2ab574235e84ae1d77b1cea18357ebd648bb770a42accf8e8"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-P.bin",
+            "bytes": 162872,
+            "sha256": "b59c8a8db8dfc23348f6161a544b30e58d7929c120e3d73a24395f7c9d946c7a"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "22d9e1562556a091f0b4e0590d667a130edb25b8080419590b33a69cb5ed61e4"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "57679f99cc12e2c0a73b1c72ce9f85303c79514782acb19df2b8db484fac6736"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "94b7e8ccf40fba6c5de67db10e81e710aec8e77a22fceea2bb98ebc8f4dbee63"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "426f23f8d2ace1bab9be5e3f21cbc6d3829b53cf76f457e8e058ff1e9c22871a"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "0d061d1d3545925345028c0d56d1274f3d73c22d92dc8bbd7f0892c31f30d63f"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "ef1135fe1e3f170721372aa9e4cd8140db329b5d8611efa8aff5694012e5c8c1"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "80179b06726c11ef33855f2572a6ef06ef8f557c5325307dac6981ededb5f326"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "4dc3ebf3f5767370a822901c6e7dcdabe9fade21e70d4188d8c7cb79ade3825d"
+          }
+        },
+        "wall_seconds": 0.0577823668718338,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/collected/result.json",
+        "bytes": 8598,
+        "sha256": "0be4c60e814257d2ab574235e84ae1d77b1cea18357ebd648bb770a42accf8e8"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-P-p4/launch/launch-evidence.json",
+        "bytes": 46049,
+        "sha256": "9e68b010e7cda2e813cea7a9639271a867981b5a7afcc20d59c96857e9f49952"
+      }
+    },
+    {
+      "method": "E",
+      "ranks": 4,
+      "counts": {
+        "owned_vertices": 2176,
+        "free_rows": 4432,
+        "zero_rows": 0,
+        "initial_moved": 0,
+        "remote_queried_vertices": 0,
+        "queries": 0,
+        "repaired": 0,
+        "projected_vertices": 0,
+        "unexplained_rows": 0
+      },
+      "zero_reason_counts": {
+        "zero_vertices": 0,
+        "zero_velocity_rows": 0,
+        "zero_pressure_rows": 0,
+        "all_constrained_rows": 0,
+        "zero_weight_rows": 0,
+        "unexplained_rows": 0
+      },
+      "assembly": {
+        "owner_rows": "1",
+        "vertex_p1": "1",
+        "owned_vertices": "2176",
+        "snapped_vertices": "0",
+        "max_snap": "0",
+        "min_weight": "-1.1476676551390533e-15"
+      },
+      "remote": {
+        "moved_vertices": "0",
+        "queries": "0",
+        "repaired": "0",
+        "unresolved": "0",
+        "request_bytes": "0",
+        "response_bytes": "0",
+        "bytes": "0",
+        "bbox_logical_bytes": "576",
+        "counts_logical_bytes": "48",
+        "comm_max_seconds": "0.000180473",
+        "total_max_seconds": "0.000247538",
+        "bbox_ranks": "4"
+      },
+      "pressure_reproduction": [
+        {
+          "check": "pressure_constant",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-16",
+          "reference_max": "1",
+          "coarse_skip_bc": "0"
+        },
+        {
+          "check": "pressure_affine",
+          "passed": "1",
+          "fine_dofs": "4432",
+          "coarse_dofs": "1736",
+          "zero_rows": "0",
+          "max_error": "2.2204460492503131e-15",
+          "reference_max": "6.1720050060719336",
+          "coarse_skip_bc": "0"
+        }
+      ],
+      "independent_CSR": {
+        "passed": true,
+        "point_keys": 2176,
+        "free_rows": 4432,
+        "stored_nnz": 12094,
+        "csr_coordinate_decimals": 12,
+        "max_projected_coordinate_error": 8.881784197001252e-16,
+        "scope": "Exact stored CSR zero values and original exported free-component coordinate keys; no tolerance applied to zero"
+      },
+      "projection": {
+        "schema_version": 1,
+        "kind": "ns_exo_small_transfer_projection_from_CSR",
+        "passed": true,
+        "point_count": 2176,
+        "projected": 0,
+        "repaired": 0,
+        "max_distance_error": 8.95090418262362e-16,
+        "max_pressure_row_sum_error": 2.220446049250313e-16,
+        "group": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/collected/result.json",
+          "bytes": 8596,
+          "sha256": "9332856ed2ba8c841e685d03f3d2131d426504a63b0553fcbfff4a70209a0581"
+        },
+        "original_exports": {
+          "matrix": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-P.bin",
+            "bytes": 162872,
+            "sha256": "b59c8a8db8dfc23348f6161a544b30e58d7929c120e3d73a24395f7c9d946c7a"
+          },
+          "nonaffine-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-nonaffine-x.bin",
+            "bytes": 35464,
+            "sha256": "22d9e1562556a091f0b4e0590d667a130edb25b8080419590b33a69cb5ed61e4"
+          },
+          "nonaffine-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-nonaffine-y.bin",
+            "bytes": 35464,
+            "sha256": "57679f99cc12e2c0a73b1c72ce9f85303c79514782acb19df2b8db484fac6736"
+          },
+          "nonaffine-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-nonaffine-z.bin",
+            "bytes": 35464,
+            "sha256": "94b7e8ccf40fba6c5de67db10e81e710aec8e77a22fceea2bb98ebc8f4dbee63"
+          },
+          "nonaffine-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-nonaffine-component.bin",
+            "bytes": 35464,
+            "sha256": "426f23f8d2ace1bab9be5e3f21cbc6d3829b53cf76f457e8e058ff1e9c22871a"
+          },
+          "coarse-sample-x": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-coarse-sample-x.bin",
+            "bytes": 13896,
+            "sha256": "0d061d1d3545925345028c0d56d1274f3d73c22d92dc8bbd7f0892c31f30d63f"
+          },
+          "coarse-sample-y": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-coarse-sample-y.bin",
+            "bytes": 13896,
+            "sha256": "ef1135fe1e3f170721372aa9e4cd8140db329b5d8611efa8aff5694012e5c8c1"
+          },
+          "coarse-sample-z": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-coarse-sample-z.bin",
+            "bytes": 13896,
+            "sha256": "80179b06726c11ef33855f2572a6ef06ef8f557c5325307dac6981ededb5f326"
+          },
+          "coarse-sample-component": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/transfer-coarse-sample-component.bin",
+            "bytes": 13896,
+            "sha256": "4dc3ebf3f5767370a822901c6e7dcdabe9fade21e70d4188d8c7cb79ade3825d"
+          }
+        },
+        "wall_seconds": 0.05859004566445947,
+        "limitations": [
+          "Uses existing pressure coordinate fields and actual stored E only; no new matrix or MPI.",
+          "Small-oracle join round12 with full original coordinate payload retained.",
+          "Does not identify a responder/candidate query independently or prove global nearest/outside.",
+          "No analytic affine/PDE/performance qualification is inferred."
+        ]
+      },
+      "point_stream_payload_B": 104448,
+      "original_group": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/collected/result.json",
+        "bytes": 8596,
+        "sha256": "9332856ed2ba8c841e685d03f3d2131d426504a63b0553fcbfff4a70209a0581"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/execution-001/transfer-E-p4/launch/launch-evidence.json",
+        "bytes": 46049,
+        "sha256": "9000ecb2cfc1e42c919171abf05f244f370fc297ab80ed6ce48dd90043dd8de0"
+      }
+    }
+  ],
+  "linear": [
+    {
+      "method": "ras",
+      "ranks": 1,
+      "iterations": 23,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 7.210522950582397e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 0.321583125,
+      "system_assembly_s": 1.405535558,
+      "KSPSolve_including_setup_s": 0.027184649,
+      "frozen_phase_s": 0.128476835,
+      "public_launcher_wall_s": 3.9722640737891197,
+      "complete_rankHWM_min_B": 74534912,
+      "complete_rankHWM_max_B": 74534912,
+      "complete_rankHWM_sum_B": 74534912,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "transfer": {},
+      "actual_coarse_factor": [],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p1/result.json",
+        "bytes": 45874,
+        "sha256": "d51f719383412defd4cb534ebb818527224603d16eccb0573793af4ec6a3471d"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p1/run.json",
+        "bytes": 47309,
+        "sha256": "7e2740b0a2e96140637cf845155d7a10d2a73440ede8161a63de6d503ced66ae"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p1/launch-evidence.json",
+        "bytes": 26367,
+        "sha256": "39c91decec75fb7a5bbcc396ebee5aa9366afc3324614a015833d7fcff13aaf4"
+      }
+    },
+    {
+      "method": "e6-V",
+      "ranks": 1,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.2824690866322405e-05,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.716689584,
+      "system_assembly_s": 1.393794734,
+      "KSPSolve_including_setup_s": 0.08817383,
+      "frozen_phase_s": 0.161313935,
+      "public_launcher_wall_s": 5.324909681919962,
+      "complete_rankHWM_min_B": 101883904,
+      "complete_rankHWM_max_B": 101883904,
+      "complete_rankHWM_sum_B": 101883904,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "4753",
+        "coarse_dofs": "1736",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "297",
+        "wall_s": "0.131599422",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.054078048"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p1/result.json",
+        "bytes": 47117,
+        "sha256": "e52ca081ed0275825f84bdcaca4fd0b56ecf565081321130cb2bc36e9a5050b8"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p1/run.json",
+        "bytes": 47973,
+        "sha256": "53624d63d61bc1792f4016863aed3a17544f0c462d90a22ab47991cfeeed872d"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p1/launch-evidence.json",
+        "bytes": 26606,
+        "sha256": "2c22cbffd0e12e83a73fbd945c2d3d2bab04f102db931fa57e705af57f1508ab"
+      }
+    },
+    {
+      "method": "e6-P",
+      "ranks": 1,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.6971581264960447e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.529837539,
+      "system_assembly_s": 1.390993489,
+      "KSPSolve_including_setup_s": 0.08721276,
+      "frozen_phase_s": 0.152489213,
+      "public_launcher_wall_s": 5.026791025418788,
+      "complete_rankHWM_min_B": 97628160,
+      "complete_rankHWM_max_B": 97628160,
+      "complete_rankHWM_sum_B": 97628160,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "0",
+        "wall_s": "0.102036880",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.046099946"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p1/result.json",
+        "bytes": 47114,
+        "sha256": "c6f01fb436b79117de6dd22d8fcca449fae055f6c234f2d70b52af343614d72b"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p1/run.json",
+        "bytes": 47973,
+        "sha256": "a1bd473c71d21cc4ceffa691587c8e5a0ee59e5c3ea2bcfa849c20d085944700"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p1/launch-evidence.json",
+        "bytes": 26607,
+        "sha256": "1478adc32c04d35e3a8bc8e5f66c3517ec797fae695cebc2e1707fe7dec715f2"
+      }
+    },
+    {
+      "method": "e6-E",
+      "ranks": 1,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.6971581264960447e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.525729909,
+      "system_assembly_s": 1.380379767,
+      "KSPSolve_including_setup_s": 0.082397769,
+      "frozen_phase_s": 0.147100101,
+      "public_launcher_wall_s": 6.427977236919105,
+      "complete_rankHWM_min_B": 97701888,
+      "complete_rankHWM_max_B": 97701888,
+      "complete_rankHWM_sum_B": 97701888,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "15997f3b047e7db8"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "0",
+        "wall_s": "0.096014151",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.045535815"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p1/result.json",
+        "bytes": 47115,
+        "sha256": "cd92127384053583074a06ecb06749874f80934ad140cbbfa2ff10c59bfc50ee"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p1/run.json",
+        "bytes": 47973,
+        "sha256": "f5ba9f496aca55fc3bed0168e290ca6cda7806c9ffb5992091ddf2b637245394"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p1/launch-evidence.json",
+        "bytes": 26608,
+        "sha256": "8badf8bef70305be47a15dad6ce2be9c6ce9681dfc2d41e105b03d9e5d6cfe0d"
+      }
+    },
+    {
+      "method": "ras",
+      "ranks": 2,
+      "iterations": 23,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.0796975323619663e-05,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 0.311399274,
+      "system_assembly_s": 0.735851401,
+      "KSPSolve_including_setup_s": 0.016768837,
+      "frozen_phase_s": 0.152004515,
+      "public_launcher_wall_s": 6.125589057803154,
+      "complete_rankHWM_min_B": 58564608,
+      "complete_rankHWM_max_B": 61923328,
+      "complete_rankHWM_sum_B": 120487936,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "b5b4dc0ff99ae20b"
+      },
+      "transfer": {},
+      "actual_coarse_factor": [],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p2/result.json",
+        "bytes": 55101,
+        "sha256": "c12c0c1ce6fc64d247d7e8b9eb59c18a009dfc46dc315e5c5eeb156a9d353bff"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p2/run.json",
+        "bytes": 47309,
+        "sha256": "ef949c11021755d580ba2f896810eb4caf10e50340d6b5674a1d409fb4053516"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p2/launch-evidence.json",
+        "bytes": 33684,
+        "sha256": "0634f4852727334be45356cde6b4aa91a73b1854230d573a02b729319a5e94bf"
+      }
+    },
+    {
+      "method": "e6-V",
+      "ranks": 2,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.1894020720341069e-05,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.45163298,
+      "system_assembly_s": 0.737563806,
+      "KSPSolve_including_setup_s": 0.048845479,
+      "frozen_phase_s": 0.183173742,
+      "public_launcher_wall_s": 5.577284428756684,
+      "complete_rankHWM_min_B": 74416128,
+      "complete_rankHWM_max_B": 77647872,
+      "complete_rankHWM_sum_B": 152064000,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "4753",
+        "coarse_dofs": "1736",
+        "fine_layout": "b5b4dc0ff99ae20b"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "297",
+        "wall_s": "0.078511797",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.040823635"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p2/result.json",
+        "bytes": 58304,
+        "sha256": "515012deaa6b53664d60fa4c45a980b77db8ab8b555db956f021c70c1c2f96f8"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p2/run.json",
+        "bytes": 47973,
+        "sha256": "c012d4f80b3a94fb60909496e0c38d8ec393989d247fb0085fb5a87968cf8c26"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p2/launch-evidence.json",
+        "bytes": 34925,
+        "sha256": "fed7f4cafd80a708c0ef417c2f6e1d6a81f7d2712e899924f0204db63896f5df"
+      }
+    },
+    {
+      "method": "e6-P",
+      "ranks": 2,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.990943787264982e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.241311663,
+      "system_assembly_s": 0.752669757,
+      "KSPSolve_including_setup_s": 0.051687603,
+      "frozen_phase_s": 0.191130629,
+      "public_launcher_wall_s": 5.49257678212598,
+      "complete_rankHWM_min_B": 76468224,
+      "complete_rankHWM_max_B": 77824000,
+      "complete_rankHWM_sum_B": 154292224,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "b5b4dc0ff99ae20b"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "0",
+        "wall_s": "0.066801964",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.043447720"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p2/result.json",
+        "bytes": 58296,
+        "sha256": "c4fd9ed3d30f03b76d1e1cb51fbd6ed96adbadbb9d2cf4a75180f4249fd4efa1"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p2/run.json",
+        "bytes": 47973,
+        "sha256": "ebc8269673a43cfc97217d74108f47fa0a37bbbe384cb7664338a3fa633e2e8b"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p2/launch-evidence.json",
+        "bytes": 34925,
+        "sha256": "408b6c49c093f54049d74b73f93e04cd951ed6f9f42a7ed33e497328560d1763"
+      }
+    },
+    {
+      "method": "e6-E",
+      "ranks": 2,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 1.990943787264982e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.232619548,
+      "system_assembly_s": 0.746840609,
+      "KSPSolve_including_setup_s": 0.051682389,
+      "frozen_phase_s": 0.189880232,
+      "public_launcher_wall_s": 5.184837488923222,
+      "complete_rankHWM_min_B": 73809920,
+      "complete_rankHWM_max_B": 77443072,
+      "complete_rankHWM_sum_B": 151252992,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "b5b4dc0ff99ae20b"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "0",
+        "wall_s": "0.067283173",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.043667882"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p2/result.json",
+        "bytes": 58295,
+        "sha256": "05064951b5841497a8aca61971930f5eeaa42525690355916b7da2f170fd4b67"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p2/run.json",
+        "bytes": 47973,
+        "sha256": "cb0f8499e64a63ca5b964d4df78d6fccdebbc3e862ebccdd71dd22d30da45cb9"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p2/launch-evidence.json",
+        "bytes": 34923,
+        "sha256": "ca835e9fcf9f64af541420491b46c2da7115a0b098b6777e01be2d02108864da"
+      }
+    },
+    {
+      "method": "ras",
+      "ranks": 4,
+      "iterations": 23,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.7333526736788136e-05,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 0.281110741,
+      "system_assembly_s": 0.404470996,
+      "KSPSolve_including_setup_s": 0.014159398,
+      "frozen_phase_s": 0.141839559,
+      "public_launcher_wall_s": 3.4241611547768116,
+      "complete_rankHWM_min_B": 47202304,
+      "complete_rankHWM_max_B": 50716672,
+      "complete_rankHWM_sum_B": 195444736,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "transfer": {},
+      "actual_coarse_factor": [],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p4/result.json",
+        "bytes": 71017,
+        "sha256": "d228943bee5afde995baa84212a39c1c7f8f2b9c402fe625076a1e9b3bb04b33"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p4/run.json",
+        "bytes": 47309,
+        "sha256": "08df80006e5b08c080cc44cc4a0dcf72d206ddd87bcd9b464f360edfa70ca3f2"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p4/launch-evidence.json",
+        "bytes": 47345,
+        "sha256": "136dd136cef77fe51eebd3c1f0ee996e7370fad11fb4dffb5ac7f6a3f1f47a54"
+      }
+    },
+    {
+      "method": "e6-V",
+      "ranks": 4,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.52765608218929e-05,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 1.102298152,
+      "system_assembly_s": 0.399989228,
+      "KSPSolve_including_setup_s": 0.032678756,
+      "frozen_phase_s": 0.180111276,
+      "public_launcher_wall_s": 5.333617188036442,
+      "complete_rankHWM_min_B": 56373248,
+      "complete_rankHWM_max_B": 62128128,
+      "complete_rankHWM_sum_B": 236048384,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "4753",
+        "coarse_dofs": "1736",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "297",
+        "wall_s": "0.049943522",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.040099810"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p4/result.json",
+        "bytes": 78169,
+        "sha256": "fcd4c2e1e86083febdacfc122d6a0d6c1795fb9c3815552a449e1106cb2c9567"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p4/run.json",
+        "bytes": 47973,
+        "sha256": "f0c5c92ddb8f0573faeba1100c58457ca8f4f32db637d89b2012fbd0516fa968"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p4/launch-evidence.json",
+        "bytes": 51604,
+        "sha256": "6a84d11a11e2dc45b4613d290423b2c4ef7133e5fd08bc60e7d93ba53325097f"
+      }
+    },
+    {
+      "method": "e6-P",
+      "ranks": 4,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.4836062300436825e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 0.9113301,
+      "system_assembly_s": 0.39892805,
+      "KSPSolve_including_setup_s": 0.036240977,
+      "frozen_phase_s": 0.189828818,
+      "public_launcher_wall_s": 6.62823797063902,
+      "complete_rankHWM_min_B": 58437632,
+      "complete_rankHWM_max_B": 63827968,
+      "complete_rankHWM_sum_B": 240771072,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "0",
+        "wall_s": "0.038108094",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.043902229"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p4/result.json",
+        "bytes": 76855,
+        "sha256": "303eb117ff8c1c2ad6d1b7eebe005a6a57d6447cf97ce61f74b851c4ae98fd49"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p4/run.json",
+        "bytes": 47973,
+        "sha256": "88e4dacce960c273108891968ae82df204de448fa33cb40cd197f376b8cc92dd"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p4/launch-evidence.json",
+        "bytes": 50603,
+        "sha256": "98a51bee5efadf954f13455b1713f532365b8f7294116307d8b321be7c106c9a"
+      }
+    },
+    {
+      "method": "e6-E",
+      "ranks": 4,
+      "iterations": 3,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.4836062300436825e-06,
+      "target": 3.4128732018213734e-05,
+      "ready_s": 0.899399485,
+      "system_assembly_s": 0.398575074,
+      "KSPSolve_including_setup_s": 0.035333691,
+      "frozen_phase_s": 0.187899257,
+      "public_launcher_wall_s": 5.382707756944001,
+      "complete_rankHWM_min_B": 57774080,
+      "complete_rankHWM_max_B": 62287872,
+      "complete_rankHWM_sum_B": 237178880,
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "3844",
+        "coarse_dofs": "1736",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "transfer": {
+        "coarse_dofs": "1736",
+        "uncorrected_fine_rows": "0",
+        "wall_s": "0.039240497",
+        "weight": "1"
+      },
+      "actual_coarse_factor": [
+        {
+          "wall_s": "0.043080839"
+        }
+      ],
+      "original_result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p4/result.json",
+        "bytes": 76853,
+        "sha256": "4249dca8a02b139ab95bd26d471ab6a3879e5bdc73ff3f56e544310b3ede290b"
+      },
+      "original_metadata": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p4/run.json",
+        "bytes": 47973,
+        "sha256": "7d341ca574d82a9ec2427ed91d0161d85e5be70e9f20904076760c2a089a307b"
+      },
+      "original_launch": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p4/launch-evidence.json",
+        "bytes": 50600,
+        "sha256": "9151d963839fd987966504bbff4b511f05b557bab30054afb63d3a9ff166da8e"
+      }
+    }
+  ],
+  "compute_physical_J_RHS_comparisons": [
+    {
+      "ranks": 1,
+      "method": "V",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.04129532463321084,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 7.210522952700497e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2824690866894357e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2824690866894357e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 7.210522952700497e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p1/run.json",
+        "bytes": 47309,
+        "sha256": "7e2740b0a2e96140637cf845155d7a10d2a73440ede8161a63de6d503ced66ae"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p1/run.json",
+        "bytes": 47973,
+        "sha256": "53624d63d61bc1792f4016863aed3a17544f0c462d90a22ab47991cfeeed872d"
+      }
+    },
+    {
+      "ranks": 1,
+      "method": "P",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.014819201839600282,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 7.210522952700497e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.697158129680328e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.697158129680328e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 7.210522952700497e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p1/run.json",
+        "bytes": 47309,
+        "sha256": "7e2740b0a2e96140637cf845155d7a10d2a73440ede8161a63de6d503ced66ae"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p1/run.json",
+        "bytes": 47973,
+        "sha256": "a1bd473c71d21cc4ceffa691587c8e5a0ee59e5c3ea2bcfa849c20d085944700"
+      }
+    },
+    {
+      "ranks": 1,
+      "method": "E",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.014819201839600282,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 7.210522952700497e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.697158129680328e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.697158129680328e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 7.210522952700497e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p1/run.json",
+        "bytes": 47309,
+        "sha256": "7e2740b0a2e96140637cf845155d7a10d2a73440ede8161a63de6d503ced66ae"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p1/run.json",
+        "bytes": 47973,
+        "sha256": "f5ba9f496aca55fc3bed0168e290ca6cda7806c9ffb5992091ddf2b637245394"
+      }
+    },
+    {
+      "ranks": 2,
+      "method": "V",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.03803205277836241,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.0796975319435513e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.1894020716599477e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.1894020716599477e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.0796975319435513e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p2/run.json",
+        "bytes": 47309,
+        "sha256": "ef949c11021755d580ba2f896810eb4caf10e50340d6b5674a1d409fb4053516"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p2/run.json",
+        "bytes": 47973,
+        "sha256": "c012d4f80b3a94fb60909496e0c38d8ec393989d247fb0085fb5a87968cf8c26"
+      }
+    },
+    {
+      "ranks": 2,
+      "method": "P",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.019754695847041148,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.0796975319435513e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.990943788352688e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.990943788352688e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.0796975319435513e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p2/run.json",
+        "bytes": 47309,
+        "sha256": "ef949c11021755d580ba2f896810eb4caf10e50340d6b5674a1d409fb4053516"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p2/run.json",
+        "bytes": 47973,
+        "sha256": "ebc8269673a43cfc97217d74108f47fa0a37bbbe384cb7664338a3fa633e2e8b"
+      }
+    },
+    {
+      "ranks": 2,
+      "method": "E",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.019754695847041148,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.0796975319435513e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.990943788352688e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.990943788352688e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.0796975319435513e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p2/run.json",
+        "bytes": 47309,
+        "sha256": "ef949c11021755d580ba2f896810eb4caf10e50340d6b5674a1d409fb4053516"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p2/run.json",
+        "bytes": 47973,
+        "sha256": "cb0f8499e64a63ca5b964d4df78d6fccdebbc3e862ebccdd71dd22d30da45cb9"
+      }
+    },
+    {
+      "ranks": 4,
+      "method": "V",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.08212516199455422,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.7333526742215852e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.5276560819127344e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.5276560819127344e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.7333526742215852e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p4/run.json",
+        "bytes": 47309,
+        "sha256": "08df80006e5b08c080cc44cc4a0dcf72d206ddd87bcd9b464f360edfa70ca3f2"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-V-p4/run.json",
+        "bytes": 47973,
+        "sha256": "f0c5c92ddb8f0573faeba1100c58457ca8f4f32db637d89b2012fbd0516fa968"
+      }
+    },
+    {
+      "ranks": 4,
+      "method": "P",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.05672062610574358,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.7333526742215852e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.4836062309241254e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.4836062309241254e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.7333526742215852e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p4/run.json",
+        "bytes": 47309,
+        "sha256": "08df80006e5b08c080cc44cc4a0dcf72d206ddd87bcd9b464f360edfa70ca3f2"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-P-p4/run.json",
+        "bytes": 47973,
+        "sha256": "88e4dacce960c273108891968ae82df204de448fa33cb40cd197f376b8cc92dd"
+      }
+    },
+    {
+      "ranks": 4,
+      "method": "E",
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.05672062610574358,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.7333526742215852e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.4836062309241254e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.4836062309241254e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.7333526742215852e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      },
+      "reference": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-ras-p4/run.json",
+        "bytes": 47309,
+        "sha256": "08df80006e5b08c080cc44cc4a0dcf72d206ddd87bcd9b464f360edfa70ca3f2"
+      },
+      "actual": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/attempt-001/ns-exo/runs/ddconf/e6-y30-k32-fe-001/linear-e6-E-p4/run.json",
+        "bytes": 47973,
+        "sha256": "7d341ca574d82a9ec2427ed91d0161d85e5be70e9f20904076760c2a089a307b"
+      }
+    }
+  ],
+  "independent_postprocess": {
+    "report": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-small-fe-dawn-001\\independent-closed-replay-001\\result.json",
+      "bytes": 22821,
+      "sha256": "e79bc3671d8777a9d07a392548f29fefbb6136e6085077275660d938b64e62ce"
+    },
+    "same_P_coarse_comparisons": 9,
+    "cross_P_RAS_comparisons": 2,
+    "projection_replays": 9,
+    "all_passed": true,
+    "cross_P": [
+      {
+        "kind": "cross_P_RAS",
+        "ranks": 2,
+        "passed": true,
+        "physical_dofs": 4432,
+        "matrix_max_error": 1.7763568394002505e-15,
+        "matrix_max_magnitude": 3.902045417405865,
+        "matrix_failing_entries": 0,
+        "rhs_max_error": 0.0,
+        "rhs_passed": true,
+        "step_max_difference_report_only": 0.004199059373604541,
+        "residuals": {
+          "reference_own": {
+            "true_residual": 7.210522952700497e-06,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          },
+          "actual_own": {
+            "true_residual": 1.0796975319435513e-05,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          },
+          "reference_with_actual_step": {
+            "true_residual": 1.0796975319186546e-05,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          },
+          "actual_with_reference_step": {
+            "true_residual": 7.210522952674664e-06,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          }
+        }
+      },
+      {
+        "kind": "cross_P_RAS",
+        "ranks": 4,
+        "passed": true,
+        "physical_dofs": 4432,
+        "matrix_max_error": 1.7763568394002505e-15,
+        "matrix_max_magnitude": 3.902045417405865,
+        "matrix_failing_entries": 0,
+        "rhs_max_error": 0.0,
+        "rhs_passed": true,
+        "step_max_difference_report_only": 0.04136775050028518,
+        "residuals": {
+          "reference_own": {
+            "true_residual": 7.210522952700497e-06,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          },
+          "actual_own": {
+            "true_residual": 2.7333526742215852e-05,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          },
+          "reference_with_actual_step": {
+            "true_residual": 2.7333526741282808e-05,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          },
+          "actual_with_reference_step": {
+            "true_residual": 7.210522952973372e-06,
+            "rhs_norm": 0.34128732018213737,
+            "target": 3.412873201821374e-05,
+            "passed": true
+          }
+        }
+      }
+    ]
+  },
+  "PE_full_E_byte_comparison": [
+    {
+      "ranks": 1,
+      "full_PETSc_E_bytes_equal": true,
+      "E_sha256": "41551af36696faa1aacae0c2a4643372fd1f647bbd349e6102ee1809ff14d1e7"
+    },
+    {
+      "ranks": 2,
+      "full_PETSc_E_bytes_equal": true,
+      "E_sha256": "8fa636c319516989b5148e79c7502f5dd757042f301349e8fc98517eb06bd785"
+    },
+    {
+      "ranks": 4,
+      "full_PETSc_E_bytes_equal": true,
+      "E_sha256": "b59c8a8db8dfc23348f6161a544b30e58d7929c120e3d73a24395f7c9d946c7a"
+    }
+  ],
+  "conclusions": [
+    "Same PLC/interior point budget and actual coarse freeDOF: all V/P/E have1736, fine4432; V4753cells versus P/E3844.",
+    "V has297 exact-zero velocity rows at99 free-velocity vertices; all297 are attributed to entirely essential-constrained coarse supports, zero pressure/unexplained rows. P/E have0.",
+    "All transfer searches have0 projected/query/repaired points; pressure constant/affine reproduction passes. Exact-zero rows therefore cannot be used as a domain-miss count.",
+    "At P1/P2/P4, RAS needs23 iterations and V/P/E each3 under the unchanged original residual target. Point placement changes zero-support coverage but does not reduce iterations among these three coarse spaces in this one sample.",
+    "All9 same-P RAS/coarse physical J/RHS differences are exactly0;36 own/cross true residuals pass. Independent closed replay including2 cross-P RAS systems also passes.",
+    "All31 prescribed graph segments already exist in P, so E changes0edges/0tets; P/E coarse.e and each same-P full E export are byte-identical. This is a valid zero edge effect, not proof of universal redundancy.",
+    "Single shared-node Dawn sample; no speedup or scaling claim. Recorded complete KSPSolve windows include coarse setup and are larger for coarse methods here despite lower iteration counts."
+  ],
+  "limitations": [
+    "Only Y30 K32 seed0 V/P/E; no new Y65 FE or patient PDE evidence.",
+    "The algebraic coarse basis is nonnested; pressure affine reproduction is not proof of entire-space inclusion.",
+    "No positive remote-repair branch is exercised by this group.",
+    "Raw rank/source/geometry proof and mathematical acceptance are separate from formal large-run hardware/performance policy.",
+    "CPU snapshot /proc/self is a cat helper; use C++ rank since-start HWM for solver memory, not that helper status.",
+    "Native wall/resources are native original units; sub-second method times have no repeat/statistical qualification."
+  ],
+  "raw_archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-small-fe-dawn-001\\closed-originals-001\\index.json",
+      "bytes": 456415,
+      "sha256": "f55bf7b0164d3eb5c2b9f5993f75c682d7b33e3158cd113c5581e1885bea58d1"
+    },
+    "files": 1275,
+    "bytes": 55379095,
+    "all_sha256_passed": true,
+    "archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-small-fe-dawn-001\\closed-originals-001.tar.gz",
+      "bytes": 28078069,
+      "sha256": "b93ade5eecbb2eea21e42ad214bc824050175b2aba88eae3678cec0d6b1daa9a"
+    }
+  },
+  "new_MPI_in_postprocess": 0,
+  "new_native_queries_in_postprocess": 0
+}

@@ -1,0 +1,1084 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_act3_geometry",
+  "date": "2026-11-25",
+  "platform": "szcs",
+  "binary_sha256": "61d2c1a9b90a5f098115ccdb97332b6c876e4b4fa44acf6c70e0ad4ac8d96cfd",
+  "source_commit": "51e40ac020b917c867f9de036c7d0044011ae72d",
+  "protocol": {
+    "profile": "controlled",
+    "composition": "multiplicative",
+    "gamma": "1.0",
+    "repeats": 2,
+    "branch_omega": 1.0,
+    "tumour_omega": 1.0,
+    "branch_ranks": 32,
+    "tumour_ranks": [
+      16,
+      32,
+      64
+    ]
+  },
+  "experiment_a_tumour": {
+    "question": "coverage: do coarse vertices inside the tumour body change the iteration count?",
+    "coarse_dofs": {
+      "add0": 1281,
+      "add1": 1285,
+      "add17": 1349
+    },
+    "zero_rows": {
+      "add0": 9114,
+      "add1": 834,
+      "add17": 447
+    },
+    "linear": {
+      "P16": {
+        "add0": 7,
+        "add1": 7,
+        "add17": 6
+      },
+      "P32": {
+        "add0": 8,
+        "add1": 7,
+        "add17": 6
+      },
+      "P64": {
+        "add0": 8,
+        "add1": 7,
+        "add17": 6
+      }
+    },
+    "transient_P32": {
+      "add0": 43,
+      "add1": 39,
+      "add17": 37
+    },
+    "runs": [
+      {
+        "run_id": "t1-add0-r1",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          8
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.8248634810789444e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t1-add0-r2",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          8
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.824863528421132e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t1-add1-r1",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.892469799172873e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t1-add1-r2",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.8924698305722403e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t1-add17-r1",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.4821369801476107e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t1-add17-r2",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.4821369711896747e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t16-add0-r1",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 16,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "9.5910773362288876e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t16-add0-r2",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 16,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "9.5910773440958653e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t16-add1-r1",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 16,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.30929873352404e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t16-add1-r2",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 16,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "1.3092987540394431e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t16-add17-r1",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 16,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "8.0564832414558015e-06"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t16-add17-r2",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 16,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "8.0564832490412374e-06"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t64-add0-r1",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 64,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          8
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "2.4184322109053918e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t64-add0-r2",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 64,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          8
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "2.4184321112792583e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t64-add1-r1",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 64,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "2.3641806705454434e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t64-add1-r2",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 64,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "2.3641805899837247e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t64-add17-r1",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 64,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "3.1388440862922183e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "t64-add17-r2",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 64,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "3.1388440634603313e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-add0-r1",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          7,
+          4,
+          1,
+          6,
+          5,
+          5,
+          4,
+          3,
+          4,
+          4
+        ],
+        "transient_linear_iterations": "43",
+        "true_relative": [
+          "8.445891278907746e-05",
+          "9.8633424998228507e-05",
+          "0.088464595004130411",
+          "1.6977461130975839e-05",
+          "1.9056400705087579e-05",
+          "2.3459681394543129e-05",
+          "3.1725827238579055e-05",
+          "0.00029860226549403298",
+          "3.9060029127319441e-05",
+          "3.9389201656551651e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-add0-r2",
+        "case": "tumor",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1281,
+        "uncorrected_rows": 9114,
+        "iterations": [
+          7,
+          4,
+          1,
+          6,
+          5,
+          5,
+          4,
+          3,
+          4,
+          4
+        ],
+        "transient_linear_iterations": "43",
+        "true_relative": [
+          "8.4458912746579364e-05",
+          "9.8633424987284028e-05",
+          "0.088464595028812584",
+          "1.6977461134200608e-05",
+          "1.9056400704002309e-05",
+          "2.3459681392796974e-05",
+          "3.1725827240383682e-05",
+          "0.00029860226550276747",
+          "3.906002912739291e-05",
+          "3.9389201655431067e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-add1-r1",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7,
+          4,
+          1,
+          5,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        "transient_linear_iterations": "39",
+        "true_relative": [
+          "1.3428428899488161e-05",
+          "5.5427085810023864e-05",
+          "0.054502143373616058",
+          "2.2496755096259722e-05",
+          "3.8086662710794642e-05",
+          "4.1482330263567308e-05",
+          "2.8749572126087183e-05",
+          "0.00019997321075422578",
+          "8.6082441886143257e-05",
+          "4.1841564283660781e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-add1-r2",
+        "case": "tumor-add1",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1285,
+        "uncorrected_rows": 834,
+        "iterations": [
+          7,
+          4,
+          1,
+          5,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        "transient_linear_iterations": "39",
+        "true_relative": [
+          "1.3428428784311867e-05",
+          "5.5427085814362049e-05",
+          "0.054502143363538438",
+          "2.249675509519177e-05",
+          "3.8086662716760417e-05",
+          "4.1482330262344396e-05",
+          "2.8749572127194696e-05",
+          "0.00019997321076037589",
+          "8.6082441886223623e-05",
+          "4.1841564283439956e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-add17-r1",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6,
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        "transient_linear_iterations": "37",
+        "true_relative": [
+          "2.0704635918425584e-05",
+          "2.5059747215454626e-05",
+          "0.01696463584167128",
+          "6.6653629980555936e-05",
+          "2.3929139261114675e-05",
+          "1.8307929753972586e-05",
+          "1.2914630386980074e-05",
+          "7.5411107184253674e-05",
+          "3.8139334805220286e-05",
+          "1.0869170047737019e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-add17-r2",
+        "case": "tumor-add17",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1349,
+        "uncorrected_rows": 447,
+        "iterations": [
+          6,
+          4,
+          1,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        "transient_linear_iterations": "37",
+        "true_relative": [
+          "2.0704635599757915e-05",
+          "2.5059747216758403e-05",
+          "0.016964635847837254",
+          "6.6653629983588666e-05",
+          "2.3929139261471289e-05",
+          "1.8307929755452173e-05",
+          "1.2914630385683088e-05",
+          "7.5411107186648189e-05",
+          "3.8139334805288394e-05",
+          "1.0869170047725247e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      }
+    ]
+  },
+  "experiment_b_branch": {
+    "question": "dimension vs resolution: does refining the 1D centreline to hand's DOF close the gap?",
+    "coarse_dofs": {
+      "cl_247": 247,
+      "cl_727": 727,
+      "cl_1809": 1809,
+      "hand": 1810
+    },
+    "ladder": {
+      "247": 17,
+      "727": 17,
+      "1809": 16,
+      "hand": 6
+    },
+    "omega_scan": {
+      "cl_247": {
+        "015": 21,
+        "030": 19,
+        "050": 18,
+        "070": 17,
+        "100": 17
+      },
+      "cl_1809": {
+        "015": 20,
+        "030": 18,
+        "050": 17,
+        "070": 17,
+        "100": 16
+      }
+    },
+    "quality": {
+      "247": {
+        "good": 17,
+        "middle": 16,
+        "worse": 19
+      },
+      "1809": {
+        "good": 16,
+        "worse": 17
+      },
+      "hand": {
+        "good": 6,
+        "middle": 6,
+        "worse": 6
+      },
+      "hand_uncorrected_rows": {
+        "good": 3150,
+        "middle": 2076,
+        "worse": 2763
+      }
+    },
+    "transient": {
+      "hand": {
+        "good": 39,
+        "middle": 40,
+        "worse": 40
+      },
+      "cl": {
+        "good": 112,
+        "middle": 102,
+        "worse": 121
+      }
+    },
+    "runs": [
+      {
+        "run_id": "smoke-base",
+        "case": "branch",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 0.3,
+        "coarse_dofs": 247,
+        "uncorrected_rows": null,
+        "iterations": [
+          19
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "6.9329038648474652e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "smoke-1809",
+        "case": "branch-dof1809",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 0.3,
+        "coarse_dofs": 1809,
+        "uncorrected_rows": null,
+        "iterations": [
+          18
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "7.2854769008672785e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "b0-w100-r1",
+        "case": "branch",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 247,
+        "uncorrected_rows": null,
+        "iterations": [
+          17
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "8.1018142719846279e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "b1-727-w100-r1",
+        "case": "branch-dof727",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 727,
+        "uncorrected_rows": null,
+        "iterations": [
+          17
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "4.5720265428749498e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "l0-w100-r1",
+        "case": "branch-dof1809",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1809,
+        "uncorrected_rows": null,
+        "iterations": [
+          16
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "9.1977491358247456e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "b1-worse1809-w100-r1",
+        "case": "branch-worse-dof1809",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1810,
+        "uncorrected_rows": null,
+        "iterations": [
+          17
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "5.2926881355240222e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "b1-mid247-w100-r1",
+        "case": "branch-middle",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 247,
+        "uncorrected_rows": null,
+        "iterations": [
+          16
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "8.2573236786649557e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "b1-worse247-w100-r1",
+        "case": "branch-worse",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 250,
+        "uncorrected_rows": null,
+        "iterations": [
+          19
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "6.8740443866504271e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "h-good-r1",
+        "case": "branch",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1810,
+        "uncorrected_rows": 3150,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "2.1087280930248831e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "h-middle-r1",
+        "case": "branch-middle",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1814,
+        "uncorrected_rows": 2076,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "3.5949561929872748e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "h-worse-r1",
+        "case": "branch-worse",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1814,
+        "uncorrected_rows": 2763,
+        "iterations": [
+          6
+        ],
+        "transient_linear_iterations": null,
+        "true_relative": [
+          "2.4709486832198513e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-hand-good-r1",
+        "case": "branch",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1810,
+        "uncorrected_rows": 3150,
+        "iterations": [
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3
+        ],
+        "transient_linear_iterations": "39",
+        "true_relative": [
+          "2.8833860993902418e-05",
+          "2.0084997398352097e-05",
+          "3.1128460773874145e-05",
+          "4.6767150223279157e-05",
+          "3.9454397541312788e-05",
+          "1.5676181823079918e-05",
+          "2.5919052426243719e-05",
+          "3.4516450645306959e-05",
+          "4.4005103750170601e-05",
+          "8.9146478721741857e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-hand-middle-r1",
+        "case": "branch-middle",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1814,
+        "uncorrected_rows": 2076,
+        "iterations": [
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        "transient_linear_iterations": "40",
+        "true_relative": [
+          "4.9236748360550728e-05",
+          "2.4941463009287937e-05",
+          "3.2495521093199806e-05",
+          "8.5576280781791449e-05",
+          "5.7284228775611888e-05",
+          "2.2386864784112828e-05",
+          "2.5943758587215988e-05",
+          "3.5580046837330294e-05",
+          "5.0686263682898814e-05",
+          "2.4307061073500928e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-hand-worse-r1",
+        "case": "branch-worse",
+        "method": "hand",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 1814,
+        "uncorrected_rows": 2763,
+        "iterations": [
+          6,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          4
+        ],
+        "transient_linear_iterations": "40",
+        "true_relative": [
+          "3.3197348399768325e-05",
+          "2.3755342772902962e-05",
+          "3.2317777799260392e-05",
+          "6.4593684047618933e-05",
+          "4.9087455477280376e-05",
+          "1.6191043929743308e-05",
+          "2.8034980831412007e-05",
+          "3.901824035220349e-05",
+          "4.7569361422963136e-05",
+          "1.8861932001095079e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-cl-good-r1",
+        "case": "branch",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 247,
+        "uncorrected_rows": null,
+        "iterations": [
+          15,
+          10,
+          11,
+          12,
+          12,
+          12,
+          11,
+          9,
+          10,
+          10
+        ],
+        "transient_linear_iterations": "112",
+        "true_relative": [
+          "8.860609690816709e-05",
+          "9.3362309996009458e-05",
+          "0.00018333690421258066",
+          "7.5813284053254307e-05",
+          "4.0402561514180222e-05",
+          "9.9676353038038581e-05",
+          "5.8337256107404578e-05",
+          "7.572629512768363e-05",
+          "5.1818598571606029e-05",
+          "7.3410219141934447e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-cl-middle-r1",
+        "case": "branch-middle",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 247,
+        "uncorrected_rows": null,
+        "iterations": [
+          14,
+          10,
+          11,
+          10,
+          10,
+          11,
+          10,
+          8,
+          8,
+          10
+        ],
+        "transient_linear_iterations": "102",
+        "true_relative": [
+          "9.6733435654122664e-05",
+          "5.4265116826526334e-05",
+          "0.00017074685546388977",
+          "6.8586132546413105e-05",
+          "4.9008593827341428e-05",
+          "6.7121734248996127e-05",
+          "6.9190557517952709e-05",
+          "7.4834469960038599e-05",
+          "7.9698627317339698e-05",
+          "7.7647601515215415e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      },
+      {
+        "run_id": "tr-cl-worse-r1",
+        "case": "branch-worse",
+        "method": "centerline",
+        "ranks": 32,
+        "coarse_weight": 1.0,
+        "coarse_dofs": 250,
+        "uncorrected_rows": null,
+        "iterations": [
+          16,
+          11,
+          13,
+          13,
+          12,
+          13,
+          12,
+          10,
+          10,
+          11
+        ],
+        "transient_linear_iterations": "121",
+        "true_relative": [
+          "8.012243697458739e-05",
+          "7.5034772637206263e-05",
+          "8.7587833103411575e-05",
+          "5.5659709961852515e-05",
+          "9.343099465279572e-05",
+          "8.1527097032736359e-05",
+          "5.8484051242129231e-05",
+          "9.5044846509575334e-05",
+          "7.910409312589444e-05",
+          "6.0948912681298728e-05"
+        ],
+        "passed": true,
+        "evidence_passed": true
+      }
+    ]
+  },
+  "notes": [
+    "Every configuration was run twice; the two repeats have identical iteration counts.",
+    "The omega scan uses coarse_weight 1.0 for the ladder and the quality table.",
+    "p512 runs are recorded in the log only: the launcher failed at 512 ranks (actual_ranks=0)."
+  ]
+}

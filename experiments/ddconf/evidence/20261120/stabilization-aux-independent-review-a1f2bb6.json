@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabilization_aux_independent_review",
+  "status": "source_review_passed_runtime_validation_pending",
+  "source_review_passed": true,
+  "actual_compute_execution": false,
+  "mpi_or_scheduler_jobs_submitted_by_reviewer": [],
+  "review_generated_utc": "2026-11-19T20:43:32.250110+00:00",
+  "scope": "Independent read-only review of candidate and bounded probe source plus actual pinned PETSc source. No PETSc/FEM runtime validation.",
+  "candidate_commit": "a1f2bb6166d954a917270b71057dcc05d4340ccb",
+  "candidate_files": [
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 237797,
+      "sha256": "68e22da1ef455c6891a9b7919e6628223f44ec595cb6634301a8d86a3fd51bea"
+    },
+    {
+      "path": "verify/stab-metric-probe.cxx",
+      "bytes": 14501,
+      "sha256": "5303b57065c821a0f9de518b4b035b9b0c71f5e375e76b65cfe17fbe9c172067"
+    },
+    {
+      "path": "verify/stab-metric-probe.mk",
+      "bytes": 637,
+      "sha256": "1ce6cd00722a8f3a5c109cf702f436c320d69a9ffca5c88ea1bd19ab514ba9a3"
+    },
+    {
+      "path": "verify/check-stab-metric-identity.py",
+      "bytes": 8354,
+      "sha256": "5a33b790045c8dd5621e950d360386e667e839ffdf0c75cf6576e16c05e328b8"
+    }
+  ],
+  "blocking_source_findings": [],
+  "source_preservation": {
+    "schema_version": 1,
+    "kind": "ns_exo_stabilization_aux_independent_source_preservation",
+    "passed": true,
+    "scope": "source-only exact formula preservation and callback forwarding; no PETSc/MPI/PDE execution",
+    "review_clone": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke",
+    "review_head": "a1f2bb6166d954a917270b71057dcc05d4340ccb",
+    "working_source_differs_from_head": false,
+    "legacy_commit": "96175f85fc7ac622962c293b51baa8182b64e1e7",
+    "legacy_source": {
+      "bytes": 234106,
+      "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8"
+    },
+    "review_source": {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 237797,
+      "sha256": "68e22da1ef455c6891a9b7919e6628223f44ec595cb6634301a8d86a3fd51bea"
+    },
+    "checks": [
+      {
+        "function": "StabComputeMetricCell",
+        "line": 1015,
+        "body_bytes_equal": true,
+        "body_sha256": "484f1031aa58788c2601570cf040f0ef21fde22f7decebbe39a0c74ee3ec2bff"
+      },
+      {
+        "function": "ComputeTauM",
+        "line": 1132,
+        "body_bytes_equal": true,
+        "body_sha256": "891eac8f9ed741e48b4c75aeba6c33b162372be524a4e7a4adaf98163c3ec0c5"
+      },
+      {
+        "function": "ComputeTauC",
+        "line": 1153,
+        "body_bytes_equal": true,
+        "body_sha256": "0f2cb6918009185cf9f83b1b75b6324152ab17eb091fc6e4c970fbf92e52e7ae"
+      },
+      {
+        "function": "StabComputeTauDeriv",
+        "line": 1164,
+        "body_bytes_equal": true,
+        "body_sha256": "740f7cbe75281400e7a65bbcb5093d10a016e8759f320431f09e91a8cc52e110"
+      },
+      {
+        "function": "StabComputeMomentumResidual",
+        "line": 1222,
+        "body_bytes_equal": true,
+        "body_sha256": "95e8891010496936d927684da03ccc1b0bc5b59ad8ce61fec1f3b9e4d87fd7f3"
+      },
+      {
+        "function": "f1_stab_momentum_u",
+        "line": 1249,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "f1_stab_continuity_p",
+        "line": 1261,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "f1_stab_graddiv_u",
+        "line": 1271,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "g2_stab_uu",
+        "line": 1285,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "g3_stab_uu",
+        "line": 1312,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "g3_stab_up",
+        "line": 1331,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "g2_stab_pu",
+        "line": 1342,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "g3_stab_pu",
+        "line": 1359,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "g3_stab_pp",
+        "line": 1371,
+        "body_equal_after_only_aux_argument_removal": true,
+        "aux_forward_calls": 1
+      },
+      {
+        "function": "StabUpdateState",
+        "line": 1233,
+        "body_equal_after_only_lookup_replacement": true
+      }
+    ],
+    "lookup_checks": {
+      "line": 1118,
+      "no_volume_identity": true,
+      "aux_required": true,
+      "finite_required": true
+    },
+    "script": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-previews\\review-stab-aux-source.py",
+      "sha256": "9324f1cfaa630ccd5cf2631e8cae3d06dfc8a1ba7830fce053491d5adb5f02f4"
+    },
+    "limits": [
+      "An unchanged formula does not prove the new auxiliary section/FE is evaluated correctly.",
+      "Runtime callback, ghost, empty-rank and fine/coarse behavior require separate actual PETSc probes.",
+      "Earlier frozen-source algebraic residual gates do not validate the old volume-keyed metric."
+    ]
+  },
+  "pinned_petsc_api_sources": {
+    "schema_version": 1,
+    "kind": "pinned_petsc_stabilization_source_review_inputs",
+    "source_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc",
+    "files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/interface/dm.c",
+        "relative_path": "src/dm/interface/dm.c",
+        "bytes": 351950,
+        "sha256": "f60207a836ff734a2fdde351c9b40b7d2d05d6a389b47e99e1a131157911a4a6"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plex.c",
+        "relative_path": "src/dm/impls/plex/plex.c",
+        "bytes": 494254,
+        "sha256": "d3d3ccc49389a7f7a66e6ed929ab55ba2155346bb0fda71807d9572089013671"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexcreate.c",
+        "relative_path": "src/dm/impls/plex/plexcreate.c",
+        "bytes": 341377,
+        "sha256": "f8980f331abfb018c4de224c5dae56a35dc2526b6ae7a542d7a30054e1215d42"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexsubmesh.c",
+        "relative_path": "src/dm/impls/plex/plexsubmesh.c",
+        "bytes": 234280,
+        "sha256": "5cdee79cce04d13bfbda7546e58df44bd8a9b8a24b6f50041d736b1713c8d0d0"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexfem.c",
+        "relative_path": "src/dm/impls/plex/plexfem.c",
+        "bytes": 333658,
+        "sha256": "82b5766af523f8c86ae28dc50851e9f4c6e10350b8eae3c1072f1aa36984acd5"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/dt/interface/dtds.c",
+        "relative_path": "src/dm/dt/interface/dtds.c",
+        "bytes": 143784,
+        "sha256": "ff5f12aac4acf7c634efb63428f774eba2e77a1cdc6368708d4414b5f226ce7e"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/dt/fe/impls/basic/febasic.c",
+        "relative_path": "src/dm/dt/fe/impls/basic/febasic.c",
+        "bytes": 72746,
+        "sha256": "45e1721d466b33ccf99c63ec911b6fcbacc90dfd5a4147a733105042c261c678"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/dt/fe/interface/fe.c",
+        "relative_path": "src/dm/dt/fe/interface/fe.c",
+        "bytes": 116437,
+        "sha256": "8112f477c2fed5b6129f1516cef39e3d6f902719eec06953044670e1e6c51558"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/snes/tutorials/ex12.c",
+        "relative_path": "src/snes/tutorials/ex12.c",
+        "bytes": 95820,
+        "sha256": "583c0565451cd0b76a8ba99016e855d2de0f23484a78877c72d09e0066c518d2"
+      }
+    ]
+  },
+  "manual_api_review": [
+    {
+      "topic": "clone_topology_coordinates_section",
+      "source_refs": [
+        "plexcreate.c:5974-5987",
+        "dm.c:124-212",
+        "plexsubmesh.c:5308-5412"
+      ],
+      "conclusion": "Same level topology/PointSF/cell numbering; separate P0 section and local Vec including ghost cells; explicit same-level coordinate DM."
+    },
+    {
+      "topic": "aux_vec_lifetime",
+      "source_refs": [
+        "dm.c:313-319",
+        "dm.c:9357-9372",
+        "ex12.c:660-674",
+        "ex12.c:694-708"
+      ],
+      "conclusion": "Attach and marker each retain Vec; Vec retains aux DM; caller Vec/FE/auxDM references may be destroyed. No new reference back to primary DM."
+    },
+    {
+      "topic": "quadrature_and_field_offsets",
+      "source_refs": [
+        "fe.c:727-737",
+        "febasic.c:422-429",
+        "febasic.c:454-458",
+        "febasic.c:804-811",
+        "febasic.c:848-867"
+      ],
+      "conclusion": "Body/face quadrature copied; auxiliary offsets independent of primary velocity/pressure offsets; nine callback forwardings source-verified."
+    },
+    {
+      "topic": "current_cell_and_natural_boundary",
+      "source_refs": [
+        "plexfem.c:3820-3883",
+        "plexfem.c:5008-5017",
+        "plexfem.c:5051-5070",
+        "plexfem.c:5308-5314"
+      ],
+      "conclusion": "Aux closure obtained through its own DM/section and current cell; natural boundary obtains support-cell P0 data, not face DOFs."
+    },
+    {
+      "topic": "coarse_auxiliary_isolation",
+      "source_refs": [
+        "dm.c:6413-6443",
+        "dm.c:6464-6469",
+        "dm.c:9436-9457",
+        "dtds.c:3902-3934"
+      ],
+      "conclusion": "DMCopyDisc and PetscDSCopy do not copy auxiliary Vecs; each candidate coarse level installs its own metric after both disc-copy routes."
+    },
+    {
+      "topic": "function_constant_bounds",
+      "source_refs": [
+        "dtds.c:692",
+        "dtds.c:2582",
+        "dtds.c:2627-2631",
+        "febasic.c:446",
+        "febasic.c:845"
+      ],
+      "conclusion": "Three function constants explicitly allocated; n+2 holds cell size, not cell ID. No established out-of-bounds claim."
+    }
+  ],
+  "resolved_source_finding": {
+    "id": "empty_rank_reference_family",
+    "source_ref": "plex.c:50-64",
+    "finding": "DMPlexIsSimplex returns false on an empty local cell stratum.",
+    "resolution": "Candidate MeshIsSimplexCollective checks every local cell family and MPI_BORs type bits; empty ranks contribute zero; all-empty/unknown/mixed reject. Used for primary FE and aux.",
+    "actual_empty_rank_execution": false
+  },
+  "probe_source_review": {
+    "status": "no_blocking_source_issue_found_execution_pending",
+    "route": "DMPlexSNESComputeResidualFEM -> custom MetricProbePoint -> actual StabLookupMetric",
+    "actual_production_functions_included": [
+      "StabPrecomputeMetrics",
+      "StabLookupMetric",
+      "CoarseCopyDiscNoBoundary"
+    ],
+    "expected_geometry": "Independent analytic P1 pair and Freudenthal cube gradients, including equal-volume different shapes and axis scaling.",
+    "fixtures_in_source": [
+      "pair-equal-volume-different-shape",
+      "cell-order-reversal",
+      "two-DMs",
+      "normal-DMCopyDisc",
+      "CoarseCopyDiscNoBoundary",
+      "same-DM-idempotence",
+      "first-DM-after-other-destroy",
+      "ghost-section",
+      "genuinely-empty-ranks-P4",
+      "primary-free-DOFs-unchanged",
+      "missing-aux",
+      "existing-aux",
+      "replaced-aux",
+      "unsupported-primary-degree"
+    ],
+    "limits": [
+      "Source review only: no candidate or legacy probe executed by this reviewer.",
+      "The custom f0 invokes actual Lookup, not all nine production stabilization residual/Jacobian callbacks.",
+      "No actual inlet/wall constraints; real mixed-field BC/Jacobian/TS remain a separate gate.",
+      "Ghost-section presence must not be reported as exhaustive ghost-cell callback sampling.",
+      "Legacy expected failures and candidate actual results must remain distinct fresh evidence."
+    ]
+  },
+  "required_before_formal_PDE": [
+    "Actual PETSc callback probe including ghost/empty-rank/two-DM isolation and actual loaded-library identity.",
+    "Auxiliary negative cases explicitly reject without volume/isotropic fallback.",
+    "Production mixed-field residual/Jacobian and BC checks on actual methods.",
+    "Exactly three accepted TS steps, zero rejected, final t=.003, normal TS/SNES, every KSP original true-residual target."
+  ],
+  "limits": [
+    "Static geometry after metric setup; no new moving-mesh/ALE support.",
+    "Source inspection is not a fresh PETSc library build or actual compute-node execution.",
+    "Earlier source algebraic residual and cache/Exodus equality do not validate legacy volume-keyed G."
+  ]
+}

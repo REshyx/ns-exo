@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "passed": true,
+  "scope": "constructed input and exact inlet integrity only; no PDE",
+  "scheduler_job": "2180821",
+  "host": [
+    "cn12039"
+  ],
+  "ranks": 1,
+  "binding_passed": true,
+  "generator_commit": "de38dacac41b79815a010dd8e9fa39e8103b0f51",
+  "original_input_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+  "source_unchanged": true,
+  "source_mesh": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_cm.e",
+    "bytes": 247312680,
+    "sha256": "25105276ea61fc739a0268863047d5fab0bf29a67aad16ef8e6f191dcfe198b1"
+  },
+  "output_mesh": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs/fine1-red-v4/mesh.e",
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "nodes": 7183990,
+  "tetrahedra": 37563960,
+  "unique_source_edges": 6173195,
+  "nominal_P1P1_unknowns_before_constraints": 28735960,
+  "actual_free_dofs": null,
+  "cpp_generation_seconds": 57.71881344309077,
+  "wrapper_generation_seconds": 84.08599325595424,
+  "new_input_audit_seconds": 93.54618744808249,
+  "children_cumulative_maxrss_kib": 320904,
+  "scheduler_peak_memory_reported_MB": 908,
+  "source_inlet_nodes": 455,
+  "inlets": [
+    {
+      "id": 64,
+      "name": "inlet1",
+      "source_nodes": 497,
+      "target_nodes": 497,
+      "target_rim_nodes": 104,
+      "exact_unambiguous_finite_nodes": 497,
+      "unmatched_count": 0,
+      "ambiguous_global_coordinate_count": 0,
+      "nonfinite_profile_count": 0,
+      "global_match_outside_inlet_count": 0,
+      "source_nonfinite_profile_count": 0,
+      "zero_vector_nodes": 104,
+      "unmatched_first_ids": [],
+      "ambiguous_first_ids": [],
+      "passed": true
+    },
+    {
+      "id": 65,
+      "name": "inlet2",
+      "source_nodes": 406,
+      "target_nodes": 406,
+      "target_rim_nodes": 86,
+      "exact_unambiguous_finite_nodes": 406,
+      "unmatched_count": 0,
+      "ambiguous_global_coordinate_count": 0,
+      "nonfinite_profile_count": 0,
+      "global_match_outside_inlet_count": 0,
+      "source_nonfinite_profile_count": 0,
+      "zero_vector_nodes": 86,
+      "unmatched_first_ids": [],
+      "ambiguous_first_ids": [],
+      "passed": true
+    },
+    {
+      "id": 66,
+      "name": "inlet3",
+      "source_nodes": 398,
+      "target_nodes": 398,
+      "target_rim_nodes": 86,
+      "exact_unambiguous_finite_nodes": 398,
+      "unmatched_count": 0,
+      "ambiguous_global_coordinate_count": 0,
+      "nonfinite_profile_count": 0,
+      "global_match_outside_inlet_count": 0,
+      "source_nonfinite_profile_count": 0,
+      "zero_vector_nodes": 86,
+      "unmatched_first_ids": [],
+      "ambiguous_first_ids": [],
+      "passed": true
+    },
+    {
+      "id": 67,
+      "name": "inlet4",
+      "source_nodes": 333,
+      "target_nodes": 333,
+      "target_rim_nodes": 72,
+      "exact_unambiguous_finite_nodes": 333,
+      "unmatched_count": 0,
+      "ambiguous_global_coordinate_count": 0,
+      "nonfinite_profile_count": 0,
+      "global_match_outside_inlet_count": 0,
+      "source_nonfinite_profile_count": 0,
+      "zero_vector_nodes": 72,
+      "unmatched_first_ids": [],
+      "ambiguous_first_ids": [],
+      "passed": true
+    }
+  ],
+  "volume": {
+    "source": 10.158914367482149,
+    "children": 10.158914367482149,
+    "maximum_parent_relative_error": 5.854263272413698e-12,
+    "minimum_child_determinant": 5.354716714345936e-09,
+    "negative_source_orientation_count": 0,
+    "positive_child_reorientations": 15268942
+  },
+  "mapped_parent_side_faces": 933810,
+  "target_side_faces": 3735240,
+  "nonfinite_replacements": [
+    {
+      "field": "BoundaryRadialValueNormal_x",
+      "nan": 1010340,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "node_samples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "field": "BoundaryRadialValueNormal_y",
+      "nan": 1010340,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "node_samples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "field": "BoundaryRadialValueNormal_z",
+      "nan": 1010340,
+      "positive_inf": 0,
+      "negative_inf": 0,
+      "node_samples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "per_rank_BC_payload": {
+    "coords_normals_speed_pressure_bytes": 459775360,
+    "grid_next_bytes": 28735960,
+    "grid_head_bytes_lower": 1098500,
+    "grid_head_bytes_upper": 1098500,
+    "grid_dimensions": [
+      65,
+      65,
+      65
+    ],
+    "boundary_id_arrays_bytes": 260,
+    "waveform_samples": {
+      "1": 85,
+      "2": 85,
+      "3": 85,
+      "4": 85
+    },
+    "waveform_arrays_bytes": 5440,
+    "payload_bytes_lower": 489615520,
+    "payload_bytes_upper": 489615520
+  },
+  "whole_job_admission": {
+    "status": "unknown",
+    "passed": false,
+    "reason": "This scoped input/BC-payload audit never proves whole-job memory or numerical correctness."
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/build/ddconf-red-refiner-v4/tet4-red-refine",
+    "bytes": 157552,
+    "sha256": "e43092ceba958a21f65778496f1ece0e56a40d3219ce246f393e57d3dacfdeaf"
+  },
+  "actual_libnetcdf": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+    "bytes": 1564448,
+    "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6",
+    "source": "ldd"
+  },
+  "artifacts": {
+    "receipt.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs/fine1-red-v4/receipt.json",
+      "bytes": 35640,
+      "sha256": "27236c4ccbaa9e4f2a165f44aacc0a532fc4035319b14eb4855dc2b2521d0f89"
+    },
+    "construction.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs/fine1-red-v4/construction.json",
+      "bytes": 12084,
+      "sha256": "76810fb49bb0ebd442fc5c69af55d2d8b71a3dafbd6d519e1f3565032bdde5d9"
+    },
+    "input-audit.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs/fine1-red-v4/input-audit.json",
+      "bytes": 26014,
+      "sha256": "299c974257e55037b605938a216d29f077cef285c446a498133c121fc85ce805"
+    },
+    "launch-evidence.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs-control/fine1-red-v4/launch/launch-evidence.json",
+      "bytes": 16562,
+      "sha256": "bda91103d4afa6bead2986bbc23776f28f42333bd7d029fae8871ad3afbe3e89"
+    },
+    "execution.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs-control/fine1-red-v4/execution.json",
+      "bytes": 12784,
+      "sha256": "774f61cfe252b93ce1e7bc69cbf27c2c833c4dd260a276e7c8940c87af47cc3e"
+    },
+    "admission.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs-control/fine1-red-v4/admission.json",
+      "bytes": 1688,
+      "sha256": "8dd3f9b3394239533e9cc5a6738bf959d51e89def84f4d33388912b5daac12fb"
+    }
+  },
+  "comparison_to_Liu_Table1_max": {
+    "paper_nodes": 1497225,
+    "paper_tetrahedra": 8050242,
+    "node_factor": 4.7982033428509405,
+    "tetrahedron_factor": 4.666190159252356,
+    "scope": "input mesh size only; physical/solver/scaling comparisons not yet run"
+  },
+  "numerical_acceptance": {
+    "status": "not_run",
+    "passed": false
+  }
+}

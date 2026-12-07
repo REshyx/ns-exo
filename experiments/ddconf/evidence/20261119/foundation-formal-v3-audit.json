@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "kind": "formal-foundation-derived-audit",
+  "passed": true,
+  "core_formal_run_count": 5,
+  "core_passed_count": 5,
+  "original_auxiliary_failure_preserved": [
+    "e0-nullspace-np4"
+  ],
+  "v3_build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/build/ddconf-build.json",
+    "sha256": "8339f2126683221d9c0fec4dbc28b90c8a76b4cf46e739bb22530836ee71e804"
+  },
+  "numerical_source_collection_sha256": "8556fbb369670f55e8cc2e02b5261d9ce728aeae058129c8b7e44eb2db1d928d",
+  "original_runs": [
+    {
+      "run_id": "e0-mms-np4",
+      "role": "formal",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "scope": "manufactured-solution-pilot",
+      "passed": true,
+      "metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-mms-np4/run.json",
+        "sha256": "e737f589921c90791d19ae1341a00aa9c6f819992dc54256956c3c379fd39f06"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-mms-np4/result.json",
+        "sha256": "490f3e7f8245018e4bca795d5081102141f4f2b73dd67194412bf24ca8d1257d"
+      },
+      "runtime_child_count": 2,
+      "runtime_passed": true
+    },
+    {
+      "run_id": "e1-construct-np1",
+      "role": "formal",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": null,
+      "scope": "prescribed-point-edge-construction-pilot",
+      "passed": true,
+      "metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e1-construct-np1/run.json",
+        "sha256": "47465b72a42af19601e205a274280bc5abf71e8f75b8647d1ca6b60e68acb112"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e1-construct-np1/result.json",
+        "sha256": "817e3a4629a87acc08e005dc482b223c8f7f1a93384977485be630bfa72e13c9"
+      },
+      "runtime_child_count": 0,
+      "runtime_passed": true
+    },
+    {
+      "run_id": "e0-nullspace-np4",
+      "role": "formal",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "scope": "pressure-nullspace-diagnostic-pilot",
+      "passed": false,
+      "metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-nullspace-np4/run.json",
+        "sha256": "603afa304ac4dd49c86def4c265f02f91c0f6f2736b6eafbd7ec2800d59734a2"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-nullspace-np4/result.json",
+        "sha256": "b3870b257958ed0a19462fe8b3c5118b9d5e859af35f2716a7c45b30eb923e44"
+      },
+      "runtime_child_count": 3,
+      "runtime_passed": false
+    },
+    {
+      "run_id": "e2-transfer-np1",
+      "role": "formal",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "scope": "nonnested-affine-transfer-pilot",
+      "passed": true,
+      "metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/run.json",
+        "sha256": "274ca2a3a18f75ce6de43825158cbb976442b4b544cea6f9bdd3da773593ffb5"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/result.json",
+        "sha256": "55c0739f13b9be6ce844dc879a9cdb2c3e7f26b927dc6157f54752e148b4fd7e"
+      },
+      "runtime_child_count": 2,
+      "runtime_passed": true
+    },
+    {
+      "run_id": "e2-transfer-np2",
+      "role": "formal",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "scope": "nonnested-affine-transfer-pilot",
+      "passed": true,
+      "metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/run.json",
+        "sha256": "6e9832e47b47ca99bdb26da2a796bacaa00540f584f43d5499a9c034e5575d62"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/result.json",
+        "sha256": "dd02aa1ae5008aa2f3a58f8877e7511244959d96b0025f375aedf4d339053f2d"
+      },
+      "runtime_child_count": 2,
+      "runtime_passed": true
+    },
+    {
+      "run_id": "e2-transfer-np4",
+      "role": "formal",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "scope": "nonnested-affine-transfer-pilot",
+      "passed": true,
+      "metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/run.json",
+        "sha256": "ccc3a2f1b505a0f96dd83d929eee19143e7fed0e109bf899afa5af9fc83492b0"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/result.json",
+        "sha256": "c9fd865c9445372191720ed4f1149d3a6b6a24f40ae3ac6cc5fd2cfc31d1b734"
+      },
+      "runtime_child_count": 2,
+      "runtime_passed": true
+    }
+  ],
+  "corrected_auxiliary": {
+    "run_id": "e0-nullspace-right-np4",
+    "role": "formal",
+    "source_commit": "9c393007f9e66eb3911368cc09735c60fbe5b048",
+    "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+    "passed": true,
+    "scope": "pressure-nullspace-diagnostic-pilot",
+    "metadata": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-nullspace-right-9c39300-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-nullspace-right-np4/run.json",
+      "sha256": "4265cf491ac42a3698973ffcdfdd4a0c1ae0e6d2a6ec0663f03a23f639f597c1"
+    },
+    "result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-nullspace-right-9c39300-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-nullspace-right-np4/result.json",
+      "sha256": "9457cdc411c1e937c4683da5783a34fa2ff09da7c2d89386a380d8a53843efb4"
+    },
+    "binary_reuse": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-nullspace-right-9c39300-20261119/ns-exo/build/binary-reuse.json",
+      "sha256": "db8e0ab0b746d34a44108af43010707b24751c14192afc2890b394fda4e687b2"
+    },
+    "runtime_child_count": 3,
+    "runtime_passed": true
+  },
+  "independent_E2_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/audit.json",
+    "sha256": "04a99b7d56b48578b4a8c6bd5b0228f41b71ce8a0e5d29cd49472ea49ff36bd5"
+  },
+  "comparison_receipts": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-coarse-sample-compare.json",
+      "sha256": "b28f43b7381cbeedb3f06836b52c4e251699c2303c3080d05d46af613b337262",
+      "bytes": 8403
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-nonaffine-compare.json",
+      "sha256": "7988f228b896d447e74db1527eb4f623431c566b5cc7c5f931dfcd91d3a33ca4",
+      "bytes": 8325
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-coarse-sample-compare.json",
+      "sha256": "1e8f11d3594e127d55ae61d03dc143dfd9b8916946c33f85a21cc3d1fb168970",
+      "bytes": 8843
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-nonaffine-compare.json",
+      "sha256": "6d89305b71eea0eaa2d7b3d96c08bb94e05b9af60d83f5665756214079f5fd1c",
+      "bytes": 8765
+    }
+  ],
+  "limitations": [
+    "Formal is a provenance role: E0 is a steady manufactured core pilot; E1 is a unit-box PLC construction pilot; E2 is a nonnested affine/partition-invariance pilot. These do not establish transient/Windkessel accuracy, patient-mesh efficacy or large-scale speedup.",
+    "The failed original auxiliary solve is retained. The corrected auxiliary Python protocol uses right preconditioning and unpreconditioned residual norms with identical numerical source, binary, dependencies and tolerances."
+  ]
+}

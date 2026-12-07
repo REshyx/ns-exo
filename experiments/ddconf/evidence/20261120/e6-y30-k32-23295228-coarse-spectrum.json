@@ -1,0 +1,120 @@
+{
+  "kind": "ns_exo_small_FE_singular_values",
+  "geometry": "y30-k32",
+  "original_archive": {
+    "job": "23295228",
+    "files": 1275,
+    "bytes": 55379095,
+    "index_sha256": "f55bf7b0164d3eb5c2b9f5993f75c682d7b33e3158cd113c5581e1885bea58d1"
+  },
+  "numpy": "2.4.4",
+  "scipy": "1.18.0",
+  "replay_sha256": "09f58701884ec1c050f1c7d5ca108630cc47e93a6f2003a8affd33bcf986fae9",
+  "observations": [
+    {
+      "method": "V",
+      "ranks": 1,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 1.2824690866322405e-05,
+      "inputs": {
+        "J": "7f35a494e3c7470da9933fecaf7521a2c23bd253e86e4e9870d201e48512ebf6",
+        "E": "37161daa1a0aaac1786535f78ac12e64715f11104fa588e139bf49e7edfbe5db",
+        "original_public_result": "e52ca081ed0275825f84bdcaca4fd0b56ecf565081321130cb2bc36e9a5050b8"
+      },
+      "exact_zero_rows": 297,
+      "exact_zero_columns": 9,
+      "transfer": {
+        "shape": [
+          4432,
+          1736
+        ],
+        "sigma_max": 3.978298034235386,
+        "sigma_min": 2.601760640561838e-17,
+        "smallest_five": [
+          7.161770385091593e-17,
+          7.161770385091593e-17,
+          2.601760640561838e-17,
+          2.601760640561838e-17,
+          2.601760640561838e-17
+        ],
+        "numerical_rank_threshold": 3.915049814946776e-12,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 6.539883684360231e-18
+      },
+      "galerkin": {
+        "shape": [
+          1736,
+          1736
+        ],
+        "sigma_max": 65.26614383882523,
+        "sigma_min": 5.647341646683719e-36,
+        "smallest_five": [
+          4.8601597832456684e-21,
+          4.12938168999215e-21,
+          1.2846567040126777e-22,
+          1.8965567429344606e-23,
+          5.647341646683719e-36
+        ],
+        "numerical_rank_threshold": 2.5158103534694964e-11,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 8.652788895617661e-38
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 1,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 1.6971581264960447e-06,
+      "inputs": {
+        "J": "7f35a494e3c7470da9933fecaf7521a2c23bd253e86e4e9870d201e48512ebf6",
+        "E": "41551af36696faa1aacae0c2a4643372fd1f647bbd349e6102ee1809ff14d1e7",
+        "original_public_result": "c6f01fb436b79117de6dd22d8fcca449fae055f6c234f2d70b52af343614d72b"
+      },
+      "exact_zero_rows": 0,
+      "exact_zero_columns": 0,
+      "transfer": {
+        "shape": [
+          4432,
+          1736
+        ],
+        "sigma_max": 3.0844387300873417,
+        "sigma_min": 0.5615917408812758,
+        "smallest_five": [
+          0.9222434669712833,
+          0.5632499349955638,
+          0.5632499349955638,
+          0.5632499349955638,
+          0.5615917408812758
+        ],
+        "numerical_rank_threshold": 3.0354013639815267e-12,
+        "below_numerical_rank_threshold": 0,
+        "below_relative_1e_12": 0,
+        "sigma_min_over_max": 0.18207258760019956
+      },
+      "galerkin": {
+        "shape": [
+          1736,
+          1736
+        ],
+        "sigma_max": 38.106179190831334,
+        "sigma_min": 1.0768672981684619e-07,
+        "smallest_five": [
+          4.38550945822045e-06,
+          2.416091186275041e-06,
+          1.847836339692237e-06,
+          8.029974906767256e-07,
+          1.0768672981684619e-07
+        ],
+        "numerical_rank_threshold": 1.4688767330302707e-11,
+        "below_numerical_rank_threshold": 0,
+        "below_relative_1e_12": 0,
+        "sigma_min_over_max": 2.8259650299119076e-09
+      }
+    }
+  ],
+  "scope": "Double-precision SVD of captured transfer and independently reconstructed E^T J E in unscaled physical units; diagnostic for the captured discrete operators."
+}

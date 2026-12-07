@@ -1,0 +1,1160 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_parmmg_interface_small_control_collection",
+  "passed": true,
+  "controls": {
+    "stdlib_win": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_audit_local_controls",
+      "passed": true,
+      "checks": [
+        "analytic_grid_counts_n2_p1",
+        "owned_ghost_union_n2_p1",
+        "analytic_grid_counts_n2_p2",
+        "owned_ghost_union_n2_p2",
+        "analytic_grid_counts_n2_p4",
+        "owned_ghost_union_n2_p4",
+        "analytic_grid_counts_n4_p1",
+        "owned_ghost_union_n4_p1",
+        "analytic_grid_counts_n4_p2",
+        "owned_ghost_union_n4_p2",
+        "analytic_grid_counts_n4_p4",
+        "owned_ghost_union_n4_p4",
+        "analytic_grid_counts_n6_p1",
+        "owned_ghost_union_n6_p1",
+        "analytic_grid_counts_n6_p2",
+        "owned_ghost_union_n6_p2",
+        "analytic_grid_counts_n6_p4",
+        "owned_ghost_union_n6_p4",
+        "missing_rank",
+        "duplicate_rank",
+        "duplicate_local_owned",
+        "wrong_owned_rank",
+        "nonfinite_coordinate",
+        "invalid_connectivity",
+        "duplicate_tet_vertex",
+        "duplicate_local_face",
+        "missing_boundary_labels",
+        "partial_dof_observation",
+        "incorrect_dof_observation",
+        "bad_ghost_owner",
+        "shared_coordinate_conflict",
+        "local_global_renumbering_does_not_change_geometry",
+        "moved_interface_is_reported_not_assumed_locked",
+        "repartitioned_geometry_is_separate_from_interface_rank_sets",
+        "partition_coordinate_numeric_order_is_not_double_byte_order"
+      ],
+      "check_count": 35,
+      "analytic_grids": [
+        {
+          "n": 2,
+          "ranks": 1,
+          "counts": {
+            "owned_tetrahedra": 48,
+            "ghost_records": 0,
+            "vertices": 27,
+            "edges": 98,
+            "faces": 120,
+            "boundary_faces": 48,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              48
+            ],
+            "physical_face_labels": {
+              "1": 8,
+              "2": 8,
+              "3": 8,
+              "4": 8,
+              "5": 8,
+              "6": 8
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 15,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 63
+          },
+          "ghost_records_after_overlap": 0
+        },
+        {
+          "n": 2,
+          "ranks": 2,
+          "counts": {
+            "owned_tetrahedra": 48,
+            "ghost_records": 0,
+            "vertices": 27,
+            "edges": 98,
+            "faces": 120,
+            "boundary_faces": 48,
+            "partition_faces": 8,
+            "partition_edges": 16,
+            "partition_vertices": 9,
+            "owned_cells_per_rank": [
+              24,
+              24
+            ],
+            "physical_face_labels": {
+              "1": 8,
+              "2": 8,
+              "3": 8,
+              "4": 8,
+              "5": 8,
+              "6": 8
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 15,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 63
+          },
+          "ghost_records_after_overlap": 16
+        },
+        {
+          "n": 2,
+          "ranks": 4,
+          "counts": {
+            "owned_tetrahedra": 48,
+            "ghost_records": 0,
+            "vertices": 27,
+            "edges": 98,
+            "faces": 120,
+            "boundary_faces": 48,
+            "partition_faces": 16,
+            "partition_edges": 30,
+            "partition_vertices": 15,
+            "owned_cells_per_rank": [
+              12,
+              12,
+              12,
+              12
+            ],
+            "physical_face_labels": {
+              "1": 8,
+              "2": 8,
+              "3": 8,
+              "4": 8,
+              "5": 8,
+              "6": 8
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 15,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 63
+          },
+          "ghost_records_after_overlap": 32
+        },
+        {
+          "n": 4,
+          "ranks": 1,
+          "counts": {
+            "owned_tetrahedra": 384,
+            "ghost_records": 0,
+            "vertices": 125,
+            "edges": 604,
+            "faces": 864,
+            "boundary_faces": 192,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              384
+            ],
+            "physical_face_labels": {
+              "1": 32,
+              "2": 32,
+              "3": 32,
+              "4": 32,
+              "5": 32,
+              "6": 32
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 45,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 365
+          },
+          "ghost_records_after_overlap": 0
+        },
+        {
+          "n": 4,
+          "ranks": 2,
+          "counts": {
+            "owned_tetrahedra": 384,
+            "ghost_records": 0,
+            "vertices": 125,
+            "edges": 604,
+            "faces": 864,
+            "boundary_faces": 192,
+            "partition_faces": 32,
+            "partition_edges": 56,
+            "partition_vertices": 25,
+            "owned_cells_per_rank": [
+              192,
+              192
+            ],
+            "physical_face_labels": {
+              "1": 32,
+              "2": 32,
+              "3": 32,
+              "4": 32,
+              "5": 32,
+              "6": 32
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 45,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 365
+          },
+          "ghost_records_after_overlap": 64
+        },
+        {
+          "n": 4,
+          "ranks": 4,
+          "counts": {
+            "owned_tetrahedra": 384,
+            "ghost_records": 0,
+            "vertices": 125,
+            "edges": 604,
+            "faces": 864,
+            "boundary_faces": 192,
+            "partition_faces": 64,
+            "partition_edges": 108,
+            "partition_vertices": 45,
+            "owned_cells_per_rank": [
+              96,
+              96,
+              96,
+              96
+            ],
+            "physical_face_labels": {
+              "1": 32,
+              "2": 32,
+              "3": 32,
+              "4": 32,
+              "5": 32,
+              "6": 32
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 45,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 365
+          },
+          "ghost_records_after_overlap": 128
+        },
+        {
+          "n": 6,
+          "ranks": 1,
+          "counts": {
+            "owned_tetrahedra": 1296,
+            "ghost_records": 0,
+            "vertices": 343,
+            "edges": 1854,
+            "faces": 2808,
+            "boundary_faces": 432,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              1296
+            ],
+            "physical_face_labels": {
+              "1": 72,
+              "2": 72,
+              "3": 72,
+              "4": 72,
+              "5": 72,
+              "6": 72
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 91,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 1099
+          },
+          "ghost_records_after_overlap": 0
+        },
+        {
+          "n": 6,
+          "ranks": 2,
+          "counts": {
+            "owned_tetrahedra": 1296,
+            "ghost_records": 0,
+            "vertices": 343,
+            "edges": 1854,
+            "faces": 2808,
+            "boundary_faces": 432,
+            "partition_faces": 72,
+            "partition_edges": 120,
+            "partition_vertices": 49,
+            "owned_cells_per_rank": [
+              648,
+              648
+            ],
+            "physical_face_labels": {
+              "1": 72,
+              "2": 72,
+              "3": 72,
+              "4": 72,
+              "5": 72,
+              "6": 72
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 91,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 1099
+          },
+          "ghost_records_after_overlap": 144
+        },
+        {
+          "n": 6,
+          "ranks": 4,
+          "counts": {
+            "owned_tetrahedra": 1296,
+            "ghost_records": 0,
+            "vertices": 343,
+            "edges": 1854,
+            "faces": 2808,
+            "boundary_faces": 432,
+            "partition_faces": 144,
+            "partition_edges": 234,
+            "partition_vertices": 91,
+            "owned_cells_per_rank": [
+              324,
+              324,
+              324,
+              324
+            ],
+            "physical_face_labels": {
+              "1": 72,
+              "2": 72,
+              "3": 72,
+              "4": 72,
+              "5": 72,
+              "6": 72
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 91,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 1099
+          },
+          "ghost_records_after_overlap": 288
+        }
+      ],
+      "scope": "synthetic_coordinate_incidence_counter_only",
+      "actual_mpi_executed": false,
+      "parmmg_executed": false,
+      "pde_qualified": false,
+      "performance_qualified": false,
+      "sources": [
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-parmmg-interface-audit.py",
+          "bytes": 9430,
+          "sha256": "96936706090751ac299ad17934f94afac1da56327621ca21e9d86e68f95aba08"
+        },
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\parmmg_interface_audit.py",
+          "bytes": 13832,
+          "sha256": "0c4a2725914fb0ae83953faa817c1c57b2e3ef9b94aa60eba6f0dda508250be9"
+        }
+      ]
+    },
+    "stdlib_wsl": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_audit_local_controls",
+      "passed": true,
+      "checks": [
+        "analytic_grid_counts_n2_p1",
+        "owned_ghost_union_n2_p1",
+        "analytic_grid_counts_n2_p2",
+        "owned_ghost_union_n2_p2",
+        "analytic_grid_counts_n2_p4",
+        "owned_ghost_union_n2_p4",
+        "analytic_grid_counts_n4_p1",
+        "owned_ghost_union_n4_p1",
+        "analytic_grid_counts_n4_p2",
+        "owned_ghost_union_n4_p2",
+        "analytic_grid_counts_n4_p4",
+        "owned_ghost_union_n4_p4",
+        "analytic_grid_counts_n6_p1",
+        "owned_ghost_union_n6_p1",
+        "analytic_grid_counts_n6_p2",
+        "owned_ghost_union_n6_p2",
+        "analytic_grid_counts_n6_p4",
+        "owned_ghost_union_n6_p4",
+        "missing_rank",
+        "duplicate_rank",
+        "duplicate_local_owned",
+        "wrong_owned_rank",
+        "nonfinite_coordinate",
+        "invalid_connectivity",
+        "duplicate_tet_vertex",
+        "duplicate_local_face",
+        "missing_boundary_labels",
+        "partial_dof_observation",
+        "incorrect_dof_observation",
+        "bad_ghost_owner",
+        "shared_coordinate_conflict",
+        "local_global_renumbering_does_not_change_geometry",
+        "moved_interface_is_reported_not_assumed_locked",
+        "repartitioned_geometry_is_separate_from_interface_rank_sets",
+        "partition_coordinate_numeric_order_is_not_double_byte_order"
+      ],
+      "check_count": 35,
+      "analytic_grids": [
+        {
+          "n": 2,
+          "ranks": 1,
+          "counts": {
+            "owned_tetrahedra": 48,
+            "ghost_records": 0,
+            "vertices": 27,
+            "edges": 98,
+            "faces": 120,
+            "boundary_faces": 48,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              48
+            ],
+            "physical_face_labels": {
+              "1": 8,
+              "2": 8,
+              "3": 8,
+              "4": 8,
+              "5": 8,
+              "6": 8
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 15,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 63
+          },
+          "ghost_records_after_overlap": 0
+        },
+        {
+          "n": 2,
+          "ranks": 2,
+          "counts": {
+            "owned_tetrahedra": 48,
+            "ghost_records": 0,
+            "vertices": 27,
+            "edges": 98,
+            "faces": 120,
+            "boundary_faces": 48,
+            "partition_faces": 8,
+            "partition_edges": 16,
+            "partition_vertices": 9,
+            "owned_cells_per_rank": [
+              24,
+              24
+            ],
+            "physical_face_labels": {
+              "1": 8,
+              "2": 8,
+              "3": 8,
+              "4": 8,
+              "5": 8,
+              "6": 8
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 15,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 63
+          },
+          "ghost_records_after_overlap": 16
+        },
+        {
+          "n": 2,
+          "ranks": 4,
+          "counts": {
+            "owned_tetrahedra": 48,
+            "ghost_records": 0,
+            "vertices": 27,
+            "edges": 98,
+            "faces": 120,
+            "boundary_faces": 48,
+            "partition_faces": 16,
+            "partition_edges": 30,
+            "partition_vertices": 15,
+            "owned_cells_per_rank": [
+              12,
+              12,
+              12,
+              12
+            ],
+            "physical_face_labels": {
+              "1": 8,
+              "2": 8,
+              "3": 8,
+              "4": 8,
+              "5": 8,
+              "6": 8
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 15,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 63
+          },
+          "ghost_records_after_overlap": 32
+        },
+        {
+          "n": 4,
+          "ranks": 1,
+          "counts": {
+            "owned_tetrahedra": 384,
+            "ghost_records": 0,
+            "vertices": 125,
+            "edges": 604,
+            "faces": 864,
+            "boundary_faces": 192,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              384
+            ],
+            "physical_face_labels": {
+              "1": 32,
+              "2": 32,
+              "3": 32,
+              "4": 32,
+              "5": 32,
+              "6": 32
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 45,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 365
+          },
+          "ghost_records_after_overlap": 0
+        },
+        {
+          "n": 4,
+          "ranks": 2,
+          "counts": {
+            "owned_tetrahedra": 384,
+            "ghost_records": 0,
+            "vertices": 125,
+            "edges": 604,
+            "faces": 864,
+            "boundary_faces": 192,
+            "partition_faces": 32,
+            "partition_edges": 56,
+            "partition_vertices": 25,
+            "owned_cells_per_rank": [
+              192,
+              192
+            ],
+            "physical_face_labels": {
+              "1": 32,
+              "2": 32,
+              "3": 32,
+              "4": 32,
+              "5": 32,
+              "6": 32
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 45,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 365
+          },
+          "ghost_records_after_overlap": 64
+        },
+        {
+          "n": 4,
+          "ranks": 4,
+          "counts": {
+            "owned_tetrahedra": 384,
+            "ghost_records": 0,
+            "vertices": 125,
+            "edges": 604,
+            "faces": 864,
+            "boundary_faces": 192,
+            "partition_faces": 64,
+            "partition_edges": 108,
+            "partition_vertices": 45,
+            "owned_cells_per_rank": [
+              96,
+              96,
+              96,
+              96
+            ],
+            "physical_face_labels": {
+              "1": 32,
+              "2": 32,
+              "3": 32,
+              "4": 32,
+              "5": 32,
+              "6": 32
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 45,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 365
+          },
+          "ghost_records_after_overlap": 128
+        },
+        {
+          "n": 6,
+          "ranks": 1,
+          "counts": {
+            "owned_tetrahedra": 1296,
+            "ghost_records": 0,
+            "vertices": 343,
+            "edges": 1854,
+            "faces": 2808,
+            "boundary_faces": 432,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              1296
+            ],
+            "physical_face_labels": {
+              "1": 72,
+              "2": 72,
+              "3": 72,
+              "4": 72,
+              "5": 72,
+              "6": 72
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 91,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 1099
+          },
+          "ghost_records_after_overlap": 0
+        },
+        {
+          "n": 6,
+          "ranks": 2,
+          "counts": {
+            "owned_tetrahedra": 1296,
+            "ghost_records": 0,
+            "vertices": 343,
+            "edges": 1854,
+            "faces": 2808,
+            "boundary_faces": 432,
+            "partition_faces": 72,
+            "partition_edges": 120,
+            "partition_vertices": 49,
+            "owned_cells_per_rank": [
+              648,
+              648
+            ],
+            "physical_face_labels": {
+              "1": 72,
+              "2": 72,
+              "3": 72,
+              "4": 72,
+              "5": 72,
+              "6": 72
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 91,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 1099
+          },
+          "ghost_records_after_overlap": 144
+        },
+        {
+          "n": 6,
+          "ranks": 4,
+          "counts": {
+            "owned_tetrahedra": 1296,
+            "ghost_records": 0,
+            "vertices": 343,
+            "edges": 1854,
+            "faces": 2808,
+            "boundary_faces": 432,
+            "partition_faces": 144,
+            "partition_edges": 234,
+            "partition_vertices": 91,
+            "owned_cells_per_rank": [
+              324,
+              324,
+              324,
+              324
+            ],
+            "physical_face_labels": {
+              "1": 72,
+              "2": 72,
+              "3": 72,
+              "4": 72,
+              "5": 72,
+              "6": 72
+            },
+            "boundary_area_by_label": {
+              "1": 1.0,
+              "2": 1.0,
+              "3": 1.0,
+              "4": 1.0,
+              "5": 1.0,
+              "6": 1.0
+            },
+            "total_volume": 1.0,
+            "essential_vertices": 91,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 1099
+          },
+          "ghost_records_after_overlap": 288
+        }
+      ],
+      "scope": "synthetic_coordinate_incidence_counter_only",
+      "actual_mpi_executed": false,
+      "parmmg_executed": false,
+      "pde_qualified": false,
+      "performance_qualified": false,
+      "sources": [
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/public-smoke/verify/check-parmmg-interface-audit.py",
+          "bytes": 9430,
+          "sha256": "96936706090751ac299ad17934f94afac1da56327621ca21e9d86e68f95aba08"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/public-smoke/experiments/ddconf/parmmg_interface_audit.py",
+          "bytes": 13832,
+          "sha256": "0c4a2725914fb0ae83953faa817c1c57b2e3ef9b94aa60eba6f0dda508250be9"
+        }
+      ]
+    },
+    "source_extraction": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_source_controls",
+      "passed": true,
+      "checks": [
+        "exact_pinned_line_slice_MeshCountCells",
+        "exact_pinned_line_slice_CoarsenMeshParMMG",
+        "braces_in_comments_literals_are_not_structure",
+        "missing_name",
+        "unbalanced",
+        "bounded_original_one_level_hsiz_route_and_fresh_outputs",
+        "unsupported_serial_first_rejected_before_original_body"
+      ],
+      "production_source_sha256": "bd288cb92e6702150cd2bf12ebd6a69927137e495236d72b5df7cc1d8fdf1f9c",
+      "source": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-parmmg-interface-source.py",
+        "bytes": 2536,
+        "sha256": "bd530e2fc118e89340c6006ecdba5a3911ee86d292da6bf4ba44efc186f1139d"
+      },
+      "actual_compile": false,
+      "actual_mpi_executed": false,
+      "pde_qualified": false
+    },
+    "real_y30_independent_numpy": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_real_small_input_counter_controls",
+      "passed": true,
+      "scope": "Independent NumPy original-node-ID incidence versus coordinate-key counter;synthetic deterministic rank ownership on real input",
+      "inputs": [
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\geometry\\y30\\fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\cases\\boundary\\y30\\boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        }
+      ],
+      "rows": [
+        {
+          "ranks": 1,
+          "passed": true,
+          "counts": {
+            "owned_tetrahedra": 8477,
+            "ghost_records": 0,
+            "vertices": 2176,
+            "edges": 12120,
+            "faces": 18422,
+            "boundary_faces": 2936,
+            "partition_faces": 0,
+            "partition_edges": 0,
+            "partition_vertices": 0,
+            "owned_cells_per_rank": [
+              8477
+            ],
+            "physical_face_labels": {
+              "11": 102,
+              "21": 2714,
+              "101": 67,
+              "102": 53
+            },
+            "boundary_area_by_label": {
+              "11": 0.5466738532951102,
+              "21": 14.812308582319215,
+              "101": 0.31442474624929795,
+              "102": 0.2391611461285706
+            },
+            "total_volume": 2.661301299105712,
+            "essential_vertices": 1424,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 4432
+          }
+        },
+        {
+          "ranks": 2,
+          "passed": true,
+          "counts": {
+            "owned_tetrahedra": 8477,
+            "ghost_records": 0,
+            "vertices": 2176,
+            "edges": 12120,
+            "faces": 18422,
+            "boundary_faces": 2936,
+            "partition_faces": 90,
+            "partition_edges": 150,
+            "partition_vertices": 61,
+            "owned_cells_per_rank": [
+              4239,
+              4238
+            ],
+            "physical_face_labels": {
+              "11": 102,
+              "21": 2714,
+              "101": 67,
+              "102": 53
+            },
+            "boundary_area_by_label": {
+              "11": 0.5466738532951102,
+              "21": 14.812308582319215,
+              "101": 0.31442474624929795,
+              "102": 0.2391611461285706
+            },
+            "total_volume": 2.661301299105712,
+            "essential_vertices": 1424,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 4432
+          }
+        },
+        {
+          "ranks": 4,
+          "passed": true,
+          "counts": {
+            "owned_tetrahedra": 8477,
+            "ghost_records": 0,
+            "vertices": 2176,
+            "edges": 12120,
+            "faces": 18422,
+            "boundary_faces": 2936,
+            "partition_faces": 285,
+            "partition_edges": 483,
+            "partition_vertices": 202,
+            "owned_cells_per_rank": [
+              2120,
+              2119,
+              2119,
+              2119
+            ],
+            "physical_face_labels": {
+              "11": 102,
+              "21": 2714,
+              "101": 67,
+              "102": 53
+            },
+            "boundary_area_by_label": {
+              "11": 0.5466738532951102,
+              "21": 14.812308582319215,
+              "101": 0.31442474624929795,
+              "102": 0.2391611461285706
+            },
+            "total_volume": 2.661301299105712,
+            "essential_vertices": 1424,
+            "probe_p1_dofs_measured": null,
+            "probe_p1_dofs_from_physical_union": 4432
+          }
+        }
+      ],
+      "independent_volume": 2.661301299105712,
+      "computed_P1_DOF_is_not_PETSc_measured": true,
+      "actual_ParMETIS_partition": false,
+      "actual_parmmg_executed": false,
+      "actual_mpi_executed": false,
+      "pde_qualified": false,
+      "performance_qualified": false,
+      "source_files": [
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-parmmg-interface-y30.py",
+          "bytes": 5949,
+          "sha256": "34087c293e3581ceed2481bd6314d5b16a221c8e25e4fd17a385d14e9c0b875e"
+        },
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\parmmg_interface_audit.py",
+          "bytes": 13832,
+          "sha256": "0c4a2725914fb0ae83953faa817c1c57b2e3ef9b94aa60eba6f0dda508250be9"
+        }
+      ],
+      "libraries": {
+        "numpy": "2.4.4",
+        "netCDF4": "1.7.4"
+      }
+    },
+    "batch_win": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_execution_controls",
+      "passed": true,
+      "checks": [
+        "synthetic_launch_schema_p1",
+        "missing_rank_p1",
+        "wrong_job_p1",
+        "wrong_transport_p1",
+        "wrong_binary_p1",
+        "unpassed_binding_p1",
+        "wrong_loader_key_p1",
+        "missing_library_p1",
+        "synthetic_launch_schema_p2",
+        "missing_rank_p2",
+        "duplicate_process_p2",
+        "wrong_job_p2",
+        "wrong_transport_p2",
+        "wrong_binary_p2",
+        "unpassed_binding_p2",
+        "wrong_loader_key_p2",
+        "missing_library_p2",
+        "synthetic_launch_schema_p4",
+        "missing_rank_p4",
+        "duplicate_process_p4",
+        "wrong_job_p4",
+        "wrong_transport_p4",
+        "wrong_binary_p4",
+        "unpassed_binding_p4",
+        "wrong_loader_key_p4",
+        "missing_library_p4",
+        "no_overwrite",
+        "fixed_shared_small_resources_and9cases",
+        "outer_alarm_cannot_be_swallowed_by_child_Exception_handler"
+      ],
+      "check_count": 29,
+      "scope": "Synthetic launcher schema/negative controls only",
+      "new_MPI": 0,
+      "new_native_queries": 0,
+      "new_native_submissions": 0,
+      "pde_qualified": false,
+      "performance_qualified": false
+    },
+    "batch_wsl": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_execution_controls",
+      "passed": true,
+      "checks": [
+        "synthetic_launch_schema_p1",
+        "missing_rank_p1",
+        "wrong_job_p1",
+        "wrong_transport_p1",
+        "wrong_binary_p1",
+        "unpassed_binding_p1",
+        "wrong_loader_key_p1",
+        "missing_library_p1",
+        "synthetic_launch_schema_p2",
+        "missing_rank_p2",
+        "duplicate_process_p2",
+        "wrong_job_p2",
+        "wrong_transport_p2",
+        "wrong_binary_p2",
+        "unpassed_binding_p2",
+        "wrong_loader_key_p2",
+        "missing_library_p2",
+        "synthetic_launch_schema_p4",
+        "missing_rank_p4",
+        "duplicate_process_p4",
+        "wrong_job_p4",
+        "wrong_transport_p4",
+        "wrong_binary_p4",
+        "unpassed_binding_p4",
+        "wrong_loader_key_p4",
+        "missing_library_p4",
+        "no_overwrite",
+        "fixed_shared_small_resources_and9cases",
+        "outer_alarm_cannot_be_swallowed_by_child_Exception_handler"
+      ],
+      "check_count": 29,
+      "scope": "Synthetic launcher schema/negative controls only",
+      "new_MPI": 0,
+      "new_native_queries": 0,
+      "new_native_submissions": 0,
+      "pde_qualified": false,
+      "performance_qualified": false
+    },
+    "tolerance_win": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_tolerance_controls",
+      "passed": true,
+      "checks": [
+        "exact_threshold_0",
+        "exact_threshold_1e-14",
+        "exact_threshold_1e-12",
+        "multiple_candidates_not_silently_nearest",
+        "many_to_one_not_bijection",
+        "translated_grid_and_boundary_intersections_p1",
+        "translated_grid_and_boundary_intersections_p2",
+        "translated_grid_and_boundary_intersections_p4"
+      ],
+      "scope": "Synthetic numerical matching controls only",
+      "new_MPI": 0,
+      "new_native_queries": 0,
+      "pde_qualified": false,
+      "performance_qualified": false
+    },
+    "tolerance_wsl": {
+      "schema_version": 1,
+      "kind": "ns_exo_parmmg_interface_tolerance_controls",
+      "passed": true,
+      "checks": [
+        "exact_threshold_0",
+        "exact_threshold_1e-14",
+        "exact_threshold_1e-12",
+        "multiple_candidates_not_silently_nearest",
+        "many_to_one_not_bijection",
+        "translated_grid_and_boundary_intersections_p1",
+        "translated_grid_and_boundary_intersections_p2",
+        "translated_grid_and_boundary_intersections_p4"
+      ],
+      "scope": "Synthetic numerical matching controls only",
+      "new_MPI": 0,
+      "new_native_queries": 0,
+      "pde_qualified": false,
+      "performance_qualified": false
+    }
+  },
+  "scope": "Local synthetic/original-y30 counter checks only;actual9 remesh cases not accepted",
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "pde_qualified": false,
+  "performance_qualified": false
+}

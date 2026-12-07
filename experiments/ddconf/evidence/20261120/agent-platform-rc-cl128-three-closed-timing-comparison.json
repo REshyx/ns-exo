@@ -1,0 +1,1829 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_three_closed_centerline_timing_comparison_compact",
+  "passed": true,
+  "scope": "Integrity-checked offline scientific comparison only; cites original strict acceptance, grants no new qualification.",
+  "jobs": [
+    "2192106",
+    "2192667",
+    "2192668"
+  ],
+  "common_verified_observations": {
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "observed_cpu_classes": {
+      "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3": {
+        "architecture": "8",
+        "features": [
+          "aes",
+          "afp",
+          "asimd",
+          "asimddp",
+          "asimdfhm",
+          "asimdhp",
+          "asimdrdm",
+          "atomics",
+          "bf16",
+          "cpuid",
+          "crc32",
+          "dcpodp",
+          "dcpop",
+          "dgh",
+          "dit",
+          "ecv",
+          "evtstrm",
+          "fcma",
+          "flagm",
+          "flagm2",
+          "fp",
+          "fphp",
+          "frint",
+          "i8mm",
+          "ilrcpc",
+          "jscvt",
+          "lrcpc",
+          "paca",
+          "pacg",
+          "pmull",
+          "rpres",
+          "sb",
+          "sha1",
+          "sha2",
+          "sha3",
+          "sha512",
+          "sm3",
+          "sm4",
+          "sme",
+          "smeb16f32",
+          "smef16f32",
+          "smef32f32",
+          "smef64f64",
+          "smefa64",
+          "smei8i32",
+          "ssbs",
+          "sve",
+          "sve2",
+          "sveaes",
+          "svebf16",
+          "svebitperm",
+          "svei8mm",
+          "svepmull",
+          "svesha3",
+          "svesm4",
+          "uscat",
+          "wfxt"
+        ],
+        "implementer": "0x48",
+        "part": "0xd22",
+        "revision": "0",
+        "variant": "0x0"
+      }
+    },
+    "profile": {
+      "bytes": 3602,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    "actual_host_seven_libraries": {
+      "libkblas.so.25.2.1": {
+        "bytes": 11715768,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+      },
+      "libklapack.so.25.2.1": {
+        "bytes": 27530616,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+      },
+      "libklapack_full.so": {
+        "bytes": 38229960,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+      },
+      "libkm.so.25.2.1": {
+        "bytes": 791064,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+        "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+      },
+      "libkscalapack.so.25.2.1": {
+        "bytes": 26677224,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+      },
+      "libkscalapack_full.so": {
+        "bytes": 33371080,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+      },
+      "libkservice.so.25.2.1": {
+        "bytes": 67680,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+      }
+    },
+    "actual_petsc_identity": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "source": "ldd"
+    },
+    "common_forwarded_environment": {
+      "core": "1",
+      "PATH": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt//bin:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/bin:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/bin:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/bin:/opt/batch/agent/tools:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/bin:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hucx/bin:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/xucg/bin:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/bin:/usr/share/Modules/bin:/opt/batch/cli/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/home/share/software/donau/donautoolkit/cli/tools:/opt/batch/agent/tools",
+      "LD_LIBRARY_PATH": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt//lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hucx/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/xucg/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64_public:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64",
+      "OPAL_PREFIX": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi",
+      "DDCONF_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OMP_DYNAMIC": "FALSE",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLAS_NUM_THREADS": "1",
+      "UCX_TLS": "tcp,sm,self"
+    },
+    "host_ld_library_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt//lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hucx/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/xucg/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64_public:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64",
+    "actual_transport": {
+      "OMPI_MCA_btl": null,
+      "OMPI_MCA_coll": null,
+      "OMPI_MCA_coll_hcoll_enable": null,
+      "OMPI_MCA_coll_ucc_enable": null,
+      "OMPI_MCA_coll_ucg_enable": null,
+      "OMPI_MCA_pml": null,
+      "UCX_IB_ADDR_TYPE": null,
+      "UCX_IB_GID_INDEX": null,
+      "UCX_MAX_RNDV_RAILS": null,
+      "UCX_MEMTYPE_CACHE": null,
+      "UCX_NET_DEVICES": null,
+      "UCX_RNDV_THRESH": null,
+      "UCX_SELF_DEVICES": null,
+      "UCX_SHM_DEVICES": null,
+      "UCX_TLS": "tcp,sm,self",
+      "UCX_UNIFIED_MODE": null
+    },
+    "MPI_version_stdout": "mpiexec (OpenRTE) 4.1.6rc4\n\nReport bugs to http://www.open-mpi.org/community/help/\n"
+  },
+  "matched_observed_properties_against_2192106": {
+    "2192667": {
+      "inputs": true,
+      "normalized_solver_argv": true,
+      "shared_configuration": true,
+      "numerical_source": true,
+      "mesh": true,
+      "asm": true,
+      "same_binary": true,
+      "same_build": true,
+      "same_observed_cpu_classes": true,
+      "same_host_ld_library_path": true,
+      "same_actual_host_seven_libraries": true,
+      "same_common_forwarded_environment": true,
+      "same_actual_transport": true
+    },
+    "2192668": {
+      "inputs": true,
+      "normalized_solver_argv": true,
+      "shared_configuration": true,
+      "numerical_source": true,
+      "mesh": true,
+      "asm": true,
+      "same_binary": true,
+      "same_build": true,
+      "same_observed_cpu_classes": true,
+      "same_host_ld_library_path": true,
+      "same_actual_host_seven_libraries": true,
+      "same_common_forwarded_environment": true,
+      "same_actual_transport": true
+    }
+  },
+  "all_79_printed_event_max_counts_same": true,
+  "same_MPI_version_stdout": true,
+  "runs": [
+    {
+      "job": "2192106",
+      "run_id": "linear-p128-centerline-004",
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-observation-2192106/formal-final.json",
+        "bytes": 32652,
+        "sha256": "7cb9a539853bee39b1d68ef33bd4cea05a85ab49bb5f30ad354fe8ce4ce458b8"
+      },
+      "original_native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-observation-2192106/native-20261120T115218062400Z.stdout",
+        "bytes": 4294,
+        "sha256": "c81dea12df79eccf46e87efd8f9afdc8b8ff11f1b914db691ebdde80f6bca409"
+      },
+      "proofs": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/run.json",
+          "bytes": 51017,
+          "sha256": "e65eb1c8ebcd2369d2a4d495f1e8e73d9b6806fd723219bbaedde6956cd08760"
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/result.json",
+          "bytes": 1017040,
+          "sha256": "fdf23adec7f7353f1f5ea6d684be028c42b125e7de0254e14914bed7defccfef"
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/solve.log",
+          "bytes": 60704,
+          "sha256": "378b389479199ab1187879d0543b369f11d68afde73d50a5c674709d8dd4e378"
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/petsc.log",
+          "bytes": 25353,
+          "sha256": "2f8655e548c8cf445b687ff23368319fc53df4560b0bf0ff56aeab9f6fe78ae0"
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/launch-evidence.json",
+          "bytes": 888593,
+          "sha256": "2a8c14312899e1221e00de806ee2ef4f2f82e642ce3d4c0d11c05d63cee19635"
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/options.txt",
+          "bytes": 3682,
+          "sha256": "e62fc16f2bcc8d44456ff1d4e7f6c068ca848c9a8514b20a8c94d83f88d7ca2e"
+        }
+      },
+      "archive_index": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-linear-p128-centerline004-2192106-closed-001\\originals\\index.json",
+        "bytes": 233758,
+        "sha256": "d91492d3f7d4b6f5926106e6ee873e616ce427f8b8b1b6355ca8c364a4ac5a72"
+      },
+      "archive_files": 626,
+      "archive_bytes": 12984787,
+      "hosts": [
+        "cn12098"
+      ],
+      "timing": {
+        "complete_frozen_KSPSolve_seconds": 257.247860852,
+        "pre_post_hook_seconds": 219.935777357,
+        "outside_hook_but_inside_complete_seconds": 37.31208349499997,
+        "assembly_seconds": 114.897319976,
+        "ready_seconds": 808.186110957,
+        "public_process_seconds": 1249.4262994241435,
+        "coarse_factor_subwindow_seconds": 0.384896148,
+        "first_full_PC_setup_seconds": null
+      },
+      "linear": {
+        "composition": "multiplicative",
+        "solve": "1",
+        "iterations": "48",
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": "0.4058848352590062",
+        "estimated_residual": "3.6914537902910255e-05",
+        "true_residual": "3.6914537905319488e-05",
+        "true_relative": "9.0948305279164507e-05",
+        "target": "4.0588483525900625e-05",
+        "passed": "1",
+        "wall_s": "219.935777357"
+      },
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.4058848352590062",
+        "jacobian_probe_norm": "11.855541142874991",
+        "assembly_s": "114.897319976"
+      },
+      "mesh": {
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "40dbe21c9f9b220a"
+      },
+      "asm": {
+        "subdomains": "128",
+        "outer_dofs": "23718422",
+        "inner_dofs": "23151328",
+        "signature": "a92561e6c072129d"
+      },
+      "construction_stages": [
+        {
+          "line": 142,
+          "stage": "bc_exodus_read_broadcast_index_combined",
+          "scope": "root_read_allocation_broadcast_local_index",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "4.694434968",
+          "min_rank_wall_s": "4.342956930",
+          "max_rank_wall_s": "4.694434968",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_bc_exodus_read_broadcast_index_combined"
+        },
+        {
+          "line": 148,
+          "stage": "bc_time_tables_combined",
+          "scope": "load_broadcast_tables",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "0.003822421",
+          "min_rank_wall_s": "0.003358396",
+          "max_rank_wall_s": "0.003822421",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_bc_time_tables_combined"
+        },
+        {
+          "line": 151,
+          "stage": "fine_load_build_partition_combined",
+          "scope": "petsc_options_load_build_partition",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "761.783225488",
+          "min_rank_wall_s": "761.760124262",
+          "max_rank_wall_s": "761.783225488",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_fine_load_build_partition_combined"
+        },
+        {
+          "line": 153,
+          "stage": "coarse_generate_load_combined",
+          "scope": "optional_generate_or_load",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "0.000005330",
+          "min_rank_wall_s": "0.000000250",
+          "max_rank_wall_s": "0.000005330",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_coarse_generate_load_combined"
+        },
+        {
+          "line": 156,
+          "stage": "fine_overlap_request",
+          "scope": "overlap_call_dm_replacement",
+          "level": "0",
+          "parent": "hierarchy_partition_overlap_combined",
+          "wall_s": "22.176063540",
+          "min_rank_wall_s": "22.157375476",
+          "max_rank_wall_s": "22.176063540",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_fine_overlap_request_L0"
+        },
+        {
+          "line": 287,
+          "stage": "hierarchy_partition_overlap_combined",
+          "scope": "partition_wrap_overlap_nested",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "22.181867315",
+          "min_rank_wall_s": "22.176555287",
+          "max_rank_wall_s": "22.181867315",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_hierarchy_partition_overlap_combined"
+        },
+        {
+          "line": 425,
+          "stage": "mesh_diagnostics_bc_verify_combined",
+          "scope": "quality_labels_views_bc_verify",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "4.395382191",
+          "min_rank_wall_s": "4.370354294",
+          "max_rank_wall_s": "4.395382191",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_mesh_diagnostics_bc_verify_combined"
+        },
+        {
+          "line": 606,
+          "stage": "discretization_boundaries_combined",
+          "scope": "fe_ds_boundary_setup",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "12.871354849",
+          "min_rank_wall_s": "9.274433226",
+          "max_rank_wall_s": "12.871354849",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_discretization_boundaries_combined"
+        }
+      ],
+      "callback_lines": [
+        {
+          "line": 684,
+          "raw": "      [timing t=  45.539s + 45.539s] IFunction begin"
+        },
+        {
+          "line": 685,
+          "raw": "      [timing t=  68.650s + 23.111s] IFunction 19.908s"
+        },
+        {
+          "line": 686,
+          "raw": "      [timing t=  72.354s +  3.704s] IJacobian begin"
+        },
+        {
+          "line": 690,
+          "raw": "      [timing t= 156.716s + 84.362s] IJacobian 80.874s"
+        }
+      ],
+      "rc_graph": [
+        {
+          "values": {
+            "enabled": "1",
+            "callback": "1",
+            "matrix": "JacP",
+            "owned_row_visits": "18228",
+            "added_unique_entries": "5929110",
+            "union_performed": "1",
+            "elapsed_min_s": "1.768000304e+00",
+            "elapsed_max_s": "1.849503230e+00",
+            "policy": "controlled_real_cpu_aij_actual_graph_each_callback",
+            "malloc_counter_scope": "new_storage_after_header_replacement",
+            "hwm_available_all": "1",
+            "min_rank_hwm_bytes": "2125512704",
+            "max_rank_hwm_bytes": "2349584384",
+            "sum_rank_hwm_bytes": "287812145152",
+            "hwm_scope": "since_process_start_at_ensure_end"
+          },
+          "line": 689,
+          "raw": "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=18228 added_unique_entries=5929110 union_performed=1 elapsed_min_s=1.768000304e+00 elapsed_max_s=1.849503230e+00 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=2125512704 max_rank_hwm_bytes=2349584384 sum_rank_hwm_bytes=287812145152 hwm_scope=since_process_start_at_ensure_end"
+        }
+      ],
+      "ready_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "1088200704",
+        "max_rank_hwm_bytes": "1312927744",
+        "sum_rank_hwm_bytes": "157262704640"
+      },
+      "complete_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "2169765888",
+        "max_rank_hwm_bytes": "2466967552",
+        "sum_rank_hwm_bytes": "296025108480"
+      },
+      "selected_PETSc_events": {
+        "KSPSolve": {
+          "max_count": 1,
+          "max_seconds": 220.02,
+          "time_max_min_ratio": 1.0,
+          "line": 126
+        },
+        "KSPSetUp": {
+          "max_count": 2,
+          "max_seconds": 0.013235,
+          "time_max_min_ratio": 25.8,
+          "line": 125
+        },
+        "PCSetUp": {
+          "max_count": 2,
+          "max_seconds": 106.09,
+          "time_max_min_ratio": 1.6,
+          "line": 128
+        },
+        "PCApply": {
+          "max_count": 50,
+          "max_seconds": 211.39,
+          "time_max_min_ratio": 1.2,
+          "line": 129
+        },
+        "PCApplyOnBlocks": {
+          "max_count": 100,
+          "max_seconds": 197.89,
+          "time_max_min_ratio": 1.7,
+          "line": 130
+        },
+        "MatSolve": {
+          "max_count": 150,
+          "max_seconds": 129.49,
+          "time_max_min_ratio": 1.7,
+          "line": 54
+        },
+        "MatLUFactorSym": {
+          "max_count": 1,
+          "max_seconds": 0.22199,
+          "time_max_min_ratio": 1.0,
+          "line": 55
+        },
+        "MatLUFactorNum": {
+          "max_count": 2,
+          "max_seconds": 38.706,
+          "time_max_min_ratio": 2.0,
+          "line": 56
+        },
+        "MatILUFactorSym": {
+          "max_count": 1,
+          "max_seconds": 49.48,
+          "time_max_min_ratio": 4.3,
+          "line": 57
+        },
+        "KSPGMRESOrthog": {
+          "max_count": 48,
+          "max_seconds": 30.393,
+          "time_max_min_ratio": 8.4,
+          "line": 127
+        },
+        "VecMDot": {
+          "max_count": 48,
+          "max_seconds": 27.746,
+          "time_max_min_ratio": 67.1,
+          "line": 106
+        },
+        "VecScatterBegin": {
+          "max_count": 702,
+          "max_seconds": 1.1821,
+          "time_max_min_ratio": 3.2,
+          "line": 117
+        },
+        "VecScatterEnd": {
+          "max_count": 702,
+          "max_seconds": 59.394,
+          "time_max_min_ratio": 1566.7,
+          "line": 118
+        },
+        "BuildTwoSided": {
+          "max_count": 466,
+          "max_seconds": 63.359,
+          "time_max_min_ratio": 17.4,
+          "line": 50
+        },
+        "BuildTwoSidedF": {
+          "max_count": 59,
+          "max_seconds": 43.374,
+          "time_max_min_ratio": 263.0,
+          "line": 51
+        },
+        "MatAssemblyBegin": {
+          "max_count": 67,
+          "max_seconds": 1.2806,
+          "time_max_min_ratio": 4.6,
+          "line": 58
+        },
+        "MatAssemblyEnd": {
+          "max_count": 67,
+          "max_seconds": 0.99974,
+          "time_max_min_ratio": 3.9,
+          "line": 59
+        },
+        "TSFunctionEval": {
+          "max_count": 1,
+          "max_seconds": 26.911,
+          "time_max_min_ratio": 1.0,
+          "line": 123
+        },
+        "TSJacobianEval": {
+          "max_count": 1,
+          "max_seconds": 88.063,
+          "time_max_min_ratio": 1.0,
+          "line": 124
+        },
+        "DMPlexJacobianFE": {
+          "max_count": 1,
+          "max_seconds": 78.743,
+          "time_max_min_ratio": 1.0,
+          "line": 89
+        }
+      },
+      "physical_binding": {
+        "main_placement_ranks": 128,
+        "observed_runtime_ranks": 128,
+        "distinct_physical_cores": 128,
+        "cpu_range": [
+          0,
+          130
+        ],
+        "socket_counts": {
+          "0": 128
+        },
+        "runtime_envelopes": 128,
+        "runtime_samples": 256,
+        "recorded_windows": [
+          {
+            "original": {
+              "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/runtime-affinity-cn12098-897587084.json",
+              "bytes": 273882,
+              "sha256": "e7e5c616deb527da416302ea5f3c3bfc439fa11bef22ed07e21760cd425025ee"
+            },
+            "metadata": {
+              "schema_version": 1,
+              "host": "cn12098"
+            },
+            "envelopes": 128,
+            "samples": 256
+          }
+        ],
+        "sample_seconds_after_launcher_start": [
+          1.438438173,
+          4.488435168
+        ],
+        "configured_runtime_seconds": 2.0,
+        "kernel_cpuset_status": "unknown_unreadable",
+        "isolation_policy": "native_exclusive_allocation_v1",
+        "cpu_ids_omitted_inside_range": [
+          37,
+          75,
+          113
+        ],
+        "physical_core_range": [
+          0,
+          136
+        ],
+        "physical_core_ids_omitted_inside_range": [
+          37,
+          38,
+          39,
+          77,
+          78,
+          79,
+          117,
+          118,
+          119
+        ]
+      },
+      "shared_configuration": "7dcadc1fc4c3bca70416e45495b5d3d7c27515c18a2e2fac3f71a4046d747891"
+    },
+    {
+      "job": "2192667",
+      "run_id": "linear-p128-centerline-002",
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192667/formal-final.json",
+        "bytes": 32654,
+        "sha256": "4e3397455894e0c344a6f80ae36ff8285cd41472f4bfe59172f29b70e06d4fe4"
+      },
+      "original_native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192667/native-20261120T124042990883Z.stdout",
+        "bytes": 4296,
+        "sha256": "75f9be68b401e5e7c0f5417be0f3fbf658bceb702ff1733849c5e5f9716cbcd0"
+      },
+      "proofs": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/run.json",
+          "bytes": 51017,
+          "sha256": "d47bf3a23df543c92be86125cbdae001eb5b1c234cdd3b0e623ed0cf9b0d32e0"
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/result.json",
+          "bytes": 1446896,
+          "sha256": "dc00098459434ce84a52bde72f9a204c489bd746ed729f45597cfe6e1620e5fe"
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/solve.log",
+          "bytes": 60704,
+          "sha256": "080eff6c9c68f74f8590a492a8c26a90b65955d12ff232321c130c4abfd32bbc"
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/petsc.log",
+          "bytes": 25353,
+          "sha256": "49752c6a262dd126e2c0e46d8d46b642a4efd03a9c2619217585d032bc4d3770"
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/launch-evidence.json",
+          "bytes": 1266304,
+          "sha256": "ed903192e3faf73767622f91c8cfc30164be2f9bde891b4cbc277881c13ea27e"
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/options.txt",
+          "bytes": 3682,
+          "sha256": "b049da1462f1f4c171a27b5c6d6f4903b551ca117eb8a0f39c8bc2431b4c892d"
+        }
+      },
+      "archive_index": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-linear-p128-centerline002-2192667-closed-001\\originals\\index.json",
+        "bytes": 230608,
+        "sha256": "e62bddfd4280c9bdcf619f1fa1aa8fc1b8bd242b19ccb8324bd70ff80aefb5c0"
+      },
+      "archive_files": 618,
+      "archive_bytes": 13773267,
+      "hosts": [
+        "cn12049"
+      ],
+      "timing": {
+        "complete_frozen_KSPSolve_seconds": 388.173848283,
+        "pre_post_hook_seconds": 330.800430628,
+        "outside_hook_but_inside_complete_seconds": 57.37341765499997,
+        "assembly_seconds": 140.33917838,
+        "ready_seconds": 803.069861657,
+        "public_process_seconds": 1413.1802912191488,
+        "coarse_factor_subwindow_seconds": 0.320469526,
+        "first_full_PC_setup_seconds": null
+      },
+      "linear": {
+        "composition": "multiplicative",
+        "solve": "1",
+        "iterations": "48",
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": "0.4058848352590062",
+        "estimated_residual": "3.691453791790713e-05",
+        "true_residual": "3.6914537922152649e-05",
+        "true_relative": "9.0948305320637246e-05",
+        "target": "4.0588483525900625e-05",
+        "passed": "1",
+        "wall_s": "330.800430628"
+      },
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.4058848352590062",
+        "jacobian_probe_norm": "11.855541142874991",
+        "assembly_s": "140.339178380"
+      },
+      "mesh": {
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "40dbe21c9f9b220a"
+      },
+      "asm": {
+        "subdomains": "128",
+        "outer_dofs": "23718422",
+        "inner_dofs": "23151328",
+        "signature": "a92561e6c072129d"
+      },
+      "construction_stages": [
+        {
+          "line": 142,
+          "stage": "bc_exodus_read_broadcast_index_combined",
+          "scope": "root_read_allocation_broadcast_local_index",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "8.810688651",
+          "min_rank_wall_s": "8.326115834",
+          "max_rank_wall_s": "8.810688651",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_bc_exodus_read_broadcast_index_combined"
+        },
+        {
+          "line": 148,
+          "stage": "bc_time_tables_combined",
+          "scope": "load_broadcast_tables",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "0.010541359",
+          "min_rank_wall_s": "0.010481648",
+          "max_rank_wall_s": "0.010541359",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_bc_time_tables_combined"
+        },
+        {
+          "line": 151,
+          "stage": "fine_load_build_partition_combined",
+          "scope": "petsc_options_load_build_partition",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "751.353143042",
+          "min_rank_wall_s": "751.351813968",
+          "max_rank_wall_s": "751.353143042",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_fine_load_build_partition_combined"
+        },
+        {
+          "line": 153,
+          "stage": "coarse_generate_load_combined",
+          "scope": "optional_generate_or_load",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "0.000004380",
+          "min_rank_wall_s": "0.000000220",
+          "max_rank_wall_s": "0.000004380",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_coarse_generate_load_combined"
+        },
+        {
+          "line": 156,
+          "stage": "fine_overlap_request",
+          "scope": "overlap_call_dm_replacement",
+          "level": "0",
+          "parent": "hierarchy_partition_overlap_combined",
+          "wall_s": "22.389137472",
+          "min_rank_wall_s": "22.362385090",
+          "max_rank_wall_s": "22.389137472",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_fine_overlap_request_L0"
+        },
+        {
+          "line": 287,
+          "stage": "hierarchy_partition_overlap_combined",
+          "scope": "partition_wrap_overlap_nested",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "22.427417125",
+          "min_rank_wall_s": "22.389593991",
+          "max_rank_wall_s": "22.427417125",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_hierarchy_partition_overlap_combined"
+        },
+        {
+          "line": 425,
+          "stage": "mesh_diagnostics_bc_verify_combined",
+          "scope": "quality_labels_views_bc_verify",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "4.717154473",
+          "min_rank_wall_s": "4.655975626",
+          "max_rank_wall_s": "4.717154473",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_mesh_diagnostics_bc_verify_combined"
+        },
+        {
+          "line": 606,
+          "stage": "discretization_boundaries_combined",
+          "scope": "fe_ds_boundary_setup",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "13.452055999",
+          "min_rank_wall_s": "10.555613307",
+          "max_rank_wall_s": "13.452055999",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_discretization_boundaries_combined"
+        }
+      ],
+      "callback_lines": [
+        {
+          "line": 684,
+          "raw": "      [timing t=  55.313s + 55.313s] IFunction begin"
+        },
+        {
+          "line": 685,
+          "raw": "      [timing t=  84.510s + 29.197s] IFunction 26.495s"
+        },
+        {
+          "line": 686,
+          "raw": "      [timing t=  90.361s +  5.851s] IJacobian begin"
+        },
+        {
+          "line": 690,
+          "raw": "      [timing t= 190.299s + 99.939s] IJacobian 97.753s"
+        }
+      ],
+      "rc_graph": [
+        {
+          "values": {
+            "enabled": "1",
+            "callback": "1",
+            "matrix": "JacP",
+            "owned_row_visits": "18228",
+            "added_unique_entries": "5929110",
+            "union_performed": "1",
+            "elapsed_min_s": "3.515485605e+00",
+            "elapsed_max_s": "3.571673602e+00",
+            "policy": "controlled_real_cpu_aij_actual_graph_each_callback",
+            "malloc_counter_scope": "new_storage_after_header_replacement",
+            "hwm_available_all": "1",
+            "min_rank_hwm_bytes": "2062008320",
+            "max_rank_hwm_bytes": "2274902016",
+            "sum_rank_hwm_bytes": "278914183168",
+            "hwm_scope": "since_process_start_at_ensure_end"
+          },
+          "line": 689,
+          "raw": "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=18228 added_unique_entries=5929110 union_performed=1 elapsed_min_s=3.515485605e+00 elapsed_max_s=3.571673602e+00 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=2062008320 max_rank_hwm_bytes=2274902016 sum_rank_hwm_bytes=278914183168 hwm_scope=since_process_start_at_ensure_end"
+        }
+      ],
+      "ready_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "1075789824",
+        "max_rank_hwm_bytes": "1271980032",
+        "sum_rank_hwm_bytes": "153787035648"
+      },
+      "complete_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "2103095296",
+        "max_rank_hwm_bytes": "2377703424",
+        "sum_rank_hwm_bytes": "287005544448"
+      },
+      "selected_PETSc_events": {
+        "KSPSolve": {
+          "max_count": 1,
+          "max_seconds": 330.8,
+          "time_max_min_ratio": 1.0,
+          "line": 126
+        },
+        "KSPSetUp": {
+          "max_count": 2,
+          "max_seconds": 0.011279,
+          "time_max_min_ratio": 4.7,
+          "line": 125
+        },
+        "PCSetUp": {
+          "max_count": 2,
+          "max_seconds": 142.37,
+          "time_max_min_ratio": 1.6,
+          "line": 128
+        },
+        "PCApply": {
+          "max_count": 50,
+          "max_seconds": 318.94,
+          "time_max_min_ratio": 1.3,
+          "line": 129
+        },
+        "PCApplyOnBlocks": {
+          "max_count": 100,
+          "max_seconds": 270.7,
+          "time_max_min_ratio": 2.4,
+          "line": 130
+        },
+        "MatSolve": {
+          "max_count": 150,
+          "max_seconds": 186.15,
+          "time_max_min_ratio": 2.3,
+          "line": 54
+        },
+        "MatLUFactorSym": {
+          "max_count": 1,
+          "max_seconds": 0.2095,
+          "time_max_min_ratio": 1.0,
+          "line": 55
+        },
+        "MatLUFactorNum": {
+          "max_count": 2,
+          "max_seconds": 44.506,
+          "time_max_min_ratio": 3.3,
+          "line": 56
+        },
+        "MatILUFactorSym": {
+          "max_count": 1,
+          "max_seconds": 71.754,
+          "time_max_min_ratio": 5.3,
+          "line": 57
+        },
+        "KSPGMRESOrthog": {
+          "max_count": 48,
+          "max_seconds": 48.854,
+          "time_max_min_ratio": 12.7,
+          "line": 127
+        },
+        "VecMDot": {
+          "max_count": 48,
+          "max_seconds": 45.641,
+          "time_max_min_ratio": 102.6,
+          "line": 106
+        },
+        "VecScatterBegin": {
+          "max_count": 702,
+          "max_seconds": 3.0397,
+          "time_max_min_ratio": 6.5,
+          "line": 117
+        },
+        "VecScatterEnd": {
+          "max_count": 702,
+          "max_seconds": 94.678,
+          "time_max_min_ratio": 614.9,
+          "line": 118
+        },
+        "BuildTwoSided": {
+          "max_count": 466,
+          "max_seconds": 83.413,
+          "time_max_min_ratio": 22.9,
+          "line": 50
+        },
+        "BuildTwoSidedF": {
+          "max_count": 59,
+          "max_seconds": 63.07,
+          "time_max_min_ratio": 1809.6,
+          "line": 51
+        },
+        "MatAssemblyBegin": {
+          "max_count": 67,
+          "max_seconds": 1.7494,
+          "time_max_min_ratio": 4.6,
+          "line": 58
+        },
+        "MatAssemblyEnd": {
+          "max_count": 67,
+          "max_seconds": 2.3186,
+          "time_max_min_ratio": 8.0,
+          "line": 59
+        },
+        "TSFunctionEval": {
+          "max_count": 1,
+          "max_seconds": 34.696,
+          "time_max_min_ratio": 1.0,
+          "line": 123
+        },
+        "TSJacobianEval": {
+          "max_count": 1,
+          "max_seconds": 105.78,
+          "time_max_min_ratio": 1.0,
+          "line": 124
+        },
+        "DMPlexJacobianFE": {
+          "max_count": 1,
+          "max_seconds": 93.864,
+          "time_max_min_ratio": 1.0,
+          "line": 89
+        }
+      },
+      "physical_binding": {
+        "main_placement_ranks": 128,
+        "observed_runtime_ranks": 128,
+        "distinct_physical_cores": 128,
+        "cpu_range": [
+          0,
+          130
+        ],
+        "socket_counts": {
+          "0": 128
+        },
+        "runtime_envelopes": 256,
+        "runtime_samples": 639,
+        "recorded_windows": [
+          {
+            "original": {
+              "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/runtime-affinity-cn12049-897588497.json",
+              "bytes": 286649,
+              "sha256": "010ed4c8d4525db1e220eb8fb7ebf0a288bc85e4a8a537f757de00f2e975b4af"
+            },
+            "metadata": {
+              "schema_version": 1,
+              "host": "cn12049"
+            },
+            "envelopes": 128,
+            "samples": 383
+          },
+          {
+            "original": {
+              "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/runtime-affinity-cn12049-897588498.json",
+              "bytes": 273882,
+              "sha256": "c040ced4b25817925f179d8aee2d54b8ce68d08781c6fbd2185195a9f2636a50"
+            },
+            "metadata": {
+              "schema_version": 1,
+              "host": "cn12049"
+            },
+            "envelopes": 128,
+            "samples": 256
+          }
+        ],
+        "sample_seconds_after_launcher_start": [
+          1.119850826,
+          3.790749754
+        ],
+        "configured_runtime_seconds": 2.0,
+        "kernel_cpuset_status": "unknown_unreadable",
+        "isolation_policy": "native_exclusive_allocation_v1",
+        "cpu_ids_omitted_inside_range": [
+          37,
+          75,
+          113
+        ],
+        "physical_core_range": [
+          0,
+          136
+        ],
+        "physical_core_ids_omitted_inside_range": [
+          37,
+          38,
+          39,
+          77,
+          78,
+          79,
+          117,
+          118,
+          119
+        ]
+      },
+      "shared_configuration": "7dcadc1fc4c3bca70416e45495b5d3d7c27515c18a2e2fac3f71a4046d747891"
+    },
+    {
+      "job": "2192668",
+      "run_id": "linear-p128-centerline-003",
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192668/formal-final.json",
+        "bytes": 32654,
+        "sha256": "8667040bb4fe2456829fbe1d90e0514c4dfaec88fc6fda70be9cc1d0aa5a74f5"
+      },
+      "original_native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192668/native-20261120T130209808390Z.stdout",
+        "bytes": 4295,
+        "sha256": "a6902d8827a532cd912a92f613f8e1dbc2f5ea66d035acded1e7f55bc2351473"
+      },
+      "proofs": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/run.json",
+          "bytes": 51017,
+          "sha256": "a6f8a1bb2556c77399924ea23778f4b7a524941782a007864e5d0ed393a41128"
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/result.json",
+          "bytes": 1393482,
+          "sha256": "9619e69e44a0b32d92ca30a345e5541209c2f86d12492738fd2f45f5e78bedc2"
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/solve.log",
+          "bytes": 60704,
+          "sha256": "e1e96c3c29ea39416b006385a233e02758a32601d5201b3d9b04a4dbf79a665b"
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/petsc.log",
+          "bytes": 25350,
+          "sha256": "f05c299c9857ea75e91e311db98121bbc409cca85218c0ca3c9780a6d863e318"
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/launch-evidence.json",
+          "bytes": 1225447,
+          "sha256": "76f8a89dafd5bbd037e14e0bf7cead4f8718c746b925373e876ea60bc5260541"
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/options.txt",
+          "bytes": 3682,
+          "sha256": "e3b0ab5ad45102ce7176e97bdc38bbdebcae6292311c99f5d44fc06038862c2d"
+        }
+      },
+      "archive_index": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-linear-p128-centerline003-2192668-closed-001\\originals\\index.json",
+        "bytes": 255646,
+        "sha256": "f825b4167bc98499a3d10622a09a3cbbd1d256238bd52a0fa43d4e85d5c5e450"
+      },
+      "archive_files": 683,
+      "archive_bytes": 14486974,
+      "hosts": [
+        "cn12137"
+      ],
+      "timing": {
+        "complete_frozen_KSPSolve_seconds": 280.436370222,
+        "pre_post_hook_seconds": 228.835674154,
+        "outside_hook_but_inside_complete_seconds": 51.60069606799999,
+        "assembly_seconds": 118.232420334,
+        "ready_seconds": 805.908976748,
+        "public_process_seconds": 1276.9974922379479,
+        "coarse_factor_subwindow_seconds": 0.444701432,
+        "first_full_PC_setup_seconds": null
+      },
+      "linear": {
+        "composition": "multiplicative",
+        "solve": "1",
+        "iterations": "48",
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": "0.4058848352590062",
+        "estimated_residual": "3.6914537923133337e-05",
+        "true_residual": "3.6914537921372978e-05",
+        "true_relative": "9.0948305318716338e-05",
+        "target": "4.0588483525900625e-05",
+        "passed": "1",
+        "wall_s": "228.835674154"
+      },
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.4058848352590062",
+        "jacobian_probe_norm": "11.855541142874991",
+        "assembly_s": "118.232420334"
+      },
+      "mesh": {
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "40dbe21c9f9b220a"
+      },
+      "asm": {
+        "subdomains": "128",
+        "outer_dofs": "23718422",
+        "inner_dofs": "23151328",
+        "signature": "a92561e6c072129d"
+      },
+      "construction_stages": [
+        {
+          "line": 142,
+          "stage": "bc_exodus_read_broadcast_index_combined",
+          "scope": "root_read_allocation_broadcast_local_index",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "3.469117299",
+          "min_rank_wall_s": "3.221710866",
+          "max_rank_wall_s": "3.469117299",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_bc_exodus_read_broadcast_index_combined"
+        },
+        {
+          "line": 148,
+          "stage": "bc_time_tables_combined",
+          "scope": "load_broadcast_tables",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "0.108038327",
+          "min_rank_wall_s": "0.107983476",
+          "max_rank_wall_s": "0.108038327",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_bc_time_tables_combined"
+        },
+        {
+          "line": 151,
+          "stage": "fine_load_build_partition_combined",
+          "scope": "petsc_options_load_build_partition",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "759.716490521",
+          "min_rank_wall_s": "759.713929086",
+          "max_rank_wall_s": "759.716490521",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_fine_load_build_partition_combined"
+        },
+        {
+          "line": 153,
+          "stage": "coarse_generate_load_combined",
+          "scope": "optional_generate_or_load",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "0.000003800",
+          "min_rank_wall_s": "0.000000200",
+          "max_rank_wall_s": "0.000003800",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_coarse_generate_load_combined"
+        },
+        {
+          "line": 156,
+          "stage": "fine_overlap_request",
+          "scope": "overlap_call_dm_replacement",
+          "level": "0",
+          "parent": "hierarchy_partition_overlap_combined",
+          "wall_s": "23.324698118",
+          "min_rank_wall_s": "23.300382112",
+          "max_rank_wall_s": "23.324698118",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_fine_overlap_request_L0"
+        },
+        {
+          "line": 287,
+          "stage": "hierarchy_partition_overlap_combined",
+          "scope": "partition_wrap_overlap_nested",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "23.406259007",
+          "min_rank_wall_s": "23.325085004",
+          "max_rank_wall_s": "23.406259007",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_hierarchy_partition_overlap_combined"
+        },
+        {
+          "line": 425,
+          "stage": "mesh_diagnostics_bc_verify_combined",
+          "scope": "quality_labels_views_bc_verify",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "4.398953967",
+          "min_rank_wall_s": "4.364542303",
+          "max_rank_wall_s": "4.398953967",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_mesh_diagnostics_bc_verify_combined"
+        },
+        {
+          "line": 606,
+          "stage": "discretization_boundaries_combined",
+          "scope": "fe_ds_boundary_setup",
+          "level": "-1",
+          "parent": "none",
+          "wall_s": "12.537688252",
+          "min_rank_wall_s": "8.951649114",
+          "max_rank_wall_s": "12.537688252",
+          "clock": "rank_elapsed_no_barrier",
+          "memory_stage": "construction_discretization_boundaries_combined"
+        }
+      ],
+      "callback_lines": [
+        {
+          "line": 684,
+          "raw": "      [timing t=  49.469s + 49.469s] IFunction begin"
+        },
+        {
+          "line": 685,
+          "raw": "      [timing t=  71.256s + 21.787s] IFunction 20.722s"
+        },
+        {
+          "line": 686,
+          "raw": "      [timing t=  76.345s +  5.089s] IJacobian begin"
+        },
+        {
+          "line": 690,
+          "raw": "      [timing t= 162.628s + 86.283s] IJacobian 85.222s"
+        }
+      ],
+      "rc_graph": [
+        {
+          "values": {
+            "enabled": "1",
+            "callback": "1",
+            "matrix": "JacP",
+            "owned_row_visits": "18228",
+            "added_unique_entries": "5929110",
+            "union_performed": "1",
+            "elapsed_min_s": "2.045088654e+00",
+            "elapsed_max_s": "2.094179246e+00",
+            "policy": "controlled_real_cpu_aij_actual_graph_each_callback",
+            "malloc_counter_scope": "new_storage_after_header_replacement",
+            "hwm_available_all": "1",
+            "min_rank_hwm_bytes": "2128236544",
+            "max_rank_hwm_bytes": "2353053696",
+            "sum_rank_hwm_bytes": "287389208576",
+            "hwm_scope": "since_process_start_at_ensure_end"
+          },
+          "line": 689,
+          "raw": "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=18228 added_unique_entries=5929110 union_performed=1 elapsed_min_s=2.045088654e+00 elapsed_max_s=2.094179246e+00 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=2128236544 max_rank_hwm_bytes=2353053696 sum_rank_hwm_bytes=287389208576 hwm_scope=since_process_start_at_ensure_end"
+        }
+      ],
+      "ready_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "1091198976",
+        "max_rank_hwm_bytes": "1309335552",
+        "sum_rank_hwm_bytes": "156822470656"
+      },
+      "complete_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "2166358016",
+        "max_rank_hwm_bytes": "2466930688",
+        "sum_rank_hwm_bytes": "295755923456"
+      },
+      "selected_PETSc_events": {
+        "KSPSolve": {
+          "max_count": 1,
+          "max_seconds": 228.84,
+          "time_max_min_ratio": 1.0,
+          "line": 126
+        },
+        "KSPSetUp": {
+          "max_count": 2,
+          "max_seconds": 0.01427,
+          "time_max_min_ratio": 10.9,
+          "line": 125
+        },
+        "PCSetUp": {
+          "max_count": 2,
+          "max_seconds": 129.81,
+          "time_max_min_ratio": 1.5,
+          "line": 128
+        },
+        "PCApply": {
+          "max_count": 50,
+          "max_seconds": 219.5,
+          "time_max_min_ratio": 1.2,
+          "line": 129
+        },
+        "PCApplyOnBlocks": {
+          "max_count": 100,
+          "max_seconds": 205.02,
+          "time_max_min_ratio": 1.9,
+          "line": 130
+        },
+        "MatSolve": {
+          "max_count": 150,
+          "max_seconds": 127.38,
+          "time_max_min_ratio": 1.9,
+          "line": 54
+        },
+        "MatLUFactorSym": {
+          "max_count": 1,
+          "max_seconds": 0.35777,
+          "time_max_min_ratio": 1.0,
+          "line": 55
+        },
+        "MatLUFactorNum": {
+          "max_count": 2,
+          "max_seconds": 36.642,
+          "time_max_min_ratio": 2.9,
+          "line": 56
+        },
+        "MatILUFactorSym": {
+          "max_count": 1,
+          "max_seconds": 65.912,
+          "time_max_min_ratio": 4.7,
+          "line": 57
+        },
+        "KSPGMRESOrthog": {
+          "max_count": 48,
+          "max_seconds": 24.132,
+          "time_max_min_ratio": 7.2,
+          "line": 127
+        },
+        "VecMDot": {
+          "max_count": 48,
+          "max_seconds": 21.317,
+          "time_max_min_ratio": 50.2,
+          "line": 106
+        },
+        "VecScatterBegin": {
+          "max_count": 702,
+          "max_seconds": 2.4678,
+          "time_max_min_ratio": 5.7,
+          "line": 117
+        },
+        "VecScatterEnd": {
+          "max_count": 702,
+          "max_seconds": 78.065,
+          "time_max_min_ratio": 179.0,
+          "line": 118
+        },
+        "BuildTwoSided": {
+          "max_count": 466,
+          "max_seconds": 65.755,
+          "time_max_min_ratio": 28.1,
+          "line": 50
+        },
+        "BuildTwoSidedF": {
+          "max_count": 59,
+          "max_seconds": 44.47,
+          "time_max_min_ratio": 1156.3,
+          "line": 51
+        },
+        "MatAssemblyBegin": {
+          "max_count": 67,
+          "max_seconds": 0.90055,
+          "time_max_min_ratio": 2.7,
+          "line": 58
+        },
+        "MatAssemblyEnd": {
+          "max_count": 67,
+          "max_seconds": 1.2963,
+          "time_max_min_ratio": 5.8,
+          "line": 59
+        },
+        "TSFunctionEval": {
+          "max_count": 1,
+          "max_seconds": 26.969,
+          "time_max_min_ratio": 1.0,
+          "line": 123
+        },
+        "TSJacobianEval": {
+          "max_count": 1,
+          "max_seconds": 91.368,
+          "time_max_min_ratio": 1.0,
+          "line": 124
+        },
+        "DMPlexJacobianFE": {
+          "max_count": 1,
+          "max_seconds": 82.799,
+          "time_max_min_ratio": 1.0,
+          "line": 89
+        }
+      },
+      "physical_binding": {
+        "main_placement_ranks": 128,
+        "observed_runtime_ranks": 128,
+        "distinct_physical_cores": 128,
+        "cpu_range": [
+          0,
+          130
+        ],
+        "socket_counts": {
+          "0": 128
+        },
+        "runtime_envelopes": 256,
+        "runtime_samples": 478,
+        "recorded_windows": [
+          {
+            "original": {
+              "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/runtime-affinity-cn12137-897589208.json",
+              "bytes": 272036,
+              "sha256": "1bcc6e26edcfbb8a344602b4fd8c4ebf8c03926a4937b73c994b188d369200ef"
+            },
+            "metadata": {
+              "schema_version": 1,
+              "host": "cn12137"
+            },
+            "envelopes": 128,
+            "samples": 238
+          },
+          {
+            "original": {
+              "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/runtime-affinity-cn12137-897589209.json",
+              "bytes": 272240,
+              "sha256": "79354f565cbcff296dd279163e12af11bf1dc7fd941a405bdeacd293104d32d3"
+            },
+            "metadata": {
+              "schema_version": 1,
+              "host": "cn12137"
+            },
+            "envelopes": 128,
+            "samples": 240
+          }
+        ],
+        "sample_seconds_after_launcher_start": [
+          1.652843657,
+          3.654445829
+        ],
+        "configured_runtime_seconds": 2.0,
+        "kernel_cpuset_status": "unknown_unreadable",
+        "isolation_policy": "native_exclusive_allocation_v1",
+        "cpu_ids_omitted_inside_range": [
+          37,
+          75,
+          113
+        ],
+        "physical_core_range": [
+          0,
+          136
+        ],
+        "physical_core_ids_omitted_inside_range": [
+          37,
+          38,
+          39,
+          77,
+          78,
+          79,
+          117,
+          118,
+          119
+        ]
+      },
+      "shared_configuration": "7dcadc1fc4c3bca70416e45495b5d3d7c27515c18a2e2fac3f71a4046d747891"
+    }
+  ],
+  "differences_from_2192106": {
+    "2192667": {
+      "complete_frozen_KSPSolve_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 257.247860852,
+        "compared": 388.173848283,
+        "compared_minus_first": 130.925987431,
+        "ratio_compared_over_first": 1.5089487896901286
+      },
+      "pre_post_hook_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 219.935777357,
+        "compared": 330.800430628,
+        "compared_minus_first": 110.86465327100001,
+        "ratio_compared_over_first": 1.5040773929702413
+      },
+      "outside_hook_but_inside_complete_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 37.31208349499997,
+        "compared": 57.37341765499997,
+        "compared_minus_first": 20.06133416,
+        "ratio_compared_over_first": 1.5376631986441693
+      },
+      "assembly_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 114.897319976,
+        "compared": 140.33917838,
+        "compared_minus_first": 25.441858403999987,
+        "ratio_compared_over_first": 1.2214312606187363
+      },
+      "ready_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 808.186110957,
+        "compared": 803.069861657,
+        "compared_minus_first": -5.116249299999936,
+        "ratio_compared_over_first": 0.9936694664376976
+      },
+      "public_process_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 1249.4262994241435,
+        "compared": 1413.1802912191488,
+        "compared_minus_first": 163.75399179500528,
+        "ratio_compared_over_first": 1.1310633463298148
+      },
+      "coarse_factor_subwindow_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192667",
+        "first": 0.384896148,
+        "compared": 0.320469526,
+        "compared_minus_first": -0.06442662199999999,
+        "ratio_compared_over_first": 0.8326129727855838
+      }
+    },
+    "2192668": {
+      "complete_frozen_KSPSolve_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 257.247860852,
+        "compared": 280.436370222,
+        "compared_minus_first": 23.18850937000002,
+        "ratio_compared_over_first": 1.0901407276748585
+      },
+      "pre_post_hook_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 219.935777357,
+        "compared": 228.835674154,
+        "compared_minus_first": 8.899896796999997,
+        "ratio_compared_over_first": 1.0404658891970708
+      },
+      "outside_hook_but_inside_complete_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 37.31208349499997,
+        "compared": 51.60069606799999,
+        "compared_minus_first": 14.288612573000023,
+        "ratio_compared_over_first": 1.3829486652739393
+      },
+      "assembly_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 114.897319976,
+        "compared": 118.232420334,
+        "compared_minus_first": 3.335100357999991,
+        "ratio_compared_over_first": 1.0290267898215262
+      },
+      "ready_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 808.186110957,
+        "compared": 805.908976748,
+        "compared_minus_first": -2.277134208999996,
+        "ratio_compared_over_first": 0.9971824135825552
+      },
+      "public_process_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 1249.4262994241435,
+        "compared": 1276.9974922379479,
+        "compared_minus_first": 27.571192813804373,
+        "ratio_compared_over_first": 1.022067082169242
+      },
+      "coarse_factor_subwindow_seconds": {
+        "first_job": "2192106",
+        "compared_job": "2192668",
+        "first": 0.384896148,
+        "compared": 0.444701432,
+        "compared_minus_first": 0.059805284000000014,
+        "ratio_compared_over_first": 1.1553803131331937
+      }
+    }
+  },
+  "three_sample_summary": {
+    "complete_frozen_KSPSolve_seconds": {
+      "values_in_job_order": [
+        257.247860852,
+        388.173848283,
+        280.436370222
+      ],
+      "count": 3,
+      "minimum": 257.247860852,
+      "median": 280.436370222,
+      "maximum": 388.173848283,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    },
+    "pre_post_hook_seconds": {
+      "values_in_job_order": [
+        219.935777357,
+        330.800430628,
+        228.835674154
+      ],
+      "count": 3,
+      "minimum": 219.935777357,
+      "median": 228.835674154,
+      "maximum": 330.800430628,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    },
+    "outside_hook_but_inside_complete_seconds": {
+      "values_in_job_order": [
+        37.31208349499997,
+        57.37341765499997,
+        51.60069606799999
+      ],
+      "count": 3,
+      "minimum": 37.31208349499997,
+      "median": 51.60069606799999,
+      "maximum": 57.37341765499997,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    },
+    "assembly_seconds": {
+      "values_in_job_order": [
+        114.897319976,
+        140.33917838,
+        118.232420334
+      ],
+      "count": 3,
+      "minimum": 114.897319976,
+      "median": 118.232420334,
+      "maximum": 140.33917838,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    },
+    "ready_seconds": {
+      "values_in_job_order": [
+        808.186110957,
+        803.069861657,
+        805.908976748
+      ],
+      "count": 3,
+      "minimum": 803.069861657,
+      "median": 805.908976748,
+      "maximum": 808.186110957,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    },
+    "public_process_seconds": {
+      "values_in_job_order": [
+        1249.4262994241435,
+        1413.1802912191488,
+        1276.9974922379479
+      ],
+      "count": 3,
+      "minimum": 1249.4262994241435,
+      "median": 1276.9974922379479,
+      "maximum": 1413.1802912191488,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    },
+    "coarse_factor_subwindow_seconds": {
+      "values_in_job_order": [
+        0.384896148,
+        0.320469526,
+        0.444701432
+      ],
+      "count": 3,
+      "minimum": 0.320469526,
+      "median": 0.384896148,
+      "maximum": 0.444701432,
+      "scope": "Descriptive three-sample summary only; no causal or distributional estimate"
+    }
+  },
+  "full_replay_report": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\comparison.json",
+    "bytes": 351619,
+    "sha256": "5be9f43a65f66829a7ff5eb25f95686938e86a4b411c27057b0e91d21c6fdbaf"
+  },
+  "original_resolution_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\original-resolution-index.json",
+    "bytes": 1006997,
+    "sha256": "ec5605058473eab9156c4993c498c8f7f4075eacb8099d747055a1d2c79cca3d"
+  },
+  "timing_csv": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\timing.csv",
+    "bytes": 1291,
+    "sha256": "9a54bddfeec4c51fb449b21c43e40bf7cef132ec94a451b97f14c0209ff96266"
+  },
+  "events_csv": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\events.csv",
+    "bytes": 9407,
+    "sha256": "5728364da31a0c8242d6422bacc9d59dccf0095478d60f2a4d410a669f399760"
+  },
+  "source_snapshots": [
+    {
+      "origin": "git 9d1c360ad75324da1ac157012a55f5d5de7ab115:src/fem/ns_exo_overlap_test.cxx",
+      "snapshot": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\ns_exo_overlap_test.cxx",
+        "bytes": 246747,
+        "sha256": "c99cb8dcf0787e2e154c5b6755e1652735b0eb0fab788744dbed99050b2847fc"
+      }
+    },
+    {
+      "origin": "git 9d1c360ad75324da1ac157012a55f5d5de7ab115:src/fem/centerline_pc.cxx",
+      "snapshot": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\centerline_pc.cxx",
+        "bytes": 72297,
+        "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8"
+      }
+    },
+    {
+      "origin": "Previously archived configured PETSc source; source inference, no new process instrumentation",
+      "original": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cold-ts-primary-source-001\\raw\\src\\ksp\\ksp\\interface\\itfunc.c",
+        "bytes": 120506,
+        "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834"
+      },
+      "snapshot": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-007\\petsc-itfunc.c",
+        "bytes": 120506,
+        "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834"
+      }
+    }
+  ],
+  "script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\numerics\\compare_closed_centerline_windows.py",
+    "bytes": 20368,
+    "sha256": "8d27020fc217d4dc948916d8a5bdb7e0de317aadc35dff46dbac71509b6d6f89"
+  },
+  "verification": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-cl128-window-controls-win-004.json",
+      "bytes": 1502,
+      "sha256": "18e73400d4e067540e0d28abf4ba3809fb0cf5153e07265fe4d4b3f4e8281054"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-cl128-window-controls-wsl-004.json",
+      "bytes": 1502,
+      "sha256": "18e73400d4e067540e0d28abf4ba3809fb0cf5153e07265fe4d4b3f4e8281054"
+    }
+  ],
+  "initial_derived_export_failure_preserved": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cl128-closed-timing-comparison-001\\tool-export-failure.json",
+    "bytes": 771,
+    "sha256": "8a042714955b91ad0c739d974bd608ddd0a31afba1f6ae9d808c8f58167fcd78"
+  },
+  "findings": [
+    "All three original accepted solves use48iterations and the same recorded inputs, normalized solver arguments, fine layout, ASM signature, CPU class and seven library witnesses.",
+    "All three independent records are retained, including the slowest sample. Extra iterations do not explain these differences; host and unmeasured operating conditions are not causally controlled.",
+    "KSPSetUp and KSPSetUpOnBlocks precede the application pre-solve timer and PETSc internal KSP_Solve event; the post-solve hook stops its timer before independent true-residual checks and reporting.",
+    "Complete minus hook includes pre-hook setup/preamble and post-timer validation/reporting/epilogue. It is not an independently measured first PC setup duration.",
+    "BENCH coarse_factor is the coarse branch subwindow after inner PCSetUp; it excludes preceding inner ASM setup and is not a total PC setup timer.",
+    "PETSc MainStage event times are per-rank maxima of cumulative nested events with rounded printing. PCSetUp, PCApply, MatSolve, factorizations and reductions must not be summed as disjoint components.",
+    "Recorded class/library equality does not measure CPU frequency, NUMA bandwidth, cache state, node load or exclusive network costs. The difference is not causally assigned to any of these.",
+    "HWM values are since-process-start high-water marks at named complete stages, not live RSS or peak memory bandwidth.",
+    "Runtime-affinity observations are finite startup samples. Different envelope/sample counts are preserved; they neither prove whole-solve continuous observation nor identify the cause of elapsed-time variation."
+  ],
+  "limitations": [
+    "Three accepted samples on three nodes; summary median/range are descriptive, not causal or distributional estimates.",
+    "No full large J/RHS export: inputs/argv/layout/added-slot count/scalar norms do not prove matrix byte identity.",
+    "No independent first-complete-PC-setup timer; event maxima/nested counts are not additive exclusive components.",
+    "Frequency, NUMA bandwidth/policy, system load, cache state and exclusive communication cost remain unmeasured.",
+    "Runtime samples are finite startup observations; kernel effective cpusets remain unknown_unreadable."
+  ],
+  "new_MPI": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "performance_cause_identified": false
+}

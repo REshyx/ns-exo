@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_root_unique_P256_geometry_submission",
+  "status": "submitted_not_admitted",
+  "native_job": "2186458",
+  "submitted_utc": "2026-11-20T00:23:50.634252+00:00",
+  "control_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002",
+  "root_review": {
+    "filename": "root-final-review.json",
+    "bytes": 10955,
+    "sha256": "1d8d2e9b481876b5e3ac88aef01bfb4e3b4ecb2e513c8a64322eb36669fef6e0"
+  },
+  "submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p256-tcp-002/submission.json",
+    "bytes": 2823,
+    "sha256": "af6c31ac10918b3c488479540b36902f6c4347845a13d2333a1ce32d2912775e"
+  },
+  "reviewed_small_control_files": 8,
+  "reviewed_immutable_fingerprints": 18,
+  "clean_source_repositories": 3,
+  "native_preview_reconstructed_and_matched": true,
+  "native_timeout_seconds": 13200,
+  "controller_timeout_seconds": 12600,
+  "new_MPI_launches_requested": 1,
+  "new_source_DMPlex_loads_requested": 0,
+  "required_reader_ranks": [128,256],
+  "required_full_comparison_pairs": 3,
+  "automatic_retry": false,
+  "initial_review_failure_preserved": "root-preflight-attempt-001.json records a missing remote independent-review.json; stopped before submission or payload scan. The exact local review was then copied and a fresh review completed.",
+  "scope": "Submission and small metadata review only. Native execution, geometry union admission, main construction, free DOF and PDE success are not inferred. P128 and P256 reader timings have different runtime profiles and are not a scaling pair."
+}

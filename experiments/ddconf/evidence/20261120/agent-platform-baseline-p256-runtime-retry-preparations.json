@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_baseline_fixed_repeat_preparation_evidence",
+  "passed": true,
+  "scope": "Installed control software, exact closed-failure replay, fresh metadata and official public/native dry-runs only. No new numerical or performance result.",
+  "baseline_APP": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+  "source_commit": "59ea21f0a5c6e9e67da7659240a1303171485444",
+  "source_branch": "codex/ddconf-baseline-p256-hand005-sampling",
+  "metadata_hand006_source_commit": "09b11aa9aa04173d8292cfbf3e738a079f538f82",
+  "final_control_SDK004": {
+    "source_index": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/source-index.json",
+      "bytes": 216677,
+      "sha256": "48bc0cc839884cca838e8ee79dbe657774dd5e9f159beae4bb668982adb63506"
+    },
+    "publication": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/publication.json",
+      "bytes": 9235,
+      "sha256": "bfe8c96f948d35964339c058f9b76d4f26f6f443c5cb4ca3cdd9a551ece5c7dd"
+    },
+    "regular_files": 580,
+    "symbolic_links": 60,
+    "readonly": true,
+    "no_B_import_without_bytecode": true,
+    "actual_ARM_python39_regressions": [
+      {
+        "test": "check-final-solver-gate.py",
+        "checks": 54,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-final-solver-gate.json",
+          "bytes": 5965,
+          "sha256": "d0eb276c0ad02395d7ffda5c7928371e730118908ea30b5076d54090847a4361"
+        },
+        "wall_seconds": 0.6033537769690156
+      },
+      {
+        "test": "check-runtime-multiwindow.py",
+        "checks": 22,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-runtime-multiwindow.json",
+          "bytes": 2486,
+          "sha256": "bae3ce403157238190c789c16c6ddc4f3ec6a253e9170af4c33d639d1bb4f67b"
+        },
+        "wall_seconds": 1.0009549141395837
+      },
+      {
+        "test": "check-large-final-audit-plan.py",
+        "checks": null,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-large-final-audit-plan.json",
+          "bytes": 3969,
+          "sha256": "4b301a918e658bce0631c71efb5a7800b9572afef43e22a866d27722c5726580"
+        },
+        "wall_seconds": 0.8833881849423051
+      },
+      {
+        "test": "check-sdk004-runtime-audit.py",
+        "checks": 22,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-sdk004-runtime-audit.json",
+          "bytes": 4177,
+          "sha256": "7f2967f34e9d3133622dac91e5b9a9be63562ffa68b94d835814519d92ae4b21"
+        },
+        "wall_seconds": 0.5198127389885485
+      },
+      {
+        "test": "check-large-runtime-audit.py",
+        "checks": 46,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-large-runtime-audit.json",
+          "bytes": 11286,
+          "sha256": "ff45b2ea1752fbb50115d22e9e7cac2f4cb314fc84bc68ab5d0557d5e61f44f8"
+        },
+        "wall_seconds": 2.3209399410989136
+      },
+      {
+        "test": "check-small-runtime-pilot.py",
+        "checks": 25,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-small-runtime-pilot.json",
+          "bytes": 2843,
+          "sha256": "5023e92de770ded442c5c9b60034e7aaa3a08be5a1be861df88ac850399149a0"
+        },
+        "wall_seconds": 0.27246047905646265
+      },
+      {
+        "test": "check-native-host-summary.py",
+        "checks": 47,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-native-host-summary.json",
+          "bytes": 4585,
+          "sha256": "60db251b2bfe350c883b80050b10e15192dd1f711e3211e51595a7367536b60a"
+        },
+        "wall_seconds": 0.17789395013824105
+      },
+      {
+        "test": "check-hand005-window.py",
+        "checks": 38,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-hand005-window.json",
+          "bytes": 3897,
+          "sha256": "59fd2303da410fbec4bf62a1178e8eaa0b30595f862926f78a44aa0ba617c830"
+        },
+        "wall_seconds": 0.3497651929501444
+      },
+      {
+        "test": "check-baseline-repeat-retry.py",
+        "checks": 15,
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/check-baseline-repeat-retry.json",
+          "bytes": 1785,
+          "sha256": "b837810662da03f948cceddafc67ff9db1e182ae0139b210d9b071da7fa529e3"
+        },
+        "wall_seconds": 0.11976903886534274
+      }
+    ]
+  },
+  "ordinary_hand006_metadata_tool": {
+    "source_index": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/hand006-plan-generator-001/source-index.json",
+      "bytes": 1452,
+      "sha256": "667e7e3dcb9f986bedad539f7f4601f31e614118ccb126b87a6991f71d9163cc"
+    },
+    "publication": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/hand006-plan-generator-001/publication.json",
+      "bytes": 723,
+      "sha256": "b7eb8659cdc59fb676578aebf6fe2070b07b9c03277e2798192da2b4e3367d01"
+    },
+    "ARM_controls": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/controls/hand006-plan-generator-001/controls.json",
+      "bytes": 1374,
+      "sha256": "cbb03302063299a76e86a8124b2ecc306690b4cd901004fa60b93f657b6c18a7"
+    }
+  },
+  "legacy_capacity_sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624",
+  "legacy_runtime_consumer_sha256": "af36efbcd7d886776fd98a7e62266f42ddbc971490d86e3e117ae54effe8fc46",
+  "legacy_formal_source_index_sha256": "87bcac75820c391d678796246b552a2ec8e6e25b7175efaef37e4e92b06b0fab",
+  "original_failed_job_ids": [
+    "2192025",
+    "2192630"
+  ],
+  "original_failures_unchanged": true,
+  "diagnosis_commit": "2294f5247dac0ac7f74b3fbae168fa59d867cd1b",
+  "closed_failure_replays": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-runtime-retry-001\\hand005-closed-proof-replay.json",
+      "bytes": 2590,
+      "sha256": "3184501eb72e64dc846b8bfeda66b6587672d006c5408da657600a424736e83b"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-runtime-retry-001\\centerline006-closed-proof-replay.json",
+      "bytes": 2149,
+      "sha256": "ad70b127e2b58809941c20a529d445e15c46d927bb440730531c2606497a4b99"
+    }
+  ],
+  "preparations": [
+    {
+      "run_id": "linear-p256-hand-005",
+      "preparation_passed": true,
+      "ready_to_review": true,
+      "observational_group": "explicit10s_separate_observation",
+      "controller": {
+        "bytes": 52190,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/final_solver_gate.py",
+        "sha256": "a399e6cadce6f3552f9b145e8275fd2fdfbcb6fc7f04b5c54ac2f0a6e6745edf"
+      },
+      "cohort": {
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+      },
+      "resources": {
+        "cores_per_rank": 1,
+        "exclusive": true,
+        "memory_mib_per_rank": 3072,
+        "ranks_per_node": 128,
+        "ucx_tls": "tcp,sm,self"
+      },
+      "deadlines": {
+        "hardware_child": 120,
+        "hardware_postprocess": 90,
+        "hardware_wrapper": 390,
+        "native": 9600,
+        "postprocess": 120,
+        "prepare": 1800,
+        "public_cli": 8400,
+        "solver_child": 7200
+      },
+      "public_command": [
+        "/usr/bin/env",
+        "DDCONF_RUNTIME_AUDIT_SECONDS=10",
+        "BENCH_PYTHON=/usr/bin/python3.9",
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/run.py",
+        "--root",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+        "--manifest",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json",
+        "run",
+        "--experiment",
+        "E5",
+        "--case",
+        "fine1-red1-cache",
+        "--method",
+        "hand",
+        "--phase",
+        "linear",
+        "--profile",
+        "controlled",
+        "--composition",
+        "multiplicative",
+        "--coarse-weight",
+        "1",
+        "--platform",
+        "szcs",
+        "--ranks",
+        "256",
+        "--threads",
+        "1",
+        "--role",
+        "formal",
+        "--campaign",
+        "large-stabmetric-v1-tcp-001",
+        "--run-id",
+        "linear-p256-hand-005",
+        "--timeout",
+        "7200"
+      ],
+      "actual_preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/preparation.json",
+        "bytes": 52704,
+        "sha256": "5f358a21b4578c47a9599dbf0ae086fbb90a15268b8bd4ad24ca5c560e26ea1f"
+      },
+      "root_review_request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/root-review-request.json",
+        "bytes": 3538,
+        "sha256": "10e71261c0be046f8ef7e14172aee3456aa1c66a6e2e30107910c7e5ee325a16"
+      },
+      "review_bundle": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/review-bundle.json",
+        "bytes": 8306,
+        "sha256": "791e591623e9c234cf5f2f9c3026999628e36b6f38cda33a6074e63a9f68f553"
+      },
+      "native_preview": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/native-preview.json",
+        "bytes": 6704,
+        "sha256": "1a075a6e00a6408f2a5027b115ca0d0bdaf2aaa08ab9495d9c020ea9f17e7ba3"
+      },
+      "public_preview": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/public-preview.json",
+        "bytes": 35879,
+        "sha256": "cc4295144e68613d7fe6ba0e6cd5da5ca5bf3c9f6ed49e383e5d6b4eccaebbd3"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005.request.json",
+        "bytes": 6428,
+        "sha256": "602f3f1f1422005be7e0c3b5f179467897fc5eec7ec07add20d01a98b2f9cf30"
+      },
+      "final_plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand005-runtime10-001/final-audit-plan.json",
+        "bytes": 70863,
+        "sha256": "7ac51cb8a2bb1beca63261b399923985b989d711ca391dd17ed9059acbf24960"
+      },
+      "future_runtime_observation": null,
+      "future_numerical_acceptance": null,
+      "future_performance_qualification": null,
+      "actual_main_executed_by_preparation": false
+    },
+    {
+      "run_id": "linear-p256-centerline-006",
+      "preparation_passed": true,
+      "ready_to_review": true,
+      "observational_group": "explicit2s_original_group",
+      "controller": {
+        "bytes": 52190,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/final_solver_gate.py",
+        "sha256": "a399e6cadce6f3552f9b145e8275fd2fdfbcb6fc7f04b5c54ac2f0a6e6745edf"
+      },
+      "cohort": {
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+      },
+      "resources": {
+        "cores_per_rank": 1,
+        "exclusive": true,
+        "memory_mib_per_rank": 3072,
+        "ranks_per_node": 128,
+        "ucx_tls": "tcp,sm,self"
+      },
+      "deadlines": {
+        "hardware_child": 120,
+        "hardware_postprocess": 90,
+        "hardware_wrapper": 390,
+        "native": 9600,
+        "postprocess": 120,
+        "prepare": 1800,
+        "public_cli": 8400,
+        "solver_child": 7200
+      },
+      "public_command": [
+        "/usr/bin/env",
+        "DDCONF_RUNTIME_AUDIT_SECONDS=2",
+        "BENCH_PYTHON=/usr/bin/python3.9",
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/run.py",
+        "--root",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+        "--manifest",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json",
+        "run",
+        "--experiment",
+        "E5",
+        "--case",
+        "fine1-red1-cache",
+        "--method",
+        "centerline",
+        "--phase",
+        "linear",
+        "--profile",
+        "controlled",
+        "--composition",
+        "multiplicative",
+        "--coarse-weight",
+        "1",
+        "--platform",
+        "szcs",
+        "--ranks",
+        "256",
+        "--threads",
+        "1",
+        "--role",
+        "formal",
+        "--campaign",
+        "large-stabmetric-v1-tcp-001",
+        "--run-id",
+        "linear-p256-centerline-006",
+        "--timeout",
+        "7200"
+      ],
+      "actual_preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-006/preparation.json",
+        "bytes": 52715,
+        "sha256": "8d4ea367e8975a6060434aa74a66d5109b2f99ee5da88389ac839bec87b5cad6"
+      },
+      "root_review_request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-006/root-review-request.json",
+        "bytes": 3598,
+        "sha256": "a6c491f8bed2fc6395b4d76c4bcf9de0e22c4331220e66f2961b348f16831cd0"
+      },
+      "review_bundle": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-006/review-bundle.json",
+        "bytes": 8388,
+        "sha256": "368728fc40ee6215152dba6e5940d4ff5e1a68a2e16fdfd0f85aabc0d1be1bab"
+      },
+      "native_preview": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-006/native-preview.json",
+        "bytes": 6767,
+        "sha256": "40a8782d75e84314cf6a9c506921048bcb64b82324510ed958f4cb2d7258ae3c"
+      },
+      "public_preview": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-006/public-preview.json",
+        "bytes": 35896,
+        "sha256": "f2b790ba23a7c7b7291452b0a564d4356506da1e2d878a08a911c04f1c85350d"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-006.request.json",
+        "bytes": 6719,
+        "sha256": "740ae8bdcb7082438a4952056d5dc4cf9fd7c64d3c09e4e8ccf20b86fc8bd6e5"
+      },
+      "final_plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-centerline006-runtime2-001/final-audit-plan.json",
+        "bytes": 75444,
+        "sha256": "87279ce2e5a5e728ff0be8c1cbbbdeab08f7a6f9e4ddf3fdab6eb462c926b5be"
+      },
+      "future_runtime_observation": null,
+      "future_numerical_acceptance": null,
+      "future_performance_qualification": null,
+      "actual_main_executed_by_preparation": false
+    },
+    {
+      "run_id": "linear-p256-hand-006",
+      "preparation_passed": true,
+      "ready_to_review": true,
+      "observational_group": "ordinary_default2s_original_group",
+      "controller": {
+        "bytes": 48588,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/experiments/ddconf/final_solver_gate.py",
+        "sha256": "6ba58c7183ed0399ba7d850163b27a37e2fc0f14f3b28e6493e2cd54f0157729"
+      },
+      "cohort": {
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+      },
+      "resources": {
+        "cores_per_rank": 1,
+        "exclusive": true,
+        "memory_mib_per_rank": 3072,
+        "ranks_per_node": 128,
+        "ucx_tls": "tcp,sm,self"
+      },
+      "deadlines": {
+        "hardware_child": 120,
+        "hardware_postprocess": 90,
+        "hardware_wrapper": 390,
+        "native": 9600,
+        "postprocess": 120,
+        "prepare": 1800,
+        "public_cli": 8400,
+        "solver_child": 7200
+      },
+      "public_command": [
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/run.py",
+        "--root",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+        "--manifest",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json",
+        "run",
+        "--experiment",
+        "E5",
+        "--case",
+        "fine1-red1-cache",
+        "--method",
+        "hand",
+        "--phase",
+        "linear",
+        "--profile",
+        "controlled",
+        "--composition",
+        "multiplicative",
+        "--coarse-weight",
+        "1",
+        "--platform",
+        "szcs",
+        "--ranks",
+        "256",
+        "--threads",
+        "1",
+        "--role",
+        "formal",
+        "--campaign",
+        "large-stabmetric-v1-tcp-001",
+        "--run-id",
+        "linear-p256-hand-006",
+        "--timeout",
+        "7200"
+      ],
+      "actual_preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/preparation.json",
+        "bytes": 51599,
+        "sha256": "7819004c3daf30973beeea1a07ea53b722dbca8b830d445caf26d96a68b393bc"
+      },
+      "root_review_request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/root-review-request.json",
+        "bytes": 3325,
+        "sha256": "d575416d1ff6fdf5f029670609df469b7b6199cea8c9beeee3f8f38478202ebc"
+      },
+      "review_bundle": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/review-bundle.json",
+        "bytes": 8226,
+        "sha256": "3f4d34caf7d5c3bc700ccb39357f0426d1dbefd8d24a01b30ff33a74938ded44"
+      },
+      "native_preview": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/native-preview.json",
+        "bytes": 6584,
+        "sha256": "ba2d4432084190e6685295c3ccf12bbd2f6a079391f32ba3841601c958c2f086"
+      },
+      "public_preview": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/public-preview.json",
+        "bytes": 35879,
+        "sha256": "a3103d81783fefc30c4e200a87caa7af1572d42219e8d8433baea62f9340e8bc"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006.request.json",
+        "bytes": 6484,
+        "sha256": "e9208c636c946695d9b1e98b1a20254e583102251eefc6ebfb475eded72d061d"
+      },
+      "final_plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand006-default2-001/final-audit-plan.json",
+        "bytes": 78735,
+        "sha256": "18816c69834ca16d18dc254ff445ee0b753a3dfa53de7d6e6d470366fd34e044"
+      },
+      "future_runtime_observation": null,
+      "future_numerical_acceptance": null,
+      "future_performance_qualification": null,
+      "actual_main_executed_by_preparation": false
+    }
+  ],
+  "local_source_controls": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\hand005-window-controls-win-004.json",
+      "bytes": 3773,
+      "sha256": "67ab3b8687aa72785ff978ec080c503e42f0006debb797c3fba2781b15b31f73"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\hand005-window-controls-wsl-004.json",
+      "bytes": 3851,
+      "sha256": "9c4421a5f5c8a71fc72c528100301ff462713939962a228fd76b4c3d673fa716"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\hand005-window-legacy-final-controls-001.json",
+      "bytes": 5933,
+      "sha256": "82ef993252fbf4177d4b076a9fa48d3753f02a407ad396514b0f6daa637963a6"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-metadata-win-002.json",
+      "bytes": 1770,
+      "sha256": "1e5e89623630ed2491af315e9b7fe90023131d7e88986c6fc20dfbae11b29448"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-metadata-wsl-002.json",
+      "bytes": 1762,
+      "sha256": "127b504693074a8969179d1f433105ac0603e2fcfae45aa7d384f26b0dc257ef"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-hand006-controls-win-001.json",
+      "bytes": 1374,
+      "sha256": "cbb03302063299a76e86a8124b2ecc306690b4cd901004fa60b93f657b6c18a7"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-hand006-controls-wsl-001.json",
+      "bytes": 1374,
+      "sha256": "cbb03302063299a76e86a8124b2ecc306690b4cd901004fa60b93f657b6c18a7"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-runtime-retry-001\\operator-metadata-controls-001\\result.json",
+      "bytes": 2146,
+      "sha256": "9b1dda50ff997aa27e32d14f01f60ed782844f95cc17ccbbcfd4f2868fc46aad"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-hand006-repeat-001\\operator-metadata-controls-001\\result.json",
+      "bytes": 730,
+      "sha256": "88c81264e8dfdae5e60fd198e073f3e4e6876b82712864b96df8369135c149cc"
+    }
+  ],
+  "root_only_operator_sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-baseline-fixed-retry-review-sdk004.py",
+      "bytes": 2107,
+      "sha256": "a4039944d041a1e9d4ad13b6c7e7523d0ab14cec877c4bde26a1dba923eb7440"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-baseline-fixed-retry-review-sdk004-remote.py",
+      "bytes": 10068,
+      "sha256": "ae3662105a310d4e30e0ed8cce3ec1b37d367bea6068f4ce6a8ea92a6e34af7d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-submit-baseline-fixed-retries-sdk004.py",
+      "bytes": 10035,
+      "sha256": "e16beeffc4d1ccffc0fe6b41626d14b49a8aea64412c658cfe3d9b4492171d2f"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-baseline-hand006-sdk003-review.py",
+      "bytes": 2103,
+      "sha256": "2ec2a128f8848233989878e55d3710348844c2632bdbb2893d558e2b16e4f8b4"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-baseline-hand006-sdk003-review-remote.py",
+      "bytes": 10703,
+      "sha256": "a9566365f959b8f671fd28b116a981db77f43d35ead02e35412f84e029ec875f"
+    }
+  ],
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-runtime-retry-001\\closed-preparation-originals-002\\index.json",
+      "bytes": 38308,
+      "sha256": "deaefdf541f85ecb1969fb093653b45c1b9a3a4e7f4ae17915a403507a769f47"
+    },
+    "tar": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\baseline-repeat-runtime-retry-001\\closed-preparation-originals-002\\originals.tar.gz",
+      "bytes": 240847,
+      "sha256": "27a9f5fa5d8e2211f9865fa46c477a11c2223cb80985289033e5a029ffdfdd7b"
+    },
+    "all_records_sha_verified": true,
+    "files": 118,
+    "total_bytes": 3663567,
+    "resolver": "Each original remote_path resolves to this local archive/member; hash and length before use.",
+    "excluded": "Any later broker/native/main execution"
+  },
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "formal_numerical_acceptance": null,
+  "performance_qualification": null,
+  "limits": [
+    "Main10s observation must not be pooled with original2s timings.",
+    "Declared/default2s is not observed2s; actual main launcher and all256runtime records remain required.",
+    "Launcher forwarding preflights explicitly mocked allocation and intercepted MPI before execution.",
+    "Official prepare verifies source/cache through its original public path; no cache or certificate rewritten.",
+    "Root alone reviews, arms the existing event broker and submits; subsequent job observations are outside this evidence."
+  ]
+}

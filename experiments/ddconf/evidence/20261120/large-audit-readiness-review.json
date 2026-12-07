@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_audit_readiness_review",
+  "role": "validation",
+  "passed": true,
+  "scope": "read-only small evidence replay, explicit execution contract and bounded synthetic counterexamples; no new MPI/PDE/large success",
+  "auditor_sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_run_audit.py",
+      "bytes": 61539,
+      "sha256": "2706af9394641c82b49ce5bb9c3f7ed6c7d920eef570f9ab3771b12d5bd6199e"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_batch_audit.py",
+      "bytes": 9837,
+      "sha256": "3bfe1ec6989d7f8230f289001c87c4a42e2a5cfe767ceda21e821e9d5fc8a835"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-run-audit.py",
+      "bytes": 16110,
+      "sha256": "27c6aea16f5ec54c979082ccb2b77ed42a4b009dcded9556b11f177cfef4eafa"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-batch-audit.py",
+      "bytes": 8951,
+      "sha256": "187fc84292e63547c68ee9b5edec8b152f50de906fc37587b710beb3d582ad2a"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-centerline-audit-identity.py",
+      "bytes": 9536,
+      "sha256": "f5643d02cec05bf9b15f616ebf8ab3fdad1a14d2bf652768e2c20858629efecb"
+    }
+  ],
+  "reviewed_numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+  "reviewed_actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+  "checks": {
+    "numerical_and_snes": {
+      "passed": true,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\large-audit-readiness-regression-final.json",
+        "bytes": 4833,
+        "sha256": "aa25c989f979898b69a7d32b98815a0ee576d236e20016c1a6f14ff0315f6f78"
+      },
+      "synthetic_failure_count": 28,
+      "synthetic_failures": [
+        "forged-passed-residual",
+        "forged-displayed-target",
+        "iteration-cap-reason",
+        "invented-convergence-reason",
+        "nan-residual",
+        "nan-estimated-residual",
+        "missing-linear-solve",
+        "raw-log-disagrees-with-json",
+        "deadline-not-math-failure",
+        "unmeasured-dynamic-ksp-tolerance",
+        "stale-final-admission",
+        "wrong-frozen-halfstep",
+        "wrong-frozen-shift",
+        "ras-claimed-coarse-composition",
+        "relaxed-actual-argv-cannot-replace-profile-target",
+        "two-steps",
+        "one-rejection",
+        "wrong-endpoint",
+        "nan-solution",
+        "failed-ts",
+        "missing-all-snes-reasons",
+        "missing-zero-iteration-startup-reason",
+        "masked-negative-snes-reason",
+        "snes-iteration-limit-not-norm-convergence",
+        "snes-user-convergence-unmeasured",
+        "malformed-snes-reason",
+        "snes-newton-counter-disagrees",
+        "outer-ksp-counter-disagrees"
+      ],
+      "three_step_positive_is_synthetic": true
+    },
+    "batch_and_transfer": {
+      "passed": true,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\large-batch-audit-fixtures-final.json",
+        "bytes": 9960,
+        "sha256": "273dca6d69f6fc29e45293711f833be34e2ba68dfce0f663a8d47755620a357d"
+      },
+      "synthetic_failure_count": 15,
+      "synthetic_failures": [
+        "missing-run-kept",
+        "wrong-expected-role",
+        "wrong-cohort-binary",
+        "wrong-final-admission",
+        "wrong-actual-layout",
+        "copied-execution-not-new-repeat",
+        "duplicate-plan-id",
+        "remote-count-arithmetic",
+        "remote-byte-arithmetic",
+        "snap-unresolved-disagree",
+        "generic-path-not-owner-p1",
+        "nonfinite-snap",
+        "wrong-bbox-rank-count",
+        "invalid-barycentric-weight",
+        "missing-transfer-kept-unknown"
+      ],
+      "nonzero_projection_is_reported_not_zero_gated": true
+    },
+    "graph_identity": {
+      "passed": true,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\identity-fixtures-readiness-final.json",
+        "bytes": 5827,
+        "sha256": "3d11c929aeca3d92b9c73c1e26ac6178a36b4646d732518804f0ccd6ff415ad2"
+      },
+      "synthetic_identity_cases": 16,
+      "synthetic_layout_checks": 8
+    },
+    "public_audit_cli": {
+      "passed": true,
+      "scope": "C5 small archived mesh/linear only",
+      "plan": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\large-audit-readiness-small-plan.json",
+        "bytes": 1506,
+        "sha256": "896abe2830a10f640178e5d4e46e3b4f3cddaa70c9631b3ff3238a5e179367ae"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\large-audit-readiness-small-cli-final.json",
+        "bytes": 42443,
+        "sha256": "687296745e339e72f3dbdeb5b441ea4a5216ea82b262db3f7ce2b929c02fec5f"
+      },
+      "coverage": {
+        "planned": 2,
+        "independently_accepted": 2,
+        "fully_accepted": 2
+      }
+    },
+    "default_exodus_replay": {
+      "passed": true,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\large-audit-readiness-default-exodus-final.json",
+        "bytes": 18988,
+        "sha256": "146a18611701b862791cff0c0226ecc8a2de9917864f3766a9be7a1bd40c0515"
+      },
+      "runs": [
+        {
+          "run_id": "frozen-exodus",
+          "phase": "linear",
+          "passed": true
+        }
+      ]
+    }
+  },
+  "actual_old_small_transfer_replay": {
+    "scope": "parser/source binding to an existing tiny independent tetra coarse measurement, no new solve or big-hand success",
+    "parsed": {
+      "applicable": true,
+      "complete": true,
+      "errors": [],
+      "remote": [
+        {
+          "moved_vertices": "1291",
+          "queries": "677",
+          "repaired": "0",
+          "unresolved": "1291",
+          "request_bytes": "18956",
+          "response_bytes": "73116",
+          "bytes": "92072",
+          "bbox_logical_bytes": "576",
+          "counts_logical_bytes": "48",
+          "comm_max_seconds": "0.005348956",
+          "total_max_seconds": "0.006692246",
+          "bbox_ranks": "4"
+        }
+      ],
+      "assembly": [
+        {
+          "owner_rows": "1",
+          "vertex_p1": "1",
+          "owned_vertices": "2176",
+          "snapped_vertices": "1291",
+          "max_snap": "0.03201302261814426",
+          "min_weight": "-5.859289522551589e-09"
+        }
+      ],
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.064480244",
+          "weight": "1"
+        }
+      ],
+      "wrap_centroid_exact": [
+        {
+          "exact": 1432,
+          "total": 1432,
+          "remaining": 0
+        }
+      ],
+      "wrap_centroid_after_nearest_unassigned": [
+        0
+      ],
+      "scope": "local/halo nearest support, global exact repair, then remaining local projection; no global coarse-domain membership proof",
+      "limitations": [
+        "Unresolved exact repairs retain local nearest projection when a support exists; this can depend on partition.",
+        "Nonzero projection is reported, not a new zero-projection acceptance threshold.",
+        "These are interpolation-build statistics, not per-Krylov-iteration timings."
+      ]
+    },
+    "sources": [
+      {
+        "recorded": {
+          "path": "src/fem/mesh_transfer.cxx",
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8",
+          "bytes": 18319
+        },
+        "reviewed": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\mesh_transfer.cxx",
+          "bytes": 18319,
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+        }
+      },
+      {
+        "recorded": {
+          "path": "src/fem/mesh_transfer_remote.cxx",
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16",
+          "bytes": 14330
+        },
+        "reviewed": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\mesh_transfer_remote.cxx",
+          "bytes": 14330,
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\transfer-diagnostics-real-y30\\run.json",
+        "bytes": 46299,
+        "sha256": "8d3d042ba3939b0db8ea12b30d7baf31cbe0e504a9250b832bc204ff2f24739c"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\transfer-diagnostics-real-y30\\result.json",
+        "bytes": 69785,
+        "sha256": "f0b6579b97f4e173f1a5ae21aefb9f2abd5261a7d8b6bc2a671d7fc64d732a54"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\transfer-diagnostics-real-y30\\solve.log",
+        "bytes": 12334,
+        "sha256": "bb031290cda44457adcfc67505a547d72d3b67a6207bb7abd30a42eaa0fd9e59"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\transfer-diagnostics-real-y30\\options.txt",
+        "bytes": 3315,
+        "sha256": "5ca4bfd7680a08a2609c2aa3d1d994743681f5780e59b0cceb59fa26bebc36b0"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\transfer-diagnostics-real-y30\\index.json",
+        "bytes": 1325,
+        "sha256": "a0690dd0d1664dd061a384a4c5d196be5290a2fb5afcb8c4d9beddf7c1977396"
+      }
+    ]
+  },
+  "petsc_source_review": {
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\large-audit-readiness-source-review.json",
+      "bytes": 2651,
+      "sha256": "f1b034ff3c06431e011f75e1ffb201ed50591704b7cd86312e0362e93b4f5ec7"
+    },
+    "schema_version": 1,
+    "scope": "read-only current PETSc source candidates and reviewed line anchors; actual binary identity is bound separately by run/build receipts",
+    "source_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/interface/itcl.c",
+        "bytes": 37254,
+        "sha256": "a46ae9f79f24957463163137ac644836f9bf5ff8f76f6d1df2040898b699446c"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/interface/itfunc.c",
+        "bytes": 120506,
+        "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/asm/asm.c",
+        "bytes": 76651,
+        "sha256": "301f3ba7ef6fc713d175721d36e2d380384d41d1771abc832eb08e194b4b446b"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/shell/shellpc.c",
+        "bytes": 36567,
+        "sha256": "ae7f2889300c7bea3be5dbaeb35dca7172193bce7012491ba720fccc9ef06e26"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/snes/interface/snes.c",
+        "bytes": 244038,
+        "sha256": "c4514beb4091c87aef7c9fc126dd153264ea056676e4d91e126f0ebceb90d989"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/include/petscsnes.h",
+        "bytes": 76168,
+        "sha256": "ca561d2509ee9821f0134059e6f7e6325e8751244f06f0f63bc7fd1ecd0aec98"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/impls/bdf/bdf.c",
+        "bytes": 19643,
+        "sha256": "b5cd4f61fd7015784811165c07c07bbe0194df0c14d81a06aa2324436db93fd4"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/adapt/interface/tsadapt.c",
+        "bytes": 46983,
+        "sha256": "e4858271bbcb1b51b3caa8710200edfa3dc2c17f707aa43d27a22230adc8dfbe"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/interface/ts.c",
+        "bytes": 225427,
+        "sha256": "6fb3fb2dd2627c61b6bdc656b8e1f2395754ee8c157e11703ae2b3ed3906d1d6"
+      }
+    ],
+    "anchors": {
+      "prefix_view": "itcl.c:546",
+      "view_every_solve": "itfunc.c:982",
+      "asm_first_rank0_block": "asm.c:39-49",
+      "shell_requires_custom_view": "shellpc.c:284",
+      "snes_reasons": "snes.c:4676-4685",
+      "snes_cumulative_iterations": "bdf.c:204-214",
+      "bdf2_startup_halfstep": "bdf.c:233",
+      "bdf_full_step": "bdf.c:274",
+      "reject_negative_stage": "tsadapt.c:1092-1098",
+      "fresh_counter_reset": "ts.c:4182-4187"
+    }
+  },
+  "limitations": [
+    "There is no actual three-step trajectory in this evidence; SNES positives/failures are synthetic protocol fixtures.",
+    "No new formal P128/P256 mesh/linear/transient result is inferred.",
+    "Runtime defaults without child object views remain source-inferred, separate from options intent and actual BENCH observations.",
+    "Same coarse geometry/counts do not prove same transfer/RAP operator; remaining local nearest projection may depend on partition."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_coarse_cache_original_failed_attempt",
+  "job_id": "2190199",
+  "passed": false,
+  "native_outcome": "FAILED",
+  "classification": "fixture_log_event_initialization_before_first_cache_case",
+  "numerical_outcome": "not_evaluated",
+  "api_case_qualified": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "expected_negative_accepted": false,
+  "source_commit": "5d65c7c101f4497818ab34c14eb8ecfedf6d6190",
+  "candidate_source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+  "candidate_numerical_sources_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+  "native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/independent-observation-001/native-001.stdout",
+    "bytes": 4290,
+    "sha256": "273e01d1d9dbac50623ef7d9805cb358b139fc7a462dd2bb11037894e0e9f7a1"
+  },
+  "native_state": {
+    "state": "FAILED",
+    "exit_code": 10001,
+    "job_exit_code": 1,
+    "start": "2026-11-20T07:48:39Z",
+    "end": "2026-11-20T07:49:15Z",
+    "hosts": [
+      "cn19538"
+    ],
+    "requested_limit_seconds": 900
+  },
+  "root_review": {
+    "scope": "ROOT reviewed/uniquely submitted; exact original review lives in raw index"
+  },
+  "submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/submissions/coarse-cache-lifecycle-001/submission.json",
+    "bytes": 2879,
+    "sha256": "8ac254c06e39df484700742bca04751515d2eeafbccbdeee152b7d282fa33e95"
+  },
+  "scheduler_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/submissions/coarse-cache-lifecycle-001/scheduler.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "actual_MPI": {
+    "launched_layouts": [
+      1
+    ],
+    "startup_rank_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p1/launch/rank-placement/rank-000000.json",
+      "bytes": 3246,
+      "sha256": "2aaf3eb8674dedb2867a6ef2d1756f6fc29ddc42a2005c900311cc45ad03fa5c"
+    },
+    "runtime_affinity": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p1/launch/runtime-affinity-cn19538-897580471.json",
+      "bytes": 2958,
+      "sha256": "9c3a0ba339f26292afe59597c6278628c81cf52c1b56ec796a85d178d5368f1b"
+    },
+    "production_cache_cases_reached": 0,
+    "P2_P4_attempted": false,
+    "full_launch_evidence_present": false
+  },
+  "actual_error": {
+    "original_log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p1/process.log",
+      "bytes": 8366,
+      "sha256": "2c029f1fa8003d93c2b214a54d5646642cd4f73163c347cad507c6b71c2930e1"
+    },
+    "petsc_code": 56,
+    "message": "Actual factor events are required, not inferred",
+    "location": "Events::Init, qualifier line186, before RunCase",
+    "mpi_abort_observed": true,
+    "reason_is_not_distinct_post_or_future_fine_expected_negative": true
+  },
+  "missing_original_finals": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/execution/native-execution.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/execution/batch/validation.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p1/result.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p1/independent-check.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p1/launch/launch-evidence.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p2/result.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p2/independent-check.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p2/launch/launch-evidence.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p4/result.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p4/independent-check.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/runs/ddconf/coarse-cache-lifecycle-001/p4/launch/launch-evidence.json",
+      "exists": false
+    }
+  ],
+  "compute_wrapper_cleanup_and_post_closure": "unknown_missing_after_MPI_abort; not synthesized",
+  "readonly_after_failure": {
+    "shared_source_build_dependency_files_unchanged_now": false,
+    "scope": "login-side immutable files only; does not replace missing aborted compute closure",
+    "does_not_replace_aborted_compute_closure": true
+  },
+  "source_diagnosis": {
+    "public_header": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscmat.h",
+      "sha256": "f89c304d3e348fd00e2cf2f8e430384563399f4c3857cc53df77088b436aad71",
+      "line": 375,
+      "declaration": "PETSC_EXTERN PetscErrorCode MatInitializePackage(void);"
+    },
+    "current_source": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/interface/dlregismat.c",
+      "sha256": "b29c0c30a68300a24d4e2b4eee3e203977ae449c7b3c62d1b3d0ab5232b54303",
+      "initializer_line": 151,
+      "factor_event_registration_lines": [
+        195,
+        196,
+        206
+      ]
+    },
+    "mechanism": "MatCreate lazily initializes matrix package; this fixture asked event IDs before creating the first Mat",
+    "minimal_proposed_fix": "Explicit public MatInitializePackage before event lookup in a new fixture/SDK only; all event/trueR gates retained",
+    "historical_full_PETSc_source_inventory_not_proven": true
+  },
+  "archive": {
+    "local_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-cache-2190199-failed-001",
+    "remote_index": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-evidence-20261120/native-failed-2190199-001/index.json",
+    "index_bytes": 204366,
+    "index_sha256": "d322ac4ed384533d9008e75221a0a6eaa215924b857a231dd2988eaf88d82fe1",
+    "raw_tar_bytes": 1978713,
+    "raw_tar_sha256": "3fd19fb9c426303c01966df953783fe41200d74efa278c310b39a68c1a8f6b4b",
+    "files": 505,
+    "file_bytes": 8363341,
+    "all_505_local_hashes_verified": true,
+    "old_attempt_unmodified": true
+  },
+  "new_submissions": 0,
+  "new_cancellations": 0,
+  "automatic_retry": false
+}

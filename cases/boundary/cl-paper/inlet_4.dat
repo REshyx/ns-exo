@@ -1,6 +1,6 @@
 # Inlet velocity multiplier vs time.
 # Format:  time  scale
-#   u_inlet(t) = exo_profile * (-inlet_scale) * scale(t)
+# u = exo_profile * inlet_scale * scale(t)  (no hidden minus in the code; negative table values mean inflow along the stored normal)
 # Linear interpolation; clamp outside the table.
 #
 # HiBFlow-like ramp: scale = min(t, 1)

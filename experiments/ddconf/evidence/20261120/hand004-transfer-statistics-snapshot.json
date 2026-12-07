@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_hand004_transfer_statistical_source_review",
+  "scope": "In-flight hand004 source semantics and immutable monitor snapshot only; no KSP/native-final/PDE/performance acceptance",
+  "job_id": "2187523",
+  "run_id": "linear-p128-hand-004",
+  "native_state_at_snapshot": "RUNNING",
+  "snapshot_started_ns": 1795145239453493945,
+  "snapshot_finished_ns": 1795145239503197697,
+  "source_contract_reviewed": true,
+  "raw_originals": [
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-004/independent-observation-001/query-018.json",
+      "bytes": 1798,
+      "sha256": "bb972cea0284bf682708e05f13fc0d05a40213c4711d0cbde6db8e5144540a37"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-004/independent-observation-001/native-018.stdout",
+      "bytes": 5160,
+      "sha256": "bb56e5d6d8f76cad1b810453edcff0bc297a54df216025ccb2345281383ab777"
+    }
+  ],
+  "local_raw_archive": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\hand004-transfer-snapshot-001",
+  "source_files": [
+    {
+      "path": "src/fem/mesh_transfer.cxx",
+      "bytes": 18319,
+      "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8",
+      "comparison_to_remote_APP_source": "exact_sha_equal_read_only"
+    },
+    {
+      "path": "src/fem/mesh_transfer_remote.cxx",
+      "bytes": 14330,
+      "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16",
+      "comparison_to_remote_APP_source": "exact_sha_equal_read_only"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "bytes": 59730,
+      "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c",
+      "comparison_to_remote_APP_source": "exact_sha_equal_read_only"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 238205,
+      "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+      "comparison_to_remote_APP_source": "exact_sha_equal_read_only"
+    }
+  ],
+  "frozen_application": {
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "raw_lines": [
+    "BENCH mesh fine_cells=37563960 fine_dofs=23151328 coarse_cells=156679 coarse_dofs=71611 fine_layout=40dbe21c9f9b220a",
+    "BENCH transfer_remote moved_vertices=1954135 queries=2277189 repaired=868 unresolved=1953267 request_bytes=63761292 response_bytes=245936412 bytes=309697704 bbox_logical_bytes=780288 counts_logical_bytes=65024 comm_max_seconds=3.04586843 total_max_seconds=3.10867656 bbox_ranks=128",
+    "BENCH transfer_assembly owner_rows=1 vertex_p1=1 owned_vertices=7183990 snapped_vertices=1953267 max_snap=0.21091888430858333 min_weight=-5.8542091174729194e-09",
+    "BENCH transfer coarse_dofs=71611 uncorrected_fine_rows=362970 wall_s=21.750948546 weight=1"
+  ],
+  "mesh": {
+    "fine_cells": 37563960,
+    "fine_dofs": 23151328,
+    "coarse_cells": 156679,
+    "coarse_dofs": 71611,
+    "fine_layout": "40dbe21c9f9b220a"
+  },
+  "remote": {
+    "moved_vertices": 1954135,
+    "queries": 2277189,
+    "repaired": 868,
+    "unresolved": 1953267,
+    "request_bytes": 63761292,
+    "response_bytes": 245936412,
+    "bytes": 309697704,
+    "bbox_logical_bytes": 780288,
+    "counts_logical_bytes": 65024,
+    "comm_max_seconds": 3.04586843,
+    "total_max_seconds": 3.10867656,
+    "bbox_ranks": 128
+  },
+  "assembly": {
+    "owner_rows": 1,
+    "vertex_p1": 1,
+    "owned_vertices": 7183990,
+    "snapped_vertices": 1953267,
+    "max_snap": 0.21091888430858333,
+    "min_weight": -5.854209117472919e-09
+  },
+  "transfer": {
+    "coarse_dofs": 71611,
+    "uncorrected_fine_rows": 362970,
+    "wall_s": 21.750948546,
+    "weight": 1
+  },
+  "actual_coarse_dimension": {
+    "value": 71611,
+    "evidence": [
+      "coarse global VecGetSize",
+      "interpolation E column MatGetSize"
+    ],
+    "scope": "free coarse algebraic DOFs after boundary constraints; not a static vertex upper bound"
+  },
+  "semantics": {
+    "owner_vertices": "unique fine global-section owners with at least one free DOF; fully constrained points excluded, halo copies not counted",
+    "moved_vertices": "unique owner points initially displaced by local NEAREST >1e-12, or initially lacking local support; not MPI repartition movements",
+    "queries": "logical point-target-rank pairs after remote bbox filtering; repeated point IDs and failed exact hits allowed",
+    "repaired": "unique owner point accepted from first exact responder; subsequent exact replies not counted",
+    "unresolved": "moved minus repaired, not an independent global-outside oracle",
+    "snapped_vertices": "same owner-point set, displacement still >1e-12 after remote repair",
+    "max_snap": "max of retained local owned+halo NEAREST displacement in declared case coordinate units; not global minimum or Hausdorff error",
+    "uncorrected_fine_rows": "global numeric-zero rows of assembled E over all free u/p algebraic rows; not vertex count, not fine essential rows, no actual field breakdown",
+    "payload_bytes": "logical request/response payload sum; MPI wire overhead and algorithm not measured",
+    "nested_timing": "remote windows included in transfer, transfer included in ready; maxima may occur on different ranks; do not sum or subtract as independent phases"
+  },
+  "counter_identities_checked": {
+    "moved_minus_repaired_equals_unresolved": true,
+    "unresolved_equals_observed_snapped_for_this_run": true,
+    "E_columns_equals_global_coarse_Vec_size": true,
+    "payload_sizes_28_and108_bytes_per_query_pair": true
+  },
+  "descriptive_fractions_only": {
+    "snapped_over_counted_owned_vertices": 0.27189166465988956,
+    "zero_E_rows_over_fine_free_rows": 0.01567815029876472,
+    "repaired_over_initially_moved_vertices": 0.0004441863023793136
+  },
+  "not_measured": [
+    "independent global coarse-domain containment for this37M mesh",
+    "global nearest support distances",
+    "actual E zero-row u/p or boundary split",
+    "selected-support/RAP operator identity across partitions",
+    "linear convergence or speedup",
+    "Steiner-TET benefit versus ordinary interior points"
+  ],
+  "future_minimum_panels": [
+    "independent global containment oracle and same-coarse-mesh cross-P support comparison",
+    "coarse boundary-space zero-row classification as separate ablation",
+    "fixed-PLC equal interior budget ordinary/centerline/same-point constrained-edge 3D coarse meshes",
+    "exact shared-polyhedral-domain panel separate from real fine versus simplified coarse PLC panel",
+    "hybrid centerline interior budget fractions0,1/2,1 with quality/failure counterexamples and actual DOF/factor costs"
+  ],
+  "PDE_passed": null,
+  "performance_qualified": null,
+  "new_MPI": 0,
+  "new_native_queries_for_this_review": 0,
+  "APP_or_frozen_SDK_changed": false,
+  "limitations": [
+    "Counts alone do not prove a global domain mismatch or predict KSP convergence.",
+    "Current fallback retains a local support when remote exact repair fails; global nearest is unimplemented.",
+    "Current PETSc candidate sources explain API behavior; no immutable complete historical source inventory is claimed."
+  ]
+}

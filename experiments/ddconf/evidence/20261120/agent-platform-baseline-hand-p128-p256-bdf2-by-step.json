@@ -1,0 +1,1798 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_baseline_hand_closed_BDF2_same_build_cross_P",
+  "passed": true,
+  "scope": "Closed original strict acceptance cited; observational timing/work comparison only, no new qualification",
+  "method": "hand",
+  "runs": [
+    {
+      "ranks": 128,
+      "job_id": "2192038",
+      "run_id": "transient-p128-hand-001",
+      "hosts": [
+        "cn12104"
+      ],
+      "provenance": {
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+      },
+      "comparison_group": "4581939dacd9966c30e1a708947f4155493b7f033fabb68aeda3e1166e73ea98",
+      "original_mesh": {
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "fine_layout": "40dbe21c9f9b220a"
+      },
+      "coarse_workload": {
+        "cells": 156679,
+        "count_source": "BENCH mesh",
+        "counts_kind": "tetrahedra_and_3d_free_dofs",
+        "dofs": 71611,
+        "geometry": {
+          "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+          "scope": "provided manual coarse mesh bytes",
+          "status": "known_input_geometry"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 156679,
+          "coarse_dofs": 71611
+        }
+      },
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/transient-p128-hand-001/independent-observation-2192038/formal-final.json",
+        "bytes": 38988,
+        "sha256": "ec1f72645b59c1fe90d9f75654f955190853c2b948dce6a6ba671229ade0cb66"
+      },
+      "original_native": {
+        "bytes": 4282,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/transient-p128-hand-001/independent-observation-2192038/native-20261120T133339209840Z.stdout",
+        "sha256": "1c134cc094bb72d5a321b2714825243a5a924b5b661fbffa0982ab3848979501"
+      },
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-hand-001/solve.log",
+        "bytes": 120294,
+        "sha256": "39b45a843bd80578196e4dead77c98d3513f5495492264ae05d510685ad53883"
+      },
+      "original_controller_execution": {
+        "bytes": 83608,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/transient-p128-hand-001/execution/solver-execution.json",
+        "sha256": "6ac2c3d61bd558e7b839405f50e2a89af8f505b7a62ccb398ee592b6382bb79e"
+      },
+      "ready_seconds": 926.179590367,
+      "ready_scope": "Original construction readiness outside TSSolve",
+      "TSSolve_seconds": 8428.483097617,
+      "first_IJacobian": {
+        "kind": "IJacobian",
+        "begin_line": 1146,
+        "begin_monitor_wall_seconds": 70.461,
+        "accepted_step": 1,
+        "snes_call": 1,
+        "end_line": 1147,
+        "end_monitor_wall_seconds": 5934.006,
+        "reported_callback_elapsed_seconds": 5861.465,
+        "between_timing_messages_seconds": 5863.545,
+        "precision_seconds": 0.001
+      },
+      "complete_initial_system_assembly_seconds": null,
+      "public_process_seconds": 9393.1205171349,
+      "outer_command_windows": [
+        {
+          "command_number": 1,
+          "wall_seconds": 72.280683940975,
+          "passed": true,
+          "role": "other_original_controller_command",
+          "scope": "Original bounded subprocess window; not an exclusive solver-phase component"
+        },
+        {
+          "command_number": 2,
+          "wall_seconds": 9473.489106656983,
+          "passed": true,
+          "role": "public_CLI",
+          "scope": "Original bounded subprocess window; not an exclusive solver-phase component"
+        }
+      ],
+      "accepted": 3,
+      "rejected": 0,
+      "end_time": 0.003,
+      "total_Newton_iterations": 14,
+      "total_Krylov_iterations": 135,
+      "steps": [
+        {
+          "accepted_step": 1,
+          "physical_start": 0.0,
+          "physical_end": 0.001,
+          "accepted": true,
+          "rejected": 0,
+          "rejection_scope": "Derived per-step zero from original nonnegative global rejected=0",
+          "monitor_interval_seconds": 7048.786,
+          "SNES_Newton_iterations": [
+            4,
+            2
+          ],
+          "SNES_reasons": [
+            "CONVERGED_FNORM_ABS",
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "KSP_iterations": [
+            15,
+            15,
+            10,
+            7,
+            8,
+            9
+          ],
+          "total_Krylov_iterations": 64,
+          "KSP_hook_sum_seconds": 420.069344926,
+          "IFunction": {
+            "count": 9,
+            "sum_of_reported_rounded_callback_seconds": 148.398
+          },
+          "IJacobian": {
+            "count": 6,
+            "sum_of_reported_rounded_callback_seconds": 6290.596
+          },
+          "coarse_setup_windows": [
+            {
+              "line": 1148,
+              "wall_seconds": 6.852368762,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1164,
+              "wall_seconds": 1.896421712,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1177,
+              "wall_seconds": 1.944952934,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1190,
+              "wall_seconds": 1.796189897,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1207,
+              "wall_seconds": 1.713039832,
+              "accepted_step": 1,
+              "snes_call": 2,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1219,
+              "wall_seconds": 1.816613143,
+              "accepted_step": 1,
+              "snes_call": 2,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            }
+          ],
+          "coarse_setup_window_sum_seconds": 16.01958628,
+          "start_marker_line": 1141,
+          "end_marker_line": 1287
+        },
+        {
+          "accepted_step": 2,
+          "physical_start": 0.001,
+          "physical_end": 0.002,
+          "accepted": true,
+          "rejected": 0,
+          "rejection_scope": "Derived per-step zero from original nonnegative global rejected=0",
+          "monitor_interval_seconds": 844.568,
+          "SNES_Newton_iterations": [
+            5
+          ],
+          "SNES_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "KSP_iterations": [
+            10,
+            9,
+            8,
+            8,
+            7
+          ],
+          "total_Krylov_iterations": 42,
+          "KSP_hook_sum_seconds": 249.676728384,
+          "IFunction": {
+            "count": 6,
+            "sum_of_reported_rounded_callback_seconds": 94.219
+          },
+          "IJacobian": {
+            "count": 5,
+            "sum_of_reported_rounded_callback_seconds": 421.263
+          },
+          "coarse_setup_windows": [
+            {
+              "line": 1294,
+              "wall_seconds": 1.880776745,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1307,
+              "wall_seconds": 1.69431923,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1319,
+              "wall_seconds": 1.823729477,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1331,
+              "wall_seconds": 1.731173918,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1343,
+              "wall_seconds": 1.885690709,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            }
+          ],
+          "coarse_setup_window_sum_seconds": 9.015690079,
+          "start_marker_line": 1287,
+          "end_marker_line": 1411
+        },
+        {
+          "accepted_step": 3,
+          "physical_start": 0.002,
+          "physical_end": 0.003,
+          "accepted": true,
+          "rejected": 0,
+          "rejection_scope": "Derived per-step zero from original nonnegative global rejected=0",
+          "monitor_interval_seconds": 535.117,
+          "SNES_Newton_iterations": [
+            3
+          ],
+          "SNES_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "KSP_iterations": [
+            7,
+            11,
+            11
+          ],
+          "total_Krylov_iterations": 29,
+          "KSP_hook_sum_seconds": 163.390767275,
+          "IFunction": {
+            "count": 4,
+            "sum_of_reported_rounded_callback_seconds": 64.036
+          },
+          "IJacobian": {
+            "count": 3,
+            "sum_of_reported_rounded_callback_seconds": 257.637
+          },
+          "coarse_setup_windows": [
+            {
+              "line": 1418,
+              "wall_seconds": 1.861266269,
+              "accepted_step": 3,
+              "snes_call": 4,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1430,
+              "wall_seconds": 1.836226038,
+              "accepted_step": 3,
+              "snes_call": 4,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 1443,
+              "wall_seconds": 1.779403729,
+              "accepted_step": 3,
+              "snes_call": 4,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            }
+          ],
+          "coarse_setup_window_sum_seconds": 5.476896036,
+          "start_marker_line": 1411,
+          "end_marker_line": 1512
+        }
+      ],
+      "ksp_solves": [
+        {
+          "composition": "multiplicative",
+          "solve": 1,
+          "iterations": 15,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.4058848352590062,
+          "estimated_residual": 3.72401283442765e-05,
+          "true_residual": 3.724012834540631e-05,
+          "true_relative": 9.175047971832298e-05,
+          "target": 4.0588483525900625e-05,
+          "passed": 1,
+          "independent_target": 4.0588483525900625e-05,
+          "true_target_passed": true,
+          "line": 1155,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 145.897328517,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 2,
+          "iterations": 15,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.2484150324347956,
+          "estimated_residual": 2.4199019530784643e-05,
+          "true_residual": 2.419901952340673e-05,
+          "true_relative": 9.741366811108152e-05,
+          "target": 2.484150324347956e-05,
+          "passed": 1,
+          "independent_target": 2.484150324347956e-05,
+          "true_target_passed": true,
+          "line": 1170,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 73.412402915,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 3,
+          "iterations": 10,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.23033447117903566,
+          "estimated_residual": 1.573317111894033e-05,
+          "true_residual": 1.5733171118943973e-05,
+          "true_relative": 6.830576004715683e-05,
+          "target": 2.3033447117903568e-05,
+          "passed": 1,
+          "independent_target": 2.3033447117903568e-05,
+          "true_target_passed": true,
+          "line": 1183,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 2,
+          "hook_wall_seconds": 56.08496351,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 4,
+          "iterations": 7,
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": 0.0003163282294551562,
+          "estimated_residual": 8.387720518758571e-07,
+          "true_residual": 8.387720518758641e-07,
+          "true_relative": 0.0026515877299998335,
+          "target": 1e-06,
+          "passed": 1,
+          "independent_target": 1e-06,
+          "true_target_passed": true,
+          "line": 1195,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 3,
+          "hook_wall_seconds": 44.524317118,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 5,
+          "iterations": 8,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 55.34089862334649,
+          "estimated_residual": 0.004455377640746236,
+          "true_residual": 0.004455377640770564,
+          "true_relative": 8.05078658207944e-05,
+          "target": 0.005534089862334649,
+          "passed": 1,
+          "independent_target": 0.005534089862334649,
+          "true_target_passed": true,
+          "line": 1212,
+          "accepted_step": 1,
+          "snes_call": 2,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 48.354471041,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 6,
+          "iterations": 9,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.9256061517586838,
+          "estimated_residual": 7.478721920802482e-05,
+          "true_residual": 7.478721920901482e-05,
+          "true_relative": 8.07981008627876e-05,
+          "target": 9.256061517586838e-05,
+          "passed": 1,
+          "independent_target": 9.256061517586838e-05,
+          "true_target_passed": true,
+          "line": 1224,
+          "accepted_step": 1,
+          "snes_call": 2,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 51.795861825,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 7,
+          "iterations": 10,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 424.97205926259454,
+          "estimated_residual": 0.03189071894994524,
+          "true_residual": 0.03189071895033465,
+          "true_relative": 7.504191923975184e-05,
+          "target": 0.042497205926259454,
+          "passed": 1,
+          "independent_target": 0.042497205926259454,
+          "true_target_passed": true,
+          "line": 1300,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 54.932166488,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 8,
+          "iterations": 9,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 37.0422691862853,
+          "estimated_residual": 0.0032920188613535235,
+          "true_residual": 0.0032920188613510637,
+          "true_relative": 8.887195449057197e-05,
+          "target": 0.0037042269186285306,
+          "passed": 1,
+          "independent_target": 0.0037042269186285306,
+          "true_target_passed": true,
+          "line": 1312,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 51.889437489,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 9,
+          "iterations": 8,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 6.621137098540922,
+          "estimated_residual": 0.00046226867279665416,
+          "true_residual": 0.0004622686727967174,
+          "true_relative": 6.98171123655763e-05,
+          "target": 0.0006621137098540923,
+          "passed": 1,
+          "independent_target": 0.0006621137098540923,
+          "true_target_passed": true,
+          "line": 1324,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 2,
+          "hook_wall_seconds": 49.17080442,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 10,
+          "iterations": 8,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.665738844144256,
+          "estimated_residual": 3.564094946894596e-05,
+          "true_residual": 3.564094946894592e-05,
+          "true_relative": 5.353593196857692e-05,
+          "target": 6.657388441442561e-05,
+          "passed": 1,
+          "independent_target": 6.657388441442561e-05,
+          "true_target_passed": true,
+          "line": 1336,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 3,
+          "hook_wall_seconds": 48.542155878,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 11,
+          "iterations": 7,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.05859552524672635,
+          "estimated_residual": 5.125314484771388e-06,
+          "true_residual": 5.1253144847715355e-06,
+          "true_relative": 8.746938376591955e-05,
+          "target": 5.8595525246726356e-06,
+          "passed": 1,
+          "independent_target": 5.8595525246726356e-06,
+          "true_target_passed": true,
+          "line": 1348,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 4,
+          "hook_wall_seconds": 45.142164109,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 12,
+          "iterations": 7,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 59.200755329106556,
+          "estimated_residual": 0.003994305175824593,
+          "true_residual": 0.003994305175827643,
+          "true_relative": 6.747051036127252e-05,
+          "target": 0.005920075532910656,
+          "passed": 1,
+          "independent_target": 0.005920075532910656,
+          "true_target_passed": true,
+          "line": 1423,
+          "accepted_step": 3,
+          "snes_call": 4,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 45.616660293,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 13,
+          "iterations": 11,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 1.201038498443928,
+          "estimated_residual": 8.119741103147286e-05,
+          "true_residual": 8.119741103151299e-05,
+          "true_relative": 6.760600191976593e-05,
+          "target": 0.0001201038498443928,
+          "passed": 1,
+          "independent_target": 0.0001201038498443928,
+          "true_target_passed": true,
+          "line": 1436,
+          "accepted_step": 3,
+          "snes_call": 4,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 59.001267789,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 14,
+          "iterations": 11,
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": 0.011670914516071221,
+          "estimated_residual": 8.736087529258328e-07,
+          "true_residual": 8.736087529260383e-07,
+          "true_relative": 7.485349598980021e-05,
+          "target": 1.1670914516071221e-06,
+          "passed": 1,
+          "independent_target": 1.1670914516071221e-06,
+          "true_target_passed": true,
+          "line": 1449,
+          "accepted_step": 3,
+          "snes_call": 4,
+          "newton_iteration": 2,
+          "hook_wall_seconds": 58.772839193,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        }
+      ],
+      "snes_calls": [
+        {
+          "call": 1,
+          "accepted_step": 1,
+          "begin_line": 1144,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 0.405885,
+              "printed_function_norm_upper_bound": null,
+              "line": 1144,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 0.248415,
+              "printed_function_norm_upper_bound": null,
+              "line": 1160,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 0.230334,
+              "printed_function_norm_upper_bound": null,
+              "line": 1173,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 3,
+              "printed_function_norm": 0.000316328,
+              "printed_function_norm_upper_bound": null,
+              "line": 1186,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 4,
+              "printed_function_norm": 8.39094e-07,
+              "printed_function_norm_upper_bound": null,
+              "line": 1198,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "newton_iterations": 4,
+          "end_line": 1200,
+          "source_role": "BDF2 startup subsolve 1"
+        },
+        {
+          "call": 2,
+          "accepted_step": 1,
+          "begin_line": 1203,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 55.3409,
+              "printed_function_norm_upper_bound": null,
+              "line": 1203,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 0.925606,
+              "printed_function_norm_upper_bound": null,
+              "line": 1215,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 0.00332307,
+              "printed_function_norm_upper_bound": null,
+              "line": 1227,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            5,
+            6
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "newton_iterations": 2,
+          "end_line": 1229,
+          "source_role": "BDF2 startup subsolve 2"
+        },
+        {
+          "call": 3,
+          "accepted_step": 2,
+          "begin_line": 1290,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 424.972,
+              "printed_function_norm_upper_bound": null,
+              "line": 1290,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 37.0423,
+              "printed_function_norm_upper_bound": null,
+              "line": 1303,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 6.62114,
+              "printed_function_norm_upper_bound": null,
+              "line": 1315,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 3,
+              "printed_function_norm": 0.665739,
+              "printed_function_norm_upper_bound": null,
+              "line": 1327,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 4,
+              "printed_function_norm": 0.0585955,
+              "printed_function_norm_upper_bound": null,
+              "line": 1339,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 5,
+              "printed_function_norm": 0.00198323,
+              "printed_function_norm_upper_bound": null,
+              "line": 1351,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "newton_iterations": 5,
+          "end_line": 1353,
+          "source_role": "post-startup BDF2 step"
+        },
+        {
+          "call": 4,
+          "accepted_step": 3,
+          "begin_line": 1414,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 59.2008,
+              "printed_function_norm_upper_bound": null,
+              "line": 1414,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 1.20104,
+              "printed_function_norm_upper_bound": null,
+              "line": 1426,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 0.0116709,
+              "printed_function_norm_upper_bound": null,
+              "line": 1439,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 3,
+              "printed_function_norm": 7.24049e-06,
+              "printed_function_norm_upper_bound": null,
+              "line": 1452,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            12,
+            13,
+            14
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "newton_iterations": 3,
+          "end_line": 1454,
+          "source_role": "post-startup BDF2 step"
+        }
+      ]
+    },
+    {
+      "ranks": 256,
+      "job_id": "2188282",
+      "run_id": "transient-p256-hand-001",
+      "hosts": [
+        "cn12193",
+        "cn12194"
+      ],
+      "provenance": {
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+      },
+      "comparison_group": "4581939dacd9966c30e1a708947f4155493b7f033fabb68aeda3e1166e73ea98",
+      "original_mesh": {
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "fine_layout": "807af72d70e48512"
+      },
+      "coarse_workload": {
+        "cells": 156679,
+        "count_source": "BENCH mesh",
+        "counts_kind": "tetrahedra_and_3d_free_dofs",
+        "dofs": 71611,
+        "geometry": {
+          "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+          "scope": "provided manual coarse mesh bytes",
+          "status": "known_input_geometry"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 156679,
+          "coarse_dofs": 71611
+        }
+      },
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-hand-001/independent-observation-001/transient-final-001.json",
+        "bytes": 39039,
+        "sha256": "cb0652dc1c6b49d004932cd52bbf8a3c1671d108a32f398afa9579429d9d3358"
+      },
+      "original_native": {
+        "bytes": 4768,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-hand-001/independent-observation-001/native-083.stdout",
+        "sha256": "31032f8c2abfa45679a8f2a73dd0852a3d94dbc137b7bd5d1836cc6d1506ff4b"
+      },
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001/solve.log",
+        "bytes": 185102,
+        "sha256": "8ed5a3cd920ecb170edd382025dcbe2f793d820582dc3f2067f06d743cee9b90"
+      },
+      "original_controller_execution": {
+        "bytes": 86733,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/transient-p256-hand-001/execution/solver-execution.json",
+        "sha256": "f964e442c94f835417b3dddde27f143f1d3abc86b7581a64c58fbc57dcc688e3"
+      },
+      "ready_seconds": 1506.79812557,
+      "ready_scope": "Original construction readiness outside TSSolve",
+      "TSSolve_seconds": 2869.562233678,
+      "first_IJacobian": {
+        "kind": "IJacobian",
+        "begin_line": 2042,
+        "begin_monitor_wall_seconds": 36.786,
+        "accepted_step": 1,
+        "snes_call": 1,
+        "end_line": 2043,
+        "end_monitor_wall_seconds": 1686.494,
+        "reported_callback_elapsed_seconds": 1649.039,
+        "between_timing_messages_seconds": 1649.708,
+        "precision_seconds": 0.001
+      },
+      "complete_initial_system_assembly_seconds": null,
+      "public_process_seconds": 4403.551465787925,
+      "outer_command_windows": [
+        {
+          "command_number": 1,
+          "wall_seconds": 19.408088458003476,
+          "passed": true,
+          "role": "other_original_controller_command",
+          "scope": "Original bounded subprocess window; not an exclusive solver-phase component"
+        },
+        {
+          "command_number": 2,
+          "wall_seconds": 4475.4872447731905,
+          "passed": true,
+          "role": "public_CLI",
+          "scope": "Original bounded subprocess window; not an exclusive solver-phase component"
+        }
+      ],
+      "accepted": 3,
+      "rejected": 0,
+      "end_time": 0.003,
+      "total_Newton_iterations": 14,
+      "total_Krylov_iterations": 137,
+      "steps": [
+        {
+          "accepted_step": 1,
+          "physical_start": 0.0,
+          "physical_end": 0.001,
+          "accepted": true,
+          "rejected": 0,
+          "rejection_scope": "Derived per-step zero from original nonnegative global rejected=0",
+          "monitor_interval_seconds": 2211.942,
+          "SNES_Newton_iterations": [
+            4,
+            2
+          ],
+          "SNES_reasons": [
+            "CONVERGED_FNORM_ABS",
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "KSP_iterations": [
+            15,
+            16,
+            10,
+            7,
+            8,
+            9
+          ],
+          "total_Krylov_iterations": 65,
+          "KSP_hook_sum_seconds": 162.136093528,
+          "IFunction": {
+            "count": 9,
+            "sum_of_reported_rounded_callback_seconds": 71.12
+          },
+          "IJacobian": {
+            "count": 6,
+            "sum_of_reported_rounded_callback_seconds": 1843.021
+          },
+          "coarse_setup_windows": [
+            {
+              "line": 2044,
+              "wall_seconds": 7.820773217,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2060,
+              "wall_seconds": 3.87296807,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2073,
+              "wall_seconds": 4.400040035,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2086,
+              "wall_seconds": 2.337958347,
+              "accepted_step": 1,
+              "snes_call": 1,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2103,
+              "wall_seconds": 2.194721887,
+              "accepted_step": 1,
+              "snes_call": 2,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2115,
+              "wall_seconds": 2.502371876,
+              "accepted_step": 1,
+              "snes_call": 2,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            }
+          ],
+          "coarse_setup_window_sum_seconds": 23.128833432,
+          "start_marker_line": 2037,
+          "end_marker_line": 2183
+        },
+        {
+          "accepted_step": 2,
+          "physical_start": 0.001,
+          "physical_end": 0.002,
+          "accepted": true,
+          "rejected": 0,
+          "rejection_scope": "Derived per-step zero from original nonnegative global rejected=0",
+          "monitor_interval_seconds": 404.982,
+          "SNES_Newton_iterations": [
+            5
+          ],
+          "SNES_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "KSP_iterations": [
+            10,
+            10,
+            8,
+            7,
+            8
+          ],
+          "total_Krylov_iterations": 43,
+          "KSP_hook_sum_seconds": 103.764552171,
+          "IFunction": {
+            "count": 6,
+            "sum_of_reported_rounded_callback_seconds": 46.416
+          },
+          "IJacobian": {
+            "count": 5,
+            "sum_of_reported_rounded_callback_seconds": 196.083
+          },
+          "coarse_setup_windows": [
+            {
+              "line": 2190,
+              "wall_seconds": 2.27853713,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2203,
+              "wall_seconds": 2.060807764,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2216,
+              "wall_seconds": 1.985796959,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2228,
+              "wall_seconds": 1.895858753,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2240,
+              "wall_seconds": 2.999329907,
+              "accepted_step": 2,
+              "snes_call": 3,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            }
+          ],
+          "coarse_setup_window_sum_seconds": 11.220330513,
+          "start_marker_line": 2183,
+          "end_marker_line": 2308
+        },
+        {
+          "accepted_step": 3,
+          "physical_start": 0.002,
+          "physical_end": 0.003,
+          "accepted": true,
+          "rejected": 0,
+          "rejection_scope": "Derived per-step zero from original nonnegative global rejected=0",
+          "monitor_interval_seconds": 252.625,
+          "SNES_Newton_iterations": [
+            3
+          ],
+          "SNES_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "KSP_iterations": [
+            7,
+            11,
+            11
+          ],
+          "total_Krylov_iterations": 29,
+          "KSP_hook_sum_seconds": 67.404783796,
+          "IFunction": {
+            "count": 4,
+            "sum_of_reported_rounded_callback_seconds": 31.021
+          },
+          "IJacobian": {
+            "count": 3,
+            "sum_of_reported_rounded_callback_seconds": 117.885
+          },
+          "coarse_setup_windows": [
+            {
+              "line": 2315,
+              "wall_seconds": 2.058444691,
+              "accepted_step": 3,
+              "snes_call": 4,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2327,
+              "wall_seconds": 2.012367403,
+              "accepted_step": 3,
+              "snes_call": 4,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            },
+            {
+              "line": 2340,
+              "wall_seconds": 1.988989292,
+              "accepted_step": 3,
+              "snes_call": 4,
+              "scope": "Printed setup subwindow, not an independently counted factorization"
+            }
+          ],
+          "coarse_setup_window_sum_seconds": 6.059801386,
+          "start_marker_line": 2308,
+          "end_marker_line": 2409
+        }
+      ],
+      "ksp_solves": [
+        {
+          "composition": "multiplicative",
+          "solve": 1,
+          "iterations": 15,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.4058848352590062,
+          "estimated_residual": 3.990838943798554e-05,
+          "true_residual": 3.990838942870817e-05,
+          "true_relative": 9.832441609512594e-05,
+          "target": 4.0588483525900625e-05,
+          "passed": 1,
+          "independent_target": 4.0588483525900625e-05,
+          "true_target_passed": true,
+          "line": 2051,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 41.795194086,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 2,
+          "iterations": 16,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.24841508436091464,
+          "estimated_residual": 1.3169211749737416e-05,
+          "true_residual": 1.3169211756424633e-05,
+          "true_relative": 5.301293112012268e-05,
+          "target": 2.4841508436091465e-05,
+          "passed": 1,
+          "independent_target": 2.4841508436091465e-05,
+          "true_target_passed": true,
+          "line": 2066,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 34.67794893,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 3,
+          "iterations": 10,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.23033513302789396,
+          "estimated_residual": 1.578838358996315e-05,
+          "true_residual": 1.578838358995951e-05,
+          "true_relative": 6.854526872393154e-05,
+          "target": 2.3033513302789397e-05,
+          "passed": 1,
+          "independent_target": 2.3033513302789397e-05,
+          "true_target_passed": true,
+          "line": 2079,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 2,
+          "hook_wall_seconds": 24.020890143,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 4,
+          "iterations": 7,
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": 0.0003163537802768203,
+          "estimated_residual": 8.351333126418003e-07,
+          "true_residual": 8.35133312641804e-07,
+          "true_relative": 0.0026398714499666605,
+          "target": 1e-06,
+          "passed": 1,
+          "independent_target": 1e-06,
+          "true_target_passed": true,
+          "line": 2091,
+          "accepted_step": 1,
+          "snes_call": 1,
+          "newton_iteration": 3,
+          "hook_wall_seconds": 19.101701443,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 5,
+          "iterations": 8,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 55.340898620079024,
+          "estimated_residual": 0.005088560769024051,
+          "true_residual": 0.005088560768970889,
+          "true_relative": 9.1949370101566e-05,
+          "target": 0.005534089862007902,
+          "passed": 1,
+          "independent_target": 0.005534089862007902,
+          "true_target_passed": true,
+          "line": 2108,
+          "accepted_step": 1,
+          "snes_call": 2,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 20.802872107,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 6,
+          "iterations": 9,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.9256588325755883,
+          "estimated_residual": 7.587510295023956e-05,
+          "true_residual": 7.587510295055508e-05,
+          "true_relative": 8.196875596102433e-05,
+          "target": 9.256588325755884e-05,
+          "passed": 1,
+          "independent_target": 9.256588325755884e-05,
+          "true_target_passed": true,
+          "line": 2120,
+          "accepted_step": 1,
+          "snes_call": 2,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 21.737486819,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 7,
+          "iterations": 10,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 424.9720879790648,
+          "estimated_residual": 0.03507156345193414,
+          "true_residual": 0.03507156345201984,
+          "true_relative": 8.252674574182282e-05,
+          "target": 0.04249720879790648,
+          "passed": 1,
+          "independent_target": 0.04249720879790648,
+          "true_target_passed": true,
+          "line": 2196,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 23.094761815,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 8,
+          "iterations": 10,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 37.04256063480016,
+          "estimated_residual": 0.0017515730477829197,
+          "true_residual": 0.0017515730477755316,
+          "true_relative": 4.728542027761416e-05,
+          "target": 0.0037042560634800163,
+          "passed": 1,
+          "independent_target": 0.0037042560634800163,
+          "true_target_passed": true,
+          "line": 2209,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 23.090725465,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 9,
+          "iterations": 8,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 6.622022673551751,
+          "estimated_residual": 0.00036948258465141997,
+          "true_residual": 0.00036948258465138966,
+          "true_relative": 5.579603134357981e-05,
+          "target": 0.0006622022673551751,
+          "passed": 1,
+          "independent_target": 0.0006622022673551751,
+          "true_target_passed": true,
+          "line": 2221,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 2,
+          "hook_wall_seconds": 19.713319441,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 10,
+          "iterations": 7,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.6659899577026397,
+          "estimated_residual": 6.561197515128593e-05,
+          "true_residual": 6.56119751512853e-05,
+          "true_relative": 9.85179647116851e-05,
+          "target": 6.659899577026398e-05,
+          "passed": 1,
+          "independent_target": 6.659899577026398e-05,
+          "true_target_passed": true,
+          "line": 2233,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 3,
+          "hook_wall_seconds": 18.035412873,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 11,
+          "iterations": 8,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 0.058680836597573734,
+          "estimated_residual": 2.9269602075948397e-06,
+          "true_residual": 2.9269602075947504e-06,
+          "true_relative": 4.987931967752094e-05,
+          "target": 5.8680836597573736e-06,
+          "passed": 1,
+          "independent_target": 5.8680836597573736e-06,
+          "true_target_passed": true,
+          "line": 2245,
+          "accepted_step": 2,
+          "snes_call": 3,
+          "newton_iteration": 4,
+          "hook_wall_seconds": 19.830332577,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 12,
+          "iterations": 7,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 59.200780209863375,
+          "estimated_residual": 0.004171890649803396,
+          "true_residual": 0.004171890649803022,
+          "true_relative": 7.047019709898939e-05,
+          "target": 0.005920078020986338,
+          "passed": 1,
+          "independent_target": 0.005920078020986338,
+          "true_target_passed": true,
+          "line": 2320,
+          "accepted_step": 3,
+          "snes_call": 4,
+          "newton_iteration": 0,
+          "hook_wall_seconds": 18.134401203,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 13,
+          "iterations": 11,
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": 1.2009846364545176,
+          "estimated_residual": 8.033657534050368e-05,
+          "true_residual": 8.033657534051804e-05,
+          "true_relative": 6.689225898649575e-05,
+          "target": 0.00012009846364545176,
+          "passed": 1,
+          "independent_target": 0.00012009846364545176,
+          "true_target_passed": true,
+          "line": 2333,
+          "accepted_step": 3,
+          "snes_call": 4,
+          "newton_iteration": 1,
+          "hook_wall_seconds": 24.558315047,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": 14,
+          "iterations": 11,
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": 0.011661212885393804,
+          "estimated_residual": 8.774929404786792e-07,
+          "true_residual": 8.774929404785246e-07,
+          "true_relative": 7.524885696732491e-05,
+          "target": 1.1661212885393805e-06,
+          "passed": 1,
+          "independent_target": 1.1661212885393805e-06,
+          "true_target_passed": true,
+          "line": 2346,
+          "accepted_step": 3,
+          "snes_call": 4,
+          "newton_iteration": 2,
+          "hook_wall_seconds": 24.712067546,
+          "full_KSPSolve_seconds": null,
+          "time_scope": "Original pre/post-solve hook window; not full KSPSolve/setup duration"
+        }
+      ],
+      "snes_calls": [
+        {
+          "call": 1,
+          "accepted_step": 1,
+          "begin_line": 2040,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 0.405885,
+              "printed_function_norm_upper_bound": null,
+              "line": 2040,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 0.248415,
+              "printed_function_norm_upper_bound": null,
+              "line": 2056,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 0.230335,
+              "printed_function_norm_upper_bound": null,
+              "line": 2069,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 3,
+              "printed_function_norm": 0.000316354,
+              "printed_function_norm_upper_bound": null,
+              "line": 2082,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 4,
+              "printed_function_norm": 8.35468e-07,
+              "printed_function_norm_upper_bound": null,
+              "line": 2094,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "newton_iterations": 4,
+          "end_line": 2096,
+          "source_role": "BDF2 startup subsolve 1"
+        },
+        {
+          "call": 2,
+          "accepted_step": 1,
+          "begin_line": 2099,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 55.3409,
+              "printed_function_norm_upper_bound": null,
+              "line": 2099,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 0.925659,
+              "printed_function_norm_upper_bound": null,
+              "line": 2111,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 0.003326,
+              "printed_function_norm_upper_bound": null,
+              "line": 2123,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            5,
+            6
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "newton_iterations": 2,
+          "end_line": 2125,
+          "source_role": "BDF2 startup subsolve 2"
+        },
+        {
+          "call": 3,
+          "accepted_step": 2,
+          "begin_line": 2186,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 424.972,
+              "printed_function_norm_upper_bound": null,
+              "line": 2186,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 37.0426,
+              "printed_function_norm_upper_bound": null,
+              "line": 2199,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 6.62202,
+              "printed_function_norm_upper_bound": null,
+              "line": 2212,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 3,
+              "printed_function_norm": 0.66599,
+              "printed_function_norm_upper_bound": null,
+              "line": 2224,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 4,
+              "printed_function_norm": 0.0586808,
+              "printed_function_norm_upper_bound": null,
+              "line": 2236,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 5,
+              "printed_function_norm": 0.00198919,
+              "printed_function_norm_upper_bound": null,
+              "line": 2248,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "newton_iterations": 5,
+          "end_line": 2250,
+          "source_role": "post-startup BDF2 step"
+        },
+        {
+          "call": 4,
+          "accepted_step": 3,
+          "begin_line": 2311,
+          "norms": [
+            {
+              "iteration": 0,
+              "printed_function_norm": 59.2008,
+              "printed_function_norm_upper_bound": null,
+              "line": 2311,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 1,
+              "printed_function_norm": 1.20098,
+              "printed_function_norm_upper_bound": null,
+              "line": 2323,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 2,
+              "printed_function_norm": 0.0116612,
+              "printed_function_norm_upper_bound": null,
+              "line": 2336,
+              "precision": "printed short monitor, not an independent exact norm"
+            },
+            {
+              "iteration": 3,
+              "printed_function_norm": 7.2313e-06,
+              "printed_function_norm_upper_bound": null,
+              "line": 2349,
+              "precision": "printed short monitor, not an independent exact norm"
+            }
+          ],
+          "ksp_solve_ids": [
+            12,
+            13,
+            14
+          ],
+          "whole_SNESSolve_seconds": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "newton_iterations": 3,
+          "end_line": 2351,
+          "source_role": "post-startup BDF2 step"
+        }
+      ]
+    }
+  ],
+  "pair": {
+    "p128_job": "2192038",
+    "p256_job": "2188282",
+    "method": "hand",
+    "same_build_profile_inputs_runtime_contract": true,
+    "TSSolve_time_ratio_p128_over_p256": 2.9372017092704663,
+    "steps": [
+      {
+        "step": 1,
+        "observed_monitor_interval_ratio_p128_over_p256": 3.1866956728521814,
+        "newton_p128": 6,
+        "newton_p256": 6,
+        "ksp_iterations_p128": [
+          15,
+          15,
+          10,
+          7,
+          8,
+          9
+        ],
+        "ksp_iterations_p256": [
+          15,
+          16,
+          10,
+          7,
+          8,
+          9
+        ],
+        "iteration_work_matches": false
+      },
+      {
+        "step": 2,
+        "observed_monitor_interval_ratio_p128_over_p256": 2.0854457728985483,
+        "newton_p128": 5,
+        "newton_p256": 5,
+        "ksp_iterations_p128": [
+          10,
+          9,
+          8,
+          8,
+          7
+        ],
+        "ksp_iterations_p256": [
+          10,
+          10,
+          8,
+          7,
+          8
+        ],
+        "iteration_work_matches": false
+      },
+      {
+        "step": 3,
+        "observed_monitor_interval_ratio_p128_over_p256": 2.1182266204849083,
+        "newton_p128": 3,
+        "newton_p256": 3,
+        "ksp_iterations_p128": [
+          7,
+          11,
+          11
+        ],
+        "ksp_iterations_p256": [
+          7,
+          11,
+          11
+        ],
+        "iteration_work_matches": true
+      }
+    ],
+    "coarse_workload_p128": {
+      "cells": 156679,
+      "count_source": "BENCH mesh",
+      "counts_kind": "tetrahedra_and_3d_free_dofs",
+      "dofs": 71611,
+      "geometry": {
+        "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "scope": "provided manual coarse mesh bytes",
+        "status": "known_input_geometry"
+      },
+      "mesh_record_counts_diagnostic": {
+        "coarse_cells": 156679,
+        "coarse_dofs": 71611
+      }
+    },
+    "coarse_workload_p256": {
+      "cells": 156679,
+      "count_source": "BENCH mesh",
+      "counts_kind": "tetrahedra_and_3d_free_dofs",
+      "dofs": 71611,
+      "geometry": {
+        "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "scope": "provided manual coarse mesh bytes",
+        "status": "known_input_geometry"
+      },
+      "mesh_record_counts_diagnostic": {
+        "coarse_cells": 156679,
+        "coarse_dofs": 71611
+      }
+    },
+    "coarse_counts_match": true,
+    "scope": "Only same method/build/profile/physical inputs/runtime configuration may form ratios; different nonlinear/Krylov work is reported, not normalized away."
+  },
+  "summary": {
+    "TSSolve_p128_seconds": 8428.483097617,
+    "TSSolve_p256_seconds": 2869.562233678,
+    "TSSolve_ratio_p128_over_p256": 2.9372017092704663,
+    "first_IJacobian_p128_seconds": 5861.465,
+    "first_IJacobian_p256_seconds": 1649.039,
+    "step_monitor_intervals_p128": [
+      7048.786,
+      844.568,
+      535.117
+    ],
+    "step_monitor_intervals_p256": [
+      2211.942,
+      404.982,
+      252.625
+    ],
+    "step_monitor_interval_ratios": [
+      3.1866956728521814,
+      2.0854457728985483,
+      2.1182266204849083
+    ]
+  },
+  "arithmetic_remainders": {
+    "first_step_monitor_minus_first_rounded_Jacobian": {
+      "p128_seconds": 1187.321,
+      "p256_seconds": 562.903,
+      "ratio": 2.109281705729051
+    },
+    "TSSolve_minus_first_rounded_Jacobian": {
+      "p128_seconds": 2567.0180976169995,
+      "p256_seconds": 1220.5232336780002,
+      "ratio": 2.1032111694272206
+    },
+    "scope": "Arithmetic remainders of nested/rounded windows, not independently timed steady-state solver components."
+  },
+  "full_report": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\bdf2-work-by-step-replay-001\\paired-hand-p128-p256-001\\report.json",
+    "bytes": 274265,
+    "sha256": "e612cc9fa6771987ba0e8e1431ae0b8dfadb151b0cefa1ffc34559d6ec9bbbb4"
+  },
+  "original_resolution_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\bdf2-work-by-step-replay-001\\paired-hand-p128-p256-001\\original-resolution-index.json",
+    "bytes": 2103002,
+    "sha256": "b5b5204de61086d139cd58d2bb725ee40f8d8bbdf957be708881b820db2a87b6"
+  },
+  "configuration": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\bdf2-work-by-step-replay-001\\closed-p128-hand-config-003.json",
+    "bytes": 2803,
+    "sha256": "d7e1ead75ef031a3c11bf35dd623c9f2bfd37e9119f82a93a7fda17dd9071fbb"
+  },
+  "source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\numerics\\closed_bdf2_work_by_step.py",
+    "bytes": 29498,
+    "sha256": "43198220bc272073d9828a6c34471f98e07a91b971a6ed4890ce4e696ac33981"
+  },
+  "old_P256_report_fields_still_equal": [
+    {
+      "job": "2188282",
+      "all_existing_fields_exactly_equal": true
+    },
+    {
+      "job": "2189132",
+      "all_existing_fields_exactly_equal": true
+    }
+  ],
+  "verified_index_records": 4509,
+  "verified_index_record_bytes": 83953056,
+  "unique_original_paths": 4056,
+  "limitations": [
+    "Ready/setup is outside TSSolve. The first IJacobian is nested inside its first accepted-step interval.",
+    "The first accepted BDF2 interval contains two actual SNES solves. Four SNES calls are not four accepted physical steps.",
+    "Per-step rejection zero is derived from the accepted run global rejected=0; no extra per-step rejection counter is invented.",
+    "BENCH linear is a pre/post-hook window, not a full KSPSolve/setup timer. Whole SNES solve durations are not independently measured.",
+    "Callback times and TS monitor timestamps are rounded to0.001s. Their nested sums are diagnostics, not exclusive time components.",
+    "Coarse setup-window counts are not independently observed factorization counts. PETSc MainStage totals are not allocated to individual steps.",
+    "Same-build ratios still expose different Newton/KSP work. Cross-build or cross-method performance is never pooled.",
+    "Single accepted trajectory per P in this pair. First-step cold Jacobian strongly affects the whole TSSolve ratio; the later-step windows are preserved separately.",
+    "Identical scalar mesh counts and input fingerprints do not prove distributed transfer matrices equal across P."
+  ],
+  "new_MPI": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0
+}

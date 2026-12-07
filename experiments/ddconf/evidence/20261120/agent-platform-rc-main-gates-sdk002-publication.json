@@ -1,0 +1,207 @@
+{
+  "source_commit": "9e5069a01d87bd00e2fd6fcc796a6d79b9e1ec38",
+  "installed_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-002/ns-exo",
+  "scope": "Registered SDK source installation and bounded metadata checks only",
+  "read_only_base_before": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "head": "4c6568e0f26e07753e51864671a60892e298b376",
+    "clean": true
+  },
+  "read_only_base_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "head": "4c6568e0f26e07753e51864671a60892e298b376",
+    "clean": true
+  },
+  "registered_checks": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "actual_registered_literal_and_selector",
+        "passed": true
+      },
+      {
+        "name": "actual_legacy_selection_still_separate",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_policy",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_cohort",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_profile",
+        "passed": true
+      },
+      {
+        "name": "unknown_schema_no_fallback",
+        "passed": true
+      },
+      {
+        "name": "actual_protected_manifest_profile",
+        "passed": true
+      },
+      {
+        "name": "actual_four_original_gates_and_native_proofs",
+        "passed": true
+      },
+      {
+        "name": "overflow_float",
+        "passed": true
+      },
+      {
+        "name": "duplicate_JSON",
+        "passed": true
+      }
+    ],
+    "cohort": {
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+      "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+      "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+      "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+    },
+    "qualification_bundle": {
+      "bytes": 5903,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+      "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+    },
+    "scope": "Actual installed registered-source and small originals only; no application preparation or numerical execution"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-002/source-index.json",
+    "bytes": 298967,
+    "sha256": "b230720d399543f4f7d9cc2008f389722c568e3405401c68140bc9304861a73c"
+  },
+  "operator_files": {
+    "publish.py": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/publish.py",
+      "bytes": 10185,
+      "sha256": "593cb764f43a97467b155e5160a0dfd9998aaf5a7b2e89f68f13edb6e7e842d7"
+    },
+    "remote_install.py": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/remote_install.py",
+      "bytes": 18624,
+      "sha256": "a982865d89589a8c85228895cd4b580ddd88e6432fe827dbe1af9481dbedf8a6"
+    }
+  },
+  "wall_seconds": 49.25108313490637,
+  "prior_unregistered_controls": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-publisher-python39-controls-20261121/attempt-003/execution.json",
+    "bytes": 3439,
+    "sha256": "9be71a20974d963cd0fdd47c7f4be58bbe055cd5040c5a49cb5047bb712ae4d0"
+  },
+  "read_only_source": {
+    "regular_files": 766,
+    "directories": 90,
+    "symbolic_links_skipped": 60,
+    "policy": "regular clear write bits preserving execute; real directories 0555; symlink targets untouched"
+  },
+  "actual_without_B_import": {
+    "passed": true,
+    "dont_write_bytecode": false,
+    "bytecode_environment_unset": true,
+    "source_directories_not_writable": true,
+    "no_pyc_or_pycache": true,
+    "modules": [
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-002/ns-exo/experiments/ddconf/mesh_capacity_gate.py",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-002/ns-exo/experiments/ddconf/final_solver_gate.py"
+    ]
+  },
+  "schema_version": 1,
+  "kind": "ns_exo_agent_rc_readonly_sdk002_publication_review",
+  "passed": true,
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-002/publication.json",
+    "bytes": 61867,
+    "sha256": "506db08bf11e3c7face241b629d66bdc415fe051873a2612effe05da69a9c50b"
+  },
+  "source_before_after_equal": true,
+  "regular_files": 766,
+  "symbolic_links": 60,
+  "symbolic_targets_followed": false,
+  "git": {
+    "bare": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/source.git",
+    "self_contained_no_alternates": true,
+    "connectivity": 0
+  },
+  "original_qualifier_files": 13,
+  "original_qualifier_bytes": 329356,
+  "metadata_templates": {
+    "capacity": 2,
+    "formal_solver": 12,
+    "actual_preparations": 0
+  },
+  "controls": [
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/controls/check-final-solver-gate.py.result.json",
+        "bytes": 5986,
+        "sha256": "c0140dd1c98badd3de226de6f79036efe28bb2d14d1c5df0d5246608571fa707"
+      },
+      "passed": true,
+      "controls": 54
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/controls/check-large-final-audit-plan.py.result.json",
+        "bytes": 3973,
+        "sha256": "a31cc33b3587ca720d1cc9ab93af1ed0800ceb98af70a34a4b89be315ec9d220"
+      },
+      "passed": true,
+      "controls": 30
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/controls/check-mesh-capacity-gate.py.result.json",
+        "bytes": 9312,
+        "sha256": "cef4b0f0fab8194f9822264f1d2507e94b426221eed5dcae0063dcd420ca806b"
+      },
+      "passed": true,
+      "controls": 90
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/controls/check-rc-fixed-gates.py.result.json",
+        "bytes": 16621,
+        "sha256": "dc9f24ec6850ed2fc98460057bba5ac0fb2f50a011eb738448acb9f832a10dbb"
+      },
+      "passed": true,
+      "controls": 91
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-003/controls/check-rc-sdk-source.py.result.json/result.json",
+        "bytes": 3441,
+        "sha256": "0106a9deac2110882d2b4476e752f9a0bb25658c9311f24d4a58f0d07a824a9b"
+      },
+      "passed": true,
+      "controls": 42
+    }
+  ],
+  "owned_steps": 28,
+  "all_owned_cleanup_passed": true,
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-main-gates-sdk002-publication-actual-001\\raw\\archive-index.json",
+      "bytes": 61869,
+      "sha256": "e4bf047d32a4d751f0fdc8e932c2bcadeb6ffcc75e7a181e064710f735ecdcc8"
+    },
+    "files": 174,
+    "bytes": 1560830,
+    "all_sha_rechecked": true
+  },
+  "previous_SDK001_and_failed_attempts_unchanged": true,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "capacity_success": null,
+  "large_pde_success": null,
+  "performance_qualified": false,
+  "limitations": [
+    "The no-B import proves this actual source installation remains bytecode-clean; it is not a new numerical/CPU/performance gate.",
+    "Fresh same-P RC mesh capacity and strict actual native/linear/transient gates are still required."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_actual_joint_admission_bytecopy_staging",
+  "passed": true,
+  "created_utc": "2026-11-20T02:16:51.408863+00:00",
+  "native_job": "2186458",
+  "source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p256-tcp-002/admission.json",
+    "bytes": 23478,
+    "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+  },
+  "target": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+    "bytes": 23478,
+    "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+  },
+  "byte_for_byte_equal": true,
+  "source_JSON_rewritten": false,
+  "metadata_verification_replayed": true,
+  "reader_ranks": [
+    128,
+    256
+  ],
+  "geometry_and_byte_comparison_original_checks": {
+    "source_unchanged": true,
+    "cache_unchanged": true,
+    "physical_topology_coordinates_labels_equal": true,
+    "expected_reader_ranks_complete": true,
+    "producer_and_runtime_match": true,
+    "raw_oracle_independent": true,
+    "exhaustive_record_comparison": true,
+    "geometry_passed": true
+  },
+  "new_large_payload_reads": 0,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0,
+  "scope": "Adopt actual complete geometry certificate only; no future P256 construction or formal PDE accepted."
+}

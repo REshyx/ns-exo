@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_p128_hand005_retry_plan_closed",
+  "passed": true,
+  "scope": "Actual append-only metadata only; no retry solver acceptance",
+  "source_commit": "f060659465d75aa18627234053ddd674168f0ad2",
+  "source_branch": "codex/ddconf-rc-p128-hand005-retry",
+  "plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+    "bytes": 59977,
+    "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+  },
+  "receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/revision-receipt.json",
+    "bytes": 7384,
+    "sha256": "0edc9874b80eb25bbd335d920daf939c112ff8a6fe81d796cd9cf510dabaf892"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-hand005-retry-sdk-20261120/sdk-001/source-index.json",
+    "bytes": 2309,
+    "sha256": "eaeeb801604c8329f316562b133a4bbbd095e61db461fc1395480b49c56bd169"
+  },
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-hand005-retry-sdk-20261120/sdk-001/publication.json",
+    "bytes": 1875,
+    "sha256": "4f285836efc0f1c1467758f0e5b68437706a0cdf7f732d6445ebf332e7cd03ea"
+  },
+  "original_parent": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+    "bytes": 52095,
+    "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+  },
+  "original_attempt_id": "linear-p128-hand-004",
+  "original_job_id": "2192107",
+  "original_native_state": "FAILED",
+  "original_main_started": false,
+  "original_workers_started": false,
+  "original_observer_invocations": 0,
+  "original26_and_all_fields_preserved": true,
+  "appended_rows": [
+    "linear-p128-hand-005"
+  ],
+  "retry_passed": null,
+  "retry_performance_qualified": false,
+  "clock_skew_established": false,
+  "classification": "pre_worker_request_age_or_clock_order_guard_refusal_and_compute_wait_expiry",
+  "actual_control_checks": {
+    "windows": 34,
+    "wsl": 34,
+    "arm": 34
+  },
+  "cold_actual_closed_metadata_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\work\\hand005-actual-cold-wsl-001.json",
+    "bytes": 2753,
+    "sha256": "84c5cfea0e93c189c3d7972b948a4da53cd701f1397203c362da3cd50a2c7080"
+  },
+  "local_controls": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\work\\hand005-controls-win-001.json",
+      "bytes": 1215,
+      "sha256": "8b337ad727944c5f5ce7fe19c2f94a2ffb8de80992d244f9c37842d3f1dd911b"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\work\\hand005-controls-wsl-001.json",
+      "bytes": 1215,
+      "sha256": "8b337ad727944c5f5ce7fe19c2f94a2ffb8de80992d244f9c37842d3f1dd911b"
+    }
+  ],
+  "archive": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-hand005-retry-sdk-20261120/closed-materialization-001.tar.gz",
+    "bytes": 111406,
+    "sha256": "b636e8c527696e5837e4fdfe00342b92ccfe953873eec503a14a798613f22a48"
+  },
+  "index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-p128-hand005-retry-plan-001\\index.json",
+    "bytes": 7717,
+    "sha256": "ae6cde02c8a1f0e618aae466d20e720e9205106f9216b392f5ae5a9b2e046504"
+  },
+  "archived_paths": 23,
+  "archived_bytes": 661186,
+  "all_archived_file_fingerprints_verified": true,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0,
+  "new_actual_preparations": 0,
+  "limitations": [
+    "This materialization accepts no PDE, runtime, performance or capacity result.",
+    "The old001 and004 failures remain permanent;timing repeats002/003 are not consumed.",
+    "TS needs explicit005 and strict gate_transient;ROOT must separately re-audit005 before each timing repeat.",
+    "SDK004 numeric suffix accepts005;actual request and native preparation still require full unchanged formal gates."
+  ]
+}

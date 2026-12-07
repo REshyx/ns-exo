@@ -1,0 +1,1687 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_p128_capacity_failure_independent_audit",
+  "passed": true,
+  "attempt_passed": false,
+  "scope": "original2186437 failed after successful128rank CPU/seven-library observation but before public main mesh; no capacity or PDE qualification",
+  "native_job_id": "2186437",
+  "native_terminal": {
+    "proof": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/independent-observation-001/native-001.stdout",
+      "relative_path": "control/independent-observation-001/native-001.stdout",
+      "bytes": 4265,
+      "sha256": "f146e3945fb014abbd6f530603c9d271fee2b64aa8414aa8f8a88c008ea7f862"
+    },
+    "state": "FAILED",
+    "exitCode": 10001,
+    "jobExitCode": 2,
+    "startTime": "2026-11-20T00:17:29Z",
+    "endTime": "2026-11-20T00:17:59Z",
+    "groups": [
+      {
+        "taskGroupName": "rg0",
+        "minReplica": 128,
+        "replica": 128,
+        "nnodes": "1",
+        "ntasksPerNode": 128,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=1]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 3072,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 1,
+          "mem": 3072,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn12040",
+            "resIndex": "0/128",
+            "userCpuTime": 0,
+            "systemCpuTime": 0,
+            "memswMax": 1131,
+            "memMax": 1131,
+            "memAvg": 12,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 41,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 10,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 19,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 552,
+            "cpuUtilRecent": 552,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-36,38-74,76-112,114-130",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ]
+  },
+  "original_capacity_execution": {
+    "proof": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/capacity-execution.json",
+      "relative_path": "control/execution/capacity-execution.json",
+      "bytes": 23712,
+      "sha256": "64d2783143589006bc83386dcd414b5b7373cbfb3685751a9446b583b1c945e8"
+    },
+    "passed": false,
+    "error": "ValueError: probe replay differs: passed",
+    "commands": [
+      {
+        "command": [
+          "bash",
+          "-c",
+          "set -euo pipefail\nprintf \"%s  %s\\n\" \"$2\" \"$1\" | sha256sum --check --status -\nexport NS_EXO_PLATFORM_ENV=\"$1\"\nsource \"$1\"\nshift 2\nunset PETSC_OPTIONS PETSC_OPTIONS_YAML\nexport BENCH_PYTHON=\"$1\" UCX_TLS=tcp,sm,self OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1\nexport BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nexec \"$@\"",
+          "ddconf-capacity-profile",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+          "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+          "/usr/bin/python3.9",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe.py",
+          "run",
+          "--project",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe",
+          "--ranks",
+          "128",
+          "--nodes",
+          "1",
+          "--python",
+          "/usr/bin/python3.9",
+          "--timeout",
+          "120",
+          "--ucx-tls",
+          "tcp,sm,self",
+          "--profile",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+          "--profile-sha256",
+          "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+          "--loader-review",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+          "--loader-review-sha256",
+          "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d",
+          "--postprocess-seconds",
+          "60",
+          "--isolation-policy",
+          "kernel_effective_cpuset_v1",
+          "--observation-only"
+        ],
+        "exit_code": 0,
+        "log": {
+          "bytes": 381825,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware.log",
+          "sha256": "20ebb3321b9a6543ecfa2e98d012a5b9e80fcde387ab51607ddef4aaeeee8986"
+        },
+        "owned_cleanup": {
+          "before": [],
+          "known": [
+            {
+              "depth": 0,
+              "pid": 3192157,
+              "ppid": 3191830,
+              "session": 3192157,
+              "start_ticks": 127341901,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192161,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127341912,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192169,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127341921,
+              "state": "S"
+            },
+            {
+              "depth": 2,
+              "pid": 3192170,
+              "ppid": 3192169,
+              "session": 3192157,
+              "start_ticks": 127341922,
+              "state": "S"
+            },
+            {
+              "depth": 3,
+              "pid": 3192194,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127341933,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192205,
+              "ppid": 3192194,
+              "session": 3192157,
+              "start_ticks": 127341940,
+              "state": "D"
+            },
+            {
+              "depth": 4,
+              "pid": 3192206,
+              "ppid": 3192194,
+              "session": 3192157,
+              "start_ticks": 127341940,
+              "state": "D"
+            },
+            {
+              "depth": 4,
+              "pid": 3192207,
+              "ppid": 3192194,
+              "session": 3192157,
+              "start_ticks": 127341940,
+              "state": "D"
+            },
+            {
+              "depth": 3,
+              "pid": 3192211,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127341954,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192212,
+              "ppid": 3192211,
+              "session": 3192157,
+              "start_ticks": 127341962,
+              "state": "D"
+            },
+            {
+              "depth": 4,
+              "pid": 3192213,
+              "ppid": 3192211,
+              "session": 3192157,
+              "start_ticks": 127341962,
+              "state": "D"
+            },
+            {
+              "depth": 4,
+              "pid": 3192214,
+              "ppid": 3192211,
+              "session": 3192157,
+              "start_ticks": 127341962,
+              "state": "D"
+            },
+            {
+              "depth": 3,
+              "pid": 3192215,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127341974,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192216,
+              "ppid": 3192215,
+              "session": 3192157,
+              "start_ticks": 127341980,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192217,
+              "ppid": 3192215,
+              "session": 3192157,
+              "start_ticks": 127341980,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192218,
+              "ppid": 3192215,
+              "session": 3192157,
+              "start_ticks": 127341980,
+              "state": "R"
+            },
+            {
+              "depth": 3,
+              "pid": 3192222,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127341994,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192224,
+              "ppid": 3192222,
+              "session": 3192157,
+              "start_ticks": 127342000,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192225,
+              "ppid": 3192222,
+              "session": 3192157,
+              "start_ticks": 127342000,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192223,
+              "ppid": 3192222,
+              "session": 3192157,
+              "start_ticks": 127342000,
+              "state": "R"
+            },
+            {
+              "depth": 3,
+              "pid": 3192235,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127342016,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192238,
+              "ppid": 3192235,
+              "session": 3192157,
+              "start_ticks": 127342020,
+              "state": "R"
+            },
+            {
+              "depth": 3,
+              "pid": 3192239,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127342029,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192240,
+              "ppid": 3192239,
+              "session": 3192157,
+              "start_ticks": 127342034,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192241,
+              "ppid": 3192239,
+              "session": 3192157,
+              "start_ticks": 127342034,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192242,
+              "ppid": 3192239,
+              "session": 3192157,
+              "start_ticks": 127342034,
+              "state": "R"
+            },
+            {
+              "depth": 3,
+              "pid": 3192273,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127342046,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192281,
+              "ppid": 3192273,
+              "session": 3192157,
+              "start_ticks": 127342056,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192282,
+              "ppid": 3192273,
+              "session": 3192157,
+              "start_ticks": 127342056,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192283,
+              "ppid": 3192273,
+              "session": 3192157,
+              "start_ticks": 127342056,
+              "state": "D"
+            },
+            {
+              "depth": 3,
+              "pid": 3192284,
+              "ppid": 3192170,
+              "session": 3192157,
+              "start_ticks": 127342066,
+              "state": "S"
+            },
+            {
+              "depth": 4,
+              "pid": 3192288,
+              "ppid": 3192284,
+              "session": 3192157,
+              "start_ticks": 127342077,
+              "state": "D"
+            },
+            {
+              "depth": 4,
+              "pid": 3192286,
+              "ppid": 3192284,
+              "session": 3192157,
+              "start_ticks": 127342077,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192287,
+              "ppid": 3192284,
+              "session": 3192157,
+              "start_ticks": 127342077,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192291,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127342100,
+              "state": "S"
+            },
+            {
+              "depth": 2,
+              "pid": 3192292,
+              "ppid": 3192291,
+              "session": 3192157,
+              "start_ticks": 127342100,
+              "state": "D"
+            },
+            {
+              "depth": 1,
+              "pid": 3192302,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127342109,
+              "state": "D"
+            },
+            {
+              "depth": 1,
+              "pid": 3192303,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127342123,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192306,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127342139,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192560,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127342225,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192573,
+              "ppid": 3192157,
+              "session": 3192157,
+              "start_ticks": 127342234,
+              "state": "R"
+            },
+            {
+              "depth": 1,
+              "pid": 3192588,
+              "ppid": 3192157,
+              "session": 3192588,
+              "start_ticks": 127342263,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3192608,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342271,
+              "state": "S"
+            },
+            {
+              "depth": 3,
+              "pid": 3192609,
+              "ppid": 3192608,
+              "session": 3192588,
+              "start_ticks": 127342271,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3192613,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342282,
+              "state": "S"
+            },
+            {
+              "depth": 3,
+              "pid": 3192614,
+              "ppid": 3192613,
+              "session": 3192588,
+              "start_ticks": 127342282,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3192621,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342287,
+              "state": "S"
+            },
+            {
+              "depth": 3,
+              "pid": 3192622,
+              "ppid": 3192621,
+              "session": 3192588,
+              "start_ticks": 127342288,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192632,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342294,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192643,
+              "ppid": 3192632,
+              "session": 3192588,
+              "start_ticks": 127342299,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192644,
+              "ppid": 3192632,
+              "session": 3192588,
+              "start_ticks": 127342299,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192645,
+              "ppid": 3192632,
+              "session": 3192588,
+              "start_ticks": 127342299,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192651,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342310,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192652,
+              "ppid": 3192651,
+              "session": 3192588,
+              "start_ticks": 127342314,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192653,
+              "ppid": 3192651,
+              "session": 3192588,
+              "start_ticks": 127342314,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192654,
+              "ppid": 3192651,
+              "session": 3192588,
+              "start_ticks": 127342314,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192667,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342325,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192689,
+              "ppid": 3192667,
+              "session": 3192588,
+              "start_ticks": 127342330,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192690,
+              "ppid": 3192667,
+              "session": 3192588,
+              "start_ticks": 127342330,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192691,
+              "ppid": 3192667,
+              "session": 3192588,
+              "start_ticks": 127342330,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192720,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342341,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192738,
+              "ppid": 3192720,
+              "session": 3192588,
+              "start_ticks": 127342348,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192739,
+              "ppid": 3192720,
+              "session": 3192588,
+              "start_ticks": 127342348,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192740,
+              "ppid": 3192720,
+              "session": 3192588,
+              "start_ticks": 127342348,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192775,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342362,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192786,
+              "ppid": 3192775,
+              "session": 3192588,
+              "start_ticks": 127342367,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192787,
+              "ppid": 3192775,
+              "session": 3192588,
+              "start_ticks": 127342367,
+              "state": "D"
+            },
+            {
+              "depth": 5,
+              "pid": 3192788,
+              "ppid": 3192775,
+              "session": 3192588,
+              "start_ticks": 127342367,
+              "state": "D"
+            },
+            {
+              "depth": 4,
+              "pid": 3192852,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342382,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192861,
+              "ppid": 3192852,
+              "session": 3192588,
+              "start_ticks": 127342387,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192862,
+              "ppid": 3192852,
+              "session": 3192588,
+              "start_ticks": 127342387,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192863,
+              "ppid": 3192852,
+              "session": 3192588,
+              "start_ticks": 127342387,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192880,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342399,
+              "state": "S"
+            },
+            {
+              "depth": 5,
+              "pid": 3192888,
+              "ppid": 3192880,
+              "session": 3192588,
+              "start_ticks": 127342403,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192886,
+              "ppid": 3192880,
+              "session": 3192588,
+              "start_ticks": 127342403,
+              "state": "R"
+            },
+            {
+              "depth": 5,
+              "pid": 3192887,
+              "ppid": 3192880,
+              "session": 3192588,
+              "start_ticks": 127342403,
+              "state": "R"
+            },
+            {
+              "depth": 4,
+              "pid": 3192902,
+              "ppid": 3192622,
+              "session": 3192588,
+              "start_ticks": 127342413,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3192923,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342431,
+              "state": "S"
+            },
+            {
+              "depth": 3,
+              "pid": 3192924,
+              "ppid": 3192923,
+              "session": 3192588,
+              "start_ticks": 127342431,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3192928,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342446,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3192953,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342455,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3193001,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342489,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3193012,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342525,
+              "state": "S"
+            },
+            {
+              "depth": 3,
+              "pid": 3193013,
+              "ppid": 3193012,
+              "session": 3192588,
+              "start_ticks": 127342525,
+              "state": "D"
+            },
+            {
+              "depth": 2,
+              "pid": 3193015,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342536,
+              "state": "D"
+            },
+            {
+              "depth": 2,
+              "pid": 3193017,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342591,
+              "state": "D"
+            },
+            {
+              "depth": 2,
+              "pid": 3193075,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342628,
+              "state": "R"
+            },
+            {
+              "depth": 2,
+              "pid": 3193092,
+              "ppid": 3192588,
+              "session": 3192588,
+              "start_ticks": 127342651,
+              "state": "S"
+            }
+          ],
+          "passed": true,
+          "remaining_running": [],
+          "remote_process_exit_independently_verified": false,
+          "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+          "signals": [],
+          "tracking_errors": []
+        },
+        "passed": true,
+        "timeout_seconds": 240,
+        "wall_seconds": 15.27122986712493
+      }
+    ],
+    "global_source_input_after_gate_completed": false
+  },
+  "actual_probe": {
+    "result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/result.json",
+      "relative_path": "control/execution/hardware-probe/result.json",
+      "bytes": 381825,
+      "sha256": "20ebb3321b9a6543ecfa2e98d012a5b9e80fcde387ab51607ddef4aaeeee8986"
+    },
+    "config": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/config.json",
+      "relative_path": "control/execution/hardware-probe/config.json",
+      "bytes": 10587,
+      "sha256": "67ca1c62181ac8ded2940a40667e867ad0ddfd8060e42c3bbfce4d56c1b8076c"
+    },
+    "launch": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/launch/launch-evidence.json",
+      "relative_path": "control/execution/hardware-probe/launch/launch-evidence.json",
+      "bytes": 1271770,
+      "sha256": "f7315160f4eb4d6f1a55018c5c3a677536729b7deec99752e588ecece622b303"
+    },
+    "passed": true,
+    "ranks": 128,
+    "hosts": [
+      "cn12040"
+    ],
+    "ranks_per_host": {
+      "cn12040": 128
+    },
+    "actual_CPU_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "physical_cores_unique": true,
+    "observed_cpu_classes": {
+      "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3": {
+        "architecture": "8",
+        "features": [
+          "aes",
+          "afp",
+          "asimd",
+          "asimddp",
+          "asimdfhm",
+          "asimdhp",
+          "asimdrdm",
+          "atomics",
+          "bf16",
+          "cpuid",
+          "crc32",
+          "dcpodp",
+          "dcpop",
+          "dgh",
+          "dit",
+          "ecv",
+          "evtstrm",
+          "fcma",
+          "flagm",
+          "flagm2",
+          "fp",
+          "fphp",
+          "frint",
+          "i8mm",
+          "ilrcpc",
+          "jscvt",
+          "lrcpc",
+          "paca",
+          "pacg",
+          "pmull",
+          "rpres",
+          "sb",
+          "sha1",
+          "sha2",
+          "sha3",
+          "sha512",
+          "sm3",
+          "sm4",
+          "sme",
+          "smeb16f32",
+          "smef16f32",
+          "smef32f32",
+          "smef64f64",
+          "smefa64",
+          "smei8i32",
+          "ssbs",
+          "sve",
+          "sve2",
+          "sveaes",
+          "svebf16",
+          "svebitperm",
+          "svei8mm",
+          "svepmull",
+          "svesha3",
+          "svesm4",
+          "uscat",
+          "wfxt"
+        ],
+        "implementer": "0x48",
+        "part": "0xd22",
+        "revision": "0",
+        "variant": "0x0"
+      }
+    },
+    "cpu_class_status": "homogeneous",
+    "kernel_cpuset_status": "unknown_unreadable",
+    "kernel_ranks": 128,
+    "isolation_passed": false,
+    "hardware_qualification_passed": false,
+    "runtime_libraries_match": true,
+    "seven_libraries": {
+      "libkblas.so.25.2.1": {
+        "bytes": 11715768,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+      },
+      "libklapack.so.25.2.1": {
+        "bytes": 27530616,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+      },
+      "libklapack_full.so": {
+        "bytes": 38229960,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+      },
+      "libkm.so.25.2.1": {
+        "bytes": 791064,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+        "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+      },
+      "libkscalapack.so.25.2.1": {
+        "bytes": 26677224,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+      },
+      "libkscalapack_full.so": {
+        "bytes": 33371080,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+      },
+      "libkservice.so.25.2.1": {
+        "bytes": 67680,
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+      }
+    },
+    "host_witness": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/worker-records/host-cn12040.json",
+      "relative_path": "control/execution/hardware-probe/worker-records/host-cn12040.json",
+      "bytes": 11943,
+      "sha256": "47f2b26784080e09d5d95d473aab4d4c4017da0a27251a60886202b4c5295bcb"
+    },
+    "election": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/worker-records/election-cn12040.json",
+      "relative_path": "control/execution/hardware-probe/worker-records/election-cn12040.json",
+      "bytes": 303,
+      "sha256": "7c509da05bc20fdeecf2d4e8c024fa548b8444c384487a545333f3b1f144d443"
+    },
+    "elected_global_rank": 37,
+    "native_local_rank": null,
+    "source_inputs_unchanged": true,
+    "execution": {
+      "cleanup_limit_seconds": 15,
+      "command": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+        "szcs",
+        "128",
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe_worker.py",
+        "--config",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/config.json",
+        "--config-sha256",
+        "67ca1c62181ac8ded2940a40667e867ad0ddfd8060e42c3bbfce4d56c1b8076c"
+      ],
+      "exit_code": 0,
+      "finished_ns": 1795133876447307934,
+      "owned_cleanup": {
+        "before": [],
+        "known": [
+          {
+            "depth": 0,
+            "pid": 3192588,
+            "ppid": 3192157,
+            "session": 3192588,
+            "start_ticks": 127342263,
+            "state": "R"
+          },
+          {
+            "depth": 1,
+            "pid": 3192608,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342271,
+            "state": "S"
+          },
+          {
+            "depth": 2,
+            "pid": 3192609,
+            "ppid": 3192608,
+            "session": 3192588,
+            "start_ticks": 127342271,
+            "state": "R"
+          },
+          {
+            "depth": 1,
+            "pid": 3192613,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342282,
+            "state": "S"
+          },
+          {
+            "depth": 2,
+            "pid": 3192614,
+            "ppid": 3192613,
+            "session": 3192588,
+            "start_ticks": 127342282,
+            "state": "R"
+          },
+          {
+            "depth": 1,
+            "pid": 3192621,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342287,
+            "state": "S"
+          },
+          {
+            "depth": 2,
+            "pid": 3192622,
+            "ppid": 3192621,
+            "session": 3192588,
+            "start_ticks": 127342288,
+            "state": "S"
+          },
+          {
+            "depth": 3,
+            "pid": 3192632,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342294,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192643,
+            "ppid": 3192632,
+            "session": 3192588,
+            "start_ticks": 127342299,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192644,
+            "ppid": 3192632,
+            "session": 3192588,
+            "start_ticks": 127342299,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192645,
+            "ppid": 3192632,
+            "session": 3192588,
+            "start_ticks": 127342299,
+            "state": "R"
+          },
+          {
+            "depth": 3,
+            "pid": 3192651,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342310,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192652,
+            "ppid": 3192651,
+            "session": 3192588,
+            "start_ticks": 127342314,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192653,
+            "ppid": 3192651,
+            "session": 3192588,
+            "start_ticks": 127342314,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192654,
+            "ppid": 3192651,
+            "session": 3192588,
+            "start_ticks": 127342314,
+            "state": "R"
+          },
+          {
+            "depth": 3,
+            "pid": 3192667,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342325,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192689,
+            "ppid": 3192667,
+            "session": 3192588,
+            "start_ticks": 127342330,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192690,
+            "ppid": 3192667,
+            "session": 3192588,
+            "start_ticks": 127342330,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192691,
+            "ppid": 3192667,
+            "session": 3192588,
+            "start_ticks": 127342330,
+            "state": "R"
+          },
+          {
+            "depth": 3,
+            "pid": 3192720,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342341,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192738,
+            "ppid": 3192720,
+            "session": 3192588,
+            "start_ticks": 127342348,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192739,
+            "ppid": 3192720,
+            "session": 3192588,
+            "start_ticks": 127342348,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192740,
+            "ppid": 3192720,
+            "session": 3192588,
+            "start_ticks": 127342348,
+            "state": "R"
+          },
+          {
+            "depth": 3,
+            "pid": 3192775,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342362,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192786,
+            "ppid": 3192775,
+            "session": 3192588,
+            "start_ticks": 127342367,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192787,
+            "ppid": 3192775,
+            "session": 3192588,
+            "start_ticks": 127342367,
+            "state": "D"
+          },
+          {
+            "depth": 4,
+            "pid": 3192788,
+            "ppid": 3192775,
+            "session": 3192588,
+            "start_ticks": 127342367,
+            "state": "D"
+          },
+          {
+            "depth": 3,
+            "pid": 3192852,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342382,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192861,
+            "ppid": 3192852,
+            "session": 3192588,
+            "start_ticks": 127342387,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192862,
+            "ppid": 3192852,
+            "session": 3192588,
+            "start_ticks": 127342387,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192863,
+            "ppid": 3192852,
+            "session": 3192588,
+            "start_ticks": 127342387,
+            "state": "R"
+          },
+          {
+            "depth": 3,
+            "pid": 3192880,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342399,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192888,
+            "ppid": 3192880,
+            "session": 3192588,
+            "start_ticks": 127342403,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192886,
+            "ppid": 3192880,
+            "session": 3192588,
+            "start_ticks": 127342403,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192887,
+            "ppid": 3192880,
+            "session": 3192588,
+            "start_ticks": 127342403,
+            "state": "R"
+          },
+          {
+            "depth": 3,
+            "pid": 3192902,
+            "ppid": 3192622,
+            "session": 3192588,
+            "start_ticks": 127342413,
+            "state": "S"
+          },
+          {
+            "depth": 4,
+            "pid": 3192912,
+            "ppid": 3192902,
+            "session": 3192588,
+            "start_ticks": 127342419,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192910,
+            "ppid": 3192902,
+            "session": 3192588,
+            "start_ticks": 127342419,
+            "state": "R"
+          },
+          {
+            "depth": 4,
+            "pid": 3192911,
+            "ppid": 3192902,
+            "session": 3192588,
+            "start_ticks": 127342419,
+            "state": "R"
+          },
+          {
+            "depth": 1,
+            "pid": 3192923,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342431,
+            "state": "S"
+          },
+          {
+            "depth": 2,
+            "pid": 3192924,
+            "ppid": 3192923,
+            "session": 3192588,
+            "start_ticks": 127342431,
+            "state": "D"
+          },
+          {
+            "depth": 1,
+            "pid": 3192928,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342446,
+            "state": "R"
+          },
+          {
+            "depth": 1,
+            "pid": 3192953,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342455,
+            "state": "D"
+          },
+          {
+            "depth": 1,
+            "pid": 3193001,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342489,
+            "state": "R"
+          },
+          {
+            "depth": 1,
+            "pid": 3193012,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342525,
+            "state": "S"
+          },
+          {
+            "depth": 2,
+            "pid": 3193013,
+            "ppid": 3193012,
+            "session": 3192588,
+            "start_ticks": 127342525,
+            "state": "D"
+          },
+          {
+            "depth": 1,
+            "pid": 3193015,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342536,
+            "state": "D"
+          },
+          {
+            "depth": 1,
+            "pid": 3193017,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342591,
+            "state": "D"
+          },
+          {
+            "depth": 1,
+            "pid": 3193075,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342628,
+            "state": "Z"
+          },
+          {
+            "depth": 1,
+            "pid": 3193092,
+            "ppid": 3192588,
+            "session": 3192588,
+            "start_ticks": 127342651,
+            "state": "S"
+          }
+        ],
+        "passed": true,
+        "remaining_running": [],
+        "remote_process_exit_independently_verified": false,
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "signals": [],
+        "tracking_errors": []
+      },
+      "passed": true,
+      "postprocess_limit_seconds": 60,
+      "schema_version": 2,
+      "started_ns": 1795133866260715508,
+      "timeout_seconds": 120
+    }
+  },
+  "root_cause": {
+    "classification": "controller_metadata_validation_before_main",
+    "description": "capacity generic fp omits resolved_path required by frozen SDK002 identity_equal for host-election witness; raw files and SDK2 validation unchanged",
+    "original_bad_library_errors": [
+      "cn12040: witness election/config identity"
+    ],
+    "diagnostic": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/independent-observation-001/replay-diagnostic-001.json",
+      "relative_path": "control/independent-observation-001/replay-diagnostic-001.json",
+      "bytes": 421531,
+      "sha256": "b082050a243429e116c1854907c6345d33868e4bf21d14477bdba53cf93c2d0d"
+    },
+    "counterfactual_SDK002_fingerprint_replay_passed": true,
+    "all10_original_fields_equal": {
+      "cpu_class_status": true,
+      "hardware_observed": true,
+      "hardware_qualification_passed": true,
+      "homogeneous_hardware": true,
+      "isolation_evidence": true,
+      "kernel_cpuset": true,
+      "observed_cpu_classes": true,
+      "passed": true,
+      "ranks_per_host": true,
+      "runtime_libraries_match": true
+    },
+    "original_capacity_passed": false
+  },
+  "fresh_finalize": {
+    "proof": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/independent-observation-001/finalize-failed-001.json",
+      "relative_path": "control/independent-observation-001/finalize-failed-001.json",
+      "bytes": 357,
+      "sha256": "aaf4193053bf6048f36a1eb567f89102f0feee7e9f86c7922eb9528c718371b2"
+    },
+    "result": {
+      "capacity_gate_passed": false,
+      "error": "ValueError: original execution/preparation/source closure differs",
+      "kind": "ns_exo_mesh_capacity_final",
+      "large_pde_success": null,
+      "linear_success": null,
+      "passed": false,
+      "performance_qualified": false,
+      "schema_version": 1,
+      "scope": "construction capacity only",
+      "transient_success": null
+    },
+    "command": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/independent-observation-001/finalize-command-001.json",
+      "relative_path": "control/independent-observation-001/finalize-command-001.json",
+      "bytes": 885,
+      "sha256": "baaa6829e95918015f414fb70a83bf16163ae78223dafccf5c95e419f1f22e91"
+    },
+    "stdout": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/independent-observation-001/finalize-001.stdout",
+      "relative_path": "control/independent-observation-001/finalize-001.stdout",
+      "bytes": 357,
+      "sha256": "0e71800a9f47e0300c9ec9a3fe419aea38e7dcc8d965a43ec9d7478185e3f767"
+    },
+    "exit_code": 2
+  },
+  "archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\mesh-capacity-p128-actual-monitor-001\\raw-failed-capacity.tar.gz",
+    "bytes": 169470,
+    "sha256": "21daeacfb8bca1801b55368e6ebaf29c24754871100e66e9a8564baae7f1b769"
+  },
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\mesh-capacity-p128-actual-monitor-001\\hash-index.json",
+    "bytes": 126408,
+    "sha256": "cbd84ddea2c68b38a04753db6c63767ff9d8be1cdd55aa4954034b15a53c9d74"
+  },
+  "archived_files": 301,
+  "archived_uncompressed_bytes": 6019000,
+  "public_main_directory_exists": false,
+  "main_mesh_cells": null,
+  "main_free_dofs": null,
+  "main_HWM": null,
+  "PC_or_matrix_executed": false,
+  "independent_native_queries": 1,
+  "new_MPI_or_submissions_by_this_agent": 0,
+  "source_or_budget_changes": false,
+  "main_mesh_success": null,
+  "capacity_gate_passed": false,
+  "performance_qualified": false,
+  "linear_success": null,
+  "transient_success": null,
+  "large_pde_success": null,
+  "limitations": [
+    "SDK001 and failed2186437 remain unchanged; diagnostic replay cannot amend native/overall failure.",
+    "The successful CPU/library probe does not represent main construction.",
+    "Global post-main source/input gate was never reached.",
+    "Any repaired rerun requires a new SDK/campaign/allocation and same-allocation fresh probe."
+  ]
+}

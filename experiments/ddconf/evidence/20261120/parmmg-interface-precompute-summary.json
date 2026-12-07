@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_parmmg_interface_precompute_evidence_summary",
+  "passed": true,
+  "scope": "Historical original count/source audit plus software/local controls;newcomputejob pending",
+  "source_commits": [
+    "e423bcd62b844dc97f0649bc2bcf99dac6364210",
+    "611265c2d558ebf6ce3f4355c0366836687a25ee",
+    "877a62a8a35407a0a589625f212d0ef4381eae05"
+  ],
+  "historical_v6_counts_policy_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\evidence\\20261120\\parmmg-v6-original-replay.frozen.json",
+    "bytes": 27385,
+    "sha256": "bb3c4468aeb0d798833ecf118a4256b69f51a6aa75a0be38590e283388bb748a"
+  },
+  "old_small_budgets": [
+    {
+      "case": "y30",
+      "method": "ras",
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 0,
+      "coarse_dofs": 0
+    },
+    {
+      "case": "y30",
+      "method": "coarse-off",
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 1598,
+      "coarse_dofs": 786
+    },
+    {
+      "case": "y30",
+      "method": "coarse-on",
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 1432,
+      "coarse_dofs": 670
+    },
+    {
+      "case": "y30",
+      "method": "centerline",
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 0,
+      "coarse_dofs": 154
+    },
+    {
+      "case": "y30",
+      "method": "parmmg",
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 3437,
+      "coarse_dofs": 1976
+    },
+    {
+      "case": "y65",
+      "method": "ras",
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 0,
+      "coarse_dofs": 0
+    },
+    {
+      "case": "y65",
+      "method": "coarse-off",
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 2324,
+      "coarse_dofs": 1148
+    },
+    {
+      "case": "y65",
+      "method": "coarse-on",
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 1910,
+      "coarse_dofs": 892
+    },
+    {
+      "case": "y65",
+      "method": "centerline",
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 0,
+      "coarse_dofs": 154
+    },
+    {
+      "case": "y65",
+      "method": "parmmg",
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 3915,
+      "coarse_dofs": 2261
+    }
+  ],
+  "old_coarse_geometry_hash_and_interface_counts": null,
+  "required_flags_not_preserved_by_adapter": true,
+  "current_source_identity": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\evidence\\20261120\\parmmg-source-identity-current.frozen.json",
+    "bytes": 2835,
+    "sha256": "2bad10ccc6dcb89f95e698ec7e7189c0301054767d29ef45711275c3e470ecf8"
+  },
+  "local_small_controls": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\evidence\\20261120\\parmmg-interface-small-controls.json",
+    "bytes": 35660,
+    "sha256": "873234608edb9f67ce1c31ec2c16471a7d60d284b8e663724b5f4c9fb87944c2"
+  },
+  "software_publication": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\evidence\\20261120\\parmmg-interface-software-publication.frozen.json",
+    "bytes": 14343,
+    "sha256": "852170dfc8f94937133f3fc3b6a0415463e9f4364c6d737e355e2388dd74296e"
+  },
+  "original9_plan": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\evidence\\20261120\\parmmg-interface-nine-plan.frozen.json",
+    "bytes": 14594,
+    "sha256": "de784eb465792da4786c62fa2267a65594cf95bb0b0b11f1ad870624051cf6fa"
+  },
+  "captured_actual_compiler_dependencies": 314,
+  "original_and_software_raw_archive": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/closed-software-and-originals-001.tar.gz",
+    "bytes": 1203125,
+    "sha256": "8039d38b12586a28c9377c43f7d455a63b6aed1b7248dc259b01966d653d070e"
+  },
+  "archive_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/closed-software-and-originals-001/index.json",
+    "bytes": 101534,
+    "sha256": "1fc599bede035dabf19d7a7b1ae95443e5e96d998dd362e3d1bc15d780b7ea6d"
+  },
+  "archived_paths_verified": 387,
+  "archived_bytes_verified": 6843721,
+  "active_compute": {
+    "job_id": "2192737",
+    "state": "PENDING",
+    "last_observed_utc": "2026-11-20T12:27:58.192619+00:00",
+    "native_reason_code": "20618",
+    "native_reason": "The limit <8node_cores> has been exceeded",
+    "native_raw": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-002/preparation-001/independent-monitor-2192737/native-000006.stdout",
+      "bytes": 2275,
+      "sha256": "cb8989d78c48320dde67ada8b20a08a770f679aaa3a9759bb81b09945a75b1ba"
+    },
+    "actual_cases_started": 0,
+    "actual_MPI_started": 0,
+    "actual_compute_result": null
+  },
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "limitations": [
+    "Six original v6 ParMMG repeats allP4 do not supply a crossP curve.",
+    "Local1/2/4 y30 owner maps are synthetic deterministic partitions,not observed ParMETIS/ParMMG.",
+    "New executable has compiled but nine remesh cases remain unexecuted;future data must be independently closed.",
+    "Historical standalone ParMMG/MMG library SHA was not captured;current hashes cannot be backdated.",
+    "Exact and tolerant coordinate survival are separate observations,not full PLC/PDE/interface-lock guarantees.",
+    "Current37M RAS/manual/1D runs do not supply a patient ParMMG result."
+  ]
+}

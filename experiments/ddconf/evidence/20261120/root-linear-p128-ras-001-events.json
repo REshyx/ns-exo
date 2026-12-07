@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_root_independent_failed_linear_event_audit",
+  "passed": true,
+  "created_utc": "2026-11-20T04:35:47.052522+00:00",
+  "job_id": "2187146",
+  "formal_PDE_passed": false,
+  "performance_qualified": false,
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2187146-terminal-flat\\archive-index.json",
+    "bytes": 288491,
+    "sha256": "13aef1c5bf5b4ff7c71d84c70ee58499b46c465318e4fd979ff45cc7737872b9"
+  },
+  "independently_rehashed_files": 527,
+  "independently_rehashed_bytes": 10898342,
+  "solve_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001/solve.log",
+    "archive_path": "campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001/solve.log",
+    "bytes": 55041,
+    "sha256": "7da8c40d5453208a60fa4f0810ace0b79d7b11f204e126e4ccd5c7be72ea0a1b",
+    "local_file": "objects\\00470-solve.log"
+  },
+  "petsc_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001/petsc.log",
+    "archive_path": "campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001/petsc.log",
+    "bytes": 24538,
+    "sha256": "8799d88ba21f0b97545c9663f61f7231bd421ec930cd3454b08822761ee2a30e",
+    "local_file": "objects\\00338-petsc.log"
+  },
+  "system": {
+    "t": "0.00050000000000000001",
+    "shift": "2000",
+    "rhs_norm": "0.4058848352590062",
+    "jacobian_probe_norm": "11.855541142874991",
+    "assembly_s": "4426.400446553"
+  },
+  "linear": {
+    "composition": "none",
+    "solve": "1",
+    "iterations": "600",
+    "reason": "DIVERGED_ITS",
+    "rhs_norm": "0.4058848352590062",
+    "estimated_residual": "0.022790512420641756",
+    "true_residual": "0.022790512420644369",
+    "true_relative": "0.056150194441487618",
+    "target": "4.0588483525900625e-05",
+    "passed": "0",
+    "wall_s": "620.588253002"
+  },
+  "frozen_KSPSolve": {
+    "composition": "none",
+    "wall_s": "684.853440005"
+  },
+  "raw_event_columns": {
+    "BuildTwoSided": {
+      "reported_count_max": 402,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 4340.3,
+      "reported_time_ratio": 223.1,
+      "original_line": "BuildTwoSided        402 1.0 4.3403e+03 223.1 0.00e+00 0.0 3.2e+05 4.0e+00 4.0e+02 65  0  6  0  9  65  0  6  0  9     0"
+    },
+    "BuildTwoSidedF": {
+      "reported_count_max": 3,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 4320.1,
+      "reported_time_ratio": 7873.7,
+      "original_line": "BuildTwoSidedF         3 1.0 4.3201e+03 7873.7 0.00e+00 0.0 3.0e+02 4.2e+05 3.0e+00 65  0  0  0  0  65  0  0  0  0     0"
+    },
+    "MatAssemblyBegin": {
+      "reported_count_max": 59,
+      "reported_count_ratio": 1.1,
+      "reported_time_max_seconds": 4320.1,
+      "reported_time_ratio": 7870.4,
+      "original_line": "MatAssemblyBegin      59 1.1 4.3201e+03 7870.4 0.00e+00 0.0 3.0e+02 4.2e+05 3.0e+00 65  0  0  0  0  65  0  0  0  0     0"
+    },
+    "MatAssemblyEnd": {
+      "reported_count_max": 59,
+      "reported_count_ratio": 1.1,
+      "reported_time_max_seconds": 0.37216,
+      "reported_time_ratio": 1.9,
+      "original_line": "MatAssemblyEnd        59 1.1 3.7216e-01 1.9 3.06e+05 0.0 6.0e+02 2.4e+03 7.0e+00  0  0  0  0  0   0  0  0  0  0    20"
+    },
+    "DMPlexJacobianFE": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 70.379,
+      "reported_time_ratio": 1.0,
+      "original_line": "DMPlexJacobianFE       1 1.0 7.0379e+01 1.0 3.33e+09 1.1 3.0e+02 4.2e+05 2.0e+00  1  6  0  0  0   1  6  0  0  0  5708"
+    },
+    "DMPlexResidualFE": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 21.253,
+      "reported_time_ratio": 1.7,
+      "original_line": "DMPlexResidualFE       1 1.0 2.1253e+01 1.7 1.32e+09 1.1 0.0e+00 0.0e+00 0.0e+00  0  2  0  0  0   0  2  0  0  0  7461"
+    },
+    "DMCreateMat": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 40.54,
+      "reported_time_ratio": 1.0,
+      "original_line": "DMCreateMat            1 1.0 4.0540e+01 1.0 0.00e+00 0.0 6.3e+03 1.6e+05 1.9e+01  1  0  0  1  0   1  0  0  1  0     0"
+    },
+    "DMPlexPrealloc": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 40.298,
+      "reported_time_ratio": 1.0,
+      "original_line": "DMPlexPrealloc         1 1.0 4.0298e+01 1.0 0.00e+00 0.0 6.3e+03 1.6e+05 1.7e+01  1  0  0  1  0   1  0  0  1  0     0"
+    },
+    "TSJacobianEval": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 4397.4,
+      "reported_time_ratio": 1.0,
+      "original_line": "TSJacobianEval         1 1.0 4.3974e+03 1.0 3.35e+09 1.1 9.1e+02 1.5e+05 6.1e+01 74  6  0  0  1  74  6  0  0  1    92"
+    },
+    "PCSetUp": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 34.103,
+      "reported_time_ratio": 1.0,
+      "original_line": "PCSetUp                1 1.0 3.4103e+01 1.0 0.00e+00 0.0 6.6e+04 6.9e+04 5.2e+02  1  0  1  2 12   1  0  1  2 12     0"
+    },
+    "PCSetUpOnBlocks": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 32.417,
+      "reported_time_ratio": 2.2,
+      "original_line": "PCSetUpOnBlocks        1 1.0 3.2417e+01 2.2 2.39e+09 1.6 0.0e+00 0.0e+00 0.0e+00  0  3  0  0  0   0  3  0  0  0  7205"
+    },
+    "MatILUFactorSym": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 20.543,
+      "reported_time_ratio": 2.0,
+      "original_line": "MatILUFactorSym        1 1.0 2.0543e+01 2.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+    },
+    "MatLUFactorNum": {
+      "reported_count_max": 1,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 13.548,
+      "reported_time_ratio": 3.7,
+      "original_line": "MatLUFactorNum         1 1.0 1.3548e+01 3.7 2.39e+09 1.6 0.0e+00 0.0e+00 0.0e+00  0  3  0  0  0   0  3  0  0  0 17239"
+    },
+    "MatSolve": {
+      "reported_count_max": 620,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 490.89,
+      "reported_time_ratio": 7.4,
+      "original_line": "MatSolve             620 1.0 4.9089e+02 7.4 3.32e+10 1.3 0.0e+00 0.0e+00 0.0e+00  6 53  0  0  0   6 53  0  0  0  7505"
+    },
+    "VecMDot": {
+      "reported_count_max": 600,
+      "reported_count_ratio": 1.0,
+      "reported_time_max_seconds": 312.4,
+      "reported_time_ratio": 30.0,
+      "original_line": "VecMDot              600 1.0 3.1240e+02 30.0 3.63e+09 1.2 0.0e+00 0.0e+00 6.0e+02  2  6  0  0 14   2  6  0  0 14  1378"
+    }
+  },
+  "negative_counter_witness": "DMPlexPointSF          3 1.0 9.6270e-01 1.3 0.00e+00 0.0 -4.6e+06 3.8e+04 -3.0e+03  0  0 -92 -95 -71   0  0 -92 -95 -71     0",
+  "observations": [
+    "One finite 600-iteration RAS solve failed the original true-residual target; no successful speedup denominator exists.",
+    "DMPlexJacobianFE reports maximum 70.379s while the outer IJacobian callback reports 4389.934s; this motivates stage measurement, not subtraction-based attribution.",
+    "MatAssemblyBegin and BuildTwoSidedF report 4320.1s maxima and very large max/min ratios; they may include waits for late ranks as well as communication work.",
+    "PCSetUp reports one event, MatILUFactorSym one and MatLUFactorNum one, with MatSolve count620; counts have PETSc event scope, not outer-iteration or cross-method factor-object identity."
+  ],
+  "interpretation_limits": [
+    "Event time maxima occur on potentially different ranks. Events are nested and must not be summed or subtracted to isolate exclusive RC, FEM or wire time.",
+    "The reported negative DMPlexPointSF message/reduction counters are preserved; no traffic volume, throughput or network-cause conclusion is computed from them.",
+    "Overall formal acceptance failed because the original solver did not converge; this does not assert that the independently passed allocation/CPU probe was incompatible. Diagnostic events do not qualify a performance sample.",
+    "Local RC structural growth is demonstrated only in the separate new small diagnostic pair. It is a hypothesis for this large bottleneck until matched large stage evidence exists.",
+    "The complete raw archive includes failed controller/finalize, original native terminal, solve logs and source receipts. No old evidence or source was rewritten."
+  ],
+  "new_MPI_launches": 0,
+  "new_native_queries": 0,
+  "new_submissions": 0
+}

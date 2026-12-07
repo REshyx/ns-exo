@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_launch_publication_actual_probe_failure",
+  "job_id": "2192228",
+  "source_commit": "beb7089403d9050e65297a36d5ee01486cebfa5b",
+  "scope": "Real two-node shared-core probe failed before rank wrapper; no writer/sampler/collector MPI qualification, no PDE/performance qualification",
+  "native": {
+    "state": "FAILED",
+    "job_exit_code": 1,
+    "system_exit_code": 10001,
+    "startTime": "2026-11-20T11:46:31Z",
+    "endTime": "2026-11-20T11:47:08Z",
+    "hosts": "cn[12038-12039]",
+    "original": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v2-dev-20261120/controls/native-monitor-2192228/native-000029.stdout",
+      "bytes": 4733,
+      "sha256": "0b03df0b124dc685be519f41b0effa7f59e79ea80cc75fd5f669bdb836d50a44"
+    }
+  },
+  "resources": {
+    "ranks": 2,
+    "nodes": 2,
+    "cores_per_node": 1,
+    "memory_mib_per_rank": 512,
+    "exclusive": false,
+    "native_seconds": 900,
+    "child_seconds": 180
+  },
+  "earliest_actual_failure": {
+    "stage": "drun payload shell parse before rank_wrapper",
+    "original_stdout": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v2-dev-20261120/ns-exo/runs/ddconf/launch-publication-p2n2-001/stdout",
+      "bytes": 8912,
+      "sha256": "2793b5cba2f8e2aaf0d30e52b84815e952acf5b8688514312e1238f23a07e87f"
+    },
+    "original_stderr": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v2-dev-20261120/ns-exo/runs/ddconf/launch-publication-p2n2-001/stderr",
+      "bytes": 674,
+      "sha256": "7f19fd4bf1f59c984535bbdfbda9f2eda97914097d12d4c459aba552aa9410bd"
+    },
+    "message": "bash: -c: line 1: syntax error near unexpected token `json.dumps`",
+    "mechanism": "Inline Python -c source was serialized by site drun into unquoted shell text. No rank-placement or runtime window was produced.",
+    "launcher_process_exit": 255,
+    "actual_rank_records": 0,
+    "subsequent_error": "rank-000000.json missing after bounded record retry wait",
+    "cleanup_passed": true
+  },
+  "raw_results": {
+    "probe": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v2-dev-20261120/ns-exo/runs/ddconf/launch-publication-p2n2-001/probe-result.json",
+      "bytes": 8552,
+      "sha256": "7704e6baf633e7a700d023966456837f12305fbf401a3b7a3cceb8135a817c12"
+    },
+    "launcher": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v2-dev-20261120/ns-exo/runs/ddconf/launch-publication-p2n2-001/launch/launch-evidence.json",
+      "bytes": 10251,
+      "sha256": "ef2cca194e2b8c5b97ab63a61e78336255ef27ae9385ca78f6a0fd3c0424a332"
+    },
+    "submission": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v2-dev-20261120/ns-exo/runs/ddconf/submissions/launch-publication-p2n2-001/submission.json",
+      "bytes": 2710,
+      "sha256": "3c9a832cff86de49c39c13dcce506f730bff92f8f424734952c70a1df2d26306"
+    }
+  },
+  "archive": {
+    "index_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\launch-publication-p2n2-2192228-failed-001\\proof-resolution-index.json",
+    "index_bytes": 62175,
+    "index_sha256": "2c5532b5213904a4291a9ef7d77aac94aaab678cf065acc5303e7017aca8de81",
+    "files": 109,
+    "bytes": 176630,
+    "all_small_original_hashes_verified": true
+  },
+  "followup": "A separate frozen worker file avoids passing Python source through drun argv. Original job and failed outputs stay unchanged; a new actual attempt requires its own review and submission."
+}

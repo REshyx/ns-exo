@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "kind": "construction_timing_validation_pilot",
+  "scope": "instrumentation and unchanged mesh/input identity; no PDE solve or speedup claim",
+  "observed_utc": "2026-11-19T14:48:55.015024+00:00",
+  "passed": true,
+  "job_id": "2181778",
+  "scheduler_state": "SUCCEEDED",
+  "actual_hosts": [
+    "cn12067"
+  ],
+  "actual_ranks": 4,
+  "requested_transport": "sm,self",
+  "runtime_identity": {
+    "status": "known",
+    "fingerprint_sha256": "9773c3e5bdedb3f5def855a9f221dde653066ca2a2e44fda036f6e12eb3eb688",
+    "process_manager": "drun-pmix",
+    "actual_hosts_count": 1,
+    "ranks_per_host_shape": [
+      4
+    ]
+  },
+  "source": {
+    "commit": "8ff63287b0e320aea1aac4d389c60a8d4b956c1c",
+    "branch": "codex/ddconf-construction-timing",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "binary_sha256": "44572450414ca3e75df7a7059533fd30b3c914d342e2911f7b6c21e54b01234b",
+  "source_collection_sha256": "10adb502716c41a92e13ab3483217a03a0b5848be6b9838a67456d3f5604abaf",
+  "fresh_build_wall_seconds": 22.34978248993866,
+  "mesh": {
+    "fine_cells": "8477",
+    "fine_dofs": "4432",
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_layout": "211bf4a4a3dbf023"
+  },
+  "legacy_mesh_time": {
+    "fine_load_partition_s": "0.183329510",
+    "coarse_generate_load_s": "0.000190833",
+    "overlap_wrap_s": "0.052325713"
+  },
+  "legacy_ready": {
+    "setup_s": "0.327649524"
+  },
+  "stages": [
+    {
+      "stage": "bc_exodus_read_broadcast_index_combined",
+      "scope": "root_read_allocation_broadcast_local_index",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.010236913",
+      "min_rank_wall_s": "0.009533660",
+      "max_rank_wall_s": "0.010236913",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_bc_exodus_read_broadcast_index_combined"
+    },
+    {
+      "stage": "bc_time_tables_combined",
+      "scope": "load_broadcast_tables",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.001215132",
+      "min_rank_wall_s": "0.000804755",
+      "max_rank_wall_s": "0.001215132",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_bc_time_tables_combined"
+    },
+    {
+      "stage": "fine_load_build_partition_combined",
+      "scope": "petsc_options_load_build_partition",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.183346611",
+      "min_rank_wall_s": "0.183330250",
+      "max_rank_wall_s": "0.183346611",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_fine_load_build_partition_combined"
+    },
+    {
+      "stage": "coarse_generate_load_combined",
+      "scope": "optional_generate_or_load",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.000000420",
+      "min_rank_wall_s": "0.000000240",
+      "max_rank_wall_s": "0.000000420",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_coarse_generate_load_combined"
+    },
+    {
+      "stage": "fine_overlap_request",
+      "scope": "overlap_call_dm_replacement",
+      "level": "0",
+      "parent": "hierarchy_partition_overlap_combined",
+      "wall_s": "0.050852857",
+      "min_rank_wall_s": "0.050839907",
+      "max_rank_wall_s": "0.050852857",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_fine_overlap_request_L0"
+    },
+    {
+      "stage": "hierarchy_partition_overlap_combined",
+      "scope": "partition_wrap_overlap_nested",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.052298253",
+      "min_rank_wall_s": "0.052248202",
+      "max_rank_wall_s": "0.052298253",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_hierarchy_partition_overlap_combined"
+    },
+    {
+      "stage": "mesh_diagnostics_bc_verify_combined",
+      "scope": "quality_labels_views_bc_verify",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.014861305",
+      "min_rank_wall_s": "0.014827515",
+      "max_rank_wall_s": "0.014861305",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_mesh_diagnostics_bc_verify_combined"
+    },
+    {
+      "stage": "discretization_boundaries_combined",
+      "scope": "fe_ds_boundary_setup",
+      "level": "-1",
+      "parent": "none",
+      "wall_s": "0.060672712",
+      "min_rank_wall_s": "0.059170206",
+      "max_rank_wall_s": "0.060672712",
+      "clock": "rank_elapsed_no_barrier",
+      "memory_stage": "construction_discretization_boundaries_combined"
+    }
+  ],
+  "stage_memory": {
+    "construction_bc_exodus_read_broadcast_index_combined": {
+      "stage": "construction_bc_exodus_read_broadcast_index_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "95567872",
+      "max_rank_hwm_bytes": "100950016",
+      "sum_rank_hwm_bytes": "388497408"
+    },
+    "construction_bc_time_tables_combined": {
+      "stage": "construction_bc_time_tables_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "95567872",
+      "max_rank_hwm_bytes": "100950016",
+      "sum_rank_hwm_bytes": "388497408"
+    },
+    "construction_fine_load_build_partition_combined": {
+      "stage": "construction_fine_load_build_partition_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "105234432",
+      "max_rank_hwm_bytes": "114442240",
+      "sum_rank_hwm_bytes": "431390720"
+    },
+    "construction_coarse_generate_load_combined": {
+      "stage": "construction_coarse_generate_load_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "105234432",
+      "max_rank_hwm_bytes": "114442240",
+      "sum_rank_hwm_bytes": "431390720"
+    },
+    "construction_fine_overlap_request_L0": {
+      "stage": "construction_fine_overlap_request_L0",
+      "available": "1",
+      "min_rank_hwm_bytes": "107126784",
+      "max_rank_hwm_bytes": "115372032",
+      "sum_rank_hwm_bytes": "438267904"
+    },
+    "construction_hierarchy_partition_overlap_combined": {
+      "stage": "construction_hierarchy_partition_overlap_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "107126784",
+      "max_rank_hwm_bytes": "115372032",
+      "sum_rank_hwm_bytes": "438267904"
+    },
+    "construction_mesh_diagnostics_bc_verify_combined": {
+      "stage": "construction_mesh_diagnostics_bc_verify_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "107126784",
+      "max_rank_hwm_bytes": "115372032",
+      "sum_rank_hwm_bytes": "438267904"
+    },
+    "construction_discretization_boundaries_combined": {
+      "stage": "construction_discretization_boundaries_combined",
+      "available": "1",
+      "min_rank_hwm_bytes": "107614208",
+      "max_rank_hwm_bytes": "115372032",
+      "sum_rank_hwm_bytes": "439664640"
+    }
+  },
+  "input_identity": {
+    "matches_prior": true,
+    "prior_run_json": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y30-np4-r1/e3-synthetic-y30-ras-controlled-linear-np4-rep1/run.json",
+    "prior_run_sha256": "9da3b570eacea19037f716d9e835ae1b686a001a2d5f2d129cda2ed050a57736",
+    "prior_result_json": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y30-np4-r1/e3-synthetic-y30-ras-controlled-linear-np4-rep1/result.json",
+    "prior_result_sha256": "c3de8202e864cc78c2d89c72c07f4bc905cbc604a5723b8c59908964f1754936",
+    "same_input_files": [
+      {
+        "path": "cases/boundary/y30/boundary.json",
+        "bytes": 421,
+        "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+      },
+      {
+        "path": "cases/boundary/y30/inlet.dat",
+        "bytes": 2048,
+        "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+      },
+      {
+        "path": "cases/boundary/y30/outlets.csv",
+        "bytes": 96,
+        "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+      },
+      {
+        "path": "geometry/y30/fine.e",
+        "bytes": 265480,
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+      }
+    ]
+  },
+  "fingerprints": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/runs/ddconf/construction-timing-pilot/y30-ras-mesh-p4-n1-smself/run.json",
+      "sha256": "08c21a3adb593c294b9cef8330fa978913b1d79564a62146444321a86760a852",
+      "bytes": 42523
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/runs/ddconf/construction-timing-pilot/y30-ras-mesh-p4-n1-smself/result.json",
+      "sha256": "0324decc8f7ec9cf99b953b409712f6d94f9c25c37fe933aa2296ba2b4fe9ac4",
+      "bytes": 71429
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/runs/ddconf/construction-timing-pilot/y30-ras-mesh-p4-n1-smself/solve.log",
+      "sha256": "c9a11271eebbb9d16d966883d3b39bdaeb6c46d567f3e61a5e817756a00d4ca4",
+      "bytes": 13610
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/runs/ddconf/construction-timing-pilot/y30-ras-mesh-p4-n1-smself/launch-evidence.json",
+      "sha256": "63a921abf379cd8736538769aab79d87248b29d420fdc2748f97b9885b536ad4",
+      "bytes": 52475
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/runs/ddconf/construction-timing-pilot/y30-ras-mesh-p4-n1-smself/options.txt",
+      "sha256": "f2c337389d9d7d28e36b1a05dfe03f80b319dadca13c96b743ed6cfc520db0cb",
+      "bytes": 2967
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/build/ddconf-build.json",
+      "sha256": "32b2fd7995cd455b3c0db043fab07dbefa55033c44743fa68a49dc2e5314b146",
+      "bytes": 20841
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/build/construction-baseline.json",
+      "sha256": "82a6bbf74e9d7a3e8f796c19891adc91a49e2b69b82a391e49f3ed4ae6ebfdcb",
+      "bytes": 1551
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-construction-dev-20261119/ns-exo/build/construction-djob-final.json",
+      "sha256": "fc806d3ec11a526e84404bc7215a3b95da4a2a004e7655ba84aaa267e623d80d",
+      "bytes": 4038
+    }
+  ]
+}

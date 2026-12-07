@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_reader_attempt_supersession_audit",
+  "scope": "Scheduler/submission recovery and observed closed reader boundary. No P-specific exhaustive admission or PDE claim.",
+  "source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "scheduler_mutations_by": "root agent only; this audit agent did not submit or cancel",
+  "submission_sdk": {
+    "source_commit": "caf34eddcb250d2f9c5d0ab9195b6192d5b892eb",
+    "manifest": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/sdk-manifest.json",
+      "bytes": 3456,
+      "sha256": "f483165e7e416895658a905144e5a9b1af279cf3e867658839655d2a4217d380"
+    },
+    "source_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/submit.py",
+        "relative_path": "experiments/ddconf/platforms/submit.py",
+        "bytes": 8684,
+        "sha256": "211c23e8d6be473ebfca4fc5ac0a92e07ae1655fa09b29180804f83ca78c3025"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/allocation_entry.py",
+        "relative_path": "experiments/ddconf/platforms/allocation_entry.py",
+        "bytes": 1210,
+        "sha256": "236e981b107b448385dc525d7afb80740d715de9b5f0ed887f86ab3100dd21a2"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/rank_wrapper.py",
+        "relative_path": "experiments/ddconf/platforms/rank_wrapper.py",
+        "bytes": 5360,
+        "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/transport_env.py",
+        "relative_path": "experiments/ddconf/platforms/transport_env.py",
+        "bytes": 3068,
+        "sha256": "69066c17ac9ccc231d5d4fe03cc76848eab482ab264190bf6f11319d5af08bda"
+      }
+    ],
+    "immutable_sdk_unchanged": true
+  },
+  "invariants": {
+    "ranks": 128,
+    "nodes": 1,
+    "ranks_per_node": 128,
+    "cores_per_rank": 1,
+    "memory_mib_per_rank": 3072,
+    "exclusive": true,
+    "UCX_TLS": "tcp,sm,self",
+    "stream_buffer_bytes": 8388608,
+    "reader_stage_seconds": 3600,
+    "sort_stage_seconds": 4500,
+    "comparison_stage_seconds": 1800,
+    "controller_total_seconds": 10800,
+    "scheduler_total_seconds": 11400,
+    "APP_or_tools_or_physics_changed": false
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "job_id": "2185517",
+      "classification": "site_host_pre_hook_failure_before_controller",
+      "host": "cn12062",
+      "native_exit_code": 10007,
+      "controller_started": false,
+      "data_or_PDE_failure": false,
+      "retained_audit_commit": "b26d9975d1d6964429658e17f67efda94497de2d"
+    },
+    {
+      "attempt": 2,
+      "job_id": "2185557",
+      "node_list": "cn12078",
+      "classification": "operator_cancelled_while_pending",
+      "reason": "Hard preferred node unavailable; widen eligible pool by excluding only known hook-failed cn12062",
+      "native_terminal_state": "FAILED",
+      "native_current_operation": "EMPTY",
+      "native_exit_code": 10003,
+      "native_exit_message": "Job was terminated by nsls_chenrl",
+      "native_start_time": "-",
+      "native_end_time": "2026-11-19T21:33:34Z",
+      "data_or_PDE_failure": false,
+      "controller_started": false,
+      "output_existed": false,
+      "guarded_owner": "nsls_chenrl",
+      "guarded_name": "stream-reader-p128-tcp-002",
+      "pending_reason_code": 20617,
+      "cancelled_by": "root agent after fresh owner/name/id/state guard"
+    },
+    {
+      "attempt": 3,
+      "job_id": "2185618",
+      "node_list": "!cn12062",
+      "structured_argv_literal": true,
+      "last_observed_state": "RUNNING",
+      "actual_host": "cn12060",
+      "resource_guard_passed": true,
+      "actual_ranks": 128,
+      "actual_rank_ids_exact_0_to_127": true,
+      "unique_physical_core_binding": true,
+      "actual_UCX_TLS": [
+        "tcp,sm,self"
+      ],
+      "closed_reader_passed": true,
+      "reader_wall_seconds": 763.5437602479942,
+      "owned_tets_checked": 37563960,
+      "stream_payload_bytes": 82552396960,
+      "maximum_individual_rank_hwm_bytes": 557486080,
+      "cache_before_after_sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+      "reader_execution_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-execution.json",
+      "sort_comparison_admission": "pending at audit creation; later stage evidence required",
+      "PDE_completed": false,
+      "rank0_hdf5_load_seconds": 672.142691394,
+      "rank0_stream_seconds": 17.129071086,
+      "stage_marker_timing_scope": "Rank0 process wall, distinct from complete reader-execution wall."
+    }
+  ],
+  "closed_operator_submission_files": [
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-pending-review-001/native.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-pending-review-001/native.json",
+      "bytes": 2361,
+      "sha256": "de645e4bd465936e4b1d9978af67c3640ca3b3c393d9a7ed0da2a307f9058b20"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-pending-review-001/summary.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-pending-review-001/summary.json",
+      "bytes": 1260,
+      "sha256": "3e852433fc8360b40097d0b6e3d7973a3b6eff0a24cb5443dfbcbd482d0d10a2"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-supersession-001/cancel-response.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-supersession-001/cancel-response.json",
+      "bytes": 343,
+      "sha256": "e4e4f5e89af91bcf01e067dd5ef3b96c8b7c397b5b9224849d14541544f69489"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-supersession-001/native-after-00.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-supersession-001/native-after-00.json",
+      "bytes": 2365,
+      "sha256": "de853de7df1f3bcc7c9c9d24b4342c3a221ad36016e5fcfc5f27a7ae1e88cca2"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-supersession-001/native-after-01.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-supersession-001/native-after-01.json",
+      "bytes": 3031,
+      "sha256": "43b90c75bfc27bf6c50d4cf3cf4f3d4dfd1e183c6bbaad3b6900e107cad176bc"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-supersession-001/native-before.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-supersession-001/native-before.json",
+      "bytes": 2361,
+      "sha256": "db191349cad38aeb6cf11a332050c26f038b07e5b15982e953a8051717fd7c95"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-002/operator-supersession-001/supersession.json",
+      "relative_path": "controls/reader-p128-tcp-002/operator-supersession-001/supersession.json",
+      "bytes": 4200,
+      "sha256": "b9f5737754c61e1168863d20fa3b868f2bfc592443e26571c82935b1186cd12a"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/budget-review.json",
+      "relative_path": "controls/reader-p128-tcp-003/budget-review.json",
+      "bytes": 1617,
+      "sha256": "54d70324ad3ddcd253ad259f0bbf05394b44a69361f9918313d06cb54660e100"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/job.sh",
+      "relative_path": "controls/reader-p128-tcp-003/job.sh",
+      "bytes": 680,
+      "sha256": "c8b9cdd9e88718ce5d655e8541ba2efff7e65c272aaa8c8d7894fa83f4530b53"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/native-preview.json",
+      "relative_path": "controls/reader-p128-tcp-003/native-preview.json",
+      "bytes": 2662,
+      "sha256": "01b10bb31bb40e49e6a54aa6631bfec7751dcf4eabf4da68c7c7725a89de5a84"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/reader-argv.json",
+      "relative_path": "controls/reader-p128-tcp-003/reader-argv.json",
+      "bytes": 1820,
+      "sha256": "d01bdd70d5fc66dda994f5a2887213a2bf31b55a3a9975eea3a0695116faaa71"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/reader_bootstrap.py",
+      "relative_path": "controls/reader-p128-tcp-003/reader_bootstrap.py",
+      "bytes": 1010,
+      "sha256": "d68c2ecb96316d6fcf31b57e4b4d3ed410240648910a092d6be35bb6d328e8d6"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/resource.json",
+      "relative_path": "controls/reader-p128-tcp-003/resource.json",
+      "bytes": 78465,
+      "sha256": "3b271a27018000401ee1e8fe8257f5b104aa5ca14b88c26ffc96c327362a566c"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/root-final-review.json",
+      "relative_path": "controls/reader-p128-tcp-003/root-final-review.json",
+      "bytes": 1462,
+      "sha256": "bfac32c701e2e95674056ffcf37ddc4295f0bf16b10fa26001e633f22eef6646"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/root-operator-final-review.json",
+      "relative_path": "controls/reader-p128-tcp-003/root-operator-final-review.json",
+      "bytes": 807,
+      "sha256": "8912210ba50eecc90a53e3c22ee93cecff20047d92a7cda86c140179f7cb9e0d"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/submit-command.json",
+      "relative_path": "controls/reader-p128-tcp-003/submit-command.json",
+      "bytes": 1061,
+      "sha256": "ec1a0e9f908fefe057932986cff20ee608533d94c51ca49ac96be628e671da07"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/submit.stderr",
+      "relative_path": "controls/reader-p128-tcp-003/submit.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-003/submit.stdout",
+      "relative_path": "controls/reader-p128-tcp-003/submit.stdout",
+      "bytes": 2779,
+      "sha256": "19be689f1096d6b2018085c3b227e324b79a080e452b4055a964ceed648de951"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/allocation-entry/cn12060-2235272.json",
+      "relative_path": "ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/allocation-entry/cn12060-2235272.json",
+      "bytes": 3563,
+      "sha256": "f874722c2e627f3213d00659ab05ffe8f78c23dba71dd990ed87f9fce5aea5fd"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/job.sh",
+      "relative_path": "ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/job.sh",
+      "bytes": 905,
+      "sha256": "b04d2734f8f48d899d5c305afc7b008ab45fe0e020ecd21be25f08634cffdb2d"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/scheduler.log",
+      "relative_path": "ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/scheduler.log",
+      "bytes": 266,
+      "sha256": "1c16147cb45d7673afb268198f1401c8effbb681b530a5d3e0eae4cce5fbc08c"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/submission.json",
+      "relative_path": "ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/submission.json",
+      "bytes": 2779,
+      "sha256": "19be689f1096d6b2018085c3b227e324b79a080e452b4055a964ceed648de951"
+    }
+  ],
+  "archive": {
+    "file_count": 22,
+    "total_bytes": 115797,
+    "local_directory": "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-evidence/2185557-and-2185618-controls",
+    "byte_identity_verified": true,
+    "large_payload_download_or_rehash": false
+  },
+  "limitations": [
+    "cn12060 hook success does not establish that cn12062 was repaired.",
+    "PENDING cancellation is operator supersession, not numerical failure.",
+    "Producer/launcher PASS does not replace external sorting, complete two-pair comparison and P-specific admission.",
+    "Maximum individual rank HWM and scheduler aggregate accounting have distinct scopes."
+  ]
+}

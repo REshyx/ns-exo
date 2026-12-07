@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_global_containment_large_preparation",
+  "status": "prepared_not_submitted",
+  "scope": "Bounded independent raw global containment diagnostic only",
+  "source_commit": "2f25af228b826767ff72f2d5606ce8741e98e712",
+  "outer_source_commit": "2adc3597f7a02bafbfb6a76557bb78e64f7c8a24",
+  "origin_project": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+  "utility_project": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo",
+  "preparation": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001",
+  "resources": {
+    "nodes": 1,
+    "ranks": 1,
+    "cores_per_rank": 1,
+    "memory_mb_per_rank": 2048,
+    "exclusive": true,
+    "child_seconds": 1500,
+    "outer_alarm_seconds": 2100,
+    "native_seconds": 2400
+  },
+  "driver": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/global_containment",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/global_containment",
+    "exists": true,
+    "bytes": 154848,
+    "sha256": "11e2b4e0bde07aa266e6503ad31e9e51c230a682c1561219fa424708d956938a"
+  },
+  "build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/build.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/build.json",
+    "exists": true,
+    "bytes": 107619,
+    "sha256": "a45a6f26de68fd1ad2919dda15952a2e36cdc5ea72d592dbf66f1d651050c734"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/source-index.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/source-index.json",
+    "exists": true,
+    "bytes": 7645,
+    "sha256": "eb827db6cf3b4cc8fb6187338cd42023d842d25acf7557e0ede2bfbd9db6b519"
+  },
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/publication.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/publication.json",
+    "exists": true,
+    "bytes": 8398,
+    "sha256": "af4c0977fb9e978842918caecd264996c0b85aeea386bf041002d9a5e4474e82"
+  },
+  "plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/large-plan.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/large-plan.json",
+    "exists": true,
+    "bytes": 2941,
+    "sha256": "b3405749e8de78a6342dba9c0ae08831f1b70e96fb89a69e5f9f67a8e32bb24c"
+  },
+  "root_review_request": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/root-review-request.json",
+    "bytes": 14712,
+    "sha256": "fc1ade6fde3f0ef0140b2336706c0f253ca6768a41c378dd2c1c2443c0c93045"
+  },
+  "native_preview": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/native-preview.json",
+    "bytes": 2709,
+    "sha256": "9f020562135f9649277269b8bdc1909330788fbe8f16107e5dc7b62c7dcbe24c"
+  },
+  "small_proofs": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/proofs/independent-reference-local-001.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/proofs/independent-reference-local-001.json",
+      "exists": true,
+      "bytes": 63461,
+      "sha256": "ccadfab1b044792fd6d2d5e23d68abf82d3b95be66367aae9f0e8448f0d759b6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/proofs/replay-global-containment-netcdf.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/proofs/replay-global-containment-netcdf.py",
+      "exists": true,
+      "bytes": 6194,
+      "sha256": "73935e34426c0c27dec25fa1c7969c2c0f5490c502a58929a6224254d834fa7d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/proofs/y30-small-validation.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/proofs/y30-small-validation.json",
+      "exists": true,
+      "bytes": 64696,
+      "sha256": "4df85bdb0c1bcef2b973f2852fa89a3d8c095e4d5b59ff7c13d0f3067f37e19d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/geometry-controls-001.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/geometry-controls-001.json",
+      "exists": true,
+      "bytes": 199973,
+      "sha256": "86682cbc114cf21a930b813ebd39c22325b594ca937ef9cad74cf652775bf874"
+    }
+  ],
+  "local_archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-large-preparation-001\\index.json",
+      "bytes": 14766,
+      "sha256": "bfd10cdf48927f6868c5b493d337409f933469ca884acd3066702f4583e4eab1"
+    },
+    "compressed": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-large-preparation-001\\raw.tar.gz",
+      "bytes": 151388,
+      "sha256": "6b6d65825188e67f234c118eb38fdfd188183870f337620fd281c5b3e209a4f2"
+    },
+    "paths": 46,
+    "bytes": 674025
+  },
+  "independent_archive_check": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-large-preparation-001\\independent-archive-check-001.json",
+    "bytes": 3527,
+    "sha256": "83ff9da7a8669939d590926f15bb69d754084e9afc00d84eadfd3ebc4f1bae96"
+  },
+  "submit_only_after_root_review_command": [
+    "/usr/bin/python3.9",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/submit.py",
+    "--platform",
+    "szcs",
+    "--ranks",
+    "1",
+    "--nodes",
+    "1",
+    "--ranks-per-node",
+    "1",
+    "--cores-per-rank",
+    "1",
+    "--memory-mb-per-rank",
+    "2048",
+    "--timeout-seconds",
+    "2400",
+    "--exclusive",
+    "--node-list",
+    "!cn12062",
+    "--name",
+    "ddconf-global-containment",
+    "--project",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "--submission-dir",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/global-containment-37m-001",
+    "--platform-env",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "--",
+    "bash",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/bootstrap.sh"
+  ],
+  "terminal_acceptance": [
+    "Original native SUCCEEDED and exit/job code 0/0",
+    "Same actual native job ID and finite budget/binding",
+    "Outer execution and original diagnostic execution both passed",
+    "Original 7183990 membership bytes with only masks0/4/6/7; independently recomputed monotone counts",
+    "156679 actual coarse tetrahedra; exact declared tolerance vector and cm units",
+    "Input before/after SHA equals original APP4c authority",
+    "Source/build/compiler dependencies and actual child netCDF library closure unchanged",
+    "Owned cleanup passed and no remaining owned child",
+    "Original profile bootstrap closure passed",
+    "Raw result and outside samples retain original one-based Exodus node IDs"
+  ],
+  "original_diagnostics": {
+    "scheduler_log": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/global-containment-37m-001/scheduler.log",
+    "submission": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/global-containment-37m-001/submission.json",
+    "bootstrap_stdout": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/native-controller.stdout",
+    "bootstrap_stderr": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/native-controller.stderr",
+    "profile_closure": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/native-bootstrap-closure.json",
+    "outer_execution": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/controller-execution.json",
+    "diagnostic_execution": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/execution.json",
+    "process_log": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/process.log",
+    "raw_result": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/result.json",
+    "membership": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/membership.bin",
+    "raw_failure": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/failure.json"
+  },
+  "large_payload_read": false,
+  "all_large_results_pending": true,
+  "actual_submissions": 0,
+  "actual_native_queries": 0,
+  "pde_qualified": false,
+  "performance_qualified": false
+}

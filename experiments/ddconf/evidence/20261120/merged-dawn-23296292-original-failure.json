@@ -1,0 +1,319 @@
+{
+  "kind": "ns_exo_combined_cycle_original_native_failure",
+  "job": "23296292",
+  "native": {
+    "job": "23296292",
+    "state": "FAILED",
+    "terminal": true,
+    "native_rows": [
+      [
+        "23296292",
+        "FAILED",
+        "1:0",
+        "184",
+        "h02r4n06"
+      ],
+      [
+        "23296292.batch",
+        "FAILED",
+        "1:0",
+        "184",
+        "h02r4n06"
+      ],
+      [
+        "23296292.extern",
+        "COMPLETED",
+        "0:0",
+        "184",
+        "h02r4n06"
+      ],
+      [
+        "23296292.0",
+        "COMPLETED",
+        "0:0",
+        "4",
+        "h02r4n06"
+      ],
+      [
+        "23296292.1",
+        "COMPLETED",
+        "0:0",
+        "3",
+        "h02r4n06"
+      ],
+      [
+        "23296292.2",
+        "COMPLETED",
+        "0:0",
+        "4",
+        "h02r4n06"
+      ],
+      [
+        "23296292.3",
+        "COMPLETED",
+        "0:0",
+        "3",
+        "h02r4n06"
+      ],
+      [
+        "23296292.4",
+        "FAILED",
+        "7:0",
+        "3",
+        "h02r4n06"
+      ],
+      [
+        "23296292.5",
+        "COMPLETED",
+        "0:0",
+        "4",
+        "h02r4n06"
+      ],
+      [
+        "23296292.6",
+        "FAILED",
+        "7:0",
+        "5",
+        "h02r4n06"
+      ],
+      [
+        "23296292.7",
+        "FAILED",
+        "7:0",
+        "4",
+        "h02r4n06"
+      ],
+      [
+        "23296292.8",
+        "FAILED",
+        "7:0",
+        "2",
+        "h02r4n06"
+      ]
+    ],
+    "archive": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/closed-raw.tar.gz",
+      "bytes": 12312168,
+      "sha256": "b0607a7265f6a0cef983966b42cdf0be7e85b660d7184f2d2cdedce1215efa95"
+    },
+    "files": 333
+  },
+  "original_files": 333,
+  "original_batch_passed": false,
+  "qualified_rows": 0,
+  "rows": [
+    {
+      "id": "ras2-off",
+      "public_status": false,
+      "execution_exit": 3,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/ras2-off/runtime-affinity-h02r4n06-897592511.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2347205 deadline_monotonic=10448919.399430",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-off\\solve.log",
+        "bytes": 14447,
+        "sha256": "978f9d6e05f39a4fbe6fa5d63fd8ef2d8a7e4a2fe013100aa0d125041063137d"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-off\\result.json",
+        "bytes": 211074,
+        "sha256": "9207fba89eb345bea4ec38280e461db6660d14b70415d36158fc879b13988653"
+      },
+      "verified_frozen_export_true_residual": {
+        "true_residual": 9.777272311265201e-06,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "iterations": 15,
+      "failure": "Final runtime-sampler publication did not complete. No acceptance or timing promotion."
+    },
+    {
+      "id": "hand-legacy-off",
+      "public_status": false,
+      "execution_exit": 3,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-legacy-off/runtime-affinity-h02r4n06-897592521.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2470729 deadline_monotonic=10448940.514633",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-off\\solve.log",
+        "bytes": 14642,
+        "sha256": "d4b8a67fa3085cf10083d9b46c7b8276610ba05fc26bcd408ecfec3a79af81bb"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-off\\result.json",
+        "bytes": 209454,
+        "sha256": "a6afbc7879aaab28118d264a4f89da6a28cf17059dd8c98963b0529b376e8f10"
+      },
+      "verified_frozen_export_true_residual": {
+        "true_residual": 5.10294402628362e-07,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "iterations": 4,
+      "failure": "Final runtime-sampler publication did not complete. No acceptance or timing promotion."
+    },
+    {
+      "id": "hand-pre-off",
+      "public_status": false,
+      "execution_exit": 3,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-pre-off/runtime-affinity-h02r4n06-897592533.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2470717 deadline_monotonic=10448963.026863",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-off\\solve.log",
+        "bytes": 17674,
+        "sha256": "5d6a26bd6ed9e6ea659006b8afed56dbe46f112beabcf1910e05d5bf7bd58303"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-off\\result.json",
+        "bytes": 214698,
+        "sha256": "43c6d5fc856bbc428b0b1da3a7e82778c023f48d1483b8c03dd8e3b2dffd35e3"
+      },
+      "verified_frozen_export_true_residual": {
+        "true_residual": 1.2911303345417262e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "iterations": 5,
+      "failure": "Final runtime-sampler publication did not complete. No acceptance or timing promotion."
+    },
+    {
+      "id": "cl-pre-off",
+      "public_status": false,
+      "execution_exit": 3,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/cl-pre-off/runtime-affinity-h02r4n06-897592543.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2363365 deadline_monotonic=10448982.952747",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-off\\solve.log",
+        "bytes": 15648,
+        "sha256": "e1c2e123ff1c21096bd1c4c0be1d9cfc436f35cf26799d5f16901c746b9ae68a"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-off\\result.json",
+        "bytes": 213269,
+        "sha256": "a4ad65ae7050c56f5ab442dc886e31c87aec7923c1ddf61a9c7bc8266fefdf33"
+      },
+      "verified_frozen_export_true_residual": {
+        "true_residual": 2.658726104036346e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "iterations": 10,
+      "failure": "Final runtime-sampler publication did not complete. No acceptance or timing promotion."
+    },
+    {
+      "id": "ras2-on",
+      "public_status": false,
+      "execution_exit": 56,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/ras2-on/runtime-affinity-h02r4n06-897592553.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2124437 deadline_monotonic=10449001.055136",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-on\\solve.log",
+        "bytes": 19335,
+        "sha256": "b8315f482ae3e026c552505430d9b476ef9a2449f10af44d82716f58ed9a0e2f"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-on\\result.json",
+        "bytes": 201539,
+        "sha256": "33ee7961899efb630342b0ae78b2646d958110a6eb1ef1d23560ebeb3ba4639a"
+      },
+      "failure": "Explicit-cycle shell was absent from the graph-growth owner registry, PETSc returned 56 before the frozen solve."
+    },
+    {
+      "id": "hand-legacy-on",
+      "public_status": false,
+      "execution_exit": 3,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-legacy-on/runtime-affinity-h02r4n06-897592562.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2462251 deadline_monotonic=10449021.750838",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-on\\solve.log",
+        "bytes": 15672,
+        "sha256": "a7e801c03b6854c861c6f220da77dcc1156e0f1abfaf38e3835d56efd13dc057"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-on\\result.json",
+        "bytes": 210274,
+        "sha256": "4e751b8cedfa5b88531c50412e0ed8d6c9fb93b8194835928d10b434afaceeea"
+      },
+      "verified_frozen_export_true_residual": {
+        "true_residual": 5.10294402628362e-07,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "iterations": 4,
+      "failure": "Final runtime-sampler publication did not complete. No acceptance or timing promotion."
+    },
+    {
+      "id": "hand-pre-on",
+      "public_status": false,
+      "execution_exit": 56,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-pre-on/runtime-affinity-h02r4n06-897592572.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2347217 deadline_monotonic=10449040.977958",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-on\\solve.log",
+        "bytes": 22851,
+        "sha256": "da4520d066604cfc08e5eec506ba4e4d3578eb2e6cd52846f36a35a06d6c6d97"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-on\\result.json",
+        "bytes": 204039,
+        "sha256": "1e6a49649693871ce262eefe42c7348e7f8252ee14352e4a24970b12b8ee6410"
+      },
+      "failure": "Explicit-cycle shell was absent from the graph-growth owner registry, PETSc returned 56 before the frozen solve."
+    },
+    {
+      "id": "cl-pre-on",
+      "public_status": false,
+      "execution_exit": 56,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/cl-pre-on/runtime-affinity-h02r4n06-897592582.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2139005 deadline_monotonic=10449059.338031",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-on\\solve.log",
+        "bytes": 20717,
+        "sha256": "7adec73d45de043071358253109ab517074beecf15b12714d5bae997896db7fc"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-on\\result.json",
+        "bytes": 203576,
+        "sha256": "b4e36eef2a0b7d078823e0fde2ce48399b8a27a5706e5710bd43402e60b6c556"
+      },
+      "failure": "Explicit-cycle shell was absent from the graph-growth owner registry, PETSc returned 56 before the frozen solve."
+    },
+    {
+      "id": "hand-full-on",
+      "public_status": false,
+      "execution_exit": 56,
+      "launch_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-full-on/runtime-affinity-h02r4n06-897592591.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2339145 deadline_monotonic=10449077.683439",
+      "all_four_ranks_observed": true,
+      "affinity_publication_completed": false,
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-full-on\\solve.log",
+        "bytes": 22875,
+        "sha256": "561fcf54faf840826696ef3aecff518fdc6a98b2bc1217eb0f04bacce7c8d9e5"
+      },
+      "original_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-full-on\\result.json",
+        "bytes": 203843,
+        "sha256": "a58b79849d97675cfd06f39986e1748d4bfb0a4f96f0b4f157194d0ed76d5e36"
+      },
+      "failure": "Explicit-cycle shell was absent from the graph-growth owner registry, PETSc returned 56 before the frozen solve."
+    }
+  ],
+  "frozen_exports_recomputed": 5,
+  "explicit_cycle_graph_failures": 4,
+  "executor": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\worker.py",
+    "bytes": 6952,
+    "sha256": "2a6b9f15f4ab3dec79f0006347a5e9ea0fd2d97efdc2c48a3d1768b75d81ba42"
+  }
+}

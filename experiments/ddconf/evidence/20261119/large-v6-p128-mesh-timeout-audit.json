@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "audit_scope": "construction-only formal attempt; timeout is retained as failure, not PDE evidence",
+  "audit_utc": "2026-11-19T15:08:59.981244+00:00",
+  "status": "failed",
+  "passed": false,
+  "campaign": "large-v6-control-20261119",
+  "run_id": "p128-ras-mesh",
+  "experiment_id": "E5",
+  "role": "formal",
+  "case": "fine1-red1",
+  "method": "ras",
+  "phase": "mesh",
+  "profile": "controlled",
+  "source": {
+    "commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "source_after": {
+    "commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "executable": {
+    "source_path": "ns_fem",
+    "sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379"
+  },
+  "build": {
+    "validated": true,
+    "receipt_sha256": "3fea495e6694d5b5fb86db22b6f41a79671811a146f2f73eec2e37846ea6ee78",
+    "method": "verified_binary_reuse",
+    "compiled_source": {
+      "commit": "875ec1a448ee8c8a589f06f644b7e54221f4d910",
+      "branch": "",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "actual_libpetsc_at_build": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "bytes": 33054712,
+      "source": "ldd"
+    }
+  },
+  "input_closure": [
+    {
+      "path": "cases/boundary/cl-paper/boundary.json",
+      "bytes": 834,
+      "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+    },
+    {
+      "path": "cases/boundary/cl-paper/inlet_1.dat",
+      "bytes": 3613,
+      "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+    },
+    {
+      "path": "cases/boundary/cl-paper/inlet_2.dat",
+      "bytes": 3613,
+      "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+    },
+    {
+      "path": "cases/boundary/cl-paper/inlet_3.dat",
+      "bytes": 2069,
+      "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+    },
+    {
+      "path": "cases/boundary/cl-paper/inlet_4.dat",
+      "bytes": 2069,
+      "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+    },
+    {
+      "path": "cases/boundary/outlets.csv",
+      "bytes": 3694,
+      "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+    },
+    {
+      "path": "experiments/ddconf/manifest-large-v4.json",
+      "bytes": 3347,
+      "sha256": "64c9fa4989401b4d407cb03757a65044bb5217077d3bd3035e8b62f310c55593"
+    },
+    {
+      "path": "geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "bytes": 975748264,
+      "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    }
+  ],
+  "configuration": {
+    "shared_configuration_sha256": "4d031d2f7aeb341e0d2c4aca66d594460a28d87e7238670eb6c1f80779c1b280",
+    "argv": [
+      "-skip_petscrc",
+      "-physics",
+      "ns",
+      "-nu",
+      "0.03",
+      "-dt",
+      "0.001",
+      "-outlet_bc",
+      "rc",
+      "-outlet_wk_consistent_jacobian",
+      "-outlet_wk_pv",
+      "0",
+      "-petscpartitioner_type",
+      "parmetis",
+      "-dm_plex_hash_location",
+      "-mesh_fine_overlap",
+      "1",
+      "-mesh_coarse_overlap",
+      "1",
+      "-vel_petscspace_degree",
+      "1",
+      "-pres_petscspace_degree",
+      "1",
+      "-stabilization",
+      "-ts_type",
+      "bdf",
+      "-ts_bdf_order",
+      "2",
+      "-ts_adapt_type",
+      "none",
+      "-ts_max_steps",
+      "1",
+      "-ts_max_snes_failures",
+      "1",
+      "-ts_max_step_rejections",
+      "0",
+      "-ts_monitor",
+      "-ts_converged_reason",
+      "-snes_type",
+      "newtonls",
+      "-snes_rtol",
+      "1e-4",
+      "-snes_atol",
+      "1e-6",
+      "-snes_stol",
+      "0",
+      "-snes_max_it",
+      "20",
+      "-snes_monitor_short",
+      "-snes_converged_reason",
+      "-ksp_type",
+      "gmres",
+      "-ksp_pc_side",
+      "right",
+      "-ksp_gmres_restart",
+      "30",
+      "-ksp_rtol",
+      "1e-4",
+      "-ksp_atol",
+      "1e-6",
+      "-ksp_max_it",
+      "600",
+      "-ksp_converged_reason",
+      "-pc_type",
+      "asm",
+      "-pc_asm_type",
+      "restrict",
+      "-pc_asm_dm_subdomains",
+      "-sub_ksp_type",
+      "preonly",
+      "-sub_pc_type",
+      "ilu",
+      "-sub_pc_factor_levels",
+      "1",
+      "-sub_pc_factor_shift_type",
+      "nonzero",
+      "-mesh",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "-bc_config",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/cases/boundary/cl-paper/boundary.json",
+      "-bench_phase",
+      "mesh",
+      "-bench_composition",
+      "multiplicative",
+      "-options_view_file",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/options.txt",
+      "-log_view",
+      ":/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/petsc.log"
+    ],
+    "argv_evidence": {
+      "archive_relative_path": "run/command.json",
+      "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/command.json",
+      "bytes": 2236,
+      "sha256": "0c517fb735500081db1231c38f651cd5f1612b45e534ab291ae2500cd7c3d519"
+    }
+  },
+  "scheduler": {
+    "job_id": "2181350",
+    "state": "FAILED",
+    "job_exit_code": 1,
+    "system_exit_code": 10001,
+    "exit_message": "Job command execution failed, errCode: 1",
+    "start_local": "2026/11/19 22:28:33",
+    "end_local": "2026/11/19 22:58:05",
+    "timezone": "Asia/Shanghai",
+    "exec_nodes": "cn12052",
+    "exclusive_requested": false,
+    "exclusive_reported": "false",
+    "requested_ranks": 128,
+    "requested_nodes": 1,
+    "ranks_per_node": 128,
+    "memory_MB_per_rank": 3072,
+    "memory_MB_per_node": 393216,
+    "configured_ordinary_memory_ceiling_MB": 450000,
+    "deadline_seconds_original": 1800,
+    "deadline_extended": false,
+    "wallclock_duration_reported": 1760,
+    "submission_receipt": {
+      "archive_relative_path": "submission/submission.json",
+      "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/submission.json",
+      "bytes": 2694,
+      "sha256": "770721b38a20c725282d2184b23e85749a997f7e94b18c2be90cc6c1a903c411"
+    },
+    "final_snapshot": {
+      "archive_relative_path": "submission/scheduler-20261119T145856.838235Z.txt",
+      "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T145856.838235Z.txt",
+      "bytes": 8417,
+      "sha256": "20caf6d4dbf591fad171c664328bbd9c455d10ecba2af9bf73ec57a3f012ff3c"
+    }
+  },
+  "execution": {
+    "public_deadline_seconds_original": 1740,
+    "public_deadline_extended": false,
+    "exit_code": -15,
+    "wall_seconds": 1740.015092565911,
+    "termination": "public TimeoutExpired at 1740 s; controller terminated launcher; scheduler reported command failure",
+    "last_progress_line": "CreateMesh: fine overlap 1 coarse overlap 1 coarse_repart none repart_both no skip_bc no interp_probe no coarse_file (none)",
+    "no_progress_subphase_resolution": "Log does not distinguish initial reader, interpolation, SideSet labeling, or partitioning within CreateMesh.",
+    "pde_solve_entered": false,
+    "scope_basis": "-bench_phase mesh exits after construction/discretization diagnostics; BENCH ready was never reached",
+    "causal_attribution": "unresolved beyond the observed public deadline; available log has no earlier explicit OOM, UCX, or PETSc error"
+  },
+  "acceptance": {
+    "public_passed": false,
+    "numerical_or_structural": {
+      "passed": false,
+      "scope": "solver_mesh",
+      "errors": [
+        "process exit -15",
+        "missing BENCH ready",
+        "public controller TimeoutExpired after 1740 seconds"
+      ],
+      "linear_checks": [],
+      "transient": null
+    },
+    "evidence": {
+      "passed": false,
+      "options_saved": false,
+      "source_unchanged": true,
+      "launch": {
+        "passed": false,
+        "errors": [
+          "missing launch-evidence.json"
+        ],
+        "evidence": null
+      },
+      "input_unchanged": true,
+      "input_changes": [],
+      "executable_unchanged": true,
+      "runtime_dependencies_required": true,
+      "runtime_dependencies": {
+        "passed": false,
+        "errors": [
+          "runtime is missing a valid petscconf fingerprint",
+          "runtime is missing a valid petscvariables fingerprint",
+          "runtime is missing a valid libpetsc fingerprint",
+          "runtime is missing a valid actual_libpetsc fingerprint",
+          "runtime actual PETSc library was not resolved from ldd",
+          "runtime ldd does not independently identify a readable PETSc library"
+        ],
+        "build_actual_libpetsc": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "exists": true,
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "bytes": 33054712,
+          "source": "ldd"
+        },
+        "runtime_actual_libpetsc": {}
+      }
+    },
+    "runtime_identity_status": "unknown",
+    "note": "Source/input/executable integrity passed. Options and final launch/dependency evidence were not saved; partial startup files do not repair the failed formal evidence gate."
+  },
+  "partial_startup_observations": {
+    "status": "partial; not a complete launch receipt",
+    "rank_files_observed": 128,
+    "observed_rank_ids_exact_0_to_127": true,
+    "observed_hosts": [
+      "cn12052"
+    ],
+    "UCX_TLS_values_before_exec": [
+      "sm,self"
+    ],
+    "all_startup_rank_records_single_cpu": true,
+    "native_binding_log_lines": 128,
+    "native_binding_log_unique_socket_core_pairs": 128,
+    "affinity_monitors": [
+      {
+        "source": {
+          "archive_relative_path": "run/runtime-affinity-cn12052-897549267.json",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/runtime-affinity-cn12052-897549267.json",
+          "bytes": 273882,
+          "sha256": "a77b5895d87e8b1b727be8239e92155030e1b7faa3ee583750f02f28460759a8"
+        },
+        "observed_rank_count": 128,
+        "observation_span_seconds": 2.539061729,
+        "all_samples_single_cpu": true,
+        "first_sample_unique_cpu_count": 128,
+        "last_sample_unique_cpu_count": 128
+      },
+      {
+        "source": {
+          "archive_relative_path": "run/runtime-affinity-cn12052-897549268.json",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/runtime-affinity-cn12052-897549268.json",
+          "bytes": 273882,
+          "sha256": "4b3c1817da281080a295799effde4cb871e95478830ac242d1d29a33504df7fc"
+        },
+        "observed_rank_count": 128,
+        "observation_span_seconds": 1.924753552,
+        "all_samples_single_cpu": true,
+        "first_sample_unique_cpu_count": 128,
+        "last_sample_unique_cpu_count": 128
+      }
+    ],
+    "limitations": [
+      "Only startup, roughly two-second CPU mask samples are present.",
+      "MPI changes some CPU masks after wrapper startup; do not treat pre-exec masks as whole-run binding.",
+      "No per-process CPU ticks, thread counts, or mid-run /proc RSS samples were acquired.",
+      "Scheduler cpuset files are permission denied; no compute SSH hostname resolution was available.",
+      "Observed UCX_TLS environment does not prove selected internal UCX wire transports."
+    ]
+  },
+  "resource_observations": {
+    "preflight": {
+      "passed": true,
+      "host": "cn12052",
+      "requested_GiB": 384,
+      "MemAvailable_bytes": 563188817920,
+      "MemAvailable_GiB": 524.5104598999023,
+      "scope": "one-node snapshot memory gate; excludes future mesh/matrix/solver pressure",
+      "source": {
+        "archive_relative_path": "control/memory-preflight.json",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/control/large-v6-p128-ras-mesh-20261119/memory-preflight.json",
+        "bytes": 1874,
+        "sha256": "24d2641cb94f41839d1690901eaa7ae8aecd79ef857e930f252c891ba85d14ea"
+      }
+    },
+    "scheduler_timeline": [
+      {
+        "snapshot_utc_from_filename": "20261119T142956.150898Z",
+        "state": "RUNNING",
+        "job_wallclock_duration": 49,
+        "totalUtime": 4224,
+        "totalStime": 384,
+        "totalMaxMem": 0,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T142956.150898Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T142956.150898Z.txt",
+          "bytes": 7990,
+          "sha256": "a044a189738a3d6fc3837218fb4577f77e8b8ea6c7423d91bb30ed410aab0898"
+        }
+      },
+      {
+        "snapshot_utc_from_filename": "20261119T143155.948308Z",
+        "state": "RUNNING",
+        "job_wallclock_duration": 169,
+        "totalUtime": 19584,
+        "totalStime": 384,
+        "totalMaxMem": 74121,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T143155.948308Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T143155.948308Z.txt",
+          "bytes": 7990,
+          "sha256": "4c6f256dc79e31f8f407d5c43f627012319e6261976c6dbae58715a1ee986073"
+        }
+      },
+      {
+        "snapshot_utc_from_filename": "20261119T143644.790826Z",
+        "state": "RUNNING",
+        "job_wallclock_duration": 409,
+        "totalUtime": 49792,
+        "totalStime": 384,
+        "totalMaxMem": 80609,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T143644.790826Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T143644.790826Z.txt",
+          "bytes": 7990,
+          "sha256": "2fa4de065cee68ce96bcd58d4a901bff096ee3bbe479040b64c5b6cfb3d392b6"
+        }
+      },
+      {
+        "snapshot_utc_from_filename": "20261119T144315.633418Z",
+        "state": "RUNNING",
+        "job_wallclock_duration": 829,
+        "totalUtime": 103936,
+        "totalStime": 384,
+        "totalMaxMem": 88391,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T144315.633418Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T144315.633418Z.txt",
+          "bytes": 7990,
+          "sha256": "0835dec9585afacb9515ea54ca75c3e8d7aa258e7c08e4b5fad499b5c9a1d92a"
+        }
+      },
+      {
+        "snapshot_utc_from_filename": "20261119T144744.869271Z",
+        "state": "RUNNING",
+        "job_wallclock_duration": 1069,
+        "totalUtime": 134784,
+        "totalStime": 512,
+        "totalMaxMem": 88391,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T144744.869271Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T144744.869271Z.txt",
+          "bytes": 7990,
+          "sha256": "9ef665e3c3d7ce0ce64e258e2d6d001a74dda106f379bbf0203b0781a0f7a22a"
+        }
+      },
+      {
+        "snapshot_utc_from_filename": "20261119T145336.585267Z",
+        "state": "RUNNING",
+        "job_wallclock_duration": 1429,
+        "totalUtime": 180352,
+        "totalStime": 896,
+        "totalMaxMem": 105989,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T145336.585267Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T145336.585267Z.txt",
+          "bytes": 7990,
+          "sha256": "5a22ec60f0bf9656c58eabd1e838c435d33dfe80e165f2ef397f87cc720d0571"
+        }
+      },
+      {
+        "snapshot_utc_from_filename": "20261119T145856.838235Z",
+        "state": "FAILED",
+        "job_wallclock_duration": 1760,
+        "totalUtime": 220928,
+        "totalStime": 1152,
+        "totalMaxMem": 105989,
+        "raw": {
+          "archive_relative_path": "submission/scheduler-20261119T145856.838235Z.txt",
+          "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/submissions/large-v6-p128-ras-mesh/scheduler-20261119T145856.838235Z.txt",
+          "bytes": 8417,
+          "sha256": "20caf6d4dbf591fad171c664328bbd9c455d10ecba2af9bf73ec57a3f012ff3c"
+        }
+      }
+    ],
+    "scheduler_memory_semantics": "totalMaxMem is the native djob aggregate accounting field, retained in its reported unit; it is not per-rank RSS or a proof of whole-job memory sufficiency.",
+    "final_scheduler_totalMaxMem": 105989,
+    "final_scheduler_totalUtime": 220928,
+    "final_scheduler_totalStime": 1152,
+    "rank_peak_RSS": null,
+    "rank_peak_RSS_status": "not_measured; native BENCH memory diagnostics require completion past the missing ready stage",
+    "BC_array_payload_bytes_per_rank": 489615520,
+    "BC_array_payload_bytes_128_ranks": 62670786560,
+    "BC_array_payload_budget_scope": "pure replicated current BC arrays only; excludes DMPlex, temporary topology, matrix, preconditioner, and Krylov storage"
+  },
+  "mesh_observations": {
+    "input_nodes": 7183990,
+    "input_tetrahedra": 37563960,
+    "input_derived_P1P1_free_DOF_prediction": 23151328,
+    "prediction_basis": "4N - 3 unique(wall union four inlet nodes); not actual PETSc assembly",
+    "PETSc_actual_free_DOF": null,
+    "PETSc_actual_cell_count": null,
+    "fine_load_partition_seconds": null,
+    "setup_seconds": null,
+    "BC_only_seconds": null,
+    "timing_status": "not_measured; no BENCH mesh_time/mesh/ready record",
+    "linear_iterations": null,
+    "linear_residual": null,
+    "PDE_accuracy": null
+  },
+  "admission": {
+    "P256_linear_admitted": false,
+    "P128_linear_admitted": false,
+    "next_work": "separate bounded reader/converter investigation and new independently validated cohort; no blind deadline increase"
+  },
+  "evidence_archive": {
+    "local_root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\large-v6-evidence\\mesh-timeout",
+    "remote_run_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh",
+    "file_count": 160,
+    "all_downloaded_file_hashes_reverified": true,
+    "index_sha256": "cd8b33fdf12888573d5c8ca37b98ceffdb96438269c0a1d3b65bb384c9eb674d",
+    "key_files": [
+      {
+        "archive_relative_path": "run/result.json",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/result.json",
+        "bytes": 6961,
+        "sha256": "9d108e2376d94bc13d2c31c8a1b24cc6de736095f1f3042fcf7ead953ca9705e"
+      },
+      {
+        "archive_relative_path": "run/run.json",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/run.json",
+        "bytes": 42995,
+        "sha256": "3c1a8227321d09895559b79a117d9d1f969686d0d622fb02919d8338a643aeda"
+      },
+      {
+        "archive_relative_path": "run/solve.log",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/solve.log",
+        "bytes": 12831,
+        "sha256": "6ea09d5981a6317a2f78d20920b7546e14e127277543f6ae79776c84d320e8af"
+      },
+      {
+        "archive_relative_path": "run/inputs.sha256",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-control-20261119/p128-ras-mesh/inputs.sha256",
+        "bytes": 828,
+        "sha256": "2654371e746ec99f9a00e5967020a0b2f7ad7cb05fb7e80ca1cacdff9072bbb9"
+      },
+      {
+        "archive_relative_path": "control/construction-only-intent.json",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/control/large-v6-p128-ras-mesh-20261119/construction-only-intent.json",
+        "bytes": 716,
+        "sha256": "d165ef8da147855d2b54effa44642fdf7e2ab24296474f4306d35bf2c39d9847"
+      },
+      {
+        "archive_relative_path": "control/run-ras-mesh-construction.sh",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/control/large-v6-p128-ras-mesh-20261119/run-ras-mesh-construction.sh",
+        "bytes": 653,
+        "sha256": "28b5ee5407371d481c2a8433f296bb53a84fc30f23c09f4b1a9d64fd9d1dbdfc"
+      },
+      {
+        "archive_relative_path": "control/memory-guard-construction.py",
+        "source_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/control/large-v6-p128-ras-mesh-20261119/memory-guard-construction.py",
+        "bytes": 1430,
+        "sha256": "893d3fff28e9f0b79cfbc86554e0bb352f4a10d47cdf7a13e5ee14ae6fe43f9d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1734 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_registered_generic_terminal_audit",
+  "audit_closed": true,
+  "passed": true,
+  "job_id": 2189764,
+  "scope": "Actual completed matched-reference standalone generic CPU-AIJ direct-PC lifecycle at P1/P2/P4, including empty rank. Root independent generic admission and production PDE qualification are separate.",
+  "root_admission_issued": false,
+  "pde_or_constraint_qualified": false,
+  "performance_qualified": false,
+  "reference_extraction_policy": "reference-singleis-before-each-setup-v1",
+  "native": {
+    "terminal_original": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/agent-observations-001/native-20261120T072558Z.stdout",
+      "bytes": 8461,
+      "sha256": "012fe384944f34d93610438e835ab2626c87a0e4e173a2accf5c78ac1202fb11"
+    },
+    "state": "SUCCEEDED",
+    "job_exit_code": 0,
+    "system_exit_code": 0,
+    "actual_node": "cn19477",
+    "native_timeout_seconds": 900,
+    "command_wall_seconds": 59,
+    "host_pre_hook_seconds": "11",
+    "native_total_utime": "12",
+    "native_total_stime": "16",
+    "native_total_max_mem": "0",
+    "native_accounting_scope": "Preserved native aggregate fields, not measured per-rank RSS or a full memory upper bound",
+    "end_time_station_local": "2026/11/20 15:25:27"
+  },
+  "requested_layouts": [
+    1,
+    2,
+    4
+  ],
+  "executed_layouts": [
+    1,
+    2,
+    4
+  ],
+  "all_original_results_and_native_passed": true,
+  "no_retry_or_timeout_extension": true,
+  "controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/matrix-result.json",
+    "bytes": 2850,
+    "sha256": "01a5631b275df085492e066a17619d82ded2aeb591026c3240b60e4e31c99c76"
+  },
+  "controller_wall_seconds": 56.131682539824396,
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/source-index.json",
+    "bytes": 12529,
+    "sha256": "987c4567dbff0fcf20fc38701afa7839b1117726763aeda2f752e8e47e4f5867"
+  },
+  "build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/build/rc-registered-001/build.json",
+    "bytes": 86586,
+    "sha256": "938153ed70e0d2f69dda26b50c663b353bfaf46ca872a2633ab9671c032da1b1"
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/build/rc-registered-001/rc_graph_lifecycle",
+    "bytes": 225272,
+    "sha256": "bc37159fa51ee4e26ac6dff6c048141a418f354877450632420497c65170b2af"
+  },
+  "source_after": {
+    "commit": "c80d3d911315c6c3d4a2cd972380a0891e151083",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate_source_after": {
+    "commit": "4527d45df9b37623cc45a1afd0e6d2988285148b",
+    "branch": "codex/ddconf-rc-single-asm-registry",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate_headers": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-single-asm-4527d45-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-single-asm-4527d45-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+      "bytes": 13452,
+      "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+    }
+  ],
+  "compiled_header_copies": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/build/rc-registered-001/wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/build/rc-registered-001/fine_pattern_pc.hxx",
+      "bytes": 13452,
+      "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+    }
+  ],
+  "compiler_header_count": 354,
+  "owned_processes_helper": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+    "bytes": 5271,
+    "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2",
+    "relative_path": "experiments/ddconf/runtime_probe_processes.py"
+  },
+  "actual_petsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "platform_profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "layouts": [
+    {
+      "ranks": 1,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p1-001/result.json",
+        "bytes": 56411,
+        "sha256": "b30c7cd46468d5c17fbc18e391c8da76df02934ca9c2e6f91b328038980bc8d6"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p1-001/independent-check.json",
+        "bytes": 70384,
+        "sha256": "094eef74623ae61bc415a80aca96f05b7ab88bb50841a3d82572e750c8d1a120"
+      },
+      "original_full_check_passed_and_fresh_python39_exact_dictionary_reproduced": true,
+      "original_launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p1-001/launch/launch-evidence.json",
+        "bytes": 25288,
+        "sha256": "d2ebef1a9e635be883ea6ac250d80e5f068ac47eead6b55de360b9da139639f8"
+      },
+      "rank_files": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p1-001/products/rank-000000.json",
+          "bytes": 370525,
+          "sha256": "0cbaf7029a94881bd542d34919b7c722a4017599dbc43059fcb5e7b2b8b2f1a7"
+        }
+      ],
+      "primary_checkpoint_count": 48,
+      "lifetime_checkpoint_count": 90,
+      "actual_cleanup_checkpoint_count": 3,
+      "precise_negative_types_per_worker": [
+        "unregistered_state_collision",
+        "unknown_consumer_unset",
+        "unknown_consumer_unassociated",
+        "consumer_reuse_true",
+        "consumer_factor_inplace",
+        "consumer_multi_domain",
+        "multiple_asm_unset",
+        "private_options",
+        "unknown_mat_option",
+        "unknown_history_type",
+        "invalid_history_schema",
+        "external_graph_removal"
+      ],
+      "actual_empty_rank": false,
+      "actual_full_stored_graph_values_RHS_four_true_residuals_factor_refreshes_child_CSR_and_states_passed": true,
+      "actual_binding_layout_transport_exit_passed": true,
+      "post_run_all_pins_unchanged": true,
+      "cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 306313,
+            "ppid": 305713,
+            "session": 306313,
+            "start_ticks": 148828109,
+            "state": "S",
+            "depth": 0
+          },
+          {
+            "pid": 306337,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828117,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306391,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828127,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 306392,
+            "ppid": 306391,
+            "session": 306313,
+            "start_ticks": 148828128,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 306407,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828134,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306408,
+            "ppid": 306407,
+            "session": 306313,
+            "start_ticks": 148828138,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306409,
+            "ppid": 306407,
+            "session": 306313,
+            "start_ticks": 148828138,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306410,
+            "ppid": 306407,
+            "session": 306313,
+            "start_ticks": 148828138,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306414,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828147,
+            "state": "R",
+            "depth": 3
+          },
+          {
+            "pid": 306425,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828161,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306427,
+            "ppid": 306425,
+            "session": 306313,
+            "start_ticks": 148828166,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306428,
+            "ppid": 306425,
+            "session": 306313,
+            "start_ticks": 148828166,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 306429,
+            "ppid": 306425,
+            "session": 306313,
+            "start_ticks": 148828166,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306436,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828176,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306440,
+            "ppid": 306436,
+            "session": 306313,
+            "start_ticks": 148828180,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306441,
+            "ppid": 306436,
+            "session": 306313,
+            "start_ticks": 148828180,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306442,
+            "ppid": 306436,
+            "session": 306313,
+            "start_ticks": 148828180,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306443,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828191,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306446,
+            "ppid": 306443,
+            "session": 306313,
+            "start_ticks": 148828196,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306447,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828205,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306448,
+            "ppid": 306447,
+            "session": 306313,
+            "start_ticks": 148828209,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306449,
+            "ppid": 306447,
+            "session": 306313,
+            "start_ticks": 148828209,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 306450,
+            "ppid": 306447,
+            "session": 306313,
+            "start_ticks": 148828209,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306451,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828220,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306452,
+            "ppid": 306451,
+            "session": 306313,
+            "start_ticks": 148828224,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306453,
+            "ppid": 306451,
+            "session": 306313,
+            "start_ticks": 148828224,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306454,
+            "ppid": 306451,
+            "session": 306313,
+            "start_ticks": 148828224,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306470,
+            "ppid": 306392,
+            "session": 306313,
+            "start_ticks": 148828235,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306484,
+            "ppid": 306470,
+            "session": 306313,
+            "start_ticks": 148828239,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306485,
+            "ppid": 306470,
+            "session": 306313,
+            "start_ticks": 148828239,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 306487,
+            "ppid": 306470,
+            "session": 306313,
+            "start_ticks": 148828239,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306499,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828255,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306500,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828264,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306502,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828279,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306504,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828281,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306505,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828310,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 306506,
+            "ppid": 306505,
+            "session": 306313,
+            "start_ticks": 148828310,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 306507,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828314,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306529,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828349,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 306543,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828358,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 306545,
+            "ppid": 306543,
+            "session": 306313,
+            "start_ticks": 148828363,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 306546,
+            "ppid": 306545,
+            "session": 306313,
+            "start_ticks": 148828363,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 306547,
+            "ppid": 306546,
+            "session": 306313,
+            "start_ticks": 148828363,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 306552,
+            "ppid": 306313,
+            "session": 306313,
+            "start_ticks": 148828388,
+            "state": "S",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "case_summaries": [
+        {
+          "name": "inactive_base",
+          "stored_entries": 16,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 4.550560269027492e-15,
+            "reference_matrix_candidate_solution": 4.550560269027492e-15,
+            "candidate_matrix_reference_solution": 4.550560269027492e-15,
+            "candidate_matrix_candidate_solution": 4.550560269027492e-15
+          },
+          "true_target": 1.3760400895776982e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "activate_first",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.688882027804963e-15,
+            "reference_matrix_candidate_solution": 3.688882027804963e-15,
+            "candidate_matrix_reference_solution": 3.688882027804963e-15,
+            "candidate_matrix_candidate_solution": 3.688882027804963e-15
+          },
+          "true_target": 1.377175126164062e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "same_graph_new_values",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 5.0292000132872715e-15,
+            "reference_matrix_candidate_solution": 5.0292000132872715e-15,
+            "candidate_matrix_reference_solution": 5.0292000132872715e-15,
+            "candidate_matrix_candidate_solution": 5.0292000132872715e-15
+          },
+          "true_target": 1.5933501336609915e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "activate_overlap",
+          "stored_entries": 26,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 7.771904927886728e-12,
+            "reference_matrix_candidate_solution": 7.771904927886728e-12,
+            "candidate_matrix_reference_solution": 7.771904927886728e-12,
+            "candidate_matrix_candidate_solution": 7.771904927886728e-12
+          },
+          "true_target": 1.6299113075137948e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "both_inactive",
+          "stored_entries": 26,
+          "explicit_zero_entries": 10,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.794299872214038e-15,
+            "reference_matrix_candidate_solution": 3.794299872214038e-15,
+            "candidate_matrix_reference_solution": 3.794299872214038e-15,
+            "candidate_matrix_candidate_solution": 3.794299872214038e-15
+          },
+          "true_target": 1.8164746290892695e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "reactivate_same_graph",
+          "stored_entries": 26,
+          "explicit_zero_entries": 2,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 5.792285373098577e-13,
+            "reference_matrix_candidate_solution": 5.792285373098577e-13,
+            "candidate_matrix_reference_solution": 5.792285373098577e-13,
+            "candidate_matrix_candidate_solution": 5.792285373098577e-13
+          },
+          "true_target": 1.8978400551679796e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "fresh_matrix",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 1.3322676295501878e-15,
+            "reference_matrix_candidate_solution": 1.3322676295501878e-15,
+            "candidate_matrix_reference_solution": 1.3322676295501878e-15,
+            "candidate_matrix_candidate_solution": 1.3322676295501878e-15
+          },
+          "true_target": 1.8176677407119817e-10,
+          "symbolic_required": true
+        }
+      ]
+    },
+    {
+      "ranks": 2,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p2-001/result.json",
+        "bytes": 101776,
+        "sha256": "70aa550f396e9ab51f4a4927d923ee791277ea803f66f32c1eb45c238b50881f"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p2-001/independent-check.json",
+        "bytes": 133659,
+        "sha256": "a4d89bda8ddc8c84a1ce602261b349b7cfb09148bbc9d9346d1c4910af332c6c"
+      },
+      "original_full_check_passed_and_fresh_python39_exact_dictionary_reproduced": true,
+      "original_launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p2-001/launch/launch-evidence.json",
+        "bytes": 33770,
+        "sha256": "0bba731ecbd90e47a653c53ac5fe4bf53afba72245a045ebf89f22b1cc751e5b"
+      },
+      "rank_files": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p2-001/products/rank-000000.json",
+          "bytes": 355358,
+          "sha256": "d87572be5b608f2e6d02565968a69db054e7391bae7dc90662d0663da873fc11"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p2-001/products/rank-000001.json",
+          "bytes": 339364,
+          "sha256": "c3e5c17b2b04ef9d84140d03449d69ea7ca764a3a0b50a46674181c7dc01eedb"
+        }
+      ],
+      "primary_checkpoint_count": 96,
+      "lifetime_checkpoint_count": 180,
+      "actual_cleanup_checkpoint_count": 6,
+      "precise_negative_types_per_worker": [
+        "unregistered_state_collision",
+        "unknown_consumer_unset",
+        "unknown_consumer_unassociated",
+        "consumer_reuse_true",
+        "consumer_factor_inplace",
+        "consumer_multi_domain",
+        "multiple_asm_unset",
+        "private_options",
+        "unknown_mat_option",
+        "unknown_history_type",
+        "invalid_history_schema",
+        "external_graph_removal"
+      ],
+      "actual_empty_rank": false,
+      "actual_full_stored_graph_values_RHS_four_true_residuals_factor_refreshes_child_CSR_and_states_passed": true,
+      "actual_binding_layout_transport_exit_passed": true,
+      "post_run_all_pins_unchanged": true,
+      "cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 307745,
+            "ppid": 305713,
+            "session": 307745,
+            "start_ticks": 148829688,
+            "state": "S",
+            "depth": 0
+          },
+          {
+            "pid": 307753,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829696,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 307761,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829706,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 307762,
+            "ppid": 307761,
+            "session": 307745,
+            "start_ticks": 148829706,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 307763,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829712,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307772,
+            "ppid": 307763,
+            "session": 307745,
+            "start_ticks": 148829716,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307773,
+            "ppid": 307763,
+            "session": 307745,
+            "start_ticks": 148829716,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307774,
+            "ppid": 307763,
+            "session": 307745,
+            "start_ticks": 148829716,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307777,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829731,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307784,
+            "ppid": 307777,
+            "session": 307745,
+            "start_ticks": 148829735,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307782,
+            "ppid": 307777,
+            "session": 307745,
+            "start_ticks": 148829735,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307783,
+            "ppid": 307777,
+            "session": 307745,
+            "start_ticks": 148829735,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 307809,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829746,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307819,
+            "ppid": 307809,
+            "session": 307745,
+            "start_ticks": 148829750,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307820,
+            "ppid": 307809,
+            "session": 307745,
+            "start_ticks": 148829750,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307821,
+            "ppid": 307809,
+            "session": 307745,
+            "start_ticks": 148829750,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307844,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829759,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307858,
+            "ppid": 307844,
+            "session": 307745,
+            "start_ticks": 148829764,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307885,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829775,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307896,
+            "ppid": 307885,
+            "session": 307745,
+            "start_ticks": 148829779,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307894,
+            "ppid": 307885,
+            "session": 307745,
+            "start_ticks": 148829779,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307895,
+            "ppid": 307885,
+            "session": 307745,
+            "start_ticks": 148829779,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307932,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829789,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307944,
+            "ppid": 307932,
+            "session": 307745,
+            "start_ticks": 148829793,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307945,
+            "ppid": 307932,
+            "session": 307745,
+            "start_ticks": 148829793,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307943,
+            "ppid": 307932,
+            "session": 307745,
+            "start_ticks": 148829793,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307946,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829803,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307947,
+            "ppid": 307946,
+            "session": 307745,
+            "start_ticks": 148829808,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307949,
+            "ppid": 307946,
+            "session": 307745,
+            "start_ticks": 148829808,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307950,
+            "ppid": 307762,
+            "session": 307745,
+            "start_ticks": 148829818,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 307952,
+            "ppid": 307950,
+            "session": 307745,
+            "start_ticks": 148829821,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307953,
+            "ppid": 307950,
+            "session": 307745,
+            "start_ticks": 148829821,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 307954,
+            "ppid": 307950,
+            "session": 307745,
+            "start_ticks": 148829821,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 307958,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829837,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 307959,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829846,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 307962,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829861,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 307967,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829888,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 307968,
+            "ppid": 307967,
+            "session": 307745,
+            "start_ticks": 148829888,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 308005,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829933,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 308007,
+            "ppid": 308005,
+            "session": 307745,
+            "start_ticks": 148829938,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 308008,
+            "ppid": 308007,
+            "session": 307745,
+            "start_ticks": 148829938,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 308009,
+            "ppid": 308008,
+            "session": 307745,
+            "start_ticks": 148829938,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 308010,
+            "ppid": 307745,
+            "session": 307745,
+            "start_ticks": 148829962,
+            "state": "Z",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "case_summaries": [
+        {
+          "name": "inactive_base",
+          "stored_entries": 16,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.6955587428207345e-15,
+            "reference_matrix_candidate_solution": 3.6955587428207345e-15,
+            "candidate_matrix_reference_solution": 3.6955587428207345e-15,
+            "candidate_matrix_candidate_solution": 3.6955587428207345e-15
+          },
+          "true_target": 1.3760400895776982e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "activate_first",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.263375893225244e-15,
+            "reference_matrix_candidate_solution": 3.2406343207394936e-15,
+            "candidate_matrix_reference_solution": 3.263375893225244e-15,
+            "candidate_matrix_candidate_solution": 3.2406343207394936e-15
+          },
+          "true_target": 1.377175126164062e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "same_graph_new_values",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 2.8780270159990897e-15,
+            "reference_matrix_candidate_solution": 2.220446049250313e-15,
+            "candidate_matrix_reference_solution": 2.8780270159990897e-15,
+            "candidate_matrix_candidate_solution": 2.220446049250313e-15
+          },
+          "true_target": 1.5933501336609915e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "activate_overlap",
+          "stored_entries": 26,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 7.774528314574793e-12,
+            "reference_matrix_candidate_solution": 7.77466619481829e-12,
+            "candidate_matrix_reference_solution": 7.774528314574793e-12,
+            "candidate_matrix_candidate_solution": 7.77466619481829e-12
+          },
+          "true_target": 1.6299113075137948e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "both_inactive",
+          "stored_entries": 26,
+          "explicit_zero_entries": 10,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.794299872214038e-15,
+            "reference_matrix_candidate_solution": 3.794299872214038e-15,
+            "candidate_matrix_reference_solution": 3.794299872214038e-15,
+            "candidate_matrix_candidate_solution": 3.794299872214038e-15
+          },
+          "true_target": 1.8164746290892695e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "reactivate_same_graph",
+          "stored_entries": 26,
+          "explicit_zero_entries": 2,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 5.799153871925727e-13,
+            "reference_matrix_candidate_solution": 5.799153871925727e-13,
+            "candidate_matrix_reference_solution": 5.799153871925727e-13,
+            "candidate_matrix_candidate_solution": 5.799153871925727e-13
+          },
+          "true_target": 1.8978400551679796e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "fresh_matrix",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 2.737549743767154e-15,
+            "reference_matrix_candidate_solution": 2.737549743767154e-15,
+            "candidate_matrix_reference_solution": 2.737549743767154e-15,
+            "candidate_matrix_candidate_solution": 2.737549743767154e-15
+          },
+          "true_target": 1.8176677407119817e-10,
+          "symbolic_required": true
+        }
+      ]
+    },
+    {
+      "ranks": 4,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/result.json",
+        "bytes": 193231,
+        "sha256": "ddb84b286393b084da94eba7a6fd649216f1b275bfca1e6212a35d06e6d68928"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/independent-check.json",
+        "bytes": 260186,
+        "sha256": "2f939a7954e4216c3d2cf0f33d50002d32d1f9c5c561b9467aec692a158b6cbf"
+      },
+      "original_full_check_passed_and_fresh_python39_exact_dictionary_reproduced": true,
+      "original_launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/launch/launch-evidence.json",
+        "bytes": 50725,
+        "sha256": "7fcdf5c1e2300b0059edd26b88d06f5b666cfb7e33f7fb54bd853b21c6f7c4c5"
+      },
+      "rank_files": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/products/rank-000000.json",
+          "bytes": 338854,
+          "sha256": "7674374eedab3eaf0ad91764fb3f21c64ed2cfa8bb3af4bf7281e8bde799dcb7"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/products/rank-000001.json",
+          "bytes": 339712,
+          "sha256": "5389caa4409da925b7c03db916c9d771945a9a59ead0bb5394701c7da372c201"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/products/rank-000002.json",
+          "bytes": 339328,
+          "sha256": "73387095d8a0af13e9511e527c8f47846bdf58ef253822782ed33c9c9bab8ec3"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/rc-registered-p4-001/products/rank-000003.json",
+          "bytes": 323591,
+          "sha256": "083c2313fc3cbef83b28ea7458b76eb3dc359992b4d8eb8b7f477d88ecb23875"
+        }
+      ],
+      "primary_checkpoint_count": 192,
+      "lifetime_checkpoint_count": 360,
+      "actual_cleanup_checkpoint_count": 12,
+      "precise_negative_types_per_worker": [
+        "unregistered_state_collision",
+        "unknown_consumer_unset",
+        "unknown_consumer_unassociated",
+        "consumer_reuse_true",
+        "consumer_factor_inplace",
+        "consumer_multi_domain",
+        "multiple_asm_unset",
+        "private_options",
+        "unknown_mat_option",
+        "unknown_history_type",
+        "invalid_history_schema",
+        "external_graph_removal"
+      ],
+      "actual_empty_rank": true,
+      "actual_full_stored_graph_values_RHS_four_true_residuals_factor_refreshes_child_CSR_and_states_passed": true,
+      "actual_binding_layout_transport_exit_passed": true,
+      "post_run_all_pins_unchanged": true,
+      "cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 309670,
+            "ppid": 305713,
+            "session": 309670,
+            "start_ticks": 148831568,
+            "state": "D",
+            "depth": 0
+          },
+          {
+            "pid": 309699,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831576,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 309732,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831586,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 309734,
+            "ppid": 309732,
+            "session": 309670,
+            "start_ticks": 148831586,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 309759,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831596,
+            "state": "R",
+            "depth": 3
+          },
+          {
+            "pid": 309788,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831608,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309792,
+            "ppid": 309788,
+            "session": 309670,
+            "start_ticks": 148831613,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309790,
+            "ppid": 309788,
+            "session": 309670,
+            "start_ticks": 148831613,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309791,
+            "ppid": 309788,
+            "session": 309670,
+            "start_ticks": 148831613,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 309793,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831622,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309794,
+            "ppid": 309793,
+            "session": 309670,
+            "start_ticks": 148831627,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309795,
+            "ppid": 309793,
+            "session": 309670,
+            "start_ticks": 148831627,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309796,
+            "ppid": 309793,
+            "session": 309670,
+            "start_ticks": 148831627,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309797,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831636,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309800,
+            "ppid": 309797,
+            "session": 309670,
+            "start_ticks": 148831640,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309798,
+            "ppid": 309797,
+            "session": 309670,
+            "start_ticks": 148831640,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309799,
+            "ppid": 309797,
+            "session": 309670,
+            "start_ticks": 148831640,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309801,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831651,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309804,
+            "ppid": 309801,
+            "session": 309670,
+            "start_ticks": 148831656,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309805,
+            "ppid": 309801,
+            "session": 309670,
+            "start_ticks": 148831656,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 309806,
+            "ppid": 309801,
+            "session": 309670,
+            "start_ticks": 148831656,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309809,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831666,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309820,
+            "ppid": 309809,
+            "session": 309670,
+            "start_ticks": 148831670,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309821,
+            "ppid": 309809,
+            "session": 309670,
+            "start_ticks": 148831670,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309822,
+            "ppid": 309809,
+            "session": 309670,
+            "start_ticks": 148831670,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309855,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831680,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309859,
+            "ppid": 309855,
+            "session": 309670,
+            "start_ticks": 148831684,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309860,
+            "ppid": 309855,
+            "session": 309670,
+            "start_ticks": 148831684,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309861,
+            "ppid": 309855,
+            "session": 309670,
+            "start_ticks": 148831684,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309868,
+            "ppid": 309734,
+            "session": 309670,
+            "start_ticks": 148831705,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309874,
+            "ppid": 309868,
+            "session": 309670,
+            "start_ticks": 148831722,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309875,
+            "ppid": 309868,
+            "session": 309670,
+            "start_ticks": 148831722,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309876,
+            "ppid": 309868,
+            "session": 309670,
+            "start_ticks": 148831722,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309881,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831735,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 309883,
+            "ppid": 309881,
+            "session": 309670,
+            "start_ticks": 148831735,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 309888,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831748,
+            "state": "D",
+            "depth": 1
+          },
+          {
+            "pid": 309899,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831776,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 309936,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831810,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 309937,
+            "ppid": 309936,
+            "session": 309670,
+            "start_ticks": 148831811,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 309942,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831849,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 309943,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831858,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 309949,
+            "ppid": 309943,
+            "session": 309670,
+            "start_ticks": 148831863,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 309950,
+            "ppid": 309949,
+            "session": 309670,
+            "start_ticks": 148831863,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 309951,
+            "ppid": 309950,
+            "session": 309670,
+            "start_ticks": 148831863,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 309957,
+            "ppid": 309670,
+            "session": 309670,
+            "start_ticks": 148831888,
+            "state": "S",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "case_summaries": [
+        {
+          "name": "inactive_base",
+          "stored_entries": 16,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.6955587428207345e-15,
+            "reference_matrix_candidate_solution": 3.6955587428207345e-15,
+            "candidate_matrix_reference_solution": 3.6955587428207345e-15,
+            "candidate_matrix_candidate_solution": 3.6955587428207345e-15
+          },
+          "true_target": 1.3760400895776982e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "activate_first",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.2406343207394936e-15,
+            "reference_matrix_candidate_solution": 3.2406343207394936e-15,
+            "candidate_matrix_reference_solution": 3.2406343207394936e-15,
+            "candidate_matrix_candidate_solution": 3.2406343207394936e-15
+          },
+          "true_target": 1.377175126164062e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "same_graph_new_values",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 2.220446049250313e-15,
+            "reference_matrix_candidate_solution": 2.220446049250313e-15,
+            "candidate_matrix_reference_solution": 2.220446049250313e-15,
+            "candidate_matrix_candidate_solution": 2.220446049250313e-15
+          },
+          "true_target": 1.5933501336609915e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "activate_overlap",
+          "stored_entries": 26,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 7.77466619481829e-12,
+            "reference_matrix_candidate_solution": 7.77466619481829e-12,
+            "candidate_matrix_reference_solution": 7.77466619481829e-12,
+            "candidate_matrix_candidate_solution": 7.77466619481829e-12
+          },
+          "true_target": 1.6299113075137948e-10,
+          "symbolic_required": true
+        },
+        {
+          "name": "both_inactive",
+          "stored_entries": 26,
+          "explicit_zero_entries": 10,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 3.794299872214038e-15,
+            "reference_matrix_candidate_solution": 3.794299872214038e-15,
+            "candidate_matrix_reference_solution": 3.794299872214038e-15,
+            "candidate_matrix_candidate_solution": 3.794299872214038e-15
+          },
+          "true_target": 1.8164746290892695e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "reactivate_same_graph",
+          "stored_entries": 26,
+          "explicit_zero_entries": 2,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 5.822063739412619e-13,
+            "reference_matrix_candidate_solution": 5.822063739412619e-13,
+            "candidate_matrix_reference_solution": 5.822063739412619e-13,
+            "candidate_matrix_candidate_solution": 5.822063739412619e-13
+          },
+          "true_target": 1.8978400551679796e-10,
+          "symbolic_required": false
+        },
+        {
+          "name": "fresh_matrix",
+          "stored_entries": 22,
+          "explicit_zero_entries": 0,
+          "four_true_residuals": {
+            "reference_matrix_reference_solution": 2.737549743767154e-15,
+            "reference_matrix_candidate_solution": 2.737549743767154e-15,
+            "candidate_matrix_reference_solution": 2.737549743767154e-15,
+            "candidate_matrix_candidate_solution": 2.737549743767154e-15
+          },
+          "true_target": 1.8176677407119817e-10,
+          "symbolic_required": true
+        }
+      ]
+    }
+  ],
+  "actual_state_event_table": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/agent-terminal-001/actual-state-event-table.json",
+    "bytes": 257082,
+    "sha256": "425eb7d5fdf55f8703cfb3d6e7b09c7fded27466cc646a7c3c3eff6a77b7d313"
+  },
+  "primary_checkpoints_total": 336,
+  "lifetime_checkpoints_total": 630,
+  "final_cleanup_checkpoints_total": 21,
+  "cold_and_materialized_status_counts_in_seven_positive_cases": {
+    "not-materialized-null": 42,
+    "materialized": 546
+  },
+  "actual_symmetry_eternal_true_phase_count": 0,
+  "coverage_limitations": [
+    "Actual eternal=true restore path is not claimed by these seven positive cases.",
+    "Direct N6 ASM fixture is not production ASM decomposition, PDE constraints, centerline shell lifecycle, or performance qualification.",
+    "Wrapper cleanup observes owned local descendants; remote completion is evidenced separately by original worker/launcher/native exits."
+  ],
+  "root_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/root-final-review.json",
+    "bytes": 9868,
+    "sha256": "2082872d2b373ab86d93978befe4f58329a813c6bfef2d373c8db23392590dc7"
+  },
+  "submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/runs/ddconf/submissions/rc-registered-generic-001/submission.json",
+    "bytes": 2890,
+    "sha256": "bac5eb40325f9a3eaf2ef72fc76ebc3db4d6893cc5966ab97cb50a4e66affaf5"
+  },
+  "old_failures_retained_without_reclassification": [
+    2188562,
+    2188693,
+    2189024,
+    2189313
+  ],
+  "no_scheduler_query_or_solver_MPI_performed_by_collector": true,
+  "python_version": "3.9.9 (main, Jul 29 2025, 11:26:21) \n[GCC 10.3.1]",
+  "collector_utc": "2026-11-20T07:34:02.922160+00:00",
+  "original_remote_audit": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/agent-terminal-001/terminal-audit.json",
+    "bytes": 54383,
+    "sha256": "96cb490d84ef5976c0303b3304a9c14d8a065830d02276ee6ba185af7d5dc1cd"
+  },
+  "local_originals": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189764-terminal",
+    "files": 1070,
+    "original_bytes": 9152768,
+    "all_original_bytes_sha_reproduced": true,
+    "proof_resolution_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189764-terminal\\proof-resolution-index.json",
+      "bytes": 552098,
+      "sha256": "78e2bfed2387c7ab5e61ecfe1c6151396f7dd62ae75b21224f7dabf724848ca4"
+    },
+    "archive_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189764-terminal\\archive-index.json",
+      "bytes": 433995,
+      "sha256": "a487d9b8f0335dd2d92d19d1d8f6ef92fd1aee1a350bf4e2a24855329c1e4ff9"
+    },
+    "original_archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189764-terminal.zip",
+      "bytes": 1730091,
+      "sha256": "18310b7d1cf7af201cd4e44bfdde653faa2129b3b65f98fcfd943cbc63254fa3"
+    }
+  },
+  "independent_archived_code_replay": {
+    "reproduction_passed": true,
+    "reproduction": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189764-replay-001\\reproduction.json",
+      "bytes": 16284,
+      "sha256": "6e401238b339421eea29b124e8e660bc4672d873a8c45a788cbad7ffb7daa74d"
+    },
+    "replayer_source": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\replay-rc-registered-2189764.py",
+      "bytes": 5203,
+      "sha256": "15b3db47d5b0c45aba21a32a6e3709914c13eb572232a6ce1ea800b4bbab25b0"
+    },
+    "all_original_P1_P2_P4_checks_passed": true,
+    "all_non_path_non_derived_residual_fields_exactly_equal": true,
+    "same_runtime_python39_exact_dictionary_replay_on_source_host": true,
+    "no_changed_acceptance_targets": true,
+    "no_solver_MPI_observer_query_or_submission": true,
+    "scope": "All1070 original bytes SHA verified; fresh local Python importing four exact archived deployed modules; full original P1/P2/P4 checks pass without altered acceptance targets.",
+    "derived_residual_scope": "Runtime original Python3.9 check was exactly replayed on the source host. Newer local Python may sum near-cancelling residual expressions differently; both use unchanged original thresholds, and raw worker bytes remain exact."
+  }
+}

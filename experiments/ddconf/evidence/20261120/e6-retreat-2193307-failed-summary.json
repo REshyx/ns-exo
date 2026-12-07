@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_e6_retreat_actual_prempi_failure_summary",
+  "native_job_id": "2193307",
+  "original_native_state": "FAILED",
+  "native_exit_code": 10001,
+  "job_exit_code": 1,
+  "actual_host": "cn12038",
+  "started_utc": "2026-11-20T13:47:54Z",
+  "finished_utc": "2026-11-20T13:48:14Z",
+  "passed": false,
+  "earliest_failure": "pre-resource runtime-library content capture",
+  "error": "ValueError: E6 small-input bound",
+  "actual_resource_MPI_children": 0,
+  "actual_TetGen_children": 0,
+  "actual_FE_MPI_children": 0,
+  "execution_directory": "created empty",
+  "result_present": false,
+  "bootstrap_four_file_before_after_identity_equal": true,
+  "bootstrap_closure_passed": false,
+  "full_input_library_closure": "not completed",
+  "geometry_or_FE_outcome": "not evaluated",
+  "PDE_qualified": false,
+  "performance_qualified": false,
+  "software_source": "cbfca520e0899fceec06c33a7eb0471d42151f93",
+  "archive": {
+    "remote": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/closed-compute-2193307-003",
+    "index_bytes": 58401,
+    "index_sha256": "356b0ed9ad888d480709fa6023e1dfdc9c4b72cd7713fc2b64c9adae78cf2f3f",
+    "tar_bytes": 5335251,
+    "tar_sha256": "4dadf834331c64b65eb6ff6b1e71417d544d5058ed60391380ea38fc9d9ffd48",
+    "checked_files": 192,
+    "checked_bytes": 18798703
+  },
+  "originals": {
+    "native-terminal.stdout": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/preparation-001/independent-monitor-2193307/native-000008.stdout",
+      "bytes": 4094,
+      "sha256": "f9e6f7c8448ac594ba1cc15600843079175432b0dd0dc858f6913536367e233a"
+    },
+    "scheduler.log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/native-001/scheduler.log",
+      "bytes": 1680,
+      "sha256": "13d49ae482f10674618ff351edeefb11ada2255f140df60c93b33b1153dff156"
+    },
+    "bootstrap-before.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/preparation-001/bootstrap-before.json",
+      "bytes": 1126,
+      "sha256": "faa0e40c52b3a05b6d86b2e3dee5cfd195ec54a516677900d87c37b924f055fb"
+    },
+    "bootstrap-closure.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/preparation-001/bootstrap-closure.json",
+      "bytes": 2277,
+      "sha256": "26e1fbcd0cad784a1457890d743d2642d09f7f850dc3e15949c9526021bbacfd"
+    }
+  },
+  "retained_archive_attempt_errors": [
+    "closed-compute-2193307-001 assertion before archive creation",
+    "closed-compute-2193307-002 attempted to include absent prior diagnostic;partial files retained"
+  ],
+  "retry": null
+}

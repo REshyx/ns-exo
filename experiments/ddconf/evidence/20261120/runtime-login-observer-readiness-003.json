@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_external_login_observer_cross_host_readiness",
+  "passed": true,
+  "scope": "Synthetic job/CLI output and actual local subprocess/filesystem checks only. No Donau query, submission, MPI, CPU/library observation, PDE or performance qualification.",
+  "count": 17,
+  "checks": [
+    {
+      "name": "complete-source-bound-request",
+      "passed": true
+    },
+    {
+      "name": "foreign-job",
+      "passed": true
+    },
+    {
+      "name": "foreign-P",
+      "passed": true
+    },
+    {
+      "name": "invalid-request-nonce",
+      "passed": true
+    },
+    {
+      "name": "missing-request-event",
+      "passed": true
+    },
+    {
+      "name": "foreign-original-submission",
+      "passed": true
+    },
+    {
+      "name": "incomplete-SDK",
+      "passed": true
+    },
+    {
+      "name": "different-application",
+      "passed": true
+    },
+    {
+      "name": "changed-source",
+      "passed": true
+    },
+    {
+      "name": "changed-input",
+      "passed": true
+    },
+    {
+      "name": "malformed-compute-Python-descriptor",
+      "passed": true
+    },
+    {
+      "name": "foreign-allocation-snapshot",
+      "passed": true
+    },
+    {
+      "name": "compute-Python-does-not-assume-shared-login-system-file",
+      "passed": true
+    },
+    {
+      "name": "real-local-mock-CLI-query-cleanup-and-last-atomic-publication",
+      "passed": true
+    },
+    {
+      "name": "duplicate-observer-cannot-overwrite-response-or-query-again",
+      "passed": true
+    },
+    {
+      "name": "mock-query-exit-zero-does-not-accept-foreign-owner",
+      "passed": true
+    },
+    {
+      "name": "atomic-publish-never-replaces-closed-file",
+      "passed": true
+    }
+  ],
+  "local_result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-login-observer-root-verify-003\\result.json",
+    "bytes": 1704,
+    "sha256": "1294ef4c43a7352b13c3279b409b17feb7f375c994b08a4a39038b82f6c8adec"
+  },
+  "sources": {
+    "experiments/ddconf/runtime_probe_observer.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\runtime_probe_observer.py",
+      "bytes": 17188,
+      "sha256": "0967326146f6fef4c16069128a0c9f1b58c32233cf12d2f0d047205778cd113c"
+    },
+    "verify/check-runtime-login-observer.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\verify\\check-runtime-login-observer.py",
+      "bytes": 10079,
+      "sha256": "2e648f6feaa002cc7385be2a375b5104401a6ddd6479f7a7c3eeda4b42d13c2b"
+    },
+    "doc/ddconf-runtime-login-observer.md": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\doc\\ddconf-runtime-login-observer.md",
+      "bytes": 3473,
+      "sha256": "d1ef1ade7a673d29d9cd556450e72dbdcc0a6e8cf5c3515d8b376b7972851dd7"
+    }
+  },
+  "capture_mode": "external_login_observer_v1",
+  "native_handshake_executed": false,
+  "PDE_executed": false,
+  "compute_local_python_scope": "Descriptor retained, no login-side content comparison of a different node-local system file",
+  "observer_own_user": "Actual pwd username and UID preserved; raw native user must match",
+  "shared_input_and_source_hash_checks_unchanged": true,
+  "earlier_readiness_records_retained": true
+}

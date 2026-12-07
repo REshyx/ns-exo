@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "kind": "ns_exo_mesh_stream_comparison",
+  "verification_policy": "streaming-exhaustive-v1",
+  "scope": "exhaustive_binary_records_and_geometry",
+  "passed": true,
+  "comparison_method": "exhaustive-bytewise",
+  "bytes_compared": 60699552,
+  "expected_reader_ranks": [
+    128,
+    256
+  ],
+  "reader_ranks": [
+    128,
+    256
+  ],
+  "checks": {
+    "raw_oracle_independent": true,
+    "exhaustive_record_comparison": true,
+    "geometry_passed": true
+  },
+  "oracle": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/oracle/sorted.json",
+    "bytes": 79551,
+    "sha256": "a0c050d4a4316baa335eaf83bff7a92e146da9e50871b481dc86767c34d20709"
+  },
+  "prewrite": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/prewrite-sorted/sorted.json",
+    "bytes": 81342,
+    "sha256": "99a6a7f0bb132c12a8ab0249e364d9742c30ded1f97cdb8729b76e3ce9b166ba"
+  },
+  "readers": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p128-001/reader-sorted/sorted.json",
+      "bytes": 77199,
+      "sha256": "5303b3d239b5007114a5826194a41325274ffe264e2ec7ffcabd544e3b0922d6",
+      "ranks": 128
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p256-001/reader-sorted/sorted.json",
+      "bytes": 77200,
+      "sha256": "e30e8924dd37228f4faee5ab776f72c86b162f0dde1d1fad971363a5dd60c36a",
+      "ranks": 256
+    }
+  ],
+  "physical": {
+    "records": {
+      "E": 41195,
+      "I": 33908,
+      "L": 96739
+    },
+    "counts": {
+      "vertices": 2176,
+      "edges": 12120,
+      "faces": 18422,
+      "tetrahedra": 8477,
+      "boundary_faces": 2936
+    },
+    "geometry": {
+      "passed": true,
+      "face_incidence_1_or_2": true,
+      "boundary_covered_once": true,
+      "positive_volumes": true,
+      "finite_positive_boundary_area": true,
+      "absolute_volume": 2.661301299105712,
+      "min_absolute_cell_volume": 9.613224134612674e-06,
+      "face_sets": {
+        "11": {
+          "faces": 102,
+          "area": 0.5466738532951102,
+          "area_normal": [
+            -0.5466738532951102,
+            0,
+            0
+          ]
+        },
+        "21": {
+          "faces": 2714,
+          "area": 14.812308582319215,
+          "area_normal": [
+            0.06725440731919778,
+            -0.03763180006036369,
+            -7.699153761023734e-18
+          ]
+        },
+        "101": {
+          "faces": 67,
+          "area": 0.31442474624929795,
+          "area_normal": [
+            0.2722998178303679,
+            0.15721237312464897,
+            2.830379026707546e-17
+          ]
+        },
+        "102": {
+          "faces": 53,
+          "area": 0.2391611461285706,
+          "area_normal": [
+            0.2071196281455445,
+            -0.1195805730642853,
+            -2.2352367368875665e-17
+          ]
+        }
+      }
+    },
+    "labels_registry_sha256": "50d14033e846abb46e382246f4f1682884bbcdd6a90e0be6af0dc84500cfe1e0",
+    "sha256": "6aee29f91ff7d0a6a648cd7ec8cc758725c27015e050c7abc1458f4e6c950155"
+  }
+}

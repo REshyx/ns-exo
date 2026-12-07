@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "kind": "canonical-integrated-fresh-builds",
+  "passed": true,
+  "compiled_source_commit": "c148296c580c904f3f6edc7883c4a7d4200991d8",
+  "platforms": [
+    {
+      "platform": "dawn",
+      "passed": true,
+      "source_commit": "c148296c580c904f3f6edc7883c4a7d4200991d8",
+      "source_clean": true,
+      "source_after": {
+        "commit": "c148296c580c904f3f6edc7883c4a7d4200991d8",
+        "branch": "codex/ddconf-integration",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "numerical_source_collection_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+      "binary": {
+        "path": "ns_fem",
+        "sha256": "8863c9aaa4578ac64681284f10856fae658a8dabb4e901ddef0c162c00992920",
+        "bytes": 642784
+      },
+      "actual_libpetsc": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+        "bytes": 38905248,
+        "source": "ldd"
+      },
+      "wall_seconds": 17.78409390570596,
+      "receipt": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/build/ddconf-builds/20261119T152830.093097Z-57337/receipt.json",
+        "sha256": "602e1a8a37f45704c82ca6d9c3cee5dea65d7088aa569e923ab4d9f31fcd7ef7",
+        "bytes": 21565
+      }
+    },
+    {
+      "platform": "szcs",
+      "passed": true,
+      "source_commit": "c148296c580c904f3f6edc7883c4a7d4200991d8",
+      "source_clean": true,
+      "source_after": {
+        "commit": "c148296c580c904f3f6edc7883c4a7d4200991d8",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "numerical_source_collection_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+      "binary": {
+        "path": "ns_fem",
+        "sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+        "bytes": 578200
+      },
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "wall_seconds": 12.734407477080822,
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo/build/ddconf-builds/20261119T152824.557304Z-679456/receipt.json",
+        "sha256": "cb272b3acae96f00d3609fe20e6387b9d7992947bd0027f659f8715cc1a8afd4",
+        "bytes": 20768
+      }
+    }
+  ],
+  "scope": "Fresh integrated ns_fem compilation on both platforms; frozen experimental cohorts unchanged. Runtime correctness evidence is separately scoped."
+}

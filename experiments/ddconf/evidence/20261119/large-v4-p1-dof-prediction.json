@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "status": "input-derived-prediction",
+  "mesh_nodes": 7183990,
+  "tetrahedra": 37563960,
+  "unique_wall_nodes": 1860258,
+  "unique_inlet_nodes": 1634,
+  "wall_inlet_intersection_nodes": 348,
+  "unique_wall_union_inlet_nodes": 1861544,
+  "nominal_P1P1_dofs_before_constraints": 28735960,
+  "predicted_essential_velocity_dofs": 5584632,
+  "predicted_P1P1_primary_free_dofs": 23151328,
+  "actual_PETSc_free_dofs": null,
+  "formula": "4N - 3*unique(wall union inlet)",
+  "topological_count_complete": true,
+  "PDE_run": false,
+  "assumptions": [
+    "Three velocity and one pressure P1 vertex DOFs",
+    "Only essential velocity on specified wall and inlet labels",
+    "Other constraints, multipliers, pressure pins or auxiliary states are not counted"
+  ],
+  "selected_side_sets": [
+    {
+      "id": 63,
+      "role": "wall",
+      "faces": 3717816
+    },
+    {
+      "id": 64,
+      "role": "inlet",
+      "faces": 888
+    },
+    {
+      "id": 65,
+      "role": "inlet",
+      "faces": 724
+    },
+    {
+      "id": 66,
+      "role": "inlet",
+      "faces": 708
+    },
+    {
+      "id": 67,
+      "role": "inlet",
+      "faces": 592
+    }
+  ],
+  "streamed_connectivity_values": 150255840,
+  "maximum_connectivity_values_per_read": 262144,
+  "face_and_node_bitmap_bytes": 44747950,
+  "observed_process_peak_rss_KiB": 57944,
+  "read_only_count_seconds": 0.911134,
+  "input_mesh": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "input_mesh_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "input_unchanged": true,
+  "bc_manifest": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo/cases/boundary/cl-paper/boundary.json",
+    "bytes": 834,
+    "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+  },
+  "argv": [
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/build/ddconf-p1-input-count/count-verified",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "w:63",
+    "i:64",
+    "i:65",
+    "i:66",
+    "i:67"
+  ],
+  "tool_build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/build/ddconf-p1-input-count/verified-build.json",
+    "bytes": 4514,
+    "sha256": "458d20ee45ffede3d917190383c84ec212e2dc5b6aa7d84d4a821a1ed1fe1c99"
+  },
+  "tiny_fixture_regression": {
+    "schema_version": 1,
+    "status": "input-derived-prediction",
+    "mesh_nodes": 8,
+    "tetrahedra": 6,
+    "unique_wall_nodes": 8,
+    "unique_inlet_nodes": 4,
+    "wall_inlet_intersection_nodes": 4,
+    "unique_wall_union_inlet_nodes": 8,
+    "nominal_P1P1_dofs_before_constraints": 32,
+    "predicted_essential_velocity_dofs": 24,
+    "predicted_P1P1_primary_free_dofs": 8,
+    "actual_PETSc_free_dofs": null,
+    "formula": "4N - 3*unique(wall union inlet)",
+    "topological_count_complete": true,
+    "PDE_run": false,
+    "assumptions": [
+      "Three velocity and one pressure P1 vertex DOFs",
+      "Only essential velocity on specified wall and inlet labels",
+      "Other constraints, multipliers, pressure pins or auxiliary states are not counted"
+    ],
+    "selected_side_sets": [
+      {
+        "id": 11,
+        "role": "inlet",
+        "faces": 2
+      },
+      {
+        "id": 21,
+        "role": "wall",
+        "faces": 8
+      }
+    ],
+    "streamed_connectivity_values": 24,
+    "maximum_connectivity_values_per_read": 262144,
+    "face_and_node_bitmap_bytes": 14,
+    "observed_process_peak_rss_KiB": 28144,
+    "read_only_count_seconds": 0.00295442
+  }
+}

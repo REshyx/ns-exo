@@ -1,0 +1,201 @@
+{
+  "kind": "ns_exo_independent_accepted_solver_record",
+  "job": "2192722",
+  "run": "linear-p128-centerline-003",
+  "scope": "linear",
+  "accepted": true,
+  "ranks": 128,
+  "hosts": [
+    "cn12155"
+  ],
+  "app": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "plan": {
+    "bytes": 66034,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p128-time-budget-001/final-audit-plan.json",
+    "sha256": "c633c9c0fe18f65c53ba6680e06ad3cb19904a75c677ada786300d52a5cc7c1f"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192722/formal-final.json",
+    "bytes": 32305,
+    "sha256": "d5f30babf4d23f48885763eafc9e8d7c9357af5a00d5de638a6fd23e35b685e0"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192722/native-20261120T160128822778Z.stdout",
+    "bytes": 4297,
+    "sha256": "2c49e0cabc9366caa8b86ff7daaf54b1afb0707f14c578c482e37e13adcc87a1"
+  },
+  "full_batch": {
+    "bytes": 1097649,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192722/formal-final-batch.json",
+    "sha256": "31316b3daf49c6c7a321d25945ef94d4b2f30dd5cde71e160f8813b855f2a8e0"
+  },
+  "physical_mesh": {
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "fine_layout": "40dbe21c9f9b220a"
+  },
+  "coarse_space": {
+    "counts_kind": "graph_segments_and_1d_dofs",
+    "cells": 3772,
+    "dofs": 7665
+  },
+  "elapsed": {
+    "complete_phase_seconds": 349.258678083,
+    "monitor_window_sum_seconds_diagnostic_only": 283.414256551,
+    "process_seconds_diagnostic_only": 11126.593325054972,
+    "scope": "frozen KSPSolve including PC/setup-on-blocks"
+  },
+  "ready_seconds": 783.573316729,
+  "system": {
+    "assembly_s": "9912.004237536",
+    "jacobian_probe_norm": "11.855541142874991",
+    "rhs_norm": "0.4058848352590062",
+    "shift": "2000",
+    "t": "0.00050000000000000001"
+  },
+  "complete_rank_memory": {
+    "stage": "complete",
+    "available": "1",
+    "min_rank_hwm_bytes": "2172157952",
+    "max_rank_hwm_bytes": "2469126144",
+    "sum_rank_hwm_bytes": "296154460160"
+  },
+  "linear_iterations": [
+    48
+  ],
+  "true_residual_checks": [
+    {
+      "displayed_target": 4.0588483525900625e-05,
+      "errors": [],
+      "independent_target": 4.0588483525900625e-05,
+      "passed": true,
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": 0.4058848352590062,
+      "solve": 1,
+      "true_residual": 3.691453794188928e-05
+    }
+  ],
+  "transient": null,
+  "original_public": "solver_linear",
+  "original_inputs_outputs": [
+    {
+      "bytes": 49390,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-003/run.json",
+      "sha256": "4ef8cb03f78265ea5cc6bbcc859cf84a07e2c0a62ea28fac7d7c988680c87e30"
+    },
+    {
+      "bytes": 1015977,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-003/result.json",
+      "sha256": "644460dd28299e07186cf8df02bcb3bf57d1399afb2929ed92cbc6e9b0a2a41b"
+    },
+    {
+      "bytes": 59621,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-003/solve.log",
+      "sha256": "f1e685a29b0eea48c355e5fb95fe9f087fd38b8a2ba5e0b045db2831069e47c9"
+    },
+    {
+      "bytes": 3627,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-003/options.txt",
+      "sha256": "c587968825276490945f9ed3ce314cb95c970bd446a5750e8013f23751daa909"
+    },
+    {
+      "bytes": 889209,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-003/launch-evidence.json",
+      "sha256": "5c42c54ec9ca6bcaf9c491af62e0f949594ae1c04f5033d2f73b21ad6e3f2110"
+    }
+  ],
+  "all_originals": {
+    "files": 1177,
+    "bytes": 13290633,
+    "archive_sha256": "8783ac12c239547070ef770d402a2a75cbd7fb57d030ac64f5f9686af753dd2a",
+    "index_sha256": "8f01d414d3c54e4cf9818f98b98ef8ffb4377d654930ed75e791ec75f78ef770"
+  },
+  "observed_scaling": {
+    "case": "fine1-red1-cache",
+    "profile": "controlled",
+    "method": "centerline",
+    "phase": "linear",
+    "runtime_observation_seconds": 2,
+    "complete_phase_distributions": {
+      "128": {
+        "n": 3,
+        "median_seconds": 315.182934965,
+        "min_seconds": 285.663275609,
+        "max_seconds": 349.258678083
+      },
+      "256": {
+        "n": 2,
+        "median_seconds": 159.735772568,
+        "min_seconds": 140.492350844,
+        "max_seconds": 178.979194292
+      }
+    },
+    "pairwise": [
+      {
+        "P128_run": "linear-p128-centerline-002",
+        "P256_run": "linear-p256-centerline-002",
+        "policy_time_ratio": 2.243417047772039,
+        "same_geometry_and_counts_time_ratio": 2.243417047772039,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-002",
+        "P256_run": "linear-p256-centerline-005",
+        "policy_time_ratio": 1.7610032060530292,
+        "same_geometry_and_counts_time_ratio": 1.7610032060530292,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-003",
+        "P256_run": "linear-p256-centerline-002",
+        "policy_time_ratio": 2.48596223199945,
+        "same_geometry_and_counts_time_ratio": 2.48596223199945,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-003",
+        "P256_run": "linear-p256-centerline-005",
+        "policy_time_ratio": 1.9513926155751566,
+        "same_geometry_and_counts_time_ratio": 1.9513926155751566,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-004",
+        "P256_run": "linear-p256-centerline-002",
+        "policy_time_ratio": 2.033301271513315,
+        "same_geometry_and_counts_time_ratio": 2.033301271513315,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-004",
+        "P256_run": "linear-p256-centerline-005",
+        "policy_time_ratio": 1.5960697372620174,
+        "same_geometry_and_counts_time_ratio": 1.5960697372620174,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      }
+    ],
+    "P128_to_P256_time_ratio": 1.9731518488184963,
+    "parallel_efficiency": 0.9865759244092481,
+    "planned_repeats_reached": false
+  }
+}

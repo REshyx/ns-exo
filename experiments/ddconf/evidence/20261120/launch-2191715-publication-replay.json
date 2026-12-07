@@ -1,0 +1,62 @@
+{
+  "PDE_qualification": false,
+  "binding_check_passed": true,
+  "closed_originals_sha256_verified": true,
+  "complete_local_replay": {
+    "bytes": 1349790,
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\launch-2191715-records-replay-001\\result.json",
+    "sha256": "05b8c45714a763b4e5d88eccb5579589270c4b22e2868d845ff5cf8c2d27bb53"
+  },
+  "historical_failed_path_known": false,
+  "kind": "ns_exo_launch_publication_fix_closed_record_replay",
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "offline_closed_record_replay": {
+    "collector_wall_s_local_not_MPI_time": 1.314697800000431,
+    "hosts": [
+      "cn12057",
+      "cn12098"
+    ],
+    "passed": true,
+    "rank_records": 256,
+    "runtime_envelopes": 383,
+    "runtime_files": 3,
+    "scope": "Current closed bytes are valid; original exception lacks file path and cannot identify which historical file/read was empty or partially visible. This replay is not original failure repair or capacity/PDE/performance acceptance."
+  },
+  "original_failure": "Expecting value: line 1 column 1 (char 0)",
+  "original_job": "2191715",
+  "original_launch": {
+    "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-capacity-p256-002-2191715-failed-001\\originals\\raw\\00695",
+    "bytes": 19860,
+    "member": "raw/00695",
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/rc-v4-capacity-p256-002/ras-mesh/launch-evidence.json",
+    "sha256": "800cae851d2597334953461cff4f2d7e69cc56e82124c64c84e5229a9d9047d6"
+  },
+  "original_status": "failed preserved; no new certificate",
+  "performance_qualification": false,
+  "schema_version": 1,
+  "software_tests": {
+    "WSL_existing_platform": 23,
+    "WSL_publication": 21,
+    "passed": true,
+    "windows_publication": 21
+  },
+  "source": [
+    {
+      "bytes": 20904,
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\experiments\\ddconf\\platforms\\launch.py",
+      "sha256": "48b7a26005f7aa94df6ef6542714d86edf3030524f640ca178f019df8827ca39"
+    },
+    {
+      "bytes": 9537,
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\experiments\\ddconf\\platforms\\rank_wrapper.py",
+      "sha256": "e26ee2f54f165ca333fc65174b638f7372bef948de45386c6bc5c33b1cb59166"
+    },
+    {
+      "bytes": 2040,
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\experiments\\ddconf\\platforms\\runtime_affinity.py",
+      "sha256": "a14f73ff1c6e5098a997264b393ff68c37d8831d051d2007f3c7d55935e99134"
+    }
+  ],
+  "transport_check_passed": true
+}

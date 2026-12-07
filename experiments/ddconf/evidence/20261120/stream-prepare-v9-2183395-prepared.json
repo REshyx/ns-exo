@@ -1,0 +1,319 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_geometry_prepared_evidence",
+  "passed": true,
+  "scope": "complete raw-to-same-conversion-prewrite geometry/topology/label equivalence plus HDF5 preparation only; no P-specific reader or FEM/PDE admission",
+  "job_id": "2183395",
+  "campaign_source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "observed_utc": "2026-11-20T05:08:46.085817+08:00",
+  "prepared": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prepared.json",
+    "bytes": 22223,
+    "sha256": "77e04a4f59cb6a885b91aac09c7d3ac2957241567e2b144eae17d30be0f66672"
+  },
+  "source_exodus": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "cache": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "bytes": 5650099066
+  },
+  "generation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/generation.json",
+    "bytes": 5665,
+    "sha256": "501ba9e941cde6fc0debae41ae78a22e458dbf60980acdd73046f8e84e6a8401"
+  },
+  "source_backend": "indexed",
+  "stream_builtin_key_reuse": true,
+  "backend_small_proofs": {
+    "gate": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/backend-gate.json",
+      "bytes": 19349,
+      "sha256": "c40ae7108b40e43c646838b9ad8360ba42959c10a437258d237eb697e4602ed5"
+    },
+    "producer_identity_stable": {
+      "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+      "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+        "bytes": 24259,
+        "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c"
+      },
+      "actual_libpetsc": {
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "bytes": 33054712,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd"
+      },
+      "sha256_backend": "openssl-evp",
+      "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+      "actual_libcrypto": {
+        "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+        "bytes": 2832848,
+        "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+      }
+    },
+    "stream_builtin_key_reuse": true,
+    "small_scope_only": true
+  },
+  "counts": {
+    "vertices": 7183990,
+    "edges": 46615570,
+    "faces": 76995540,
+    "tetrahedra": 37563960,
+    "boundary_faces": 3735240
+  },
+  "records": {
+    "E": 168359060,
+    "I": 150255840,
+    "L": 381752560
+  },
+  "R_bytes": 82552396960,
+  "all_192_canonical_descriptors_equal": true,
+  "comparison": {
+    "passed": true,
+    "method": "exhaustive-bytewise",
+    "bytes_compared": 82552396960,
+    "actual_payload_read_bytes": 165104793920,
+    "wall_seconds": 478.7588339120848,
+    "scope": "raw-to-same-conversion-prewrite-equivalence-only",
+    "raw_sorted": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/oracle/sorted.json",
+      "bytes": 95192,
+      "sha256": "55746a55cef46be431773dfe723a1bc11ff5695c9328f2f8fc067e3fb6cabfe4"
+    },
+    "prewrite_sorted": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/sorted.json",
+      "bytes": 96994,
+      "sha256": "3c8a2057556aec51adc1e3e520b9fbc23ad57c77e08892592e1f100e50cd59ca"
+    }
+  },
+  "stage_costs_seconds": {
+    "oracle": 3885.246458578971,
+    "conversion": 3970.730532016023,
+    "sort_prewrite": 2713.099437117926,
+    "baseline": 478.7588339120848,
+    "whole_controller": 11052.090202636085
+  },
+  "stage_caps_seconds": {
+    "oracle": 5400,
+    "conversion": 10800,
+    "sort-prewrite": 3600,
+    "baseline": 1200
+  },
+  "prewrite_sort_native": {
+    "passed": true,
+    "wall_seconds": 2710.9,
+    "maxrss_native_KiB": 272092,
+    "user_seconds": 1853.93,
+    "system_seconds": 738.748,
+    "progress_seconds": 30,
+    "sha256_backend": "openssl-evp",
+    "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+    "actual_libcrypto": {
+      "exists": true,
+      "path": "/usr/lib64/libcrypto.so.1.1",
+      "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+      "bytes": 2832848,
+      "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+      "source": "dladdr",
+      "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+    }
+  },
+  "disk": {
+    "native_sort_peak_generated_bytes": 247657190880,
+    "aggregate_after_prepare_bytes": 254314730735,
+    "monitored_cap_bytes": 1099511627776,
+    "monitored_budget_remaining_bytes": 845196897041,
+    "scope": "logical file monitoring and native binary budget, not filesystem quota or physical allocated blocks"
+  },
+  "native_terminal_observation": {
+    "captured_utc": "2026-11-19T21:07:32.438491+00:00",
+    "argv": [
+      "djob",
+      "-l",
+      "2183395"
+    ],
+    "returncode": 0,
+    "state": "SUCCEEDED",
+    "jobExitCode": 0,
+    "systemExitCode": 0,
+    "jobWallclockDuration": 11058,
+    "endTime_as_reported": "2026/11/20 05:04:58",
+    "execNodes": "cn12078",
+    "totalUtime": 7043,
+    "totalStime": 2185,
+    "totalMaxMem": 154767,
+    "scope": "native scheduler values retained; not per-rank PDE RSS"
+  },
+  "cleanup": {
+    "private_removed": 640,
+    "unique_plan_and_journal_equal": true,
+    "canonical_not_removed": true,
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/cleanup-complete.json",
+      "bytes": 36,
+      "sha256": "83a083afc61dd18506a9969fd46892064d7c4e0e059fbf073f0d8bfeddd530b1"
+    }
+  },
+  "reader_budget_review": {
+    "only_root_submits": true,
+    "transport_environment": {
+      "UCX_TLS": "tcp,sm,self"
+    },
+    "stream_buffer_MiB": 8,
+    "per_rank_stream_cap_GiB": 8,
+    "P128": {
+      "ranks": 128,
+      "nodes": 1,
+      "memory_MiB_per_rank": 3072,
+      "reader_seconds": 3600,
+      "sort_seconds": 4500,
+      "comparison_seconds": 1800,
+      "admission_fixed_seconds": 120,
+      "controller_seconds": 10800,
+      "native_seconds": 11400,
+      "comparison_pairs": 2,
+      "bytes_compared": 165104793920,
+      "actual_comparison_read_bytes": 330209587840
+    },
+    "P256": {
+      "ranks": 256,
+      "nodes": 2,
+      "memory_MiB_per_rank": 3072,
+      "reader_seconds": 3600,
+      "sort_seconds": 4500,
+      "comparison_seconds": 2400,
+      "admission_fixed_seconds": 120,
+      "controller_seconds": 11400,
+      "native_seconds": 12000,
+      "comparison_pairs": 3,
+      "bytes_compared": 247657190880,
+      "actual_comparison_read_bytes": 495314381760
+    },
+    "reserves_seconds": {
+      "preflight": 600,
+      "close": 60,
+      "native_bootstrap_beyond_controller": 600
+    },
+    "admission_large_integrity_read_bytes": 6625847330,
+    "admission_integrity_scope": "A37 admit hashes source/cache once each; group_stream default rehash_inputs=False only stats group input; rank proof and provider checks add smaller reads",
+    "timing_scope": "Finite prospective first-reader ceilings reviewed from actual full sort and baseline; not a completion, memory or PDE guarantee."
+  },
+  "checks": {
+    "baseline_full_byte_compare_passed": true,
+    "counts_registry_and_all_binary_descriptors_equal": true,
+    "input_and_cache_fingerprints_retained_from_successful_closed_receipt": true,
+    "sort_geometry_and_cleanup_passed": true,
+    "closed_archive_files_bytes_and_SHA_rechecked": true,
+    "no_large_payload_hash_or_copy_for_this_archive": true
+  },
+  "evidence_files": {
+    "controller-progress.jsonl": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/controller-progress.jsonl",
+      "bytes": 102811,
+      "sha256": "1f72f7d295d0c714628965919fe7343d6d665dcfa20f387f2600512677f1414c"
+    },
+    "sort-prewrite-execution.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/sort-prewrite-execution.json",
+      "bytes": 2138,
+      "sha256": "0403803629a1b95275c504a617c2725d59ab90ec05b48e1a2ab33b3367162e8e"
+    },
+    "prewrite-sorted/execution.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/execution.json",
+      "bytes": 7982,
+      "sha256": "7813f2e05dd2fa2480bb38e701322cc4deac0f9a0e2ef127fa70f497b13303bd"
+    },
+    "conversion-command.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/conversion-command.json",
+      "bytes": 1170,
+      "sha256": "ba7518b58a82e2ee7d3b14efda086b6b3f41e3a43f4605a440ad0280ef24f58e"
+    },
+    "conversion-execution.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/conversion-execution.json",
+      "bytes": 4722,
+      "sha256": "8c2d01b9e475afe1f5f18a2e08f93e2b32d8ffb05875895a7fa8ba5b78adbc26"
+    },
+    "prepared.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prepared.json",
+      "bytes": 22223,
+      "sha256": "77e04a4f59cb6a885b91aac09c7d3ac2957241567e2b144eae17d30be0f66672"
+    },
+    "prewrite-sorted/cleanup-plan.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/cleanup-plan.json",
+      "bytes": 183246,
+      "sha256": "e343ad0ad77b334b779cada2a0d68767643df575841cbeb04d11cc52037d5c20"
+    },
+    "prewrite-sorted/cleanup-complete.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/cleanup-complete.json",
+      "bytes": 36,
+      "sha256": "83a083afc61dd18506a9969fd46892064d7c4e0e059fbf073f0d8bfeddd530b1"
+    },
+    "prewrite-sorted/registry.tsv": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/registry.tsv",
+      "bytes": 780,
+      "sha256": "f8556c1572e7c70f8f889fab7a556a2b7cb144c85cacb262d2ee2aa2548482ba"
+    },
+    "baseline-command.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/baseline-command.json",
+      "bytes": 639,
+      "sha256": "4a276b128b35fc71e398f5ef76ef4d9aa9abdf1aad0aafb3c6fea5acd232cdc5"
+    },
+    "prewrite-sorted/input-plan.tsv": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/input-plan.tsv",
+      "bytes": 666,
+      "sha256": "5d26cf78021600d361faa8e3286c64c6b5852d29754504e1a69f6831e2e9afd8"
+    },
+    "prewrite-sorted/sorted.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/sorted.json",
+      "bytes": 96994,
+      "sha256": "3c8a2057556aec51adc1e3e520b9fbc23ad57c77e08892592e1f100e50cd59ca"
+    },
+    "baseline.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/baseline.json",
+      "bytes": 770,
+      "sha256": "0fbf8226a9a668a3ca329372e860d53661c651e63729241d8973709e7dc9c79b"
+    },
+    "prewrite-sorted/cleanup-applied.jsonl": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/cleanup-applied.jsonl",
+      "bytes": 101568,
+      "sha256": "b1efb6f798798e5210a85bb55257b4b8a09405e0f903f94e6d43efde6b5c3db0"
+    },
+    "prewrite-sorted/process.log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/process.log",
+      "bytes": 37803,
+      "sha256": "e41b3d184ff34a5768cbccf1a2a3f221aad7d08b7be88be46852265ea97625d1"
+    },
+    "prewrite-sorted/driver-result.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/driver-result.json",
+      "bytes": 62901,
+      "sha256": "2661148a10ef8628603894649a1cfc28d1d3618fcfb6f0d022037b6533314b19"
+    },
+    "prewrite-sorted/resource.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/resource.json",
+      "bytes": 505,
+      "sha256": "9aa7209ef59597e7d4cf8839ea9971971f86998d541f4e5f32b114a2c19cff69"
+    },
+    "sort-prewrite-command.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/sort-prewrite-command.json",
+      "bytes": 798,
+      "sha256": "d694a96be03fdc649ba9ca941caa428ff38326fb96a8e38bae5e76c470996496"
+    },
+    "baseline-execution.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/baseline-execution.json",
+      "bytes": 1447,
+      "sha256": "dd9769cbecb04d01f24da921d3fdacc7291daf4e97ae90e576f459f51f14ea56"
+    }
+  },
+  "local_archive": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183395-prepared",
+  "limitations": [
+    "No parallel HDF5 reader ranks have yet been admitted by this preparation artifact.",
+    "Actual FE free DOF, assembled matrix memory, linear/transient accuracy and scalability remain outside this proof.",
+    "FEM stabilization metric identity/setup fixes are separate numerical sources and gates; this geometry proof is independent and reusable.",
+    "All v8 operator-superseded failures remain preserved."
+  ]
+}

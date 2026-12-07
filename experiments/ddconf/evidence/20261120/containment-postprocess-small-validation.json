@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_containment_postprocess_small_closed_reference",
+  "passed": true,
+  "native_source_commit": "9b8a4ccc7ab3992180fb1d4c01124370167cab74",
+  "native_driver": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/containment_postprocess",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/containment_postprocess",
+    "exists": true,
+    "bytes": 154920,
+    "sha256": "614d316f4722e72aefb6b7cd9eae1c102cf0f5c79207d03cd2dd6a1d102aa566"
+  },
+  "archive": {
+    "paths": 379,
+    "bytes": 4890234,
+    "index_sha256": "066eb2e37cffb3aeb2be99baa521961e110ce2e2cfd978ac859dfde1194ace46",
+    "compressed_sha256": "5c12edc0a6c7a7aa1085976a8c4fa4d578ac14e52385bcd3a812a660cb03e82d"
+  },
+  "original_actual_small_checks": {
+    "schema_version": 1,
+    "kind": "ns_exo_containment_postprocess_actual_small_controls",
+    "passed": true,
+    "driver": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/containment_postprocess",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/containment_postprocess",
+      "exists": true,
+      "bytes": 154920,
+      "sha256": "614d316f4722e72aefb6b7cd9eae1c102cf0f5c79207d03cd2dd6a1d102aa566"
+    },
+    "checks": [
+      {
+        "name": "unit",
+        "passed": true,
+        "expected_error": null,
+        "original_exit_code": 0,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/unit/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/unit/execution.json",
+          "exists": true,
+          "bytes": 1695,
+          "sha256": "1d4675866bb182cfaf91a88400f2d8ded048a134de5a970185373405d55e1ce8"
+        }
+      },
+      {
+        "name": "multi-block",
+        "passed": true,
+        "expected_error": null,
+        "original_exit_code": 0,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/multi-block/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/multi-block/execution.json",
+          "exists": true,
+          "bytes": 1709,
+          "sha256": "c47a73fe77930e25573e1266da27b08d87658b766ee7310d401b2a0f468ea536"
+        }
+      },
+      {
+        "name": "split-coordinates",
+        "passed": true,
+        "expected_error": null,
+        "original_exit_code": 0,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/split-coordinates/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/split-coordinates/execution.json",
+          "exists": true,
+          "bytes": 1721,
+          "sha256": "f25c4aaa8588305cd5cf55d1d92da1a80f46ef644add7703dfa2e83fe3432820"
+        }
+      },
+      {
+        "name": "bad-side",
+        "passed": true,
+        "expected_error": "side_number_out_of_range",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-side/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-side/execution.json",
+          "exists": true,
+          "bytes": 1704,
+          "sha256": "c3eac51e03bbc7b34db532b4aa777929ae40911b4e0e02c341bc9924914652b2"
+        }
+      },
+      {
+        "name": "bad-element",
+        "passed": true,
+        "expected_error": "side_set_cell_id_out_of_range",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-element/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-element/execution.json",
+          "exists": true,
+          "bytes": 1710,
+          "sha256": "fecd7e6e85bef6e8c489e86bb4ef7a2e02510ad4fd4398b24fded17b9132e09f"
+        }
+      },
+      {
+        "name": "bad-connectivity",
+        "passed": true,
+        "expected_error": "connectivity_node_id_out_of_range",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-connectivity/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-connectivity/execution.json",
+          "exists": true,
+          "bytes": 1720,
+          "sha256": "2abf9fce176b52f6656ebaaa99338f5281c1aa197ab26596f2d9643b7d0c2aae"
+        }
+      },
+      {
+        "name": "negative-volume",
+        "passed": true,
+        "expected_error": "nonpositive_or_nonfinite_tetrahedron_volume",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/negative-volume/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/negative-volume/execution.json",
+          "exists": true,
+          "bytes": 1718,
+          "sha256": "9b0dcc381ab3e2d4efe3979023e98fcff2c58deb58665254362bf997b5f8ee11"
+        }
+      },
+      {
+        "name": "duplicate-face",
+        "passed": true,
+        "expected_error": "duplicate_same_sideset_face_reference",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/duplicate-face/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/duplicate-face/execution.json",
+          "exists": true,
+          "bytes": 1716,
+          "sha256": "cf4a5ded1eb95d788ee25719551dae25d3d14ee8c461486922f9e2d1cf2febed"
+        }
+      },
+      {
+        "name": "bad-membership",
+        "passed": true,
+        "expected_error": "invalid_or_nonmonotone_membership_mask",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-membership/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-membership/execution.json",
+          "exists": true,
+          "bytes": 1710,
+          "sha256": "11bbc860de6db92dda2a0aff437f5f368a54fd1f0aaf10afa9c6bdcb291b4431"
+        }
+      },
+      {
+        "name": "short-membership",
+        "passed": true,
+        "expected_error": "membership_length_mismatch",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/short-membership/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/short-membership/execution.json",
+          "exists": true,
+          "bytes": 1714,
+          "sha256": "5a8d7163b0976fce2d9dd7049b5ab645949fbd9f58fd1e9ae0a1165c5ba586d5"
+        }
+      },
+      {
+        "name": "bad-role-name",
+        "passed": true,
+        "expected_error": "side_set_id_name_not_in_explicit_boundary_roles",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-role-name/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/bad-role-name/execution.json",
+          "exists": true,
+          "bytes": 1713,
+          "sha256": "51d531c5a4fefdee42d46e6e1e87b2fb0958d288d1323882f53bb6d131a6c905"
+        }
+      },
+      {
+        "name": "malformed-role",
+        "passed": true,
+        "expected_error": "malformed_explicit_role_file",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/malformed-role/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/malformed-role/execution.json",
+          "exists": true,
+          "bytes": 1715,
+          "sha256": "a3e3620d3eb4ac2631a6a157dca9e510126bebff1adceccbebe240c1deebcd53"
+        }
+      },
+      {
+        "name": "workspace-cap",
+        "passed": true,
+        "expected_error": "declared_workspace_budget_exceeded",
+        "original_exit_code": 1,
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/workspace-cap/execution.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/small-fixtures-actual-001/workspace-cap/execution.json",
+          "exists": true,
+          "bytes": 1697,
+          "sha256": "46cb46b0a8c39a089ece97082d7bbacd7f40413e7f87826cc214bb5ce544a36c"
+        }
+      }
+    ],
+    "actual_native_queries": 0,
+    "actual_submissions": 0,
+    "pde_qualified": false
+  },
+  "references": [
+    {
+      "name": "unit",
+      "result": {
+        "schema_version": 1,
+        "kind": "ns_exo_containment_postprocess_independent_reference",
+        "passed": true,
+        "input": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\input.e",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\input.e",
+          "exists": true,
+          "bytes": 2796,
+          "sha256": "85285b5caf136e165a6e7a09a7d09c76710ab8b7dbf7f76d6056a5e0fe7cbff8"
+        },
+        "membership": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\membership.bin",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\membership.bin",
+          "exists": true,
+          "bytes": 27,
+          "sha256": "0b9e807c9a1ea2065626e54a8a353bf53bbe4c5987390b48308812c5905a8f21"
+        },
+        "roles": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\roles.txt",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\roles.txt",
+          "exists": true,
+          "bytes": 100,
+          "sha256": "6a52d857badfcfe04a42f085ae9fb96c436ebea6fe47739fbcdccb4a7d983bf8"
+        },
+        "raw_result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\products\\result.json",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\unit\\products\\result.json",
+          "exists": true,
+          "bytes": 9348,
+          "sha256": "75007243de009bcc80e14833d8061841e8661000d6a37b52e5ad5b35afab7066"
+        },
+        "nodes": 27,
+        "tetrahedra": 48,
+        "numpy": "2.4.4",
+        "netCDF4": "1.7.4",
+        "all_node_weights_compared": true,
+        "all_role_and_intersection_counts_compared": true,
+        "fraction_reference": {
+          "all_cells": 48,
+          "all_nodes": 27,
+          "total_volume": "1"
+        },
+        "total_volume_cm3": 1.0000000000000002,
+        "max_node_weight_absolute_difference": 1.3877787807814457e-17,
+        "source": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "exists": true,
+          "bytes": 15323,
+          "sha256": "0fa714be34f736cd1c8989975c1a873d328b9650a3077a3ba1dcd85013f7b2f2"
+        },
+        "pde_qualified": false,
+        "performance_qualified": false
+      }
+    },
+    {
+      "name": "multi-block",
+      "result": {
+        "schema_version": 1,
+        "kind": "ns_exo_containment_postprocess_independent_reference",
+        "passed": true,
+        "input": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\input.e",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\input.e",
+          "exists": true,
+          "bytes": 2920,
+          "sha256": "96e4ae7d9ac963d6439bc5bf63ddcef03ac4f6c63f71fe596df2ae0d1f7b3efe"
+        },
+        "membership": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\membership.bin",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\membership.bin",
+          "exists": true,
+          "bytes": 27,
+          "sha256": "0b9e807c9a1ea2065626e54a8a353bf53bbe4c5987390b48308812c5905a8f21"
+        },
+        "roles": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\roles.txt",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\roles.txt",
+          "exists": true,
+          "bytes": 100,
+          "sha256": "6a52d857badfcfe04a42f085ae9fb96c436ebea6fe47739fbcdccb4a7d983bf8"
+        },
+        "raw_result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\products\\result.json",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\multi-block\\products\\result.json",
+          "exists": true,
+          "bytes": 9337,
+          "sha256": "135b79cb08272ccdf6d99c5e995734b8bdc82c83bedf978a0d8d8654bec35f78"
+        },
+        "nodes": 27,
+        "tetrahedra": 48,
+        "numpy": "2.4.4",
+        "netCDF4": "1.7.4",
+        "all_node_weights_compared": true,
+        "all_role_and_intersection_counts_compared": true,
+        "fraction_reference": {
+          "all_cells": 48,
+          "all_nodes": 27,
+          "total_volume": "1"
+        },
+        "total_volume_cm3": 1.0000000000000002,
+        "max_node_weight_absolute_difference": 1.3877787807814457e-17,
+        "source": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "exists": true,
+          "bytes": 15323,
+          "sha256": "0fa714be34f736cd1c8989975c1a873d328b9650a3077a3ba1dcd85013f7b2f2"
+        },
+        "pde_qualified": false,
+        "performance_qualified": false
+      }
+    },
+    {
+      "name": "split-coordinates",
+      "result": {
+        "schema_version": 1,
+        "kind": "ns_exo_containment_postprocess_independent_reference",
+        "passed": true,
+        "input": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\input.e",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\input.e",
+          "exists": true,
+          "bytes": 2880,
+          "sha256": "12ecfdb4d001d0029013a8e6a7e7689ebf6731af31ae09effd0a23415dc5d85c"
+        },
+        "membership": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\membership.bin",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\membership.bin",
+          "exists": true,
+          "bytes": 27,
+          "sha256": "0b9e807c9a1ea2065626e54a8a353bf53bbe4c5987390b48308812c5905a8f21"
+        },
+        "roles": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\roles.txt",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\roles.txt",
+          "exists": true,
+          "bytes": 100,
+          "sha256": "6a52d857badfcfe04a42f085ae9fb96c436ebea6fe47739fbcdccb4a7d983bf8"
+        },
+        "raw_result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\products\\result.json",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\split-coordinates\\products\\result.json",
+          "exists": true,
+          "bytes": 9348,
+          "sha256": "3ac068cbc98bdd977df5544c152a42de9f4204a2d61204456d9a3f8e9f497e85"
+        },
+        "nodes": 27,
+        "tetrahedra": 48,
+        "numpy": "2.4.4",
+        "netCDF4": "1.7.4",
+        "all_node_weights_compared": true,
+        "all_role_and_intersection_counts_compared": true,
+        "fraction_reference": {
+          "all_cells": 48,
+          "all_nodes": 27,
+          "total_volume": "1"
+        },
+        "total_volume_cm3": 1.0000000000000002,
+        "max_node_weight_absolute_difference": 1.3877787807814457e-17,
+        "source": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "exists": true,
+          "bytes": 15323,
+          "sha256": "0fa714be34f736cd1c8989975c1a873d328b9650a3077a3ba1dcd85013f7b2f2"
+        },
+        "pde_qualified": false,
+        "performance_qualified": false
+      }
+    },
+    {
+      "name": "y30",
+      "result": {
+        "schema_version": 1,
+        "kind": "ns_exo_containment_postprocess_independent_reference",
+        "passed": true,
+        "input": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\input.e",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\input.e",
+          "exists": true,
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        "membership": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\membership.bin",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\membership.bin",
+          "exists": true,
+          "bytes": 2176,
+          "sha256": "73fe19a3ac1c20526c6ce59e494ec7ee1ee2781318d8e3c499adc6d8a12c7334"
+        },
+        "roles": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\roles.txt",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\roles.txt",
+          "exists": true,
+          "bytes": 100,
+          "sha256": "6a52d857badfcfe04a42f085ae9fb96c436ebea6fe47739fbcdccb4a7d983bf8"
+        },
+        "raw_result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\products\\result.json",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-small-001\\independent-views-001\\y30\\products\\result.json",
+          "exists": true,
+          "bytes": 9364,
+          "sha256": "e19818e79f27e4c09450a27cdf4a52893fab8474f07a79b8140494e3e39755a1"
+        },
+        "nodes": 2176,
+        "tetrahedra": 8477,
+        "numpy": "2.4.4",
+        "netCDF4": "1.7.4",
+        "all_node_weights_compared": true,
+        "all_role_and_intersection_counts_compared": true,
+        "fraction_reference": null,
+        "total_volume_cm3": 2.661301299105712,
+        "max_node_weight_absolute_difference": 1.734723475976807e-18,
+        "source": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-containment-postprocess.py",
+          "exists": true,
+          "bytes": 15323,
+          "sha256": "0fa714be34f736cd1c8989975c1a873d328b9650a3077a3ba1dcd85013f7b2f2"
+        },
+        "pde_qualified": false,
+        "performance_qualified": false
+      }
+    }
+  ],
+  "actual_native_queries": 0,
+  "actual_submissions": 0,
+  "large_payload_read": false,
+  "pde_qualified": false,
+  "performance_qualified": false
+}

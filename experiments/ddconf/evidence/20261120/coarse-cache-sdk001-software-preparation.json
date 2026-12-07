@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_coarse_cache_sdk001_software_preparation",
+  "scope": "Actual separate utility compilation and immutable P1/P2/P4 plans/native dry-run only; no MPI/cache-API/PDE/native qualification",
+  "software_passed": true,
+  "prepared_to_root_review": true,
+  "actual_MPI": false,
+  "actual_native_queries": 0,
+  "actual_submissions": 0,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "utility_source": {
+    "commit": "5d65c7c101f4497818ab34c14eb8ecfedf6d6190",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+    "source": {
+      "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "branch": "codex/ddconf-rc-integrated-build-v4",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "numerical_sources_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "fem_binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/ns_fem",
+      "bytes": 714920,
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "fem_build": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 22165,
+      "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "source_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/verify/coarse-cache-lifecycle.cxx",
+        "bytes": 38420,
+        "sha256": "aa8a5d017fb8c07adf224a509f0e70809e9d91bcc31189da56d8d09164d3a4af"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/centerline_pc.cxx",
+        "bytes": 72297,
+        "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/centerline_pc.hxx",
+        "bytes": 3285,
+        "sha256": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+        "bytes": 13452,
+        "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 28025,
+        "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer.cxx",
+        "bytes": 18319,
+        "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer.hxx",
+        "bytes": 356,
+        "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer_remote.cxx",
+        "bytes": 14330,
+        "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer_remote.hxx",
+        "bytes": 1103,
+        "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/Makefile",
+        "bytes": 1539,
+        "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7"
+      }
+    ]
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/source-index.json",
+    "bytes": 176075,
+    "sha256": "a274c7ab45cc6db0913c1fc78f53b533fbf7d64ad8c1690d726952c6ee3b2582"
+  },
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/publication.json",
+    "bytes": 6166,
+    "sha256": "3152ed1b57c7db1fe457c6ff0685c1be09791ed0b3ec3cee949de2b295583acc"
+  },
+  "root_review_request": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/root-review-request.json",
+    "bytes": 14537,
+    "sha256": "53e9faeebe21ad8a5432b703e8f4f438dc60b696270c136b1eb920ce03fcab05"
+  },
+  "utility_binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/build/coarse-cache-001/coarse_cache_lifecycle",
+    "bytes": 298984,
+    "sha256": "7c130406ffb47283c3b45dffcf63b6a3678d64a4a469c34a43e6101076756099"
+  },
+  "utility_build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/build/coarse-cache-001/build.json",
+    "bytes": 104122,
+    "sha256": "8975d69cddf1f4c5e3a6c6e855f4a89931126fdb61fd552715a860e6118feeac"
+  },
+  "actual_libpetsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "compiler_headers_count": 411,
+  "build_wall_seconds": 11.21532491990365,
+  "build_cleanup_passed": true,
+  "profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "owner": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+    "bytes": 5271,
+    "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+  },
+  "plans": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/plans/p1.json",
+      "bytes": 8602,
+      "sha256": "7d9437799d8e6eceb011f3ca9335b97989094db436553b283e8ec65249d91ed6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/plans/p2.json",
+      "bytes": 8602,
+      "sha256": "2fc1b0f32a822318a6f7d1cd1cfa50234e1192164ef17df5c941959f24a25d55"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/plans/p4.json",
+      "bytes": 8602,
+      "sha256": "2e7785fdffcf41266185b9511e43c2a9fcd13f21a3ff585e4876a6fb974c400c"
+    }
+  ],
+  "native_preview": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/native-preview.json",
+    "bytes": 2762,
+    "sha256": "afc4dcec56354de1ad32c3ed243cab3bca208e5b4afad28acb4e89a017c92cd3"
+  },
+  "native_submit_command": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/native-submit-command.json",
+    "bytes": 1195,
+    "sha256": "69d1f9ba36c3488017537803a8ba6597874c65f47d8ab3e17b753200697ad3ef"
+  },
+  "bootstrap": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/bootstrap.sh",
+    "bytes": 1280,
+    "sha256": "8edc4ef4a42874a5533ee249798a156a2ccc28a16cf31d69451335441a68fb11"
+  },
+  "native_controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/preparation-001/native-controller.py",
+    "bytes": 2790,
+    "sha256": "451e90ac3ce84401a5c399c1254ff025c005073b26dc34a76a2a468ff0d16f2d"
+  },
+  "resources": {
+    "ranks": 4,
+    "nodes": 1,
+    "ranks_per_node": 4,
+    "cores_per_rank": 1,
+    "memory_mb_per_rank": 2048,
+    "exclusive": true,
+    "node_list": "!cn12062"
+  },
+  "deadlines": {
+    "child": 180,
+    "controller": 780,
+    "native": 900
+  },
+  "explicit_alarm780_enforced_in_outer_native_controller": true,
+  "controls": [
+    {
+      "kind": "controller pure-metadata",
+      "checks": 29,
+      "passed": true,
+      "original": {
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/controller-controls.json",
+        "bytes": 2277,
+        "sha256": "3e9ca35716ed634a1abc40452638713838be49b622bfc49726619fbf34a35e0a"
+      }
+    },
+    {
+      "kind": "independent dense synthetic",
+      "checks": 53,
+      "passed": true,
+      "original": {
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-001/dense-controls.json",
+        "bytes": 4433,
+        "sha256": "d24eb4ed6f0edc42621f60d3e5cc2840a4cf98831c88bcbbf0e09a8b9121d72a"
+      }
+    }
+  ],
+  "actual_compilation_did_not_overwrite_ns_fem": true,
+  "original_v4_fem_build_is_software_provenance_only": true,
+  "scientific_contract": {
+    "supported_positive_cases": [
+      "ptap_shared",
+      "ptap_alias",
+      "physical_shared"
+    ],
+    "precise_unsupported_case": "ptap_independent_post",
+    "coarse_reference": "closed E^T J E and independent coarse RHS/trueR",
+    "numeric_only": "cold_numeric/warm_numeric, no compensating setter or Ensure",
+    "fine_object_identity": "invariant only within numeric pairs; HeaderReplace may migrate public ObjectId",
+    "factor_events": "per-rank current-stage aggregate; LU numeric combines fine ILU and coarse LU, not independent counts",
+    "reference_observation_scope": [
+      "active_fine",
+      "target_fine",
+      "coarse_ksp",
+      "coarse_matrix"
+    ],
+    "physical_case_limitation": "independent diagonal coarse matrix; not actual graph/1D-Stokes assembly",
+    "not_claimed": [
+      "geometry",
+      "FEM/BC correctness",
+      "PDE",
+      "native resource qualification",
+      "scaling/performance"
+    ]
+  },
+  "archive": {
+    "remote_index": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-evidence-20261120/software-prepare-001/index.json",
+    "raw_index_bytes": 198263,
+    "raw_index_sha256": "3e227f7177cf7004b10b7c07cf3b97681e026deba7d27accf2d6cd0e9ade93cc",
+    "archive_bytes": 2247273,
+    "archive_sha256": "29196f4afcc39c59a57ebe540ddd52ab87dbe9bf9e00043b45d3be2c937e3075",
+    "raw_files": 497,
+    "file_bytes": 9248868,
+    "all_497_local_hashes_verified": true,
+    "local_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-cache-sdk001-preparation-001",
+    "full_system_headers_libraries_or_large_mesh_payloads_copied": false
+  }
+}

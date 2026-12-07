@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_peripheral_prepare_import_failure",
+  "passed": false,
+  "scope": "Original peripheral preflight failed before request/preparation/CLI invocation; frozen SDK003 imported successfully. Added numpy/scipy/netCDF checks were not actual dependencies of this stdlib controller.",
+  "exit_code": 1,
+  "error": "ModuleNotFoundError: No module named 'numpy'",
+  "failing_statement": "import numpy,scipy.sparse,netCDF4",
+  "frozen_SDK_controller_invoked": false,
+  "target_request_exists": false,
+  "target_preparation_directory_exists": false,
+  "original_local_driver": {
+    "path": "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/centerline005-sdk003-publication-001/transient-p256-hand-prepare-script.txt",
+    "bytes": 10319,
+    "sha256": "d0e31692d41f7b9a58f0932dcb358156ef07ce4659df3940f5bcd6385793b3a7"
+  },
+  "console": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/transient-p256-hand-001.import-failure-001/combined-tool-console.txt",
+    "bytes": 395,
+    "sha256": "66e804128ca5ef7210a93be6dcfdab6436931aee5c9702ae0a86d2cb80cdd6a7",
+    "scope": "Exact combined console text returned by exec tool; separate remote stdout/stderr were not recorded."
+  },
+  "new_MPI": 0,
+  "new_scheduler_queries": 0,
+  "new_submissions": 0,
+  "SDK_or_APP_modified": false,
+  "remediation": "Check only actual frozen dependency graph; install no package and change no frozen source or numerical gate."
+}

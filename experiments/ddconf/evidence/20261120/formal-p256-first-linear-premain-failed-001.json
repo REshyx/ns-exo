@@ -1,0 +1,659 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_formal_p256_first_linear_premain_failures",
+  "passed": false,
+  "archive_closure_passed": true,
+  "scope": "Three original SDK002/native failures before public main; not a measured PDE failure, construction run, numerical solve or performance datum",
+  "original_formal_source_index": {
+    "bytes": 208012,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/source-index.json",
+    "sha256": "a5976a0d005538be7360ca2878fac611c9a5c0380639e30ef0eac248ce8e9bd1"
+  },
+  "original_common_final_plan": {
+    "bytes": 39693,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand004-001/final-audit-plan.json",
+    "sha256": "7226fb7f8a082171d7e116aadd22f6f239f1ebd70f2f74989b4bbbe68d9db2e3"
+  },
+  "runs": [
+    {
+      "method": "ras",
+      "job_id": "2187551",
+      "native_terminal": {
+        "proof": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-monitor-2187551/native-000001.stdout",
+          "relative_path": "ras/control/independent-monitor-2187551/native-000001.stdout",
+          "bytes": 4750,
+          "sha256": "943292ef2373ac69419e1c72a202adc245de6b819eb06e464da8cdf82585f85b"
+        },
+        "state": "FAILED",
+        "exitCode": 10001,
+        "jobExitCode": 1,
+        "startTime": "2026-11-20T03:13:49Z",
+        "endTime": "2026-11-20T03:14:25Z"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001.request.json",
+        "relative_path": "ras/request.json",
+        "bytes": 6063,
+        "sha256": "166cadaec4f244b156539f2531058de5396f3cdd89de804c74eccd8d935f1e44"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/preparation.json",
+        "relative_path": "ras/control/preparation.json",
+        "bytes": 50062,
+        "sha256": "bdb3e4a20a435748f93cf95cb5acc22ff373c736092dd606e3d3ae2efc05cd32"
+      },
+      "formal_sdk002_source_index": {
+        "bytes": 208012,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/source-index.json",
+        "sha256": "a5976a0d005538be7360ca2878fac611c9a5c0380639e30ef0eac248ce8e9bd1"
+      },
+      "formal_controller": {
+        "bytes": 48588,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/ns-exo/experiments/ddconf/final_solver_gate.py",
+        "sha256": "6ba58c7183ed0399ba7d850163b27a37e2fc0f14f3b28e6493e2cd54f0157729"
+      },
+      "producer": {
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/result.json",
+          "relative_path": "ras/control/execution/hardware-probe/result.json",
+          "bytes": 751490,
+          "sha256": "03d64a6da317829c69261b349954f284694dfa6d002ed221803e98e48012bb16"
+        },
+        "config": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/config.json",
+          "relative_path": "ras/control/execution/hardware-probe/config.json",
+          "bytes": 14469,
+          "sha256": "9ab5ee0d7a3d26a26ecf36e57fc09b14bbea706fe721a842f00fffeb2260fa80"
+        },
+        "launch": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/launch/launch-evidence.json",
+          "relative_path": "ras/control/execution/hardware-probe/launch/launch-evidence.json",
+          "bytes": 2091810,
+          "sha256": "9e8183978fad1e2f033decfb69c63ac5f02fc3d6c413b223949f90928f0eaf92"
+        },
+        "passed": true,
+        "hardware_qualification_passed": true,
+        "runtime_libraries_match": true,
+        "rank_count": 256,
+        "hosts": [
+          "cn12162",
+          "cn12172"
+        ],
+        "ranks_per_host": {
+          "cn12162": 128,
+          "cn12172": 128
+        },
+        "observed_cpu_class_fingerprints": [
+          "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3"
+        ],
+        "kernel_cpuset_status": "unknown_unreadable",
+        "runtime_envelopes": 384,
+        "raw_runtime_window_files": [
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/launch/runtime-affinity-cn12162-897572226.json",
+            "relative_path": "ras/control/execution/hardware-probe/launch/runtime-affinity-cn12162-897572226.json",
+            "bytes": 276661,
+            "sha256": "49a34ce0159bc3a0c824a1f9482c1530b29f2c74714a3ca454fda96f4efefad6"
+          },
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/launch/runtime-affinity-cn12162-897572227.json",
+            "relative_path": "ras/control/execution/hardware-probe/launch/runtime-affinity-cn12162-897572227.json",
+            "bytes": 285113,
+            "sha256": "82692f11b64c608564a8b4c1076749388dfbc456754f63c8bd5bef7cd0c7655d"
+          },
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/launch/runtime-affinity-cn12172-897572227.json",
+            "relative_path": "ras/control/execution/hardware-probe/launch/runtime-affinity-cn12172-897572227.json",
+            "bytes": 273992,
+            "sha256": "6fdab86a8ef7f4bfb358713e6ecf9e93a58f6d5f68ebcbac465943928cca4c60"
+          }
+        ],
+        "external_observation": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/native-allocation/observation.json",
+          "relative_path": "ras/control/execution/hardware-probe/native-allocation/observation.json",
+          "bytes": 5889,
+          "sha256": "1b5a2d78466a0fe062773554acd1ebc569efe0b0084f1165ffc66194f7492a8d"
+        },
+        "external_capture_passed": true
+      },
+      "consumer": {
+        "original_execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/solver-execution.json",
+          "relative_path": "ras/control/execution/solver-execution.json",
+          "bytes": 40032,
+          "sha256": "21217ccab2f7d9cc1d01dcde95e5f9f4d8770f73647d45c3b2466b44419dac74"
+        },
+        "original_error": "ValueError: Native exclusive actual hosts differ",
+        "actual_stage_commands": 1,
+        "hardware_command_exit": 0,
+        "hardware_owned_cleanup_passed": true,
+        "controller_exit": 1,
+        "controller_owned_cleanup_passed": true,
+        "profile_closure": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/profile-closure.json",
+          "relative_path": "ras/control/execution/profile-closure.json",
+          "bytes": 18499,
+          "sha256": "8b98a6acd9aea286561dea2dcf962251ed100cf5fd37905029da4acc4a0474e0"
+        },
+        "profile_before_after_unchanged": true,
+        "main_attempted": false
+      },
+      "host_representation": {
+        "raw_RUNNING_native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/native-allocation/native.stdout",
+          "relative_path": "ras/control/execution/hardware-probe/native-allocation/native.stdout",
+          "bytes": 4516,
+          "sha256": "2037ec9f139ff442468728c742539a9322e7bacb510ef4f433804be7a5777fb3"
+        },
+        "state": "RUNNING",
+        "taskExecNodes": "cn[12162,12172]",
+        "taskExecNodesCount": 2,
+        "execNodes_present": false,
+        "original_split_tokens": [
+          "cn[12162",
+          "12172]"
+        ],
+        "explicit_node_usage_hosts": [
+          "cn12162",
+          "cn12172"
+        ],
+        "node_usage_resIndex": [
+          {
+            "execNode": "cn12162",
+            "resIndex": "0/128"
+          },
+          {
+            "execNode": "cn12172",
+            "resIndex": "128/128"
+          }
+        ],
+        "allocation": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/allocation.txt",
+          "relative_path": "ras/control/execution/allocation.txt",
+          "bytes": 32,
+          "sha256": "c438e2d9d19947a04f4d273efd86dd27fc098fb9f8b8bb075a04c7b55c27abe5"
+        },
+        "allocation_text": "cn12162 128 128\ncn12172 128 128\n",
+        "explicit_probe_usage_allocation_hosts_equal": true
+      },
+      "original_one_shot_finalize": {
+        "attempt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-monitor-2187551/finalization-attempt-001.json",
+          "relative_path": "ras/control/independent-monitor-2187551/finalization-attempt-001.json",
+          "bytes": 2661,
+          "sha256": "196e8bc65d725baf056b190b0b97aaaebfc12683d82e38b9af5dfe1f1c79c6c9"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-monitor-2187551/finalize-001.json",
+          "relative_path": "ras/control/independent-monitor-2187551/finalize-001.json",
+          "bytes": 366,
+          "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+        },
+        "returncode": 1,
+        "passed": false,
+        "classification": "missing_or_mismatched_original_evidence",
+        "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+        "numerical_and_original_evidence_acceptance": null,
+        "runtime_contract_passed": null
+      },
+      "public_directory_exists": false,
+      "public_result_exists": false,
+      "canonical_runtime_exists": false,
+      "linear_success": null,
+      "performance_qualified": false,
+      "numerical_failure_observed": false,
+      "classification": "pre_main_runtime_consumer_host_representation_rejection",
+      "native_queries_by_this_monitor": 1,
+      "archive_files": 584
+    },
+    {
+      "method": "hand",
+      "job_id": "2187571",
+      "native_terminal": {
+        "proof": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/independent-monitor-2187571/native-000001.stdout",
+          "relative_path": "hand/control/independent-monitor-2187571/native-000001.stdout",
+          "bytes": 4754,
+          "sha256": "e8641881d725fef016cd6d7a83bd3f5bbd8294ac1f6e244a8a13e0cb459b3541"
+        },
+        "state": "FAILED",
+        "exitCode": 10001,
+        "jobExitCode": 1,
+        "startTime": "2026-11-20T03:15:21Z",
+        "endTime": "2026-11-20T03:15:55Z"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001.request.json",
+        "relative_path": "hand/request.json",
+        "bytes": 6067,
+        "sha256": "ddab4fc8585ccd427356d5559f9a450175581b3a2048e44eb07e71dda8443b40"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/preparation.json",
+        "relative_path": "hand/control/preparation.json",
+        "bytes": 50771,
+        "sha256": "5dac02c34f0fbecb3d07d31f1e6bca60a93fc75491664e651b1b79fd40be82e5"
+      },
+      "formal_sdk002_source_index": {
+        "bytes": 208012,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/source-index.json",
+        "sha256": "a5976a0d005538be7360ca2878fac611c9a5c0380639e30ef0eac248ce8e9bd1"
+      },
+      "formal_controller": {
+        "bytes": 48588,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/ns-exo/experiments/ddconf/final_solver_gate.py",
+        "sha256": "6ba58c7183ed0399ba7d850163b27a37e2fc0f14f3b28e6493e2cd54f0157729"
+      },
+      "producer": {
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/result.json",
+          "relative_path": "hand/control/execution/hardware-probe/result.json",
+          "bytes": 750924,
+          "sha256": "0ea556c2e6e96f044c837136dc0af3e93e98e243a8beaab32b57e1da68c20b1e"
+        },
+        "config": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/config.json",
+          "relative_path": "hand/control/execution/hardware-probe/config.json",
+          "bytes": 14477,
+          "sha256": "82bae4f2067c7c49fe31685fb40c6feb437f9922ff12b762d1f0ae3d0bc755b9"
+        },
+        "launch": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/launch/launch-evidence.json",
+          "relative_path": "hand/control/execution/hardware-probe/launch/launch-evidence.json",
+          "bytes": 1742821,
+          "sha256": "fbca1f81d25b3067f1e1c671d33d72f536bfdb323b13464a7345a124b61ec1b2"
+        },
+        "passed": true,
+        "hardware_qualification_passed": true,
+        "runtime_libraries_match": true,
+        "rank_count": 256,
+        "hosts": [
+          "cn12162",
+          "cn12172"
+        ],
+        "ranks_per_host": {
+          "cn12162": 128,
+          "cn12172": 128
+        },
+        "observed_cpu_class_fingerprints": [
+          "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3"
+        ],
+        "kernel_cpuset_status": "unknown_unreadable",
+        "runtime_envelopes": 256,
+        "raw_runtime_window_files": [
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/launch/runtime-affinity-cn12162-897572273.json",
+            "relative_path": "hand/control/execution/hardware-probe/launch/runtime-affinity-cn12162-897572273.json",
+            "bytes": 286643,
+            "sha256": "1213ff52ed75149fe4e14fb311926c9b6f2f7af32f772bbdc579b8606bac1c48"
+          },
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/launch/runtime-affinity-cn12172-897572273.json",
+            "relative_path": "hand/control/execution/hardware-probe/launch/runtime-affinity-cn12172-897572273.json",
+            "bytes": 273992,
+            "sha256": "602f0f8a6b7eae94c6d2d5571019ef84b3b1dc93f268984a78f41aaa5415c6ac"
+          }
+        ],
+        "external_observation": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/native-allocation/observation.json",
+          "relative_path": "hand/control/execution/hardware-probe/native-allocation/observation.json",
+          "bytes": 5901,
+          "sha256": "0b846d632837bf2a580bdbc408745341681dc608094ac6aba0cbf59e47b1c34e"
+        },
+        "external_capture_passed": true
+      },
+      "consumer": {
+        "original_execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/solver-execution.json",
+          "relative_path": "hand/control/execution/solver-execution.json",
+          "bytes": 39471,
+          "sha256": "3d821f143c545440b3fbf284f5d62b611a0e0d6258e9a9affaefc4e05625ed56"
+        },
+        "original_error": "ValueError: Native exclusive actual hosts differ",
+        "actual_stage_commands": 1,
+        "hardware_command_exit": 0,
+        "hardware_owned_cleanup_passed": true,
+        "controller_exit": 1,
+        "controller_owned_cleanup_passed": true,
+        "profile_closure": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/profile-closure.json",
+          "relative_path": "hand/control/execution/profile-closure.json",
+          "bytes": 18132,
+          "sha256": "92e62ec0d7ba90db674de45b5d37bdc302389f8da1683bbfc3731db0e07b8763"
+        },
+        "profile_before_after_unchanged": true,
+        "main_attempted": false
+      },
+      "host_representation": {
+        "raw_RUNNING_native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/hardware-probe/native-allocation/native.stdout",
+          "relative_path": "hand/control/execution/hardware-probe/native-allocation/native.stdout",
+          "bytes": 4520,
+          "sha256": "6a03354255fb27933fbcbbc2f2bdfc8511c76c37b59361b13740b438119dac77"
+        },
+        "state": "RUNNING",
+        "taskExecNodes": "cn[12162,12172]",
+        "taskExecNodesCount": 2,
+        "execNodes_present": false,
+        "original_split_tokens": [
+          "cn[12162",
+          "12172]"
+        ],
+        "explicit_node_usage_hosts": [
+          "cn12162",
+          "cn12172"
+        ],
+        "node_usage_resIndex": [
+          {
+            "execNode": "cn12162",
+            "resIndex": "0/128"
+          },
+          {
+            "execNode": "cn12172",
+            "resIndex": "128/128"
+          }
+        ],
+        "allocation": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/execution/allocation.txt",
+          "relative_path": "hand/control/execution/allocation.txt",
+          "bytes": 32,
+          "sha256": "c438e2d9d19947a04f4d273efd86dd27fc098fb9f8b8bb075a04c7b55c27abe5"
+        },
+        "allocation_text": "cn12162 128 128\ncn12172 128 128\n",
+        "explicit_probe_usage_allocation_hosts_equal": true
+      },
+      "original_one_shot_finalize": {
+        "attempt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/independent-monitor-2187571/finalization-attempt-001.json",
+          "relative_path": "hand/control/independent-monitor-2187571/finalization-attempt-001.json",
+          "bytes": 2667,
+          "sha256": "8530fddfa0ed1d53942e9e0d61c34c9ac0c92e2910883bc4e12b5c8adfa9628c"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/independent-monitor-2187571/finalize-001.json",
+          "relative_path": "hand/control/independent-monitor-2187571/finalize-001.json",
+          "bytes": 366,
+          "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+        },
+        "returncode": 1,
+        "passed": false,
+        "classification": "missing_or_mismatched_original_evidence",
+        "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+        "numerical_and_original_evidence_acceptance": null,
+        "runtime_contract_passed": null
+      },
+      "public_directory_exists": false,
+      "public_result_exists": false,
+      "canonical_runtime_exists": false,
+      "linear_success": null,
+      "performance_qualified": false,
+      "numerical_failure_observed": false,
+      "classification": "pre_main_runtime_consumer_host_representation_rejection",
+      "native_queries_by_this_monitor": 1,
+      "archive_files": 582
+    },
+    {
+      "method": "centerline",
+      "job_id": "2187583",
+      "native_terminal": {
+        "proof": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-monitor-2187583/native-000001.stdout",
+          "relative_path": "centerline/control/independent-monitor-2187583/native-000001.stdout",
+          "bytes": 4776,
+          "sha256": "7967d64d6f7485e0253de7a8d61e6aad0fc3e9ab4601a90b40cce2e005c28adb"
+        },
+        "state": "FAILED",
+        "exitCode": 10001,
+        "jobExitCode": 1,
+        "startTime": "2026-11-20T03:16:56Z",
+        "endTime": "2026-11-20T03:17:30Z"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001.request.json",
+        "relative_path": "centerline/request.json",
+        "bytes": 6091,
+        "sha256": "68c5440551b720621e79c5fb3e00dd4857760706952f211d6cf32f931cbdea6a"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/preparation.json",
+        "relative_path": "centerline/control/preparation.json",
+        "bytes": 52120,
+        "sha256": "d3a801885742e80465699d746e56187bc80996ca4be710ec96796b62cb1f2fa0"
+      },
+      "formal_sdk002_source_index": {
+        "bytes": 208012,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/source-index.json",
+        "sha256": "a5976a0d005538be7360ca2878fac611c9a5c0380639e30ef0eac248ce8e9bd1"
+      },
+      "formal_controller": {
+        "bytes": 48588,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/ns-exo/experiments/ddconf/final_solver_gate.py",
+        "sha256": "6ba58c7183ed0399ba7d850163b27a37e2fc0f14f3b28e6493e2cd54f0157729"
+      },
+      "producer": {
+        "result": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/result.json",
+          "relative_path": "centerline/control/execution/hardware-probe/result.json",
+          "bytes": 757262,
+          "sha256": "3a2d5f38736b88b9bba9949ee74fc9e6dc45ea04cc21f4054bb1ce1d109e67d2"
+        },
+        "config": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/config.json",
+          "relative_path": "centerline/control/execution/hardware-probe/config.json",
+          "bytes": 14525,
+          "sha256": "898c3bccc2eba71d1af1972b2a4e9aa40f54762152bc90eaf29d6a5678d230a0"
+        },
+        "launch": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/launch/launch-evidence.json",
+          "relative_path": "centerline/control/execution/hardware-probe/launch/launch-evidence.json",
+          "bytes": 1775536,
+          "sha256": "fbd7f30235c95ba3b28f32298cc1a0c52aa6deee063b802c006b72dbf6cbf310"
+        },
+        "passed": true,
+        "hardware_qualification_passed": true,
+        "runtime_libraries_match": true,
+        "rank_count": 256,
+        "hosts": [
+          "cn12111",
+          "cn12162"
+        ],
+        "ranks_per_host": {
+          "cn12111": 128,
+          "cn12162": 128
+        },
+        "observed_cpu_class_fingerprints": [
+          "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3"
+        ],
+        "kernel_cpuset_status": "unknown_unreadable",
+        "runtime_envelopes": 256,
+        "raw_runtime_window_files": [
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/launch/runtime-affinity-cn12111-897572320.json",
+            "relative_path": "centerline/control/execution/hardware-probe/launch/runtime-affinity-cn12111-897572320.json",
+            "bytes": 286746,
+            "sha256": "95e04a8922db32ad2b08cab175f8253c44a3eba881cc35abdb99c4f6d2e37160"
+          },
+          {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/launch/runtime-affinity-cn12162-897572320.json",
+            "relative_path": "centerline/control/execution/hardware-probe/launch/runtime-affinity-cn12162-897572320.json",
+            "bytes": 286856,
+            "sha256": "25b1abe8e7d1c4ece893d4b77538b812141aefaacea1fbb68de0dd5813f00c22"
+          }
+        ],
+        "external_observation": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/native-allocation/observation.json",
+          "relative_path": "centerline/control/execution/hardware-probe/native-allocation/observation.json",
+          "bytes": 5973,
+          "sha256": "a065bb6253f1a4a626b7cba9ea38d20d959e9ed9aa1ed2429308916545c033af"
+        },
+        "external_capture_passed": true
+      },
+      "consumer": {
+        "original_execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/solver-execution.json",
+          "relative_path": "centerline/control/execution/solver-execution.json",
+          "bytes": 37965,
+          "sha256": "87e653287cdaa71ac6ed7b4d97cec237273cf7d7e6f93ecb271108c2c3c7e40e"
+        },
+        "original_error": "ValueError: Native exclusive actual hosts differ",
+        "actual_stage_commands": 1,
+        "hardware_command_exit": 0,
+        "hardware_owned_cleanup_passed": true,
+        "controller_exit": 1,
+        "controller_owned_cleanup_passed": true,
+        "profile_closure": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/profile-closure.json",
+          "relative_path": "centerline/control/execution/profile-closure.json",
+          "bytes": 17589,
+          "sha256": "1842aacaa3da4743efabe4e47b4a21bc2b578d823c70ed0c0029f2c1976537f0"
+        },
+        "profile_before_after_unchanged": true,
+        "main_attempted": false
+      },
+      "host_representation": {
+        "raw_RUNNING_native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/hardware-probe/native-allocation/native.stdout",
+          "relative_path": "centerline/control/execution/hardware-probe/native-allocation/native.stdout",
+          "bytes": 4544,
+          "sha256": "373c9f298f69eed80c1c197f049625f84088bfb1e7e2913fbad54152a99e944e"
+        },
+        "state": "RUNNING",
+        "taskExecNodes": "cn[12111,12162]",
+        "taskExecNodesCount": 2,
+        "execNodes_present": false,
+        "original_split_tokens": [
+          "cn[12111",
+          "12162]"
+        ],
+        "explicit_node_usage_hosts": [
+          "cn12111",
+          "cn12162"
+        ],
+        "node_usage_resIndex": [
+          {
+            "execNode": "cn12162",
+            "resIndex": "128/128"
+          },
+          {
+            "execNode": "cn12111",
+            "resIndex": "0/128"
+          }
+        ],
+        "allocation": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/execution/allocation.txt",
+          "relative_path": "centerline/control/execution/allocation.txt",
+          "bytes": 32,
+          "sha256": "537e5d043e78fbc92fba125c4730ce3461580cde96976af51e77ba829e4c6baf"
+        },
+        "allocation_text": "cn12111 128 128\ncn12162 128 128\n",
+        "explicit_probe_usage_allocation_hosts_equal": true
+      },
+      "original_one_shot_finalize": {
+        "attempt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-monitor-2187583/finalization-attempt-001.json",
+          "relative_path": "centerline/control/independent-monitor-2187583/finalization-attempt-001.json",
+          "bytes": 2703,
+          "sha256": "92ac69c424646160e6d9846f5e7fa3f49422c96ae586b77289f89352d5b31d63"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-monitor-2187583/finalize-001.json",
+          "relative_path": "centerline/control/independent-monitor-2187583/finalize-001.json",
+          "bytes": 366,
+          "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+        },
+        "returncode": 1,
+        "passed": false,
+        "classification": "missing_or_mismatched_original_evidence",
+        "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+        "numerical_and_original_evidence_acceptance": null,
+        "runtime_contract_passed": null
+      },
+      "public_directory_exists": false,
+      "public_result_exists": false,
+      "canonical_runtime_exists": false,
+      "linear_success": null,
+      "performance_qualified": false,
+      "numerical_failure_observed": false,
+      "classification": "pre_main_runtime_consumer_host_representation_rejection",
+      "native_queries_by_this_monitor": 1,
+      "archive_files": 582
+    }
+  ],
+  "monitoring_scope": {
+    "first_snapshot_utc": "2026-11-20T03:19:13.475485+00:00",
+    "exact_own_job_ids": {
+      "ras": "2187551",
+      "hand": "2187571",
+      "centerline": "2187583"
+    },
+    "first_observation_already_terminal_for_all": true,
+    "native_queries_per_job": 1,
+    "continuous_live_coverage_claimed": false,
+    "initial_monitoring_delay_disclosed": true,
+    "future_process_change": "Take minimal immediate own-job snapshot when job ID is assigned, before expanding tools/archive work"
+  },
+  "root_new_parser_cold_replay": {
+    "report": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-native-host-summary-cold-002\\report.json",
+      "bytes": 9576,
+      "sha256": "d508938215c8e63a6816fefb7f3161f2d0a18cff385f258cba26a7c170e13ecc"
+    },
+    "reported_third_full_portable_report": {
+      "bytes": 9604,
+      "sha256": "f50e471edae9c66e02dfd790d50bf8000f02cf74cb696a77ced7db81abae3991",
+      "source": "Root actual report message; metadata replay only"
+    },
+    "all_three_archived_probe_windows_libraries_external_native_replayed": true,
+    "promotes_original_FAILED": false,
+    "numerical_computation_performed": false,
+    "canonical_runtime_published": false
+  },
+  "archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p256-preparations-001\\raw-failed.tar.gz",
+    "bytes": 967026,
+    "sha256": "707f0c37a7008c9314b6941ed8b6e56a6f40cecefbd5c23ab900660ddd7631b3"
+  },
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p256-preparations-001\\raw-failed\\hash-index.json",
+    "bytes": 760332,
+    "sha256": "723d7ff8888c713e932c66a942b6cf14175b274aca79e2025e35732187c4cd26"
+  },
+  "archived_files": 1757,
+  "archived_uncompressed_bytes": 36166948,
+  "small_source_closure_archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p256-preparations-001\\raw-source-closure-001.tar.gz",
+    "bytes": 113925,
+    "sha256": "dbe072764fa640b8d985c21d6aabd478dd88377c638435b7c2743da36586c6e3"
+  },
+  "small_source_closure_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p256-preparations-001\\raw-source-closure-001\\hash-index.json",
+    "bytes": 7868,
+    "sha256": "9cc527482b29ab2851fadd7e43dc69371118985b9387746c4cb47b947ad2521b"
+  },
+  "complete_resolution_indices": {
+    "windows": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p256-preparations-001\\failed-complete-resolution-index-windows.json",
+      "bytes": 1014753,
+      "sha256": "6d557192bd7e87ac7780f5467865aa6d4b6464e1ef1d840f36bb9d7803aed520"
+    },
+    "wsl": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p256-preparations-001\\failed-complete-resolution-index-wsl.json",
+      "bytes": 993120,
+      "sha256": "66e8e1cee853181b1caa51734c4b29e35c54367d2d6323c3494a681e0434d456"
+    }
+  },
+  "source_closure_capture_scope": "Current shared small source bytes matched exact original config/preparation fingerprints. No library binary, worker interpreter or mesh payload was copied. Original 1757-file failure archive unchanged.",
+  "all_raw_bytes_SHA_verified": true,
+  "canonical_runtime_published": false,
+  "independent_new_MPI": 0,
+  "independent_new_native_submissions": 0,
+  "independent_native_queries": 3,
+  "automatic_resubmissions": 0,
+  "source_or_budget_changes": false,
+  "formal_math_APP_profile_changed": false,
+  "linear_success": null,
+  "transient_success": null,
+  "performance_qualified": false,
+  "next_protocol_work": "Root-published SDK003/source01804 and Root actual 28-row plan; no retry preparation until separately authorized exact plan/pins. Old SDK002/FAILED/finalfalse/mainnone remain unchanged."
+}

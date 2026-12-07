@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_centerline_graph_connectivity_audit",
+  "source": {
+    "local_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\geometry\\patient\\cm\\centerline_graph.txt",
+    "formal_input_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/patient/cm/centerline_graph.txt",
+    "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+    "bytes": 203482,
+    "formal_input_sha256_independently_rechecked_equal": true
+  },
+  "method": "Parse actual 0-based edge records; undirected union-find over all declared vertices, plus endpoint/self-loop/duplicate and degree checks. No connectivity inference from V/E alone.",
+  "vertices": 3773,
+  "edge_records": 3772,
+  "components": 1,
+  "component_sizes": [
+    3773
+  ],
+  "cycle_rank_E_minus_V_plus_C": 0,
+  "self_loop_edge_indices": [],
+  "duplicate_undirected_edge_indices": [],
+  "degree_histogram": {
+    "1": 60,
+    "2": 3655,
+    "3": 58
+  },
+  "terminals": 60,
+  "distinct_terminal_nodes": 60,
+  "terminal_degree_histogram": {
+    "1": 60
+  },
+  "unlisted_degree1_nodes": [],
+  "listed_nondegree1_terminal_nodes": [],
+  "finite_coords_positive_radii": true,
+  "conclusion": "This actual undirected input graph is a connected tree.",
+  "limitations": [
+    "No volume Euler characteristic, anatomy, or mesh homotopy conclusion is inferred here.",
+    "A fixed complete PLC may preserve volume topology even when its added centerline Steiner graph is a tree.",
+    "Potential missing loop modes in a 1D graph coarse space remain a hypothesis requiring fresh volume topology and cycle-flow tests."
+  ]
+}

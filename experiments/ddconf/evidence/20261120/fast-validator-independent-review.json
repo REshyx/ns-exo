@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_fast_validator_independent_review_summary",
+  "role": "validation",
+  "scope": "bounded_canonical_format_acceptance_decode_writer_compatibility",
+  "passed": true,
+  "old_source": {
+    "commit": "fbf03e250a353a039a7c0d06073c2f542863b710",
+    "header": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/old_format.hxx",
+      "bytes": 6145,
+      "sha256": "14cccd8f23f82c3c999a002c82e930f84d407952334daeac2281351e82808ee6"
+    },
+    "full_tool": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/old_tool.cxx",
+      "bytes": 36775,
+      "sha256": "fd931c06270bdbfa123c6d301e000cb5c830e8df716c80372adf3757b4a43781"
+    },
+    "exact_validate_template": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/old_validate.hxx",
+      "bytes": 498,
+      "sha256": "17e7bb04bd73513bc060514a490a8b072ca5a9ad3f04c687ee31d2557b308e8b"
+    }
+  },
+  "new_tested_source": {
+    "commit": "bc5c2d6aa063384bcb51a75812ad571736d19aad",
+    "header": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/new_format.hxx",
+      "bytes": 8284,
+      "sha256": "5673d48f2c0d41c8a85dbddbc66ed17b00f33c9f61d852fa7002065d60a27479"
+    },
+    "full_tool": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/new_tool.cxx",
+      "bytes": 36976,
+      "sha256": "48825e193d83891dd6e475e7e23720039dea91ee97d3fc687d85a88154ad76f2"
+    },
+    "exact_validate_template": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/new_validate.hxx",
+      "bytes": 700,
+      "sha256": "b0adc87c50bdbdef6fa77e0890043387ffece8616cbdb86e4cad91d6679a5b75"
+    }
+  },
+  "checks": {
+    "full_old_header_and_original_require_isolated": true,
+    "decoded_fields_compared_bitwise": true,
+    "numeric_key_sort_and_record_byte_sort_distinguished": true,
+    "alignment_aliasing_undefined_behavior_not_observed": true,
+    "final_header_and_validate_template_unchanged": true
+  },
+  "wsl_sanitizer": {
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\fast-validator-review-bc5-wsl-asan-002\\result.json",
+      "bytes": 5514,
+      "sha256": "50ebf2db7bee6c3a7117f2334bf232f9f5979cc58e6bc972fa5be54640a73cb9"
+    },
+    "receipt": {
+      "schema_version": 1,
+      "kind": "ns_exo_fast_validator_differential",
+      "passed": true,
+      "records": 26048,
+      "accepted": 21849,
+      "rejected": 4199,
+      "writer_cases": 1066,
+      "unaligned_cases": 120,
+      "mismatches": 0,
+      "numeric_vs_byte_order_verified": true,
+      "coplanar_nonvertex_format_accepts_both": true,
+      "failure_examples": []
+    },
+    "compiler": {
+      "argv": [
+        "wsl.exe",
+        "--exec",
+        "g++",
+        "--version"
+      ],
+      "returncode": 0,
+      "wall_seconds": 0.0710657000017818,
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\fast-validator-review-bc5-wsl-asan-002\\compiler.log",
+        "bytes": 251,
+        "sha256": "30ac6eaa796eba1ceb9174ecf176d1b17efa280ef92abf5c5239eb3ba126e683"
+      }
+    }
+  },
+  "szcs_gcc": {
+    "result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/result.json",
+      "bytes": 5215,
+      "sha256": "f3c9b22418cf94eb33dfcc019501f56eac684280e16460bb319000623228e23e"
+    },
+    "receipt": {
+      "schema_version": 1,
+      "kind": "ns_exo_fast_validator_differential",
+      "passed": true,
+      "records": 26048,
+      "accepted": 21849,
+      "rejected": 4199,
+      "writer_cases": 1066,
+      "unaligned_cases": 120,
+      "mismatches": 0,
+      "numeric_vs_byte_order_verified": true,
+      "coplanar_nonvertex_format_accepts_both": true,
+      "failure_examples": []
+    },
+    "harness": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/differential.cxx",
+      "bytes": 11586,
+      "sha256": "bf0311d3274007179aa34f2fe384cbab581c6ab4463bf2554f0b74cc4b78a16e"
+    },
+    "binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-fast-validator-review-dev-20261120/ns-exo/build/fast-validator-bc5-szcs-001/fast-validator-differential",
+      "bytes": 82688,
+      "sha256": "9e12a6878fd4c814811ad3b7b4ca6944d1abe01d8b7dd4dea5061eec20d968d7"
+    }
+  },
+  "final_binding": {
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\fast-validator-final37-binding\\result.json",
+      "bytes": 889,
+      "sha256": "e36661b27738f2bc770b50fbe413319ceb4bd658698803d3bfc08e90d92b7053"
+    },
+    "binding": {
+      "schema_version": 1,
+      "passed": true,
+      "scope": "final source binding; reused unchanged tested header and Validate, no claim about crypto correctness",
+      "tested": {
+        "commit": "bc5c2d6aa063384bcb51a75812ad571736d19aad",
+        "header_sha256": "5673d48f2c0d41c8a85dbddbc66ed17b00f33c9f61d852fa7002065d60a27479",
+        "full_tool_sha256": "48825e193d83891dd6e475e7e23720039dea91ee97d3fc687d85a88154ad76f2",
+        "validate_template_sha256": "a2ad5458b5cc4fafb345a3c3ff480697a32ddb5b5b8d29c2c11452ebd5952c3c"
+      },
+      "final": {
+        "commit": "37b6b6d3fa888d850ec05a76becc6dc657f7274a",
+        "header_sha256": "5673d48f2c0d41c8a85dbddbc66ed17b00f33c9f61d852fa7002065d60a27479",
+        "full_tool_sha256": "c07fe7874dd2ca0503608865cae82ea0df0c90bbf60c8fe25ca081e8abe02700",
+        "validate_template_sha256": "a2ad5458b5cc4fafb345a3c3ff480697a32ddb5b5b8d29c2c11452ebd5952c3c"
+      }
+    }
+  },
+  "limits": [
+    "No MPI, PDE or large mesh evidence.",
+    "Coplanar nonvertex opposites remain accepted by canonical format; geometry is checked separately.",
+    "Final crypto/backend identity requires independent actual build and child checks and the fresh full small gate."
+  ]
+}

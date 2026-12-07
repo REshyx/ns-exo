@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_hand004_actual_preparation_evidence",
+  "scope": "Actual formal SDK002 prepare and public/native dry-runs only; original post-prepare review spelling failure retained separately. This compact accepts no retry PDE or performance result.",
+  "preparation_and_review_ready": true,
+  "retry_attempt_id": "linear-p128-hand-004",
+  "original_attempt_id": "linear-p128-hand-001",
+  "original_failed_job_id": "2187175",
+  "original_failure_retained": true,
+  "protocol_retry_not_timing_repeat": true,
+  "timing_repeat_ids_consumed": [],
+  "actual_prepare_exit_code": 0,
+  "actual_prepare": {
+    "bytes": 51707,
+    "sha256": "c8d28c72deb7628b3d0e660232f1a891bd126b133dd4c3daa6c1ae56c410a7c1",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/preparation.json"
+  },
+  "actual_prepare_return": {
+    "bytes": 712,
+    "sha256": "f3279bb130cdb9ea2ee5de12b15698090ab2de7ceacf6777245b4075fcf2f9a9",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004.prepare-return.json"
+  },
+  "actual_import_check": {
+    "bytes": 1310,
+    "sha256": "a74b4ab6ed9ee01648915435accce31201cb609eddabc909fd3b4a8290622f7e",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004.prepare-imports.json"
+  },
+  "request": {
+    "bytes": 5998,
+    "sha256": "c45d5bd31a71f865a11d91a127ed491cc0a1930427cc98a02044a512a857da01",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004.request.json"
+  },
+  "request_delta": {
+    "bytes": 1161,
+    "sha256": "c7d96c7672b16dadc4d8ff8c33825331b23bcbcde67a2a399ddb9a3220cb3790",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004.request-delta.json"
+  },
+  "changed_request_leaves": [
+    "files.final_plan.bytes",
+    "files.final_plan.path",
+    "files.final_plan.sha256",
+    "plan_id",
+    "resource_review_basis",
+    "run_id",
+    "submission_dir"
+  ],
+  "cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "formal_source_index": {
+    "bytes": 208012,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/source-index.json",
+    "sha256": "a5976a0d005538be7360ca2878fac611c9a5c0380639e30ef0eac248ce8e9bd1"
+  },
+  "formal_publication": {
+    "bytes": 9392,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/publication.json",
+    "sha256": "fc23567c3c151e942caf9519f8c21c0e7974ff142fb95908000fe3cc0419060c"
+  },
+  "new_immutable_plan": {
+    "bytes": 39693,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand004-001/final-audit-plan.json",
+    "sha256": "7226fb7f8a082171d7e116aadd22f6f239f1ebd70f2f74989b4bbbe68d9db2e3"
+  },
+  "runtime_consumer": {
+    "bytes": 48322,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/ns-exo/experiments/ddconf/numerics/large_runtime_audit.py",
+    "sha256": "33187b6bcb0f68e69d81648c5a1a9069b9f8142481da82297049fdde26fa0854"
+  },
+  "original_budget": {
+    "hardware_child": 120,
+    "hardware_postprocess": 60,
+    "hardware_wrapper": 360,
+    "native": 9600,
+    "postprocess": 120,
+    "prepare": 1800,
+    "public_cli": 8400,
+    "solver_child": 7200
+  },
+  "actual_resources": {
+    "exclusive": true,
+    "memory_mb_per_rank": 3072,
+    "ranks_per_node": 128,
+    "requested_nodes": 1,
+    "requested_ranks": 128,
+    "reserved_cores_per_rank": 1,
+    "resource_kind": "core",
+    "timeout_seconds": 9600
+  },
+  "actual_public_preview": {
+    "case": "fine1-red1-cache",
+    "coarse_weight": 1.0,
+    "composition": "multiplicative",
+    "experiment_id": "E5",
+    "method": "hand",
+    "phase": "linear",
+    "profile": "controlled",
+    "request": {
+      "platform": "szcs",
+      "ranks": 128,
+      "threads_per_rank": 1
+    },
+    "role": "formal"
+  },
+  "physics_tolerances_resources_unchanged": true,
+  "previews": {
+    "capacity_recheck": {
+      "bytes": 210927,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/capacity-recheck.json",
+      "sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4"
+    },
+    "hardware_preview": {
+      "bytes": 14889,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/hardware-preview.json",
+      "sha256": "7708982c052da9e0c31c997fb14bd1cfbe86516e57506053c79e99da5cc4ffae"
+    },
+    "public_preview": {
+      "bytes": 35879,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/public-preview.json",
+      "sha256": "92ed9ee35ce4039808397406ebb17b6557f0875910e1e4973a56e0440468b46a"
+    },
+    "native_preview": {
+      "bytes": 6584,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/native-preview.json",
+      "sha256": "be7482148d4fa5d5b4504a0b7e6275ce77559d54fcb2fa52cda986b55597eeff"
+    },
+    "native_submit_command": {
+      "bytes": 2333,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/native-submit-command.json",
+      "sha256": "c3f9d2e8fa5fccc690738783305d7f73be1f855543e12fb9b42f662ffae8bdfe"
+    },
+    "observer_command_draft": {
+      "bytes": 1026,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/observer-command-draft.json",
+      "sha256": "008621f8b10b14ee65f8cd5554f29692dd90d55f0dc5eb65d3dab4a69453d691"
+    },
+    "review_bundle": {
+      "bytes": 8226,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/review-bundle.json",
+      "sha256": "b340c8b30e869d445aaa5f5e2777e1eed57f65eea00ffb0f58596be36f65b4c6"
+    }
+  },
+  "root_review_request": {
+    "bytes": 7132,
+    "sha256": "e3d15579c6cd591ac521ecf64914b1c5ddbc70602dc3ea605b65971dc47edeb9",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/root-review-request.json"
+  },
+  "root_final_review": {
+    "bytes": 7852,
+    "sha256": "339e57ffcb58c8205a69a88ebb38d9b30f75530b507e1009f292f28e2b7df2c7",
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/root-final-review.json"
+  },
+  "post_prepare_review_failure": {
+    "classification": "outer_metadata_literal_assertion_after_successful_prepare",
+    "record": {
+      "bytes": 1030,
+      "sha256": "43c6e0c87dff3a1cb78aeb695d361c3ae1a6d0dd5133149e8967d7bae6bf6a01",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/post-prepare-review-failure-001.json"
+    },
+    "original_outer_exit_code": 1,
+    "expected_wrong_literal": "dry-run",
+    "actual_frozen_submit_literal": "dry_run",
+    "actual_prepare_exit_code": 0,
+    "original_outputs_preserved": true,
+    "prepare_reruns": 0,
+    "correction_scope": "Only appended review metadata/argv records from original passed review-bundle; no SDK/APP/prepare outputs changed."
+  },
+  "ROOT_submission_separate_from_preparation": {
+    "job_id": "2187523",
+    "submission": {
+      "bytes": 6701,
+      "sha256": "a113e373e0d22086cb66dfff0cd50ac4186bb86c186816cd5f438d77b027a5c3",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-004/submission.json"
+    },
+    "observer_execution": {
+      "bytes": 2470,
+      "sha256": "6012891bdc80e04c9eef1fb5ab619d2f8e80b0d6c657d76911c2cce105cd62ac",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/root-observer-execution-001.json"
+    },
+    "monitor_owner": "numerical_e0_e2",
+    "new_query_required_to_construct_this_compact": false
+  },
+  "retry_PDE_passed": null,
+  "retry_performance_qualified": null,
+  "operations_by_this_preparation_and_archive": {
+    "new_MPI": 0,
+    "new_native_submissions": 0,
+    "new_scheduler_queries": 0,
+    "APP_or_frozen_SDK_modified": false,
+    "existing_prepare_repeated": false
+  },
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-hand004-preparation-001\\index.json",
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/hand004-preparation-001/index.json",
+      "bytes": 49282,
+      "sha256": "98444d6ec55ec6916717a1cd641ff3a87177e1f012714daf4bc22fed64065248"
+    },
+    "tar": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/hand004-preparation-001/raw.tar.gz",
+      "bytes": 363554,
+      "sha256": "5011ae7f0105c3455f39b873e785e871af6d1af5344f730a9555deeede74ad91"
+    },
+    "files": 95,
+    "uncompressed_bytes": 2378078,
+    "all_local_files_rehashed": true,
+    "scope": "All original hand004 prepare/dry-run and ROOT submit/observer small records available at this snapshot, plus direct small source/metadata references; no live main outputs or large payload copied",
+    "payloads_not_copied": true
+  },
+  "limitations": [
+    "Preparation and software publication do not prove an actual same-allocation runtime or mathematical solve.",
+    "The original hand001 FAILED/native/finalize remain unchanged.004 must independently pass all original numerical/runtime/profile/native gates.",
+    "The diagnostic literal spelling failure is not a solver/PDE failure and is not deleted or relabeled as passed."
+  ]
+}

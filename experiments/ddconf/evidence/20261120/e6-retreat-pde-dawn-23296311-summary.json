@@ -1,0 +1,1622 @@
+{
+  "scientific_review_passed": true,
+  "native_job_id": "23296311",
+  "original_native_state": "FAILED",
+  "original_native_exit_code": "0:0",
+  "original_native_reason": "NonZeroExitCode",
+  "original_controller_passed": false,
+  "original_batch_promoted": false,
+  "actual_host": "i02r2n05",
+  "controller_seconds": 94.24808657588437,
+  "source_commit": "8256b5b437e8d7264873ec7c9696a386649cb120",
+  "controller_source": "f66677b6c07a48e27c268289b3b4fbfc2ddb146b",
+  "compatibility_source": "4ae236d3ac1f6de73b73779dc4e091f666a46a04",
+  "compatibility_program": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\experiments\\ddconf\\numerics\\e6_retreat_pde.py",
+    "bytes": 27275,
+    "sha256": "28e1cbd9a22e009787888298f4b4bd85bb8013685ad5b8d9ca600702dd7d5ef5"
+  },
+  "historical_frozen_API": [
+    "load_system",
+    "fingerprint",
+    "keyed_dofs",
+    "physical_matrix",
+    "compare",
+    "residual"
+  ],
+  "historical_frozen_comparator": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\experiments\\ddconf\\numerics\\compare_frozen.py",
+    "bytes": 8909,
+    "sha256": "62818e300efeb5e61d1e2bb04feec1a8f5e5cee215171fd34a858397eeb30b5f"
+  },
+  "binary": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\ns_fem",
+    "bytes": 686000,
+    "sha256": "7240558721884af3a82dce59f0b6aebeb0b5ac146d349d654b272339d419100e"
+  },
+  "build": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\build\\ddconf-build.json",
+    "bytes": 22450,
+    "sha256": "32a045df4c4b1cbc6f010a9ab0aec559b0c139bd29c3238b0950728b21993e02"
+  },
+  "source_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\controller-sdk-001\\source-index.json",
+    "bytes": 1779,
+    "sha256": "940c0c3129f0d296e20e48a7e643eb6544e4b890f64bdbda98f5944241ca029c"
+  },
+  "actual_libpetsc": {
+    "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+    "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+    "bytes": 38905248,
+    "source": "ldd"
+  },
+  "original_controller_pins_unchanged": true,
+  "original_child_cleanup_passed": true,
+  "same_P_complete_pairs": 18,
+  "cross_P_same_method_pairs": 12,
+  "own_cross_residual_evaluations": 120,
+  "maximum_J_error": 8.881784197001252e-16,
+  "maximum_RHS_error": 0.0,
+  "original_files_verified": 691,
+  "original_bytes_verified": 65098920,
+  "controller_Git_blobs": 8,
+  "numerical_Git_blobs": 23,
+  "performance_qualified": false,
+  "work_scope": "PETSc Main Stage event max counts/times retained, including setup and diagnostic operations; nested events cannot be added. Legacy8256 has no successful per-rank B/C action counters, so exact local/coarse totals are unmeasured.",
+  "limitations": [
+    "One shared-node sample per P/method; no speedup/strong-scaling or TS qualification.",
+    "The failed original geometry/support batch and failed original PDE outer audit remain FAILED.",
+    "All twelve new public PDE gates passed; the separate readonly review does not rewrite their parent native status.",
+    "Endpoint retreat changes all branch point locations and regenerated connectivity, not only one endpoint.",
+    "Ready, assembly, full KSPSolve and nested hook are reported separately; hook and full solve cannot be added."
+  ],
+  "kind": "ns_exo_e6_retreat_PDE_closed_compact",
+  "schema_version": 1,
+  "proofs": {
+    "independent_readonly_review": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\independent-closed-review-002.json",
+      "bytes": 177856,
+      "sha256": "5daf1b1315ac7369731169238863bb49ebb17fd3ad8a7af3f8ec30ef903d2927"
+    },
+    "replay_program": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\replay_closed.py",
+      "bytes": 13549,
+      "sha256": "1eedc084a388986047fdef20654df5e2a9e0167fe01debcaa1db0d2ffcfbd8c6"
+    },
+    "archive_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\archive-index.json",
+      "bytes": 273385,
+      "sha256": "d5b0cc35d4151b4c41e0bcc9dd1d14b18975762c976de1170d393b88ab09ae6e"
+    },
+    "proof_resolution_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\proof-resolution-index-windows.json",
+      "bytes": 412651,
+      "sha256": "03b5f7ee1b7d8f914c1aea7ec0b78387ad34ca53cf6d1440fc786b31e3c0a452"
+    },
+    "native_terminal": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\monitor-001\\native-002.stdout",
+      "bytes": 1523,
+      "sha256": "8c8be6bf3e3447cf0999ceaf0d013ba1c65699aab2eca97565e91ad4e21c2d04"
+    },
+    "original_postcheck_error": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\execution\\audit.stderr",
+      "bytes": 1008,
+      "sha256": "dec36b2bf7b0c236d6e5ef3d282ac63437df8404091abe9b2b2fe0b64a4d8172"
+    },
+    "original_outer_result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\execution\\result.json",
+      "bytes": 181964,
+      "sha256": "2254c40bac8fd616c6f08a7bb932acd34dead461134fbb3f998a33a2a492e887"
+    },
+    "controller_publication": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\controller-sdk-001\\publication.json",
+      "bytes": 5581,
+      "sha256": "12f575221f778f93b095440909867a091120d5053fd068ad55fe4c1c5ab6df82"
+    },
+    "controller_source_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\controller-sdk-001\\source-index.json",
+      "bytes": 1779,
+      "sha256": "940c0c3129f0d296e20e48a7e643eb6544e4b890f64bdbda98f5944241ca029c"
+    }
+  },
+  "original_error": "Postcheck AttributeError: actual frozen Dawn8256 comparator has no read_system_exports. All12 original public PDE children passed; original native/outer FAILED remain unchanged.",
+  "resources": {
+    "actual_nodes": 1,
+    "reserved_shared_cores": 4,
+    "memory_MB": 8192,
+    "exclusive": false,
+    "child_seconds": 120,
+    "public_seconds": 145,
+    "controller_seconds": 2400,
+    "native_seconds": 3000
+  },
+  "RC_graph_preallocation": false,
+  "physical_comparison": {
+    "same_P_all_stored_graphs_equal": true,
+    "cross_P_all_stored_graphs_equal": true,
+    "rtol": 1e-11,
+    "atol": 1e-12,
+    "all_original_targets_preserved": true
+  },
+  "input_geometry_source": {
+    "original_job_id": "2193525",
+    "original_native_state": "FAILED",
+    "original_PDE_qualified": false,
+    "budget": 64,
+    "branch_quotas": [
+      22,
+      22,
+      19
+    ],
+    "additional_junction": 1,
+    "surface_nodes": 1751,
+    "marker_facets": 3498,
+    "fine_sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf",
+    "coarse_sha256": {
+      "025": "2229604b61e5cc5f77be9b853b2f4bfe4200eabf5e627882c477bbbc72dc3dab",
+      "050": "c55197c53c8c5fe2075997f6a53bfd7c6b766a2e1a4b34d4e1fc97e68cefdd3d",
+      "100": "9e8b948c45f821f988e0da0523f1b86b0c96e20acdc30b74f5bcec250834e0c5"
+    }
+  },
+  "rows": [
+    {
+      "run_id": "ras-p1",
+      "ranks": 1,
+      "method": "ras",
+      "public_passed": true,
+      "iterations": 25,
+      "true_residual": {
+        "true_residual": 7.438891183806807e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "a14a35ac190c6e94"
+      },
+      "ASM": {
+        "subdomains": "1",
+        "outer_dofs": "5705",
+        "inner_dofs": "5705",
+        "signature": "4aabef4afecb9a52"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.190523113,
+      "nested_linear_hook_seconds": 0.04327375,
+      "ready_setup_seconds": 0.403606643,
+      "system_assembly_seconds": 1.847535544,
+      "public_process_seconds": 4.828553467057645,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "40816640",
+        "max_rank_hwm_bytes": "40816640",
+        "sum_rank_hwm_bytes": "40816640"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "87216128",
+        "max_rank_hwm_bytes": "87216128",
+        "sum_rank_hwm_bytes": "87216128"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 179977,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.042114,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.05327,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.066552,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.04327,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.025579,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 26,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.02836,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 26,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.027468,
+          "time_max_min_ratio": 1.0
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p1\\petsc.log",
+        "bytes": 20011,
+        "sha256": "5627dead984deb77eb9f9a54a129f460530c6b7078b906726a3d26b0d62e69e0"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p1\\result.json",
+        "bytes": 45930,
+        "sha256": "b2480ef8bfa633b7379f09c6e7282d0545f0cb8efb3f50375a77b6d922ba1ed3"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p1"
+    },
+    {
+      "run_id": "r025-p1",
+      "ranks": 1,
+      "method": "e6-r025",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 3.4443540574410065e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5230",
+        "coarse_dofs": "2145",
+        "fine_layout": "a14a35ac190c6e94"
+      },
+      "ASM": {
+        "subdomains": "1",
+        "outer_dofs": "5705",
+        "inner_dofs": "5705",
+        "signature": "4aabef4afecb9a52"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.193443434,
+      "nested_linear_hook_seconds": 0.108973605,
+      "ready_setup_seconds": 2.108642798,
+      "system_assembly_seconds": 1.695089456,
+      "public_process_seconds": 6.277997993864119,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "65241088",
+        "max_rank_hwm_bytes": "65241088",
+        "sum_rank_hwm_bytes": "65241088"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "115417088",
+        "max_rank_hwm_bytes": "115417088",
+        "sum_rank_hwm_bytes": "115417088"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 179967,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.03406,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00014067,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.0091005,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.052904,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.060182,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.10897,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.17824,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.1073,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.10092,
+          "time_max_min_ratio": 1.0
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p1\\petsc.log",
+        "bytes": 21245,
+        "sha256": "a807f026350cdccb36e733d1a0a1b590aab2afee8e0cd3ff214c7ecd7c5c2176"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p1\\result.json",
+        "bytes": 47193,
+        "sha256": "db1551de5369384843ddefc9066ce30201c0483d7c07f9ce263dd1308d283944"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p1"
+    },
+    {
+      "run_id": "r050-p1",
+      "ranks": 1,
+      "method": "e6-r050",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 3.552376776525404e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5282",
+        "coarse_dofs": "2145",
+        "fine_layout": "a14a35ac190c6e94"
+      },
+      "ASM": {
+        "subdomains": "1",
+        "outer_dofs": "5705",
+        "inner_dofs": "5705",
+        "signature": "4aabef4afecb9a52"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.191870943,
+      "nested_linear_hook_seconds": 0.107911183,
+      "ready_setup_seconds": 1.959426757,
+      "system_assembly_seconds": 1.711006577,
+      "public_process_seconds": 9.238947289064527,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "63541248",
+        "max_rank_hwm_bytes": "63541248",
+        "sum_rank_hwm_bytes": "63541248"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "113496064",
+        "max_rank_hwm_bytes": "113496064",
+        "sum_rank_hwm_bytes": "113496064"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 179967,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.034029,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00013679,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.0096986,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.052753,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.059155,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.10791,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.17628,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.10619,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.099697,
+          "time_max_min_ratio": 1.0
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p1\\petsc.log",
+        "bytes": 21245,
+        "sha256": "bb39afa78acfe4dc539ab8337d9144bc5ffdcdfd96c806ad097416d184ab5408"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p1\\result.json",
+        "bytes": 47187,
+        "sha256": "a18033cae890037f7b007c57945ee1c43d1c7d43a97d33e5518e32bb14d9fa93"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p1"
+    },
+    {
+      "run_id": "r100-p1",
+      "ranks": 1,
+      "method": "e6-r100",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 3.7881527014224685e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5295",
+        "coarse_dofs": "2145",
+        "fine_layout": "a14a35ac190c6e94"
+      },
+      "ASM": {
+        "subdomains": "1",
+        "outer_dofs": "5705",
+        "inner_dofs": "5705",
+        "signature": "4aabef4afecb9a52"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.194925169,
+      "nested_linear_hook_seconds": 0.110714651,
+      "ready_setup_seconds": 1.972689155,
+      "system_assembly_seconds": 1.690285523,
+      "public_process_seconds": 6.326690624002367,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "66895872",
+        "max_rank_hwm_bytes": "66895872",
+        "sum_rank_hwm_bytes": "66895872"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "117772288",
+        "max_rank_hwm_bytes": "117772288",
+        "sum_rank_hwm_bytes": "117772288"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 179967,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.034413,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.0001381,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.0097221,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.055754,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.058665,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.11071,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.17837,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.10893,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.10196,
+          "time_max_min_ratio": 1.0
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p1\\petsc.log",
+        "bytes": 21245,
+        "sha256": "12842e2a53e2c51f1aca1b147f2ccfd5a5211fc39300b2ddc93ea1adf827600f"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p1\\result.json",
+        "bytes": 47193,
+        "sha256": "ccb5a0322a36752052e46e69022461c1eff4e2d97f0c1e0db88ccd0a2a5ab1ab"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p1"
+    },
+    {
+      "run_id": "ras-p2",
+      "ranks": 2,
+      "method": "ras",
+      "public_passed": true,
+      "iterations": 25,
+      "true_residual": {
+        "true_residual": 1.1881312887274768e-05,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "e4c83565695f0ee6"
+      },
+      "ASM": {
+        "subdomains": "2",
+        "outer_dofs": "6543",
+        "inner_dofs": "5705",
+        "signature": "76119d38d5a617a1"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.217327863,
+      "nested_linear_hook_seconds": 0.020065104,
+      "ready_setup_seconds": 0.391311991,
+      "system_assembly_seconds": 0.941425505,
+      "public_process_seconds": 4.624036852736026,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "38367232",
+        "max_rank_hwm_bytes": "42086400",
+        "sum_rank_hwm_bytes": "80453632"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "68485120",
+        "max_rank_hwm_bytes": "70103040",
+        "sum_rank_hwm_bytes": "138588160"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 98339,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.021194,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.018553,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.034464,
+          "time_max_min_ratio": 1.2
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.026595,
+          "time_max_min_ratio": 1.3
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.14354,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 26,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.013236,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 26,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.012569,
+          "time_max_min_ratio": 1.1
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p2\\petsc.log",
+        "bytes": 22363,
+        "sha256": "0fe91c1bc8f2bea649c1db84ba68153a99ee266a8cd1ef5e27a19b45c12c81ee"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p2\\result.json",
+        "bytes": 56486,
+        "sha256": "e71e946c00fcd8e973403bb65cdc49a886e01c165446990b099e9390ceb64bc2"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p2"
+    },
+    {
+      "run_id": "r025-p2",
+      "ranks": 2,
+      "method": "e6-r025",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 4.609109754684785e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5230",
+        "coarse_dofs": "2145",
+        "fine_layout": "e4c83565695f0ee6"
+      },
+      "ASM": {
+        "subdomains": "2",
+        "outer_dofs": "6543",
+        "inner_dofs": "5705",
+        "signature": "76119d38d5a617a1"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.314347613,
+      "nested_linear_hook_seconds": 0.090881575,
+      "ready_setup_seconds": 1.783516141,
+      "system_assembly_seconds": 0.998983871,
+      "public_process_seconds": 5.326575646176934,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "50565120",
+        "max_rank_hwm_bytes": "52457472",
+        "sum_rank_hwm_bytes": "103022592"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "86536192",
+        "max_rank_hwm_bytes": "90963968",
+        "sum_rank_hwm_bytes": "177500160"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 98329,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.030198,
+          "time_max_min_ratio": 1.4
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00096568,
+          "time_max_min_ratio": 5.5
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.016004,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.04771,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.038338,
+          "time_max_min_ratio": 1.2
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.090879,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.28466,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.087583,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.07089,
+          "time_max_min_ratio": 1.1
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p2\\petsc.log",
+        "bytes": 24070,
+        "sha256": "47f9d7fa6fa279a21771198feabfeb2ba85c782cb4e1ee0bc3b981c498c3c47e"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p2\\result.json",
+        "bytes": 58386,
+        "sha256": "21c980749f2a58e090031c17805f89a55e4289fc28e974797918195eb99dddec"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p2"
+    },
+    {
+      "run_id": "r050-p2",
+      "ranks": 2,
+      "method": "e6-r050",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 4.579324005767892e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5282",
+        "coarse_dofs": "2145",
+        "fine_layout": "e4c83565695f0ee6"
+      },
+      "ASM": {
+        "subdomains": "2",
+        "outer_dofs": "6543",
+        "inner_dofs": "5705",
+        "signature": "76119d38d5a617a1"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.305465523,
+      "nested_linear_hook_seconds": 0.086869624,
+      "ready_setup_seconds": 1.695606985,
+      "system_assembly_seconds": 0.998368703,
+      "public_process_seconds": 5.3303614421747625,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "50315264",
+        "max_rank_hwm_bytes": "52494336",
+        "sum_rank_hwm_bytes": "102809600"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "89841664",
+        "max_rank_hwm_bytes": "89853952",
+        "sum_rank_hwm_bytes": "179695616"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 98329,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.029143,
+          "time_max_min_ratio": 1.4
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00073973,
+          "time_max_min_ratio": 1.5
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.015768,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.047429,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.037843,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.086866,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.28078,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.084431,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.07061,
+          "time_max_min_ratio": 1.1
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p2\\petsc.log",
+        "bytes": 24069,
+        "sha256": "9ebde126c0851fa410e9a97295b05726578ab27f9e65dc1fe426475f27af4248"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p2\\result.json",
+        "bytes": 58386,
+        "sha256": "d480488f732b6a9b05931728c118ea61210a17dc3a0a971004826962dc014b48"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p2"
+    },
+    {
+      "run_id": "r100-p2",
+      "ranks": 2,
+      "method": "e6-r100",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 4.499503686957885e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5295",
+        "coarse_dofs": "2145",
+        "fine_layout": "e4c83565695f0ee6"
+      },
+      "ASM": {
+        "subdomains": "2",
+        "outer_dofs": "6543",
+        "inner_dofs": "5705",
+        "signature": "76119d38d5a617a1"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.26237194,
+      "nested_linear_hook_seconds": 0.066317684,
+      "ready_setup_seconds": 1.665865333,
+      "system_assembly_seconds": 0.943828321,
+      "public_process_seconds": 5.632350494619459,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "51068928",
+        "max_rank_hwm_bytes": "53313536",
+        "sum_rank_hwm_bytes": "104382464"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "90587136",
+        "max_rank_hwm_bytes": "91045888",
+        "sum_rank_hwm_bytes": "181633024"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 98329,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.025544,
+          "time_max_min_ratio": 1.4
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00033247,
+          "time_max_min_ratio": 3.0
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.013611,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.03973,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.034305,
+          "time_max_min_ratio": 1.2
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.066316,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.25012,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.065123,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.058728,
+          "time_max_min_ratio": 1.1
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p2\\petsc.log",
+        "bytes": 24068,
+        "sha256": "aeeedd667301d14c8e1b70f1f1f0c7175ad42ad515d2ee5a29db39917fdee9b8"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p2\\result.json",
+        "bytes": 58385,
+        "sha256": "be302d5bf59b73f4fdc336b3cfa3b025be96b0fb58f52811ac43520347398f4a"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p2"
+    },
+    {
+      "run_id": "ras-p4",
+      "ranks": 4,
+      "method": "ras",
+      "public_passed": true,
+      "iterations": 25,
+      "true_residual": {
+        "true_residual": 1.3365770468869567e-05,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "e4034b882116ea5d"
+      },
+      "ASM": {
+        "subdomains": "4",
+        "outer_dofs": "7598",
+        "inner_dofs": "5705",
+        "signature": "0ef17f945ab9673c"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.225240238,
+      "nested_linear_hook_seconds": 0.03320278,
+      "ready_setup_seconds": 0.340987128,
+      "system_assembly_seconds": 0.558777381,
+      "public_process_seconds": 4.306190979667008,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "34488320",
+        "max_rank_hwm_bytes": "40529920",
+        "sum_rank_hwm_bytes": "145866752"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "50524160",
+        "max_rank_hwm_bytes": "57401344",
+        "sum_rank_hwm_bytes": "217886720"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 59117,
+          "count_max_min_ratio": 1.2,
+          "time_max_seconds": 0.015367,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.013555,
+          "time_max_min_ratio": 1.7
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.024288,
+          "time_max_min_ratio": 1.7
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.039051,
+          "time_max_min_ratio": 1.7
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.16256,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApply",
+          "count_max": 26,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.015675,
+          "time_max_min_ratio": 1.5
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 26,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.014685,
+          "time_max_min_ratio": 1.6
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p4\\petsc.log",
+        "bytes": 22364,
+        "sha256": "cea658c5061e880a3d959da6a49e1c8c2330f9c1f304202f0a4945e362c7530c"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p4\\result.json",
+        "bytes": 72370,
+        "sha256": "50fd97b434053f0385325b441741105419502cf1392b400c9d4c9414ae363fd0"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\ras-p4"
+    },
+    {
+      "run_id": "r025-p4",
+      "ranks": 4,
+      "method": "e6-r025",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 6.396741237732106e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5230",
+        "coarse_dofs": "2145",
+        "fine_layout": "e4034b882116ea5d"
+      },
+      "ASM": {
+        "subdomains": "4",
+        "outer_dofs": "7598",
+        "inner_dofs": "5705",
+        "signature": "0ef17f945ab9673c"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.284008039,
+      "nested_linear_hook_seconds": 0.05825232,
+      "ready_setup_seconds": 1.188215397,
+      "system_assembly_seconds": 0.56628047,
+      "public_process_seconds": 3.725016038864851,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "41402368",
+        "max_rank_hwm_bytes": "51625984",
+        "sum_rank_hwm_bytes": "183861248"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "66580480",
+        "max_rank_hwm_bytes": "70946816",
+        "sum_rank_hwm_bytes": "273354752"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 59107,
+          "count_max_min_ratio": 1.2,
+          "time_max_seconds": 0.029525,
+          "time_max_min_ratio": 2.2
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.0019011,
+          "time_max_min_ratio": 13.0
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.018636,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.044368,
+          "time_max_min_ratio": 1.2
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.025446,
+          "time_max_min_ratio": 1.8
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.058255,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.26543,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.056941,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.044713,
+          "time_max_min_ratio": 1.8
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p4\\petsc.log",
+        "bytes": 24070,
+        "sha256": "eb2bb3c6bcb6d51bf9305a821883065b6dd9764184a88747610fd7a4d5f48a40"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p4\\result.json",
+        "bytes": 78328,
+        "sha256": "50149be63c6e0d25f850a7d520754d5e5c38f86948cd47cb49e413d1e31ce889"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r025-p4"
+    },
+    {
+      "run_id": "r050-p4",
+      "ranks": 4,
+      "method": "e6-r050",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 6.273919376333604e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5282",
+        "coarse_dofs": "2145",
+        "fine_layout": "e4034b882116ea5d"
+      },
+      "ASM": {
+        "subdomains": "4",
+        "outer_dofs": "7598",
+        "inner_dofs": "5705",
+        "signature": "0ef17f945ab9673c"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.281857989,
+      "nested_linear_hook_seconds": 0.056327919,
+      "ready_setup_seconds": 1.220399947,
+      "system_assembly_seconds": 0.572431215,
+      "public_process_seconds": 3.9245341941714287,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "44400640",
+        "max_rank_hwm_bytes": "53956608",
+        "sum_rank_hwm_bytes": "189345792"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "65871872",
+        "max_rank_hwm_bytes": "71245824",
+        "sum_rank_hwm_bytes": "274681856"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 59107,
+          "count_max_min_ratio": 1.2,
+          "time_max_seconds": 0.029939,
+          "time_max_min_ratio": 2.4
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00063979,
+          "time_max_min_ratio": 2.0
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.01854,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.034333,
+          "time_max_min_ratio": 1.3
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.023975,
+          "time_max_min_ratio": 1.8
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.056326,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.26408,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.055196,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.043435,
+          "time_max_min_ratio": 1.9
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p4\\petsc.log",
+        "bytes": 24071,
+        "sha256": "653a1aad8af1cadafabfa3d8a218cebae1eeac93f4432912cdbda4f61f5f15b1"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p4\\result.json",
+        "bytes": 78330,
+        "sha256": "8f08c8209e7f29f7a0cb06e0f952b0072efa97643ed21785c169703d739c103f"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r050-p4"
+    },
+    {
+      "run_id": "r100-p4",
+      "ranks": 4,
+      "method": "e6-r100",
+      "public_passed": true,
+      "iterations": 3,
+      "true_residual": {
+        "true_residual": 6.175014192961317e-06,
+        "rhs_norm": 0.3205981039105931,
+        "target": 3.205981039105931e-05,
+        "passed": true
+      },
+      "mesh": {
+        "fine_cells": "10825",
+        "fine_dofs": "5705",
+        "coarse_cells": "5295",
+        "coarse_dofs": "2145",
+        "fine_layout": "e4034b882116ea5d"
+      },
+      "ASM": {
+        "subdomains": "4",
+        "outer_dofs": "7598",
+        "inner_dofs": "5705",
+        "signature": "0ef17f945ab9673c"
+      },
+      "physical_free_DOF": 5705,
+      "stored_CSR_entries": 248151,
+      "complete_first_KSPSolve_seconds": 0.289532843,
+      "nested_linear_hook_seconds": 0.061076468,
+      "ready_setup_seconds": 1.222432108,
+      "system_assembly_seconds": 0.56428073,
+      "public_process_seconds": 5.026412100996822,
+      "per_rank_local_coarse_action_counters_recorded": false,
+      "ready_rank_HWM": {
+        "stage": "ready",
+        "available": "1",
+        "min_rank_hwm_bytes": "41951232",
+        "max_rank_hwm_bytes": "53223424",
+        "sum_rank_hwm_bytes": "187125760"
+      },
+      "complete_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "63574016",
+        "max_rank_hwm_bytes": "71262208",
+        "sum_rank_hwm_bytes": "273465344"
+      },
+      "PETSc_events": [
+        {
+          "event": "MatMult",
+          "count_max": 59107,
+          "count_max_min_ratio": 1.2,
+          "time_max_seconds": 0.030678,
+          "time_max_min_ratio": 2.5
+        },
+        {
+          "event": "MatMultTranspose",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.00061729,
+          "time_max_min_ratio": 4.4
+        },
+        {
+          "event": "MatLUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.01749,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "MatLUFactorNum",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.04038,
+          "time_max_min_ratio": 1.4
+        },
+        {
+          "event": "MatILUFactorSym",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.023523,
+          "time_max_min_ratio": 1.7
+        },
+        {
+          "event": "KSPSolve",
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.061074,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCSetUp",
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.26967,
+          "time_max_min_ratio": 1.1
+        },
+        {
+          "event": "PCApply",
+          "count_max": 4,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.059843,
+          "time_max_min_ratio": 1.0
+        },
+        {
+          "event": "PCApplyOnBlocks",
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "time_max_seconds": 0.045982,
+          "time_max_min_ratio": 1.9
+        }
+      ],
+      "original_log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p4\\petsc.log",
+        "bytes": 24070,
+        "sha256": "d4eb6fea53ec4c23e7dc5687a86c4e890133f7b09d959c3147d5d161b9fecda1"
+      },
+      "original_public_result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p4\\result.json",
+        "bytes": 78231,
+        "sha256": "80668816d906058a81372ee4dcc816ca051c670b949f3c8519b3cd70720712a4"
+      },
+      "original_frozen_run": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\closed-originals-001\\ns-exo\\runs\\ddconf\\e6-retreat-y65-p124-001\\r100-p4"
+    }
+  ],
+  "replay": {
+    "argv": [
+      "C:/ProgramData/miniconda3/python.exe",
+      "-B",
+      "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\e6-retreat-pde-dawn-001\\replay_closed.py",
+      "--output",
+      "NEW_ABSOLUTE_JSON_PATH"
+    ],
+    "new_MPI": 0,
+    "new_scheduler_queries": 0
+  }
+}

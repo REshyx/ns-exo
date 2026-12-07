@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_independent_cross_P_mesh_capacity_consistency",
+  "passed": true,
+  "scope": "Independent closed original P128/P256 mesh capacity and physical-input consistency only; no solver or performance qualification",
+  "checks": {
+    "original_P128_final_sha_f1023": true,
+    "actual_P256_final_sha_16f1": true,
+    "both_original_capacity_finalizers_passed": true,
+    "actual_same_source_numerics_binary_PETSc_build": true,
+    "actual_same_physical_source_cache_bytes_SHA": true,
+    "actual_same_profile_resources_except_P_shape": true,
+    "actual_identical_solver_argv_except_log_output_paths": true,
+    "actual_typed_P128_free_dofs": true,
+    "actual_typed_P256_free_dofs_equals_P128": true,
+    "actual_typed_P128_cells": true,
+    "actual_typed_P256_cells_equals_P128": true,
+    "P256_public_record_matches_fresh_final": true,
+    "P256_original_log_record_matches_fresh_final": true,
+    "P128_public_record_matches_reference_final": true,
+    "P256_final_uses_actual_common_certificate": true,
+    "P128_early_certificate_unchanged": true,
+    "all_original_scope_gates_mesh_only": true,
+    "both_public_original_numerical_evidence_passed": true,
+    "no_claimed_PDE_or_performance_success": true,
+    "P256_probe256_two_hosts_complete": true,
+    "P256_kernel_unknown_not_promoted": true,
+    "actual_main_CPU_coverage_same_allocation": true,
+    "no_solver_stage_in_original_mesh_log": true
+  },
+  "P128_final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/independent-observation-001/capacity-final-001.json",
+    "bytes": 210927,
+    "sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4",
+    "archive_relative_path": "control/independent-observation-001/capacity-final-001.json"
+  },
+  "P256_final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/independent-observation-001/capacity-final-001.json",
+    "bytes": 412100,
+    "sha256": "16f1e9824c8c8de8b81a032927d4ec6423e87228ed54e2f544c842274d9fb3ed",
+    "archive_relative_path": "control/independent-observation-001/capacity-final-001.json"
+  },
+  "fine_cells": [
+    37563960,
+    37563960
+  ],
+  "free_dofs": [
+    23151328,
+    23151328
+  ],
+  "fine_layouts": [
+    "40dbe21c9f9b220a",
+    "807af72d70e48512"
+  ],
+  "layout_equality_required": false,
+  "physical_source_cache": {
+    "cache": {
+      "bytes": 5650099066,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+      "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+    },
+    "source_exodus": {
+      "bytes": 975748264,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    }
+  },
+  "cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "common_admission": {
+    "bytes": 23478,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+    "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+  },
+  "original_P128_admission_retained": {
+    "bytes": 22780,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-admitted-p128-001/admission.json",
+    "sha256": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2"
+  },
+  "solver_admission_blocked_by_capacity_inconsistency": false,
+  "formal_solver_ready": false,
+  "remaining_scope": "Formal solver needs its own final certificate, strict same-allocation hardware/runtime and numerical results; no old SDK1 actual formal preparation.",
+  "source_or_budget_change": false,
+  "new_MPI": false,
+  "new_native_query": false,
+  "P128_preparation": {
+    "bytes": 43170,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/preparation.json",
+    "sha256": "4798181c6bb2ef4257aa579a54e71112ea3d83f1ec0874ae8179c25dc03f3cc0"
+  },
+  "P256_preparation": {
+    "bytes": 48319,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/preparation.json",
+    "sha256": "616a20a6e2bf7ab5aa7591039bee0cdb5ab34724050acbdc57961341d0a9133b"
+  },
+  "reference_format_note": "Original local record retained unchanged; tracked version separates the final descriptor from its preparation descriptor.",
+  "original_local_derived_record": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\mesh-capacity-p256-actual-monitor-001\\cross-P-consistency-001.json",
+    "bytes": 4748,
+    "sha256": "1e9deb7ea80b49d6236352b216f113166cfd1b48a092c30ac0484e8c89a4e4b6"
+  }
+}

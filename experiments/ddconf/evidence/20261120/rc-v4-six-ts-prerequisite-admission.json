@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_small_transient_admission",
+  "scope": "registered_rc_candidate_six_small_TS_v1",
+  "passed": true,
+  "expected_cohort": {
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "profile": "controlled_rc_graph",
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "source_files": {
+    "src/fem/ns_exo_overlap_test.cxx": "c99cb8dcf0787e2e154c5b6755e1652735b0eb0fab788744dbed99050b2847fc",
+    "src/fem/centerline_pc.cxx": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8",
+    "src/fem/centerline_pc.hxx": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7",
+    "src/fem/wk_rc_graph_preallocation.hxx": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d",
+    "src/fem/fine_pattern_pc.hxx": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+  },
+  "platform_profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "owned_helper": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/mesh_stream_campaign.py",
+    "bytes": 49664,
+    "sha256": "8bcc9629eca42eb70cc5247c9e9591bbf02437ef84d5a386a37931955095b89e"
+  },
+  "source_contract": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-source-contract-001.json",
+    "bytes": 8216,
+    "sha256": "aed3be17e28a8989c128a9706e0095d9f2240490f701d7a8df7e01c9caba6443"
+  },
+  "root_production_independent_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/root-independent-terminal-003/audit.json",
+    "bytes": 28626,
+    "sha256": "6f212785e5da77d2bd33b5a6c8e5f650cc7f13b7521f74a08479f5b58459410f"
+  },
+  "gates": {
+    "generic_lifecycle": {
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/root-independent-terminal-002/generic-admission.json",
+        "bytes": 2383,
+        "sha256": "8b73194c175934c7b3f0aeb8cd10186352a0cada4751a297035840da815ffaba"
+      },
+      "native_terminal": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/terminal-json-001/native.stdout",
+        "bytes": 4229,
+        "sha256": "e9f941bfac16cec0385c27b88e24649edce3b8fa80c9d9da10339ecee0253e37"
+      },
+      "native_job_id": "2189764"
+    },
+    "production_pair": {
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/agent-terminal-001/production-pair-gate.json",
+        "bytes": 26546,
+        "sha256": "1dd339aa243ff6db7c20d74a819be31632e7877a6dd1e3dcc9ff6757e691741d"
+      },
+      "native_terminal": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/terminal-json-001/native.stdout",
+        "bytes": 4226,
+        "sha256": "890fb4523514f9fb64468bf554ee46104f7ce849288d890d0019568194102b1c"
+      },
+      "native_job_id": "2190280"
+    }
+  }
+}

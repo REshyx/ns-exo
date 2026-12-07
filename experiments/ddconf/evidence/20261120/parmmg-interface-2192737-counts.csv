@@ -1,0 +1,10 @@
+id,ranks,backend,niter,nobalancing,original_case_passed,coarse_tetrahedra,actual_probe_p1_dofs,missing_physical_faces,original_interface_faces,original_interface_vertices,after_partition_faces,retained_original_interface_vertices_1e10,retained_original_faces_as_any_mesh_face_1e10,retained_original_faces_as_partition_1e10
+p1-niter1-nobal1,1,serial-mmg-control,1,True,True,2747,1629,0,0,0,0,0,0,0
+p2-niter1-nobal1,2,parmmg,1,True,True,3055,1799,0,74,51,74,51,74,74
+p2-niter1-nobal0,2,parmmg,1,False,False,3055,1826,38,74,51,100,51,74,0
+p2-niter3-nobal1,2,parmmg,3,True,True,2714,1612,0,74,51,38,1,0,0
+p2-niter3-nobal0,2,parmmg,3,False,True,2714,1612,0,74,51,43,1,0,0
+p4-niter1-nobal1,4,parmmg,1,True,True,3437,1976,0,192,138,192,138,192,192
+p4-niter1-nobal0,4,parmmg,1,False,False,3437,1976,9,192,138,244,138,192,76
+p4-niter3-nobal1,4,parmmg,3,True,True,2726,1614,0,192,138,116,7,0,0
+p4-niter3-nobal0,4,parmmg,3,False,False,2726,1644,58,192,138,181,7,0,0

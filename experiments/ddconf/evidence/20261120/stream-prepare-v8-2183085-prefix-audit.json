@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_cancelled_preparation_prefix_audit",
+  "job_id": "2183085",
+  "application_source_commit": "76e8dccc63f4f5bd950caa715f11409960601d90",
+  "application_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/ns-exo",
+  "output_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/stream-proof/prepare-001",
+  "classification": "operator_cancelled_superseded",
+  "completion": {
+    "raw_original_cell_positive_geometry": true,
+    "raw_sideset_join_completed": true,
+    "canonical_oracle_complete": false,
+    "raw_to_prewrite_equivalence_complete": false,
+    "cache_preparation_complete": false,
+    "pde_complete": false
+  },
+  "operator_supersession": {
+    "utc": "2026-11-19T18:00:59.076066+00:00",
+    "replacement_job_id": "2183395",
+    "replacement_source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+    "replacement_small_gate_job_id": "2183332",
+    "replacement_small_gate_sha256": "c40ae7108b40e43c646838b9ad8360ba42959c10a437258d237eb697e4602ed5",
+    "cancel_command": [
+      "dkill",
+      "-y",
+      "--comment",
+      "Superseded by validated fast v9 job2183395; retain all partial evidence",
+      "2183085"
+    ],
+    "cancel_confirmed": true,
+    "all_prior_payload_paths_retained": true,
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/controls/operator-supersession-001/supersession.json",
+      "bytes": 1844,
+      "sha256": "a68b2df832ebecb32be77dcaf3a000b2d42635951ddd3b48fcf0480851e0c1c4"
+    }
+  },
+  "native_terminal": {
+    "state": "FAILED",
+    "jobExitCode": 137,
+    "systemExitCode": 10003,
+    "exitMessage": "Job was terminated by nsls_chenrl",
+    "host": "cn12117",
+    "timeout": 21600,
+    "jobWallclockDuration": 3099,
+    "totalUtime": 2983,
+    "totalStime": 94,
+    "totalMaxMem": 1778,
+    "totalMaxMemSwp": 1778,
+    "memory_accounting_scope": "Native scheduler values retained verbatim. No per-rank RSS, MiB conversion, whole-run scientific memory bound or OOM inference is made.",
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/controls/operator-supersession-001/native-final-observed.txt",
+      "bytes": 8659,
+      "sha256": "3e978137df30ae28f97c0b162a538426c178bd8ed6ae551337560767dfd36c8a"
+    }
+  },
+  "original_policy": {
+    "scheduler_seconds": 21600,
+    "controller_seconds": 21000,
+    "oracle_stage_seconds": 5400,
+    "mpi_source_conversion_requested_ranks": 1,
+    "reserved_cores": 16,
+    "requested_memory_MiB": 262144,
+    "aggregate_scratch_cap_bytes": 1099511627776,
+    "cap_scope": "Monitoring and stage-boundary checks, not a filesystem quota"
+  },
+  "raw_geometry_stage": {
+    "owned_tets_checked": 37563960,
+    "min_detJ": 5.354716714345932e-9,
+    "packed_coordinate_bytes": 172415760,
+    "sideset_members": 3735240,
+    "connectivity_chunk_reads": 574,
+    "sideset_vector_chunk_reads": 234,
+    "per_face_random_connectivity_reads": 0,
+    "cumulative_native_cpu_at_partition_start": {
+      "user_seconds": 2380.48,
+      "system_seconds": 47.3187,
+      "prefix_maxrss_native_KiB": 301000
+    },
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/stream-proof/prepare-001/oracle/raw-source-summary.json",
+      "bytes": 337,
+      "sha256": "1508be0c1e8c7756dba1e5817bce060ffdba383964e6b04c51c5ddba9c84f750"
+    }
+  },
+  "last_agent_live_sample": {
+    "utc": "2026-11-19T17:58:32.853458+00:00",
+    "stage": "partition-E",
+    "records": 65667072,
+    "total_E_candidate_records": 420387550,
+    "native_user_seconds": 2794.47,
+    "native_system_seconds": 67.439,
+    "prefix_maxrss_native_KiB": 301000,
+    "controller_elapsed_seconds": 2911.564650338143,
+    "aggregate_scratch_bytes": 76465952235
+  },
+  "finalized_log_tail": {
+    "stage": "partition-E",
+    "records": 87556096,
+    "native_user_seconds": 2934.7,
+    "native_system_seconds": 73.8102,
+    "prefix_maxrss_native_KiB": 301000,
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/stream-proof/prepare-001/oracle/process.log",
+      "bytes": 15018,
+      "sha256": "4537ab06d21c83ceac13e74b3671786f91bac6f5e1938943912597927dbcaf6c"
+    }
+  },
+  "prefix_partition_cpu_sample": {
+    "from_records": 4784128,
+    "to_records": 9371648,
+    "delta_user_seconds": 27.13,
+    "delta_system_seconds": 1.4632,
+    "scope": "Observed CPU interval only; not end-to-end preparation throughput or a deadline prediction"
+  },
+  "controller_failure": {
+    "passed": false,
+    "error": "Stage oracle failed; all data retained, no fallback or automatic extra attempt",
+    "partial_retained": true,
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/stream-proof/prepare-001/controller-failure.json",
+      "bytes": 166,
+      "sha256": "d63fc4c37a2b40466e6e55ea975b4460f6e48002550c547f8951c852595c88a0"
+    }
+  },
+  "terminal_artifact_presence": {
+    "oracle/driver-result.json": false,
+    "oracle/sorted.json": false,
+    "baseline.json": false,
+    "prepared.json": false
+  },
+  "evidence_handling": {
+    "small_finalized_logs_and_receipts_rehashed": true,
+    "large_payload_rehashed": false,
+    "frozen_source_modified": false,
+    "old_payload_cleanup_performed": false
+  },
+  "limitations": [
+    "Cancellation is operator supersession after an independently passed small utility gate; it is not a timeout or a numerical failure.",
+    "The 37,563,960 original-cell positive-determinant checks and SideSet join do not establish canonical entity/label/face-incidence equivalence.",
+    "No HDF5 reader-rank admission, assembled DOF, solver performance, convergence or transient accuracy is inferred.",
+    "Native child HWM samples are prefix observations; scheduler aggregate accounting and child RSS have different scope."
+  ]
+}

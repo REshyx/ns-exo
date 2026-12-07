@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_candidate_capacity_loader_review_mismatch",
+  "passed": false,
+  "archive_replay_passed": true,
+  "profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "previous_loader_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+    "sha256": "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d",
+    "bytes": 8414
+  },
+  "previous_application": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "binary": {
+      "path": "ns_fem",
+      "sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "bytes": 577856
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 20815,
+      "sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+    },
+    "libpetsc": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "bytes": 33054712,
+      "source": "ldd"
+    }
+  },
+  "actual_candidate_build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+    "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "bytes": 22165
+  },
+  "candidate_binary": {
+    "path": "ns_fem",
+    "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "bytes": 714920
+  },
+  "build_archive": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-loader-prior-build-comparison",
+    "files": 3,
+    "total_bytes": 51394,
+    "index_sha256": "5401a994f731af1522dbfaf6349bf43f49a665e9d8e3fdc64c73bd51840661c9",
+    "tar_sha256": "44c59343979d2ebb8eb24d0976344754bec24a560fd4b78844b0c0fbfda776d3"
+  },
+  "classified_failures": [
+    {
+      "job": "2191259",
+      "ranks": 128,
+      "hosts": {
+        "cn19548": 128
+      },
+      "original_submission": {
+        "bytes": 6784,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/submissions/rc-v4-capacity-p128-002/submission.json",
+        "sha256": "0b253c850ad72efcd267b41763181ef1a4fa051a97347a478b7f2567e917e5f4"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-capacity-requests-v4-001/rc-v4-capacity-p128-002.request.json",
+        "sha256": "c173257789e2259ba8ca5f99d2d9854f62f079c572d2f90ea1b418a0667f599a",
+        "bytes": 5200
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/preparation.json",
+        "sha256": "9dea1b0e3f0c6586dcc3f3070873b519e4a86f24d27e13efbb6443a11446018d",
+        "bytes": 52747
+      },
+      "execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/execution/capacity-execution.json",
+        "sha256": "3d98e7e03019906d44037178720d67aebdd54c02825cb072789a65b878f84ad8",
+        "bytes": 13332
+      },
+      "traceback": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/execution/hardware.log",
+        "sha256": "51112b61398445b6cfe4613d4e595f322526bc7fd32e142769281935af6fd35b",
+        "bytes": 927
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/independent-observation-2191259/native-20261120T094550125787Z.stdout",
+        "sha256": "39f98c83abe45d59456355ea49e9374b5724de8911a62ad167d9e1979893ec27",
+        "bytes": 4271
+      },
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/independent-observation-2191259/capacity-final.json",
+        "sha256": "aaf4193053bf6048f36a1eb567f89102f0feee7e9f86c7922eb9528c718371b2",
+        "bytes": 357
+      },
+      "native_state": "FAILED",
+      "exits": [
+        10001,
+        2
+      ],
+      "failed_hardware_command_wall_s": 2.7969951359555125,
+      "source_error": "ValueError: build receipt differs from profile review",
+      "compute_main_invoked": false,
+      "mesh_ready": null,
+      "linear": null,
+      "transient": null,
+      "archives": [
+        {
+          "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-capacity-p128-002-2191259-failure-001",
+          "files": 36,
+          "total_bytes": 198584,
+          "index_sha256": "051277c169f29d5e1fd10395ed64716066dfa2678dd3082e707341f204a942dd",
+          "tar_sha256": "fcf6b50256651a3bb98dbc34c393d53e35e705648e0671649f977bb0d1a7299f"
+        },
+        {
+          "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-capacity-p128-002-2191259-request-001",
+          "files": 4,
+          "total_bytes": 13596,
+          "index_sha256": "29873d2bc18d63c11ba5b6c1e049d2e48d9e46da71ed0ae2a7a8a18372a68b4b",
+          "tar_sha256": "d90c6e467fc0202b634ced839b5c6f9f0d99ded07c05ff13fe71edcf372bacb6"
+        }
+      ]
+    },
+    {
+      "job": "2191305",
+      "ranks": 256,
+      "hosts": {
+        "cn19554": 128,
+        "cn19555": 128
+      },
+      "original_submission": {
+        "bytes": 6784,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/submissions/rc-v4-capacity-p256-001/submission.json",
+        "sha256": "1d5fb4796eef1c3870500e336c34de18378b1c6a7b82f83df71b2c927f2fd2ab"
+      },
+      "request": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-capacity-requests-v4-001/rc-v4-capacity-p256-001.request.json",
+        "sha256": "4daa35ff9f6b74a901a59018925551d98535bf404af600df21091f72a745759f",
+        "bytes": 5200
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/preparation.json",
+        "sha256": "ce59088cd67769c50e6a48c93d78a1b47f78e2353c40ee456c8d36dcb5e905f6",
+        "bytes": 50737
+      },
+      "execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/execution/capacity-execution.json",
+        "sha256": "97c11a468c605702cbe447395bf6ce3bdfe0b3395fc3883ef0ee7f4c1fdab57c",
+        "bytes": 13552
+      },
+      "traceback": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/execution/hardware.log",
+        "sha256": "51112b61398445b6cfe4613d4e595f322526bc7fd32e142769281935af6fd35b",
+        "bytes": 927
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/independent-observation-2191305/native-20261120T094753451772Z.stdout",
+        "sha256": "3f25f5d19bd630b4beea75d37280fc787cc59857f4ef0260ae57344c309db090",
+        "bytes": 4764
+      },
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/independent-observation-2191305/capacity-final.json",
+        "sha256": "aaf4193053bf6048f36a1eb567f89102f0feee7e9f86c7922eb9528c718371b2",
+        "bytes": 357
+      },
+      "native_state": "FAILED",
+      "exits": [
+        10001,
+        2
+      ],
+      "failed_hardware_command_wall_s": 2.5808954040985554,
+      "source_error": "ValueError: build receipt differs from profile review",
+      "compute_main_invoked": false,
+      "mesh_ready": null,
+      "linear": null,
+      "transient": null,
+      "archives": [
+        {
+          "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-capacity-p256-001-2191305-failure-001",
+          "files": 40,
+          "total_bytes": 211636,
+          "index_sha256": "a88825bece13f10d91d904d1fae8ae53679399b4098dafe2cf101f475bac41b1",
+          "tar_sha256": "f33e936f15da4d142e322ad9e52983a84581c183fd1da9cdff540fe6edf34882"
+        }
+      ]
+    }
+  ],
+  "exact_SDK_error": "The original SDK002 make_plan rejected the candidate build receipt against the baseline loader review before the hardware launcher and the mesh executable."
+}

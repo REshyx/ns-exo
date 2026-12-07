@@ -1,0 +1,229 @@
+{
+  "kind": "ns_exo_independent_accepted_solver_record",
+  "job": "2192965",
+  "run": "linear-p256-hand-006",
+  "scope": "linear",
+  "accepted": true,
+  "ranks": 256,
+  "hosts": [
+    "cn12097",
+    "cn12120"
+  ],
+  "app": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "plan": {
+    "bytes": 78735,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand006-default2-001/final-audit-plan.json",
+    "sha256": "18816c69834ca16d18dc254ff445ee0b753a3dfa53de7d6e6d470366fd34e044"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/independent-observation-2192965/formal-final.json",
+    "bytes": 32929,
+    "sha256": "b60677bb8696d325c493dce390dad292b9f7963c28da150c23d258a1e10bb1b1"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/independent-observation-2192965/native-20261120T165029862438Z.stdout",
+    "bytes": 4755,
+    "sha256": "1d23c982c8ad8695e35181bf8f463a6095c095c4f9ee3c96c8b182c50bd12510"
+  },
+  "full_batch": {
+    "bytes": 1336234,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-006/independent-observation-2192965/formal-final-batch.json",
+    "sha256": "b7490e4672fc86c4ea37ae32b1ec44d0b39b314d3ccaffd1fb051ed267588cfe"
+  },
+  "physical_mesh": {
+    "coarse_cells": "156679",
+    "coarse_dofs": "71611",
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "fine_layout": "807af72d70e48512"
+  },
+  "coarse_space": {
+    "counts_kind": "tetrahedra_and_3d_free_dofs",
+    "cells": 156679,
+    "dofs": 71611
+  },
+  "elapsed": {
+    "complete_phase_seconds": 84.862030117,
+    "monitor_window_sum_seconds_diagnostic_only": 43.397368875,
+    "process_seconds_diagnostic_only": 3918.9495245688595,
+    "scope": "frozen KSPSolve including PC/setup-on-blocks"
+  },
+  "ready_seconds": 1765.115748329,
+  "system": {
+    "assembly_s": "2014.932626684",
+    "jacobian_probe_norm": "11.855368265105138",
+    "rhs_norm": "0.4058848352590062",
+    "shift": "2000",
+    "t": "0.00050000000000000001"
+  },
+  "complete_rank_memory": {
+    "stage": "complete",
+    "available": "1",
+    "min_rank_hwm_bytes": "1484894208",
+    "max_rank_hwm_bytes": "1716879360",
+    "sum_rank_hwm_bytes": "412459945984"
+  },
+  "linear_iterations": [
+    15
+  ],
+  "true_residual_checks": [
+    {
+      "displayed_target": 4.0588483525900625e-05,
+      "errors": [],
+      "independent_target": 4.0588483525900625e-05,
+      "passed": true,
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": 0.4058848352590062,
+      "solve": 1,
+      "true_residual": 3.990838944033315e-05
+    }
+  ],
+  "transient": null,
+  "original_public": "solver_linear",
+  "original_inputs_outputs": [
+    {
+      "bytes": 50905,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-006/run.json",
+      "sha256": "035f307c5707cd8f62842f812922338697d9055c6d066908662614c10437f605"
+    },
+    {
+      "bytes": 2733023,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-006/result.json",
+      "sha256": "dc0ecb601d99e7c882b01235a44a92c736d360d7a55a0038ced05fc20cd0d03e"
+    },
+    {
+      "bytes": 158774,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-006/solve.log",
+      "sha256": "05baf952acb0b55afefa54290ba6b38d87b430d967bfd0ee4a2d84e844aed05c"
+    },
+    {
+      "bytes": 3620,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-006/options.txt",
+      "sha256": "df04f6433e80c5d0b4f72a08d1bb7d6e74af0456adea9e05ddacd20bfbe6db59"
+    },
+    {
+      "bytes": 2417672,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-006/launch-evidence.json",
+      "sha256": "fabecb68cd9d6bbd7efa643948b014c60bdbacec34b0227a33dd0e2407907d85"
+    }
+  ],
+  "all_originals": {
+    "files": 1595,
+    "bytes": 24930698,
+    "archive_sha256": "6906db6e53783688d701a95ddfe28759b7e2555fa4046a3a49e88a4c4712e8bd",
+    "index_sha256": "8b76a38582703fc1af79dda289ce20d51f25e58aa4a3a4c404147c33b2ec1d58"
+  },
+  "observed_scaling": {
+    "case": "fine1-red1-cache",
+    "profile": "controlled",
+    "method": "hand",
+    "phase": "linear",
+    "runtime_observation_seconds": 2,
+    "complete_phase_distributions": {
+      "128": {
+        "n": 3,
+        "median_seconds": 258.275451171,
+        "min_seconds": 194.768745687,
+        "max_seconds": 263.851014669
+      },
+      "256": {
+        "n": 3,
+        "median_seconds": 84.862030117,
+        "min_seconds": 79.062955847,
+        "max_seconds": 132.891922998
+      }
+    },
+    "pairwise": [
+      {
+        "P128_run": "linear-p128-hand-002",
+        "P256_run": "linear-p256-hand-002",
+        "policy_time_ratio": 3.266706239402509,
+        "same_geometry_and_counts_time_ratio": 3.266706239402509,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-002",
+        "P256_run": "linear-p256-hand-004",
+        "policy_time_ratio": 1.9434999911536155,
+        "same_geometry_and_counts_time_ratio": 1.9434999911536155,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-002",
+        "P256_run": "linear-p256-hand-006",
+        "policy_time_ratio": 3.0434748121735176,
+        "same_geometry_and_counts_time_ratio": 3.0434748121735176,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-003",
+        "P256_run": "linear-p256-hand-002",
+        "policy_time_ratio": 2.4634640028373087,
+        "same_geometry_and_counts_time_ratio": 2.4634640028373087,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-003",
+        "P256_run": "linear-p256-hand-004",
+        "policy_time_ratio": 1.4656176334353384,
+        "same_geometry_and_counts_time_ratio": 1.4656176334353384,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-003",
+        "P256_run": "linear-p256-hand-006",
+        "policy_time_ratio": 2.2951223935895793,
+        "same_geometry_and_counts_time_ratio": 2.2951223935895793,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-005",
+        "P256_run": "linear-p256-hand-002",
+        "policy_time_ratio": 3.3372267940449345,
+        "same_geometry_and_counts_time_ratio": 3.3372267940449345,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-005",
+        "P256_run": "linear-p256-hand-004",
+        "policy_time_ratio": 1.9854556147326643,
+        "same_geometry_and_counts_time_ratio": 1.9854556147326643,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-hand-005",
+        "P256_run": "linear-p256-hand-006",
+        "policy_time_ratio": 3.109176321910121,
+        "same_geometry_and_counts_time_ratio": 3.109176321910121,
+        "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      }
+    ],
+    "P128_to_P256_time_ratio": 3.0434748121735176,
+    "parallel_efficiency": 1.5217374060867588,
+    "planned_repeats_reached": true
+  }
+}

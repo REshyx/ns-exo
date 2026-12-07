@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_registered_candidate_capacity_loader_review_revision",
+  "passed": true,
+  "previous": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/finalizer-revision-002/registration.json",
+    "bytes": 5659,
+    "sha256": "f5559e13592825d6491b7e045f111ef10718da10288583d1e6751d8320d6f533"
+  },
+  "registration": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/finalizer-revision-003/registration.json",
+    "bytes": 5659,
+    "sha256": "4d25d13c6a371057e6a2b71ea0e3d8b502c4a2d1b6cd14e2e47ebcd890f2edd9"
+  },
+  "qualification_bundle": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+    "bytes": 5903,
+    "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+  },
+  "coarse_replay": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/coarse-replay.json",
+    "bytes": 8627,
+    "sha256": "1e7f43712ed3d9f75edc61ef83c8c351315811ca564603b4fc0ed923986a1fbb"
+  },
+  "application": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+  },
+  "source_files": {
+    "capacity": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\mesh_capacity_gate.py",
+      "bytes": 77497,
+      "sha256": "bccc1a7d0fde4c502576a9993bf1d912e875ef513cb06a216d5c76274598b4c7"
+    },
+    "solver": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\final_solver_gate.py",
+      "bytes": 51458,
+      "sha256": "9ec25f6da34483cc2d49ffd6c1f4c8ceb1f509efad1044ab52c82b50def29841"
+    },
+    "policy": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\rc_gate_policy.py",
+      "bytes": 17979,
+      "sha256": "fd22d079a2f07b6fac64c13c23dca0d1a75081e285feac23402a1062f8a48f0c"
+    },
+    "final_plan": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\numerics\\large_final_audit_plan.py",
+      "bytes": 31509,
+      "sha256": "3b16caf05f76ef2c4e90deede73c8616ec495e2250c7e6f3456780266201caac"
+    }
+  },
+  "old_loader_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+    "sha256": "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d",
+    "bytes": 8414
+  },
+  "candidate_loader_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-review.json",
+    "bytes": 8210,
+    "sha256": "ce459175af2188d482bb737bb3fe1eb7d7ca0494b9f9b033b82e4bfcf439c780"
+  },
+  "registered_physics_unchanged": true,
+  "same_profile_and_seven_libraries": true,
+  "native_failures": [
+    {
+      "job": "2191259",
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/independent-observation-2191259/capacity-final.json",
+        "sha256": "aaf4193053bf6048f36a1eb567f89102f0feee7e9f86c7922eb9528c718371b2",
+        "bytes": 357
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/independent-observation-2191259/native-20261120T094550125787Z.stdout",
+        "sha256": "39f98c83abe45d59456355ea49e9374b5724de8911a62ad167d9e1979893ec27",
+        "bytes": 4271
+      },
+      "hardware_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-002/execution/hardware.log",
+        "sha256": "51112b61398445b6cfe4613d4e595f322526bc7fd32e142769281935af6fd35b",
+        "bytes": 927
+      }
+    },
+    {
+      "job": "2191305",
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/independent-observation-2191305/capacity-final.json",
+        "sha256": "aaf4193053bf6048f36a1eb567f89102f0feee7e9f86c7922eb9528c718371b2",
+        "bytes": 357
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/independent-observation-2191305/native-20261120T094753451772Z.stdout",
+        "sha256": "3f25f5d19bd630b4beea75d37280fc787cc59857f4ef0260ae57344c309db090",
+        "bytes": 4764
+      },
+      "hardware_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-001/execution/hardware.log",
+        "sha256": "51112b61398445b6cfe4613d4e595f322526bc7fd32e142769281935af6fd35b",
+        "bytes": 927
+      }
+    }
+  ],
+  "regressions": {
+    "win-fixed": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\win-fixed.json",
+        "bytes": 17053,
+        "sha256": "1d6d885a8f28e58da7a78119f2eb353e4ba94fd81861af86b9c89782692b5f8c"
+      },
+      "checks": 97
+    },
+    "win-mesh": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\win-mesh.json",
+        "bytes": 8445,
+        "sha256": "625dd094fdd3bad200809c56bfac92785c764c13a4159359f539af4e43f9bda9"
+      },
+      "checks": 85
+    },
+    "win-formal": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\win-formal.json",
+        "bytes": 5924,
+        "sha256": "24ecc772b47f117ac64af2cde8d65f43e48ae2261d6de1ab1cb4627525c2c8aa"
+      },
+      "checks": 54
+    },
+    "win-runtime": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\win-runtime.json",
+        "bytes": 1398,
+        "sha256": "7dfb46edb27990d267f0b32d69d0a3dcaf572fb017351a21fb0216be4aa42462"
+      },
+      "checks": 13
+    },
+    "wsl-fixed": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\wsl-fixed.json",
+        "bytes": 17023,
+        "sha256": "e4de091d1f388d5a39ff4d825b59869e6d6ffbf33739dabd83696a9bb1419316"
+      },
+      "checks": 97
+    },
+    "wsl-mesh": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\wsl-mesh.json",
+        "bytes": 9238,
+        "sha256": "d6218ac0ec2de0b6037119ae4e1fc1d2294da49955ce023f5e2205b6eccdd58b"
+      },
+      "checks": 90
+    },
+    "wsl-formal": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\wsl-formal.json",
+        "bytes": 5912,
+        "sha256": "17bd840d68823a023bad306a3f26e191b8e027fffaf1f6b0c065753b5ceb7412"
+      },
+      "checks": 54
+    },
+    "wsl-runtime": {
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-v4-loader-guard-controls-001\\wsl-runtime.json",
+        "bytes": 1398,
+        "sha256": "7dfb46edb27990d267f0b32d69d0a3dcaf572fb017351a21fb0216be4aa42462"
+      },
+      "checks": 13
+    }
+  },
+  "current_capacity": null,
+  "current_linear": null,
+  "current_transient": null
+}

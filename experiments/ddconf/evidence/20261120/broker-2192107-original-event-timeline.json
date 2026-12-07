@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_original_queue_event_timeline",
+  "job_id": "2192107",
+  "original_gate_remains_failed": true,
+  "scope": "Read-only reconstruction from archived original bytes; no new query, observer, worker or solver",
+  "known_clock_domains": {
+    "request_created_ns": "compute producer clock; actual allocated host cn12115 from native record",
+    "broker_heartbeat_ns": "login05",
+    "broker_monotonic_duration": "login05 only"
+  },
+  "timeline": {
+    "request_created_ns": 1795174023654228702,
+    "broker_failed_heartbeat_ns": 1795174102149136363,
+    "cross_host_observed_age_seconds": 78.494907661,
+    "broker_owner": {
+      "host": "login05",
+      "pid": 2782752,
+      "start_ticks": 168522190
+    },
+    "broker_wall_seconds": 1444.4657120420597,
+    "broker_error": "ValueError: request too old or clock ordering unknown; no late observer",
+    "observer_invocations": 0,
+    "compute_probe_started_ns": 1795174023635025336,
+    "compute_probe_finished_ns": 1795174113697968612,
+    "compute_probe_elapsed_seconds": 90.062943276,
+    "compute_probe_error": "ValueError: external login observer wait deadline; no in-allocation CLI fallback",
+    "main_error": "ValueError: Strict same-allocation probe failed; main not launched"
+  },
+  "diagnosis": {
+    "earliest_contract_failure": "Login broker refused age beyond original60s before dispatching any observer. Compute external observer wait90 also expired with no child started.",
+    "secondary_error": "Missing launch-evidence/result is a consequence; host loader/PETSc/KML checks and PDE were never reached.",
+    "filesystem_negative_cache": "unknown; original poll/open/fsync timings absent",
+    "blocking_filesystem_IO": "unknown; original per-poll timings absent",
+    "compute_login_clock_offset": "unknown; no independent calibration",
+    "producer_publication_delay": "not proven from original receipts",
+    "not_prior_double_slash_loader_failure": true
+  },
+  "originals": {
+    "request": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/hardware-probe/native-allocation/request.json",
+      "bytes": 13814,
+      "sha256": "e3d102973ff1ce43308e9d59120fffdab2bdf8090d2fbafe33501979828261bb"
+    },
+    "READY": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-001/READY.json",
+      "bytes": 2400,
+      "sha256": "6a4d132ef489ccb64b2cce71137e2b8009c1d2224768b8d71e18e510696140ec"
+    },
+    "heartbeat": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-001/heartbeat.json",
+      "bytes": 587,
+      "sha256": "552243342febd669b10581cfa46081bdbb70ddb52b8990f721533979dacf6e38"
+    },
+    "broker_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-001/result.json",
+      "bytes": 946,
+      "sha256": "673056691607c31a316a35570ad9b6439d96114cd12aa52f8c561f2b5cb7fdb8"
+    },
+    "hardware_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/hardware-probe/execution.json",
+      "bytes": 414,
+      "sha256": "10cc17f4731bd271adbb922ccdbceace53c02992f6ce71dc6285986aae21fabe"
+    },
+    "hardware_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/hardware-probe/result.json",
+      "bytes": 1162,
+      "sha256": "9c239fcc52e2466d64789a46cdb310635862188891907d8dcd8e6f2995cada06"
+    },
+    "solver_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/solver-execution.json",
+      "bytes": 21536,
+      "sha256": "054baec7cb62394ca4bd3e0c2203c3dc5c62613bab6a391b3cc9c898107bc9c1"
+    }
+  },
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-linear-p128-hand004-2192107-closed-001\\originals\\proof-resolution-index-windows.json",
+    "bytes": 71807,
+    "sha256": "93c5fb76629a6d86b5b64060d620adf3e7f9edeed2e51f8cd294504b806ada7c"
+  },
+  "all_original_files_verified": 131,
+  "success_qualification": false,
+  "followup": "SDK003 uses direct-open priority and records event and I/O clock-host telemetry, with original age60/compute90/query12 unchanged. Same-login synthetic PASS is not original queue-event reproduction."
+}

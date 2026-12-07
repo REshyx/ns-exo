@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_protocol_retry_metadata_tool_qualification",
+  "passed": true,
+  "source_commit": "85b558cb041afdd7906a6146d5623754a46790e2",
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/source-index.json",
+    "bytes": 5312,
+    "sha256": "265eba31243c928cb81a20b4cf812cc9aab0603cc32290fc733b74ec9dc36697"
+  },
+  "executions": [
+    {
+      "name": "check-protocol-retry-plan",
+      "command": [
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/verify/check-protocol-retry-plan.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-protocol-retry-plan.json"
+      ],
+      "started_ns": 1795149420247377769,
+      "finished_ns": 1795149420465022375,
+      "returncode": 0,
+      "passed": true,
+      "expected_checks": 30,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-protocol-retry-plan.json",
+        "bytes": 2606,
+        "sha256": "aa3db2ec1fc1227fea51afa4a3a7a6180569022797c1cdd432a9925dd5f475f8"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-protocol-retry-plan.stdout",
+        "bytes": 163,
+        "sha256": "6a4c5133858adfc81c6a680231ac4a0a01db644e638c94dfcf3815cb948943de"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-protocol-retry-plan.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-p256-protocol-retry-plan",
+      "command": [
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/verify/check-p256-protocol-retry-plan.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-p256-protocol-retry-plan.json"
+      ],
+      "started_ns": 1795149420465630457,
+      "finished_ns": 1795149420833412235,
+      "returncode": 0,
+      "passed": true,
+      "expected_checks": 39,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-p256-protocol-retry-plan.json",
+        "bytes": 3260,
+        "sha256": "b26f8fe9c2c47e169bdc48f448ad119bdc786042a42cee86ceb6cb90dd4404cd"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-p256-protocol-retry-plan.stdout",
+        "bytes": 168,
+        "sha256": "10a59abcb5aea0d9476fcce8332fa18dfc4e8daaf078664ac9e87e248a15d9fc"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-p256-protocol-retry-plan.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-centerline005-retry-plan",
+      "command": [
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/verify/check-centerline005-retry-plan.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-centerline005-retry-plan.json"
+      ],
+      "started_ns": 1795149420834331678,
+      "finished_ns": 1795149421302823386,
+      "returncode": 0,
+      "passed": true,
+      "expected_checks": 30,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-centerline005-retry-plan.json",
+        "bytes": 2506,
+        "sha256": "244fcb031fadf2bd7d8a12df9f17aa9f671113786c0c7fde1a0b407638310567"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-centerline005-retry-plan.stdout",
+        "bytes": 168,
+        "sha256": "8bc3a602b54d884f38e6968363682600e943b4de0b9d4299e28f996340e984eb"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-003/check-centerline005-retry-plan.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "source_files_unchanged": true,
+  "original_sdk_source_files_unchanged": true,
+  "scope": "Synthetic metadata controls only; actual revision is a separately recorded operation. No native query, MPI, solver, observer or submission.",
+  "actual_joint_plan_revised": false,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0
+}

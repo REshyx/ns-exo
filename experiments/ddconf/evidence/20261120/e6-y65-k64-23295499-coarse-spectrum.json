@@ -1,0 +1,328 @@
+{
+  "kind": "ns_exo_small_FE_singular_values",
+  "geometry": "y65-k64",
+  "original_archive": {
+    "job": "23295499",
+    "files": 1274,
+    "bytes": 70155257,
+    "index_sha256": "4956be6cc046e9f06e78dd9217eee36f01fb1aefe4177e1e9b966c097804df57"
+  },
+  "numpy": "2.4.4",
+  "scipy": "1.18.0",
+  "replay_sha256": "4a3239f083b6d88f4c22d8aaf3e3b3c5338152a0dfd7fbf0d83a9c275391febb",
+  "observations": [
+    {
+      "method": "V",
+      "ranks": 1,
+      "public_accepted": false,
+      "observed_iterations": 5,
+      "reported_true_residual": 1.1792636492620956,
+      "inputs": {
+        "J": "96c989846c769ca4d4927ec018efc0a41f41e13a17d33b0b0e928793c770a6e3",
+        "E": "548eb5bb23e1a9e3b8b623a3b9df5b5fc652d559139b15101f7e0786b34784c6",
+        "original_public_result": "d34252505b4efacd8e3a86e299aa777406ebcdda1eb4e3897f82ea8abfefc646"
+      },
+      "exact_zero_rows": 3,
+      "exact_zero_columns": 9,
+      "transfer": {
+        "shape": [
+          5705,
+          2145
+        ],
+        "sigma_max": 4.862705061310187,
+        "sigma_min": 3.299547936871408e-17,
+        "smallest_five": [
+          5.415379767670709e-17,
+          5.415379767670709e-17,
+          3.299547936871408e-17,
+          3.299547936871408e-17,
+          3.299547936871408e-17
+        ],
+        "numerical_rank_threshold": 6.159902005092781e-12,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 6.785416543405146e-18
+      },
+      "galerkin": {
+        "shape": [
+          2145,
+          2145
+        ],
+        "sigma_max": 49.347768197098496,
+        "sigma_min": 7.429968269718176e-37,
+        "smallest_five": [
+          6.281833948272718e-21,
+          3.900975868349175e-21,
+          3.602345975380481e-21,
+          3.157959828646022e-22,
+          7.429968269718176e-37
+        ],
+        "numerical_rank_threshold": 2.350363521203575e-11,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 1.505634102851897e-38
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 1,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 3.4443540586738664e-06,
+      "inputs": {
+        "J": "96c989846c769ca4d4927ec018efc0a41f41e13a17d33b0b0e928793c770a6e3",
+        "E": "8c5b57902802dea5ce2c44518317bb36e300fbd6df637d98d5bb1ef899f97b22",
+        "original_public_result": "9611b2a8c60c9793d1496f5e29b74bc8d7c92c57a073605b05d554234817a49e"
+      },
+      "exact_zero_rows": 0,
+      "exact_zero_columns": 4,
+      "transfer": {
+        "shape": [
+          5705,
+          2145
+        ],
+        "sigma_max": 3.2782409514016373,
+        "sigma_min": 1.6878153803322852e-17,
+        "smallest_five": [
+          0.2284844083481751,
+          2.9835959148199897e-16,
+          1.6878153803322852e-17,
+          1.6878153803322852e-17,
+          1.6878153803322852e-17
+        ],
+        "numerical_rank_threshold": 4.1527591649318166e-12,
+        "below_numerical_rank_threshold": 4,
+        "below_relative_1e_12": 4,
+        "sigma_min_over_max": 5.148539736259004e-18
+      },
+      "galerkin": {
+        "shape": [
+          2145,
+          2145
+        ],
+        "sigma_max": 18.92348477805371,
+        "sigma_min": 2.4615828459113036e-21,
+        "smallest_five": [
+          9.080449141232384e-08,
+          4.2441747584488844e-20,
+          3.583490548316023e-20,
+          1.0404656219154212e-20,
+          2.4615828459113036e-21
+        ],
+        "numerical_rank_threshold": 9.012984769390987e-12,
+        "below_numerical_rank_threshold": 4,
+        "below_relative_1e_12": 4,
+        "sigma_min_over_max": 1.3008084265568758e-22
+      }
+    },
+    {
+      "method": "V",
+      "ranks": 2,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 1.7825263033843055e-05,
+      "inputs": {
+        "J": "1a42fa2118e53993b6f024e2d097abd159a231ae077cace8463e213ae0fa3b85",
+        "E": "a14c180a6c1b86f5b74d7acd205da15ef024c9b5c650fe6a848df05d2a702e36",
+        "original_public_result": "d975554f9b1696d0911a0091410cd0ca5f7b59fda3df2ef9439e36ffdb6282f0"
+      },
+      "exact_zero_rows": 3,
+      "exact_zero_columns": 9,
+      "transfer": {
+        "shape": [
+          5705,
+          2145
+        ],
+        "sigma_max": 4.862705061310185,
+        "sigma_min": 2.2931819574781876e-18,
+        "smallest_five": [
+          4.620978389029518e-17,
+          4.620978389029518e-17,
+          2.2931819574781876e-18,
+          2.2931819574781876e-18,
+          2.2931819574781876e-18
+        ],
+        "numerical_rank_threshold": 6.1599020050927785e-12,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 4.715856562479492e-19
+      },
+      "galerkin": {
+        "shape": [
+          2145,
+          2145
+        ],
+        "sigma_max": 49.34776819709851,
+        "sigma_min": 4.16990313891633e-37,
+        "smallest_five": [
+          1.4349212913288642e-20,
+          7.453259411108112e-21,
+          4.152711589059745e-21,
+          2.5811607143424244e-21,
+          4.16990313891633e-37
+        ],
+        "numerical_rank_threshold": 2.3503635212035757e-11,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 8.450033894666602e-39
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 2,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 4.609109755358659e-06,
+      "inputs": {
+        "J": "1a42fa2118e53993b6f024e2d097abd159a231ae077cace8463e213ae0fa3b85",
+        "E": "3d7a65d0127988b38be45b21bd7ba378aa8a4a848694398243818c5829eb51e1",
+        "original_public_result": "4c28245e44a69b9b7b2ae47c27e8992c51589f373bdd622dafb86b4b977fa7a3"
+      },
+      "exact_zero_rows": 0,
+      "exact_zero_columns": 4,
+      "transfer": {
+        "shape": [
+          5705,
+          2145
+        ],
+        "sigma_max": 3.278240951401636,
+        "sigma_min": 2.0688848988274784e-17,
+        "smallest_five": [
+          0.2284844083481752,
+          1.1586819124984183e-15,
+          2.0688848988274784e-17,
+          2.0688848988274784e-17,
+          2.0688848988274784e-17
+        ],
+        "numerical_rank_threshold": 4.152759164931815e-12,
+        "below_numerical_rank_threshold": 4,
+        "below_relative_1e_12": 4,
+        "sigma_min_over_max": 6.3109604495145836e-18
+      },
+      "galerkin": {
+        "shape": [
+          2145,
+          2145
+        ],
+        "sigma_max": 18.923484778053687,
+        "sigma_min": 1.1308049744075082e-20,
+        "smallest_five": [
+          9.080449121786683e-08,
+          1.220179572525591e-19,
+          4.457371579857519e-20,
+          3.808900086676459e-20,
+          1.1308049744075082e-20
+        ],
+        "numerical_rank_threshold": 9.012984769390977e-12,
+        "below_numerical_rank_threshold": 4,
+        "below_relative_1e_12": 4,
+        "sigma_min_over_max": 5.975669849767561e-22
+      }
+    },
+    {
+      "method": "V",
+      "ranks": 4,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 1.756673953477493e-05,
+      "inputs": {
+        "J": "738ef1d535d8f3d1058455664bcc270e7b0c5b6bfe9e8e44ee97aa99868929cf",
+        "E": "92e0d4def530207a0c79c45bde0617c246af04da5df479b492a2614158d50bfc",
+        "original_public_result": "155dfc30ba03eae7499429caebffdeaa4681d44a8899203ce47b6cd5f14fe217"
+      },
+      "exact_zero_rows": 3,
+      "exact_zero_columns": 10,
+      "transfer": {
+        "shape": [
+          5705,
+          2145
+        ],
+        "sigma_max": 4.862705061310186,
+        "sigma_min": 7.103600852478787e-18,
+        "smallest_five": [
+          7.05712791511802e-17,
+          7.05712791511802e-17,
+          7.103600852478787e-18,
+          7.103600852478787e-18,
+          7.103600852478787e-18
+        ],
+        "numerical_rank_threshold": 6.159902005092779e-12,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 1.4608331706148805e-18
+      },
+      "galerkin": {
+        "shape": [
+          2145,
+          2145
+        ],
+        "sigma_max": 49.34776819709849,
+        "sigma_min": 3.851671524202325e-21,
+        "smallest_five": [
+          2.061076990327547e-20,
+          1.9023497457006032e-20,
+          9.466215167976568e-21,
+          4.198759896347843e-21,
+          3.851671524202325e-21
+        ],
+        "numerical_rank_threshold": 2.3503635212035747e-11,
+        "below_numerical_rank_threshold": 12,
+        "below_relative_1e_12": 12,
+        "sigma_min_over_max": 7.805158500417842e-23
+      }
+    },
+    {
+      "method": "P",
+      "ranks": 4,
+      "public_accepted": true,
+      "observed_iterations": 3,
+      "reported_true_residual": 6.396741231685883e-06,
+      "inputs": {
+        "J": "738ef1d535d8f3d1058455664bcc270e7b0c5b6bfe9e8e44ee97aa99868929cf",
+        "E": "3aa41adc47306940f7d551e1d68952edaf365520e7bc8dcc7ac360ede6e8ca69",
+        "original_public_result": "01e9ee91dc78326e561df4bf86c32e7abf2c32ff9f0b11414b1159bbe3f23f26"
+      },
+      "exact_zero_rows": 0,
+      "exact_zero_columns": 4,
+      "transfer": {
+        "shape": [
+          5705,
+          2145
+        ],
+        "sigma_max": 3.2782409514016337,
+        "sigma_min": 6.653101354269683e-17,
+        "smallest_five": [
+          0.2284844083481746,
+          6.218124601111392e-16,
+          6.653101354269683e-17,
+          6.653101354269683e-17,
+          6.653101354269683e-17
+        ],
+        "numerical_rank_threshold": 4.152759164931812e-12,
+        "below_numerical_rank_threshold": 4,
+        "below_relative_1e_12": 4,
+        "sigma_min_over_max": 2.029472956045255e-17
+      },
+      "galerkin": {
+        "shape": [
+          2145,
+          2145
+        ],
+        "sigma_max": 18.92348477805369,
+        "sigma_min": 6.354681588982753e-21,
+        "smallest_five": [
+          9.080449141341581e-08,
+          4.140488309671778e-20,
+          3.3229801067391676e-20,
+          1.5372061332565035e-20,
+          6.354681588982753e-21
+        ],
+        "numerical_rank_threshold": 9.012984769390978e-12,
+        "below_numerical_rank_threshold": 4,
+        "below_relative_1e_12": 4,
+        "sigma_min_over_max": 3.3580926893298883e-22
+      }
+    }
+  ],
+  "scope": "Double-precision SVD of captured transfer and independently reconstructed E^T J E in unscaled physical units; diagnostic for the captured discrete operators."
+}

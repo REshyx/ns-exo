@@ -1,0 +1,243 @@
+{
+  "source_commit": "41fa1559d75377906ead2de1e7e249ec46359cbc",
+  "installed_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-001/ns-exo",
+  "scope": "Registered SDK source installation and bounded metadata checks only",
+  "read_only_base_before": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "head": "4c6568e0f26e07753e51864671a60892e298b376",
+    "clean": true
+  },
+  "read_only_base_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "head": "4c6568e0f26e07753e51864671a60892e298b376",
+    "clean": true
+  },
+  "registered_checks": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "actual_registered_literal_and_selector",
+        "passed": true
+      },
+      {
+        "name": "actual_legacy_selection_still_separate",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_policy",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_cohort",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_profile",
+        "passed": true
+      },
+      {
+        "name": "unknown_schema_no_fallback",
+        "passed": true
+      },
+      {
+        "name": "actual_protected_manifest_profile",
+        "passed": true
+      },
+      {
+        "name": "actual_four_original_gates_and_native_proofs",
+        "passed": true
+      },
+      {
+        "name": "overflow_float",
+        "passed": true
+      },
+      {
+        "name": "duplicate_JSON",
+        "passed": true
+      }
+    ],
+    "cohort": {
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+      "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+      "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+      "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+    },
+    "qualification_bundle": {
+      "bytes": 5903,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+      "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+    },
+    "scope": "Actual installed registered-source and small originals only; no application preparation or numerical execution"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-001/source-index.json",
+    "bytes": 294857,
+    "sha256": "d7aa258e6f4b8fea20dc09e07c940fb4a332601866cb193c0a22a6a60b1eb8f4"
+  },
+  "operator_files": {
+    "publish.py": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/publish.py",
+      "bytes": 10185,
+      "sha256": "593cb764f43a97467b155e5160a0dfd9998aaf5a7b2e89f68f13edb6e7e842d7"
+    },
+    "remote_install.py": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/remote_install.py",
+      "bytes": 15891,
+      "sha256": "9ca045f62daf182bb725891d809a2f27f7cd0c1720ec433c4719eedc82dd95fe"
+    }
+  },
+  "wall_seconds": 19.141106826020405,
+  "prior_unregistered_controls": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-publisher-python39-controls-20261121/attempt-003/execution.json",
+    "bytes": 3439,
+    "sha256": "9be71a20974d963cd0fdd47c7f4be58bbe055cd5040c5a49cb5047bb712ae4d0"
+  },
+  "schema_version": 1,
+  "kind": "ns_exo_agent_rc_registered_sdk_publication_review",
+  "passed": true,
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-001/publication.json",
+    "bytes": 58595,
+    "sha256": "acbd1fcba72440f47021bfa682e9ee8e799da8d3b9f457d09aef6cf84573c618"
+  },
+  "source_before_after_equal": true,
+  "regular_files": 755,
+  "symbolic_links": 60,
+  "symbolic_targets_followed": false,
+  "git": {
+    "bare": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/source.git",
+    "self_contained_no_alternates": true,
+    "clone_policy": [
+      "--no-local",
+      "--no-hardlinks"
+    ],
+    "connectivity": {
+      "name": "git-connectivity",
+      "argv": [
+        "git",
+        "--git-dir=/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/source.git",
+        "fsck",
+        "--connectivity-only"
+      ],
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 1509044,
+            "ppid": 1508712,
+            "session": 1509044,
+            "start_ticks": 167923122,
+            "state": "R",
+            "depth": 0
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/git-connectivity.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/git-connectivity.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "original_qualifier_files": 13,
+  "original_qualifier_bytes": 329356,
+  "metadata_templates": {
+    "capacity": 2,
+    "formal_solver": 12,
+    "actual_preparations": 0
+  },
+  "controls": [
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/check-final-solver-gate.py.result.json",
+        "bytes": 5986,
+        "sha256": "244705de106035199af5ecc11c6ed390ba35721544a410da9b55322f5c627b56"
+      },
+      "passed": true,
+      "controls": 54
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/check-large-final-audit-plan.py.result.json",
+        "bytes": 3973,
+        "sha256": "a79e3a9689eed2d7a634b0fcb0d4a48712f003832c8eb212e4ea1785ed3ec801"
+      },
+      "passed": true,
+      "controls": 30
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/check-mesh-capacity-gate.py.result.json",
+        "bytes": 9312,
+        "sha256": "4efd079c445e431111fc96f9dc63316d35ab5579446136efafab9381bc6b5430"
+      },
+      "passed": true,
+      "controls": 90
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/check-rc-fixed-gates.py.result.json",
+        "bytes": 16621,
+        "sha256": "308cfaea4774e67da4fbc83f3011c8be10da4304b2c730e2721b1220dc2d9174"
+      },
+      "passed": true,
+      "controls": 91
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-002/controls/check-rc-sdk-source.py.result.json/result.json",
+        "bytes": 3441,
+        "sha256": "0106a9deac2110882d2b4476e752f9a0bb25658c9311f24d4a58f0d07a824a9b"
+      },
+      "passed": true,
+      "controls": 42
+    }
+  ],
+  "owned_steps": 27,
+  "all_owned_cleanup_passed": true,
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-main-gates-sdk-publication-actual-002\\raw\\archive-index.json",
+      "bytes": 60964,
+      "sha256": "f584c1e1e1c23e52dcbf40b3a7f8d34e8e32fae5bcf98c078fecee93e380a919"
+    },
+    "files": 171,
+    "bytes": 1540774,
+    "all_sha256_rechecked": true
+  },
+  "preserved_failure": {
+    "local_operator_receipt": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-main-gates-sdk-publication-actual-001\\operator-result.json",
+      "bytes": 5766,
+      "sha256": "85f407acaba182efea99a8371c2d8ea8b6df71e1a0ef2670476602124f3564eb"
+    },
+    "remote_stage": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-001",
+    "classification": "Inherited Git alternates refused before package or SDK directory creation",
+    "source_commit": "17c329336a4c48a17fd733674013dcc70e452f1a",
+    "promoted": false
+  },
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "capacity_success": null,
+  "large_pde_success": null,
+  "performance_qualified": false,
+  "limitations": [
+    "Source/metadata validation does not prove outer-helper import isolation against legacy SDK002/004; later actual capacity preparation exposed that separate eligibility issue. Original publication is not changed into capacity success.",
+    "Same-P new-source capacity and strict actual native/solver gates remain required."
+  ]
+}

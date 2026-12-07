@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_sdk_publisher_python39_readiness",
+  "scope": "Publisher JSON finite float and Python3.9 test-helper compatibility only; no policy/capacity-finalizer/FEM/SDK qualification change",
+  "passed": true,
+  "source_files": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\rc_sdk_source.py",
+      "bytes": 18806,
+      "sha256": "8d7afb555915c3f5012c2a25e4857d7d87c15132d4c7042fdda3410e6f701a40"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\verify\\check-rc-sdk-source.py",
+      "bytes": 13545,
+      "sha256": "a806fab0895a5ddb387f34576b24b8af19d7076f5b2cf03863363b9d40e6e7a5"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\verify\\check-rc-fixed-gates.py",
+      "bytes": 23301,
+      "sha256": "107be7a7460fecdaa61da37689fbffffba179bbb46b8613ffee17e6ebba7aa60"
+    }
+  ],
+  "local_controls": [
+    {
+      "test": "rc-sdk-source-py39-win-001",
+      "checks": 40,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-win-001\\result.json",
+        "bytes": 3317,
+        "sha256": "d8905a3edd8bf673ff88fc3c94fca75eee6a0d5f00604d9ad4e512ee554f61c3"
+      }
+    },
+    {
+      "test": "rc-sdk-source-py39-wsl-001",
+      "checks": 42,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-wsl-001\\result.json",
+        "bytes": 3441,
+        "sha256": "0106a9deac2110882d2b4476e752f9a0bb25658c9311f24d4a58f0d07a824a9b"
+      }
+    },
+    {
+      "test": "rc-fixed-policy-py39-win-001.json",
+      "checks": 77,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-policy-py39-win-001.json",
+        "bytes": 9246,
+        "sha256": "68c0082762264709db4a1f83f2e837da334d708b6de5a9f7403a89df88902d96"
+      }
+    },
+    {
+      "test": "rc-fixed-policy-py39-wsl-001.json",
+      "checks": 77,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-policy-py39-wsl-001.json",
+        "bytes": 9211,
+        "sha256": "5e8b2ede2fdd4f2b6af9eae6617a0f5e010c00f883d8a50a46b43814d6850ad6"
+      }
+    }
+  ],
+  "arm_attempts": [
+    {
+      "attempt": 1,
+      "execution": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-arm-001\\execution.json",
+        "bytes": 3139,
+        "sha256": "0219cb48006acf552410bbe2e8533a1b3df7a0070a10f33966f37d11c92bbc8c"
+      },
+      "status": "FAILED",
+      "scope": "ARM login pure synthetic controls only",
+      "failure": "control-source copy missing verify/fixtures runtime .txt files",
+      "publisher_checks_passed": 42,
+      "fixed_policy_checks_passed": null,
+      "original_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-arm-001"
+    },
+    {
+      "attempt": 2,
+      "execution": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-arm-002\\execution.json",
+        "bytes": 3139,
+        "sha256": "445bd086f3ff7ebe70d09ce41752a6add954c703fb37f16079ead359a9745902"
+      },
+      "status": "FAILED",
+      "scope": "ARM login pure synthetic controls only",
+      "failure": "control-source copy missing launcher/profile shell dependencies",
+      "publisher_checks_passed": 42,
+      "fixed_policy_checks_passed": null,
+      "original_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-arm-002"
+    },
+    {
+      "attempt": 3,
+      "execution": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-arm-003\\execution.json",
+        "bytes": 3439,
+        "sha256": "9be71a20974d963cd0fdd47c7f4be58bbe055cd5040c5a49cb5047bb712ae4d0"
+      },
+      "status": "PASS",
+      "scope": "ARM login pure synthetic controls only",
+      "failure": null,
+      "publisher_checks_passed": 42,
+      "fixed_policy_checks_passed": 77,
+      "original_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-py39-arm-003"
+    }
+  ],
+  "python39_observation": {
+    "python": "3.9.9 (main, Jul 29 2025, 11:26:21) \n[GCC 10.3.1]",
+    "executable": "/usr/bin/python3.9",
+    "machine": "aarch64",
+    "host": "login05",
+    "write_text_signature": "(self, data, encoding=None, errors=None)",
+    "open_signature": "(self, mode='r', buffering=-1, encoding=None, errors=None, newline=None)"
+  },
+  "changes": [
+    "Path.open with newline LF replaces unsupported Path.write_text(newline) in test helpers only.",
+    "Publisher parse_float rejects nonfinite overflow such as 1e999.",
+    "No registration constants, policy, capacity finalizer or actual source gate acceptance changed."
+  ],
+  "actual_SDK_publications": 0,
+  "new_actual_preparations": 0,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "large_geometry_reads": 0,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "limits": [
+    "ARM run is a login-node Python3.9 portability check, not HPC performance.",
+    "First two ARM copy-closure failures remain failed; neither was a mathematical test failure.",
+    "Original b5c and all previous raw test results remain unchanged."
+  ]
+}

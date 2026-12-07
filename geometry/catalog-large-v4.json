@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "scope": "New large fine input plus explicitly selected existing graph and hand coarse input; all solver results rerun.",
+  "files": [
+    {
+      "file": "geometry/patient/cm/centerline_graph.txt",
+      "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+      "bytes": 203482,
+      "mesh_length_unit": "cm",
+      "sources": [
+        "ns-exo/baseline/23137592/inputs/mesh/centerline_graph.txt",
+        "work6-centerline-repro/mesh/centerline_graph.txt",
+        "work6-handVScl/mesh/centerline_graph.txt",
+        "work7-coarse-benchmark/mesh/centerline_graph.txt",
+        "work7-coarse-benchmark/experiments/centerline-ablation/mesh/centerline_graph.txt"
+      ]
+    },
+    {
+      "file": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+      "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+      "bytes": 13960420,
+      "mesh_length_unit": "cm",
+      "sources": [
+        "ns-exo/baseline/23137592/inputs/mesh/clipAndRemeshCoarse1_cm.e",
+        "work6-centerline-repro/mesh/clipAndRemeshCoarse1_cm.e",
+        "work6-handVScl/mesh/clipAndRemeshCoarse1_cm.e",
+        "work7-coarse-benchmark/mesh/clipAndRemeshCoarse1_cm.e",
+        "work7-coarse-benchmark/experiments/centerline-ablation/mesh/clipAndRemeshCoarse1_cm.e"
+      ]
+    },
+    {
+      "file": "geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+      "bytes": 975748264,
+      "mesh_length_unit": "cm",
+      "sources": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-red-generator-v4-20261119/ns-exo/runs/ddconf/mesh-inputs/fine1-red-v4/mesh.e"
+      ],
+      "construction_summary": "experiments/ddconf/evidence/20261119/fine1-red-v4-summary.json"
+    }
+  ]
+}

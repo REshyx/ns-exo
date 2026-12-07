@@ -1,0 +1,1050 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_f623_frozen_and_BDF2_source_protocol_review",
+  "source_protocol_review_passed": true,
+  "actual_PDE_validated_by_this_review": false,
+  "new_jobs_submitted": [],
+  "scope": "Independent read-only committed-source comparison and exact startup coefficient derivation; no FEM/auditor changes.",
+  "old_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "new_commit": "96649af8be69989f41684aa2c0ff38550fab495f",
+  "new_numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+  "new_application_binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-coordinate-dev-20261120/ns-exo/ns_fem",
+    "bytes": 577856,
+    "sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b"
+  },
+  "whole_FEM_unchanged": false,
+  "function_inventory": [
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "old_functions": 151,
+      "new_functions": 150,
+      "whole_file_equal": false,
+      "old_file": {
+        "bytes": 234106,
+        "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8"
+      },
+      "new_file": {
+        "bytes": 238205,
+        "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf"
+      },
+      "added": [
+        "MeshIsSimplexCollective"
+      ],
+      "removed": [
+        "StabDestroyMetrics",
+        "StabIsotropicMetric"
+      ],
+      "changed": [
+        "SetupDiscretization",
+        "StabLookupMetric",
+        "StabPrecomputeMetrics",
+        "StabUpdateState",
+        "f1_stab_continuity_p",
+        "f1_stab_graddiv_u",
+        "f1_stab_momentum_u",
+        "g2_stab_pu",
+        "g2_stab_uu",
+        "g3_stab_pp",
+        "g3_stab_pu",
+        "g3_stab_up",
+        "g3_stab_uu"
+      ]
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "old_functions": 30,
+      "new_functions": 30,
+      "whole_file_equal": true,
+      "old_file": {
+        "bytes": 59730,
+        "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+      },
+      "new_file": {
+        "bytes": 59730,
+        "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+      },
+      "added": [],
+      "removed": [],
+      "changed": []
+    }
+  ],
+  "unchanged_protocol_definitions": [
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchFrozenSystem",
+      "body_bytes": 3677,
+      "old_line": 4567,
+      "new_line": 4578,
+      "body_bytes_equal": true,
+      "old_body_sha256": "29abac649ac10e8c371e73484af11446a6899a97940212d3535894d4fd73a9d4",
+      "new_body_sha256": "29abac649ac10e8c371e73484af11446a6899a97940212d3535894d4fd73a9d4",
+      "signature_and_body_equal": true,
+      "definition_sha256": "145952c3e3cbbafc57e414dfb2f636d67085288a81464885435ab368566bc19c"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "SolveNS",
+      "body_bytes": 5005,
+      "old_line": 4767,
+      "new_line": 4778,
+      "body_bytes_equal": true,
+      "old_body_sha256": "269e4419c057f61b9fd5724c5e73d6657da519a41ff341e5f46976cdb673a685",
+      "new_body_sha256": "269e4419c057f61b9fd5724c5e73d6657da519a41ff341e5f46976cdb673a685",
+      "signature_and_body_equal": true,
+      "definition_sha256": "2fb024eab7660879889bd4f52d78d844986182e93649242cee359ad190ced87c"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "Run",
+      "body_bytes": 5681,
+      "old_line": 4942,
+      "new_line": 4953,
+      "body_bytes_equal": true,
+      "old_body_sha256": "552c54352a3dd02dc1390d20c3671481d9ffc26e187c9eb0629fc695f682219f",
+      "new_body_sha256": "552c54352a3dd02dc1390d20c3671481d9ffc26e187c9eb0629fc695f682219f",
+      "signature_and_body_equal": true,
+      "definition_sha256": "1d826e020a59efa9395ef5af9d84a626627413c52ea07110e202e6a816d18f14"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "main",
+      "body_bytes": 295,
+      "old_line": 5060,
+      "new_line": 5071,
+      "body_bytes_equal": true,
+      "old_body_sha256": "ca0c5a5364fa5dad632b001b12903cdca2e037b1fd672c2b5fd6aac8f3f58ae8",
+      "new_body_sha256": "ca0c5a5364fa5dad632b001b12903cdca2e037b1fd672c2b5fd6aac8f3f58ae8",
+      "signature_and_body_equal": true,
+      "definition_sha256": "cad0e6b2830d8b976bc87ea2000e7e667a0f718b9018be08d8a244dee0a62fda"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "LoggedIFunction",
+      "body_bytes": 1026,
+      "old_line": 4311,
+      "new_line": 4322,
+      "body_bytes_equal": true,
+      "old_body_sha256": "9c167afc58f1adb057d9e8dff8275a94819c2c7b7e26d317aff6aeb6d42fa730",
+      "new_body_sha256": "9c167afc58f1adb057d9e8dff8275a94819c2c7b7e26d317aff6aeb6d42fa730",
+      "signature_and_body_equal": true,
+      "definition_sha256": "3c58fd80102579cafa21bf41818cc28519654c81469b7689f50486f3806f2a4e"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "LoggedIJacobian",
+      "body_bytes": 1505,
+      "old_line": 4397,
+      "new_line": 4408,
+      "body_bytes_equal": true,
+      "old_body_sha256": "02553453cd6c6f0620e416102589ceca1aeb9b2837ef658c54d41cc699fb251a",
+      "new_body_sha256": "02553453cd6c6f0620e416102589ceca1aeb9b2837ef658c54d41cc699fb251a",
+      "signature_and_body_equal": true,
+      "definition_sha256": "50271f910fe37218a849cfa8b48bb62072bf22409da8948ad99add8dc3b11acc"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchLinearStart",
+      "body_bytes": 1524,
+      "old_line": 4485,
+      "new_line": 4496,
+      "body_bytes_equal": true,
+      "old_body_sha256": "b57d0b8394029fa71c8a286c66b315e685b0a839cf71da5245f685b9f39a175c",
+      "new_body_sha256": "b57d0b8394029fa71c8a286c66b315e685b0a839cf71da5245f685b9f39a175c",
+      "signature_and_body_equal": true,
+      "definition_sha256": "d0eb6ca35a6ac45cb30f9210c00840f5b8c3aef3393a6b9b25232bc859f2e174"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchLinearEnd",
+      "body_bytes": 1624,
+      "old_line": 4526,
+      "new_line": 4537,
+      "body_bytes_equal": true,
+      "old_body_sha256": "85c46bd4fed146f006baf2c52ebfe7953d9fb8c734e1b0c1006417d713125b1e",
+      "new_body_sha256": "85c46bd4fed146f006baf2c52ebfe7953d9fb8c734e1b0c1006417d713125b1e",
+      "signature_and_body_equal": true,
+      "definition_sha256": "7e81c1f5790c2021e322124f823cfd119ecd1c1a74026791d288122106863a77"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchActiveComposition",
+      "body_bytes": 113,
+      "old_line": 4520,
+      "new_line": 4531,
+      "body_bytes_equal": true,
+      "old_body_sha256": "af4e8d900425dfc0e4ecf6d42d74d0846ff61f229a3745fef162134f24a601de",
+      "new_body_sha256": "af4e8d900425dfc0e4ecf6d42d74d0846ff61f229a3745fef162134f24a601de",
+      "signature_and_body_equal": true,
+      "definition_sha256": "61e34c7561305f835c0da644fb3d9df6206399385e48fb968601648edeb66981"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "KSPMonitorTimed",
+      "body_bytes": 361,
+      "old_line": 4439,
+      "new_line": 4450,
+      "body_bytes_equal": true,
+      "old_body_sha256": "1b4ee18017a9401fdb8449c9a6e6b3fe77d6de1a2813fe08db35cef26060d199",
+      "new_body_sha256": "1b4ee18017a9401fdb8449c9a6e6b3fe77d6de1a2813fe08db35cef26060d199",
+      "signature_and_body_equal": true,
+      "definition_sha256": "943346b051109339ecc2e1434b2b1d70a692d63286e1bfb977d6020d4c2d1d05"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "SNESMonitorTimed",
+      "body_bytes": 295,
+      "old_line": 4451,
+      "new_line": 4462,
+      "body_bytes_equal": true,
+      "old_body_sha256": "41fb65445431a0dbfef1513bf9988c67eae2057189c76fc4cef61fd26a7bb661",
+      "new_body_sha256": "41fb65445431a0dbfef1513bf9988c67eae2057189c76fc4cef61fd26a7bb661",
+      "signature_and_body_equal": true,
+      "definition_sha256": "607bd226591150a3daa07622465868ac2a509d97509f7b385d6f6045f5747463"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "TSMonitorTimed",
+      "body_bytes": 301,
+      "old_line": 4462,
+      "new_line": 4473,
+      "body_bytes_equal": true,
+      "old_body_sha256": "aedec4490e1edd3f4450d04ac55d3d5d326c74f5235fc1aea89165fffbfa31f4",
+      "new_body_sha256": "aedec4490e1edd3f4450d04ac55d3d5d326c74f5235fc1aea89165fffbfa31f4",
+      "signature_and_body_equal": true,
+      "definition_sha256": "563d1d5314ae705424891a87df3d99360456307a9d737821ed41e00dc3210141"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchOpenSnapshot",
+      "body_bytes": 346,
+      "old_line": 4474,
+      "new_line": 4485,
+      "body_bytes_equal": true,
+      "old_body_sha256": "0792a994118107f97d000389cd6d2ec6d72d5db6da68ff27d56dbc53c3499583",
+      "new_body_sha256": "0792a994118107f97d000389cd6d2ec6d72d5db6da68ff27d56dbc53c3499583",
+      "signature_and_body_equal": true,
+      "definition_sha256": "d0e6bf083fbaadf24f6f8bc07db265723ea53f59cf63bccca9e2fab775991b65"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchReplaySystems",
+      "body_bytes": 2527,
+      "old_line": 4717,
+      "new_line": 4728,
+      "body_bytes_equal": true,
+      "old_body_sha256": "4cedd9ae31e53a746f72959428d0f8f10615a891329e58853dc86b7d360b714a",
+      "new_body_sha256": "4cedd9ae31e53a746f72959428d0f8f10615a891329e58853dc86b7d360b714a",
+      "signature_and_body_equal": true,
+      "definition_sha256": "b4f99c7338d4a59f92cd6cc96a314dab4bae1521b1c5574301c649948204b575"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "BenchMeasureCoarse",
+      "body_bytes": 3565,
+      "old_line": 4651,
+      "new_line": 4662,
+      "body_bytes_equal": true,
+      "old_body_sha256": "41000d5e4fe7769eb365c5dd61f8dc7bfc39b1efa7c6129ec45103536abf2095",
+      "new_body_sha256": "41000d5e4fe7769eb365c5dd61f8dc7bfc39b1efa7c6129ec45103536abf2095",
+      "signature_and_body_equal": true,
+      "definition_sha256": "1add9699f7b1d501892d2ed005517367d3ee502b7139e4f148e353f27d988f75"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "CheckJacobianDirection",
+      "body_bytes": 2525,
+      "old_line": 4341,
+      "new_line": 4352,
+      "body_bytes_equal": true,
+      "old_body_sha256": "668b6fe068cd4716c698387134bd63a659211fce2cf4ae905320c51b26311a47",
+      "new_body_sha256": "668b6fe068cd4716c698387134bd63a659211fce2cf4ae905320c51b26311a47",
+      "signature_and_body_equal": true,
+      "definition_sha256": "d4aa1c6660152838cc034bbdaf1c383f23c349af02b005af3382ea5e77365740"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "WkSNESFunction",
+      "body_bytes": 214,
+      "old_line": 932,
+      "new_line": 925,
+      "body_bytes_equal": true,
+      "old_body_sha256": "8adf7762a77ff8546cadd82659fdfda86f64578c17afce17f5f2cf15b6caa13a",
+      "new_body_sha256": "8adf7762a77ff8546cadd82659fdfda86f64578c17afce17f5f2cf15b6caa13a",
+      "signature_and_body_equal": true,
+      "definition_sha256": "bd0f7f874d3db53a305cb90c22b0098bd72eb0582bd3cd13dbc82685240ec1d8"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "WkSNESJacobian",
+      "body_bytes": 219,
+      "old_line": 942,
+      "new_line": 935,
+      "body_bytes_equal": true,
+      "old_body_sha256": "d54dbd33bc7dd69c86dafc0373033b651ec0b03e0d022673afe08bdfab5dc86b",
+      "new_body_sha256": "d54dbd33bc7dd69c86dafc0373033b651ec0b03e0d022673afe08bdfab5dc86b",
+      "signature_and_body_equal": true,
+      "definition_sha256": "2916e37dfe9bf18a2f7cd21f291326d32b90d05f5e483a0452bfa9436a99cc95"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "WkPostStep",
+      "body_bytes": 241,
+      "old_line": 805,
+      "new_line": 798,
+      "body_bytes_equal": true,
+      "old_body_sha256": "9829d6b769b071ab19b94b1e42249a3b9757eb7bd493a1ff594de3b0e74195a3",
+      "new_body_sha256": "9829d6b769b071ab19b94b1e42249a3b9757eb7bd493a1ff594de3b0e74195a3",
+      "signature_and_body_equal": true,
+      "definition_sha256": "48c9f887b6aa08c6cc3b0e72859da4a869f4ba9ddd2add3c5eefa598f427c833"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "WkCommit",
+      "body_bytes": 335,
+      "old_line": 777,
+      "new_line": 770,
+      "body_bytes_equal": true,
+      "old_body_sha256": "032e104a3ec8e5ac08673ab1d885963e0586243ce104f09db27999bb307aba47",
+      "new_body_sha256": "032e104a3ec8e5ac08673ab1d885963e0586243ce104f09db27999bb307aba47",
+      "signature_and_body_equal": true,
+      "definition_sha256": "c436bb73b81984818218d37354896d1bdcb73f5dc0196e5c1dd6b3d6280241d4"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "CoarseCopyDiscNoBoundary",
+      "body_bytes": 1282,
+      "old_line": 3720,
+      "new_line": 3731,
+      "body_bytes_equal": true,
+      "old_body_sha256": "0d8d25a04c6aa63a8d5884b5869c5fb4b10404d1b56f913b213f32a1f4c44227",
+      "new_body_sha256": "0d8d25a04c6aa63a8d5884b5869c5fb4b10404d1b56f913b213f32a1f4c44227",
+      "signature_and_body_equal": true,
+      "definition_sha256": "443040c9a5cbc80a0c3bbeaf405d534f4401f513a10e999ddb289ba6393eba9b"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "SetupProblem",
+      "body_bytes": 1708,
+      "old_line": 3684,
+      "new_line": 3695,
+      "body_bytes_equal": true,
+      "old_body_sha256": "3d67f455b23b1ba8fb03a8ab741b352078dbd40855c6000b468eebf6c4ef6bf9",
+      "new_body_sha256": "3d67f455b23b1ba8fb03a8ab741b352078dbd40855c6000b468eebf6c4ef6bf9",
+      "signature_and_body_equal": true,
+      "definition_sha256": "12a7d8d06d3ff0847759acfae814e071ffab254ac1b382796fa289bb39f177a3"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "CreateMesh",
+      "body_bytes": 4973,
+      "old_line": 3540,
+      "new_line": 3551,
+      "body_bytes_equal": true,
+      "old_body_sha256": "b6d01c99eebe56a7dae68e212107d7ae3fee06be4eaf8fab23835508d8b085c6",
+      "new_body_sha256": "b6d01c99eebe56a7dae68e212107d7ae3fee06be4eaf8fab23835508d8b085c6",
+      "signature_and_body_equal": true,
+      "definition_sha256": "bf1a94302f7e3fe4d60d7091ebecd3c47252726727dc6ac74143f45a81b6087f"
+    },
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "function": "ProcessOptions",
+      "body_bytes": 13528,
+      "old_line": 1409,
+      "new_line": 1420,
+      "body_bytes_equal": true,
+      "old_body_sha256": "f0d5a51d81bcee1937c27c413cd273f9605d2bf6f4b2af47e3a067c896602592",
+      "new_body_sha256": "f0d5a51d81bcee1937c27c413cd273f9605d2bf6f4b2af47e3a067c896602592",
+      "signature_and_body_equal": true,
+      "definition_sha256": "1399e7e6bb0add47588a4dc174405f70f8a5e7ab0f9242dbf78defd42e5a468c"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "BenchmarkReportASM",
+      "body_bytes": 1963,
+      "old_line": 1301,
+      "new_line": 1301,
+      "body_bytes_equal": true,
+      "old_body_sha256": "11c4cbef37d8c7a29e333f052a390a6ac90b9c205079f721578a130a8a1e753e",
+      "new_body_sha256": "11c4cbef37d8c7a29e333f052a390a6ac90b9c205079f721578a130a8a1e753e",
+      "signature_and_body_equal": true,
+      "definition_sha256": "0fed80643ad8d152635b420434955d2e9958a4f41bab35733c15d962452e5ddd"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlineErrorGeometryCreate",
+      "body_bytes": 4364,
+      "old_line": 729,
+      "new_line": 729,
+      "body_bytes_equal": true,
+      "old_body_sha256": "9c38f0048773f08d3e4c88d997a8bf95460ac86a54f2b34788ed4e68aae484ef",
+      "new_body_sha256": "9c38f0048773f08d3e4c88d997a8bf95460ac86a54f2b34788ed4e68aae484ef",
+      "signature_and_body_equal": true,
+      "definition_sha256": "4c40fb5b64e416f41786bc8fc4f21f3e2f8313671370abba56a64c9ae5c8485b"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlineErrorGeometryDestroy",
+      "body_bytes": 103,
+      "old_line": 865,
+      "new_line": 865,
+      "body_bytes_equal": true,
+      "old_body_sha256": "b2250ff7191d95b2f4639d5bae12f4ca8ac0e00bdeff196a6fa1227465d571a1",
+      "new_body_sha256": "b2250ff7191d95b2f4639d5bae12f4ca8ac0e00bdeff196a6fa1227465d571a1",
+      "signature_and_body_equal": true,
+      "definition_sha256": "1cc395aebfd5ba620fa4c2987d71caa5488344ee32635e34d1808ffef9515649"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlineErrorMeasure",
+      "body_bytes": 1744,
+      "old_line": 826,
+      "new_line": 826,
+      "body_bytes_equal": true,
+      "old_body_sha256": "18f77a2025f7cd61b08e18b4fae97275aaff765d08f93601338c4b13dfc5593e",
+      "new_body_sha256": "18f77a2025f7cd61b08e18b4fae97275aaff765d08f93601338c4b13dfc5593e",
+      "signature_and_body_equal": true,
+      "definition_sha256": "5c67ed8fc7ff6d52e6d07c73c90df87efbb86a594e9dbf9ff40843392328f610"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCApply",
+      "body_bytes": 2310,
+      "old_line": 1206,
+      "new_line": 1206,
+      "body_bytes_equal": true,
+      "old_body_sha256": "c0d5f1416484b12c7a2e5b7d8e0ffc669629b072995ad435527fa5b5385560d7",
+      "new_body_sha256": "c0d5f1416484b12c7a2e5b7d8e0ffc669629b072995ad435527fa5b5385560d7",
+      "signature_and_body_equal": true,
+      "definition_sha256": "c0fbec67e9573c8e7e91fbb2b37214f4dae6870706db1232f392e943aa13c114"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCApplyCoarse",
+      "body_bytes": 151,
+      "old_line": 1198,
+      "new_line": 1198,
+      "body_bytes_equal": true,
+      "old_body_sha256": "2195702d710a45cd33d6a4bf8c2a86d2001f4f2100987e1943cd4d859e2970b1",
+      "new_body_sha256": "2195702d710a45cd33d6a4bf8c2a86d2001f4f2100987e1943cd4d859e2970b1",
+      "signature_and_body_equal": true,
+      "definition_sha256": "022dd0b76263bb1c3cbdc6aa4473f22b276e668550726fa6b31b7f4466702aa8"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCApplyRAS",
+      "body_bytes": 109,
+      "old_line": 1191,
+      "new_line": 1191,
+      "body_bytes_equal": true,
+      "old_body_sha256": "ecaa5c3f0c1d188ce5f2aa1e72a93c055a13ca27961380f66c8c62b71a38a3e7",
+      "new_body_sha256": "ecaa5c3f0c1d188ce5f2aa1e72a93c055a13ca27961380f66c8c62b71a38a3e7",
+      "signature_and_body_equal": true,
+      "definition_sha256": "3256a061ae31b649a21017668db876122c188ba045a365f76e4411d35bbfead0"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCAttachKSP",
+      "body_bytes": 1603,
+      "old_line": 1262,
+      "new_line": 1262,
+      "body_bytes_equal": true,
+      "old_body_sha256": "583106fd8ee14ebd5f416d5d5d977370fc1fb5d76fd207381721a2c23613657c",
+      "new_body_sha256": "583106fd8ee14ebd5f416d5d5d977370fc1fb5d76fd207381721a2c23613657c",
+      "signature_and_body_equal": true,
+      "definition_sha256": "490ffad6fb01aa6c196c69bae6c5ae0612b319321da67ef918449965aef0ca9b"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCCreate",
+      "body_bytes": 3434,
+      "old_line": 873,
+      "new_line": 873,
+      "body_bytes_equal": true,
+      "old_body_sha256": "874d83df2b16678ddc39023124fb1858d0cd497495a96756aedddd3a31a64c40",
+      "new_body_sha256": "874d83df2b16678ddc39023124fb1858d0cd497495a96756aedddd3a31a64c40",
+      "signature_and_body_equal": true,
+      "definition_sha256": "abd1721ca5694264948de61708dcd9d76fae74681dbb782445f06015422e1e32"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCDestroy",
+      "body_bytes": 1152,
+      "old_line": 1350,
+      "new_line": 1350,
+      "body_bytes_equal": true,
+      "old_body_sha256": "f26152259a805a1de63092868fc0abd676cf1be661c827f1c5c6cdd49732b08e",
+      "new_body_sha256": "f26152259a805a1de63092868fc0abd676cf1be661c827f1c5c6cdd49732b08e",
+      "signature_and_body_equal": true,
+      "definition_sha256": "f2f9461328da4aa0df5bed559462377642d7b84221fef54546d6c50b034b5fd7"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCSetMultiplicative",
+      "body_bytes": 271,
+      "old_line": 1164,
+      "new_line": 1164,
+      "body_bytes_equal": true,
+      "old_body_sha256": "d6691819b174d148a21804b2500903c2c5bbd77d07a42958ee8cc4950fb1b866",
+      "new_body_sha256": "d6691819b174d148a21804b2500903c2c5bbd77d07a42958ee8cc4950fb1b866",
+      "signature_and_body_equal": true,
+      "definition_sha256": "8ff8e9624c4224eac34cd30ab58f02b958112a30bec5bd9df6c1a23ac23a4ade"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCSetTimeStep",
+      "body_bytes": 912,
+      "old_line": 423,
+      "new_line": 423,
+      "body_bytes_equal": true,
+      "old_body_sha256": "53e663b9c36384e2b264d3742a885782553bccc88eb0c3437f40d55440c44cbb",
+      "new_body_sha256": "53e663b9c36384e2b264d3742a885782553bccc88eb0c3437f40d55440c44cbb",
+      "signature_and_body_equal": true,
+      "definition_sha256": "c8a1ad8f6209dc64321f116b76be26051ebf46f946462deeaa58c2f2a3f19747"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCSetUp",
+      "body_bytes": 764,
+      "old_line": 1141,
+      "new_line": 1141,
+      "body_bytes_equal": true,
+      "old_body_sha256": "23e9bd4fc0cdde51268fd3fd50945872a0cc9396018634d161ec3c676a9be0e7",
+      "new_body_sha256": "23e9bd4fc0cdde51268fd3fd50945872a0cc9396018634d161ec3c676a9be0e7",
+      "signature_and_body_equal": true,
+      "definition_sha256": "f1d01b18a7fbf8217b3c922c7d780fd38fd76234181634f15719651e96a625e2"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CenterlinePCSetupTransfer",
+      "body_bytes": 7794,
+      "old_line": 931,
+      "new_line": 931,
+      "body_bytes_equal": true,
+      "old_body_sha256": "d0fc37beb6a415afaff322fbe535fbaa615b686a9cccb0875c44177d44883d9e",
+      "new_body_sha256": "d0fc37beb6a415afaff322fbe535fbaa615b686a9cccb0875c44177d44883d9e",
+      "signature_and_body_equal": true,
+      "definition_sha256": "9a43326e4b02ca7de89fd318fbaa4746c78cc21702f669d85fb3ce16ed7f0f1e"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClApplyCoarse",
+      "body_bytes": 534,
+      "old_line": 1173,
+      "new_line": 1173,
+      "body_bytes_equal": true,
+      "old_body_sha256": "c178a717f0cac05a4a510f01d45c69c04821b4d2c8623c5c73861beeb39f688f",
+      "new_body_sha256": "c178a717f0cac05a4a510f01d45c69c04821b4d2c8623c5c73861beeb39f688f",
+      "signature_and_body_equal": true,
+      "definition_sha256": "6e3bc59e3f9f161e5a47e31845d5ad32b844343feea52c244a18dcf637ccedb9"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClAssembleStokes",
+      "body_bytes": 5280,
+      "old_line": 321,
+      "new_line": 321,
+      "body_bytes_equal": true,
+      "old_body_sha256": "d36efe49d32c8bd1f29fd47011b7cc5ac356815a2adf6e75dcd8fec7727a065a",
+      "new_body_sha256": "d36efe49d32c8bd1f29fd47011b7cc5ac356815a2adf6e75dcd8fec7727a065a",
+      "signature_and_body_equal": true,
+      "definition_sha256": "7bb430bcb49efa40f8c05fbe41a186a4a203301674439361de9e1836cc537cfd"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClBoxDistance",
+      "body_bytes": 205,
+      "old_line": 483,
+      "new_line": 483,
+      "body_bytes_equal": true,
+      "old_body_sha256": "7d8fd3bdce54bc25898431d754c0dbbb3423bd04354b22901aab624571e9c669",
+      "new_body_sha256": "7d8fd3bdce54bc25898431d754c0dbbb3423bd04354b22901aab624571e9c669",
+      "signature_and_body_equal": true,
+      "definition_sha256": "a681edcaa3c1de913a360029eea32fc628de9141aff10863251e57e0771fefc6"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClBuildBins",
+      "body_bytes": 2766,
+      "old_line": 574,
+      "new_line": 574,
+      "body_bytes_equal": true,
+      "old_body_sha256": "960f06a55ca2ad8b9fcb65d1cc6bb92012bd45b99386bea9095a48e302054e8e",
+      "new_body_sha256": "960f06a55ca2ad8b9fcb65d1cc6bb92012bd45b99386bea9095a48e302054e8e",
+      "signature_and_body_equal": true,
+      "definition_sha256": "fcfb706251f9b418ccb22dc641835d7fc07e8e398068975803ac51a16ba45ade"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClBuildBounds",
+      "body_bytes": 1180,
+      "old_line": 450,
+      "new_line": 450,
+      "body_bytes_equal": true,
+      "old_body_sha256": "16e717d7e56198d112c1bb49812fc0ded5aa2f7f7b196de5cc83fe430b581009",
+      "new_body_sha256": "16e717d7e56198d112c1bb49812fc0ded5aa2f7f7b196de5cc83fe430b581009",
+      "signature_and_body_equal": true,
+      "definition_sha256": "a50ba08a27508018954aa17f48ad3a8d91ad8ddd8ac343518ee6f9bcd25bfdb5"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClBuildDofs",
+      "body_bytes": 5410,
+      "old_line": 126,
+      "new_line": 126,
+      "body_bytes_equal": true,
+      "old_body_sha256": "9f61170f8109982629f7091a7b44baac2fa0a8d0e858720c0db7797a10a508ab",
+      "new_body_sha256": "9f61170f8109982629f7091a7b44baac2fa0a8d0e858720c0db7797a10a508ab",
+      "signature_and_body_equal": true,
+      "definition_sha256": "d20647917bf99a3dc6d4c4aa8fce72e16737d224e500754fcca16d8d3a8ae295"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClBuildSearch",
+      "body_bytes": 332,
+      "old_line": 706,
+      "new_line": 706,
+      "body_bytes_equal": true,
+      "old_body_sha256": "a54ca1ad09c2989a7b30ba6000424170d629dfa0286fd40354474b48a063db38",
+      "new_body_sha256": "a54ca1ad09c2989a7b30ba6000424170d629dfa0286fd40354474b48a063db38",
+      "signature_and_body_equal": true,
+      "definition_sha256": "ada708e75c35e7e3c1b53dde8b427319fea8611afa7dfc58bc38d69d039d3519"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClLoadGraph",
+      "body_bytes": 2944,
+      "old_line": 63,
+      "new_line": 63,
+      "body_bytes_equal": true,
+      "old_body_sha256": "c4d4a367b6966bd52cae45570f19f1745fddab64f5f581edd0fd349830018c27",
+      "new_body_sha256": "c4d4a367b6966bd52cae45570f19f1745fddab64f5f581edd0fd349830018c27",
+      "signature_and_body_equal": true,
+      "definition_sha256": "320e1d08426afcc2f5e381a3604fe9a6aa74fd8c2963c2394bbd5a28bd05bdde"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClNearestSeg",
+      "body_bytes": 251,
+      "old_line": 531,
+      "new_line": 531,
+      "body_bytes_equal": true,
+      "old_body_sha256": "933abe645e56201b6bc661d10db2b3bc11966171759cf11f9a02741d63344fb2",
+      "new_body_sha256": "933abe645e56201b6bc661d10db2b3bc11966171759cf11f9a02741d63344fb2",
+      "signature_and_body_equal": true,
+      "definition_sha256": "5d339686857a867eb2c3b1c3006692f9365b7966048d8c53363780f4ac011e9e"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClNearestSegBins",
+      "body_bytes": 2088,
+      "old_line": 647,
+      "new_line": 647,
+      "body_bytes_equal": true,
+      "old_body_sha256": "1c7e1a9e4c9ec2baab3522283e5f0810094c1017afe15d68831235d89b0307bc",
+      "new_body_sha256": "1c7e1a9e4c9ec2baab3522283e5f0810094c1017afe15d68831235d89b0307bc",
+      "signature_and_body_equal": true,
+      "definition_sha256": "2b358eeac455ef266dd2b7afce92b1b002e482d31997fe840529d88617b9f428"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClSearchBounds",
+      "body_bytes": 1367,
+      "old_line": 493,
+      "new_line": 493,
+      "body_bytes_equal": true,
+      "old_body_sha256": "56e740de7a9493e45d8705e4931fedae57cec24478d368dc87ed6fcf7cffc51f",
+      "new_body_sha256": "56e740de7a9493e45d8705e4931fedae57cec24478d368dc87ed6fcf7cffc51f",
+      "signature_and_body_equal": true,
+      "definition_sha256": "16797edb042b7552a7915c00b3b3b679cb70b3c6ba9a065e3534827baa00da64"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClSegProject",
+      "body_bytes": 955,
+      "old_line": 542,
+      "new_line": 542,
+      "body_bytes_equal": true,
+      "old_body_sha256": "b6f7b466fa54b7df0cabb93e84d3ecc2a9181947c690b3409a147a716a67eef4",
+      "new_body_sha256": "b6f7b466fa54b7df0cabb93e84d3ecc2a9181947c690b3409a147a716a67eef4",
+      "signature_and_body_equal": true,
+      "definition_sha256": "49b1d326e38bd66684c6c750ebe9dd00e4f02cb0a1f30994f6cb8ee0480b9305"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClSetCoarseSolver",
+      "body_bytes": 978,
+      "old_line": 269,
+      "new_line": 269,
+      "body_bytes_equal": true,
+      "old_body_sha256": "d4e3cdc7d0203d4d79dafb10b3f0537ef87d3f613ea0fe335f149d3436c72768",
+      "new_body_sha256": "d4e3cdc7d0203d4d79dafb10b3f0537ef87d3f613ea0fe335f149d3436c72768",
+      "signature_and_body_equal": true,
+      "definition_sha256": "2806b043e4c875ebc3c28cec5120b9b96fc072da19e0603933e1ea77cc411b99"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClSetUpPostSmoother",
+      "body_bytes": 2669,
+      "old_line": 1085,
+      "new_line": 1085,
+      "body_bytes_equal": true,
+      "old_body_sha256": "fe60dffc96e5803d29c02d750bdc954fd66dde8ee28e144383c43cbab51af609",
+      "new_body_sha256": "fe60dffc96e5803d29c02d750bdc954fd66dde8ee28e144383c43cbab51af609",
+      "signature_and_body_equal": true,
+      "definition_sha256": "563a5b07e08e7cec0294c948d494e6a75595e7b8b7db2bdb388a4c7cd32d02a9"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "ClSkipLine",
+      "body_bytes": 372,
+      "old_line": 50,
+      "new_line": 50,
+      "body_bytes_equal": true,
+      "old_body_sha256": "5e957f8f265cc27b197401d264446779695f56c66354526e780214ec2787ea04",
+      "new_body_sha256": "5e957f8f265cc27b197401d264446779695f56c66354526e780214ec2787ea04",
+      "signature_and_body_equal": true,
+      "definition_sha256": "e710c95a9a7a53b1869a9cafba5d2b8a02bb45f1ef15aadb9e687388197ee5f8"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "function": "CoarseMeshPCCreate",
+      "body_bytes": 1174,
+      "old_line": 294,
+      "new_line": 294,
+      "body_bytes_equal": true,
+      "old_body_sha256": "33f5a45542784a794d30f9bc34dd5ba9210df847a89ee7dd89e6cc46fa19cbfd",
+      "new_body_sha256": "33f5a45542784a794d30f9bc34dd5ba9210df847a89ee7dd89e6cc46fa19cbfd",
+      "signature_and_body_equal": true,
+      "definition_sha256": "a13b1a7a1515e49dfe7ef001c340821f8a572168445666388c767dbffa2bd005"
+    }
+  ],
+  "other_byte_identical_files": [
+    {
+      "path": "src/fem/centerline_pc.hxx",
+      "bytes_equal": true,
+      "bytes": 1509,
+      "sha256": "53a97e8fd2c9ea8d0c05ab4bf4dbdee9df0c297617561d625bf1c576cfa2d61a"
+    },
+    {
+      "path": "src/fem/mesh_transfer.cxx",
+      "bytes_equal": true,
+      "bytes": 18319,
+      "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+    },
+    {
+      "path": "src/fem/mesh_transfer.hxx",
+      "bytes_equal": true,
+      "bytes": 356,
+      "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea"
+    },
+    {
+      "path": "src/fem/mesh_transfer_remote.cxx",
+      "bytes_equal": true,
+      "bytes": 14330,
+      "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+    },
+    {
+      "path": "src/fem/mesh_transfer_remote.hxx",
+      "bytes_equal": true,
+      "bytes": 1103,
+      "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480"
+    },
+    {
+      "path": "src/common/bc_data.cxx",
+      "bytes_equal": true,
+      "bytes": 30508,
+      "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348"
+    },
+    {
+      "path": "Makefile",
+      "bytes_equal": true,
+      "bytes": 1539,
+      "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7"
+    },
+    {
+      "path": "experiments/ddconf/manifest.json",
+      "bytes_equal": true,
+      "bytes": 5803,
+      "sha256": "2b13ae632279123a99f906602b1efc5ff926937bd42a3da9d72705b4e845aa47"
+    },
+    {
+      "path": "experiments/ddconf/manifest-large-v4.json",
+      "bytes_equal": true,
+      "bytes": 3347,
+      "sha256": "64c9fa4989401b4d407cb03757a65044bb5217077d3bd3035e8b62f310c55593"
+    }
+  ],
+  "FEM_change_explanation": {
+    "SetupDiscretization": "Collective all-cell simplex/tensor-family selection replaces rank-local DMPlexIsSimplex so empty ranks use the same FE family. Remaining coarse-copy/PC ordering unchanged.",
+    "metric_data_path": "Old volume-keyed array/static cache/isotropic fallback removed; per-level cellwise P0 tensor installed and passed through NfAux/aOff/a. Eager collective coordinate-field creation precedes any empty-cell integration early return; P1/simplex/missing-aux constraints are explicit.",
+    "mathematical_formulas": "Original StabComputeMetricCell/tau/momentum/Jacobian formulas preserved as separately audited. Correct current-cell G can change actual fine matrix/RHS and Galerkin coarse values even with unchanged assembly/PC control flow.",
+    "formula_preservation_evidence": "stabilization-aux-96649af-independent-source-followup.json"
+  },
+  "frozen_protocol": {
+    "fresh_global_free_state": "SolveNS sets new global solution Vec to zero; BenchFrozenSystem duplicates zero udot and correction. Essential boundary values are inserted through PETSc at the assembly time, so zero free state is not zero boundary velocity.",
+    "time": "dt/2",
+    "shift": "2/dt",
+    "rhs": "-F(time, initial, zero_udot)",
+    "jacobian": "TSComputeIJacobian(time, initial, zero_udot, 2/dt)",
+    "acceptance": "Frozen path does not accept a TS step or perform Newton updates; KSPSolve correction and unchanged BenchLinearEnd true-residual hook are used.",
+    "coarse_composition": "Run/SolveNS attach the same coarse/local shell; compare mode alone toggles additive then multiplicative on the same frozen matrix/RHS."
+  },
+  "BDF2_startup_protocol": {
+    "source": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/impls/bdf/bdf.c",
+      "bytes": 19643,
+      "sha256": "b5cd4f61fd7015784811165c07c07bbe0194df0c14d81a06aa2324436db93fd4"
+    },
+    "create_and_step_source": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/interface/tscreate.c",
+        "bytes": 2732,
+        "sha256": "ffe7a605f48c86a9d1ff9642fac702e2e063a522600263b25c879a9ea123a8ce",
+        "excerpts": [
+          {
+            "start": 31,
+            "end": 58,
+            "lines": [
+              "  TS t;",
+              "",
+              "  PetscFunctionBegin;",
+              "  PetscAssertPointer(ts, 2);",
+              "  PetscCall(TSInitializePackage());",
+              "",
+              "  PetscCall(PetscHeaderCreate(t, TS_CLASSID, \"TS\", \"Time stepping\", \"TS\", comm, TSDestroy, TSView));",
+              "",
+              "  /* General TS description */",
+              "  t->problem_type  = TS_NONLINEAR;",
+              "  t->equation_type = TS_EQ_UNSPECIFIED;",
+              "",
+              "  t->ptime             = 0.0;",
+              "  t->time_step         = 0.1;",
+              "  t->initial_time_step = t->time_step;",
+              "  t->max_time          = PETSC_MAX_REAL;",
+              "  t->exact_final_time  = TS_EXACTFINALTIME_UNSPECIFIED;",
+              "  t->steps             = 0;",
+              "  PetscObjectParameterSetDefault(t, max_steps, PETSC_INT_MAX);",
+              "  PetscObjectParameterSetDefault(t, run_steps, PETSC_INT_MAX);",
+              "  t->steprestart = PETSC_TRUE;",
+              "",
+              "  t->max_snes_failures = 1;",
+              "  t->max_reject        = 10;",
+              "  t->errorifstepfailed = PETSC_TRUE;",
+              "",
+              "  t->rhsjacobian.time  = PETSC_MIN_REAL;",
+              "  t->rhsjacobian.scale = 1.0;"
+            ]
+          }
+        ]
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/interface/ts.c",
+        "bytes": 225427,
+        "sha256": "6fb3fb2dd2627c61b6bdc656b8e1f2395754ee8c157e11703ae2b3ed3906d1d6",
+        "excerpts": [
+          {
+            "start": 4175,
+            "end": 4193,
+            "lines": [
+              "  if (ts->forward_solve) PetscCall(TSForwardSetUp(ts));",
+              "",
+              "  /* reset number of steps only when the step is not restarted. ARKIMEX",
+              "     restarts the step after an event. Resetting these counters in such case causes",
+              "     TSTrajectory to incorrectly save the output files",
+              "  */",
+              "  /* reset time step and iteration counters */",
+              "  if (!ts->steps) {",
+              "    ts->ksp_its           = 0;",
+              "    ts->snes_its          = 0;",
+              "    ts->num_snes_failures = 0;",
+              "    ts->reject            = 0;",
+              "    ts->steprestart       = PETSC_TRUE;",
+              "    ts->steprollback      = PETSC_FALSE;",
+              "    ts->stepresize        = PETSC_FALSE;",
+              "    ts->rhsjacobian.time  = PETSC_MIN_REAL;",
+              "  }",
+              "",
+              "  /* make sure initial time step does not overshoot final time or the next point in evaluation times */"
+            ]
+          },
+          {
+            "start": 3595,
+            "end": 3610,
+            "lines": [
+              "  ts->ptime_prev_rollback = ts->ptime_prev;",
+              "  ts->reason              = TS_CONVERGED_ITERATING;",
+              "",
+              "  PetscCall(PetscLogEventBegin(TS_Step, ts, 0, 0, 0));",
+              "  PetscUseTypeMethod(ts, step);",
+              "  PetscCall(PetscLogEventEnd(TS_Step, ts, 0, 0, 0));",
+              "",
+              "  if (ts->reason >= 0) {",
+              "    ts->ptime_prev = ptime;",
+              "    ts->steps++;",
+              "    ts->steprollback = PETSC_FALSE;",
+              "    ts->steprestart  = PETSC_FALSE;",
+              "    ts->stepresize   = PETSC_FALSE;",
+              "  }",
+              "",
+              "  if (ts->reason < 0 && ts->errorifstepfailed) {"
+            ]
+          }
+        ]
+      }
+    ],
+    "refs": [
+      "bdf.c:185-215",
+      "bdf.c:218-243",
+      "bdf.c:248-302",
+      "tscreate.c:43-51",
+      "ts.c:4182-4189",
+      "ts.c:3603-3607"
+    ],
+    "conditions": [
+      "Fresh TS time zero; no replay/restart-loaded state or user time override.",
+      "Order2 BDF, fixed positive dt, adapt none.",
+      "Exactly three accepted full steps, zero rejections, no extra events/rollbacks/restarts/SNES failures.",
+      "External reviewed controller must explicitly request three steps; controlled profile default is one."
+    ],
+    "expected_SNESSolve_invocations": 4,
+    "invocation_times_over_dt": [
+      "1/2",
+      "1",
+      "2",
+      "3"
+    ],
+    "accepted_times_over_dt": [
+      "1",
+      "2",
+      "3"
+    ],
+    "exact_derived_startup_coefficients": [
+      {
+        "time_over_dt": "1/2",
+        "history_times_over_dt": [
+          "1/2",
+          "0"
+        ],
+        "derivative_weights_times_dt": [
+          "2",
+          "-2"
+        ],
+        "shift_times_dt": "2"
+      },
+      {
+        "time_over_dt": "1",
+        "history_times_over_dt": [
+          "1",
+          "0",
+          "1/2"
+        ],
+        "derivative_weights_times_dt": [
+          "3",
+          "1",
+          "-4"
+        ],
+        "shift_times_dt": "3"
+      },
+      {
+        "time_over_dt": "2",
+        "history_times_over_dt": [
+          "2",
+          "1",
+          "0"
+        ],
+        "derivative_weights_times_dt": [
+          "3/2",
+          "-2",
+          "1/2"
+        ],
+        "shift_times_dt": "3/2"
+      },
+      {
+        "time_over_dt": "3",
+        "history_times_over_dt": [
+          "3",
+          "2",
+          "1"
+        ],
+        "derivative_weights_times_dt": [
+          "3/2",
+          "-2",
+          "1/2"
+        ],
+        "shift_times_dt": "3/2"
+      }
+    ],
+    "counting_limit": "Four nonlinear solve invocations is not four Newton iterations or four KSP solves; TSGetSNESIterations and TSGetKSPIterations are accumulated iteration totals."
+  },
+  "coarse_local_policy": {
+    "coarse_solver_source_default": "ClSetCoarseSolver creates PREONLY+LU, explicitly MUMPS by default, prefix coarse_; KSPSetFromOptions allows recorded overrides.",
+    "bench_composition_default": "ProcessOptions chooses multiplicative for active bench phases, additive when bench is off; explicit options can override.",
+    "centerline_operator_default": "CenterlinePCCreate starts with zero-initialized galerkin=false (1D Stokes) unless requested; CoarseMeshPCCreate explicitly selects Galerkin E^T P E. Both default coarse weight one.",
+    "additive": "local PC(x) plus weighted coarse correction of x.",
+    "multiplicative": "local pre-apply -> current-matrix residual -> coarse correction -> residual -> local post-apply; optional independent post ASM must match subdomains.",
+    "setup": "Shell forwards current operators to inner/post on each setup; Galerkin rebuild and coarse solver setup unchanged.",
+    "actual_policy_limit": "Source defaults do not establish an actual run's solver/factor choice. Options and PETSc/runtime evidence must be checked separately."
+  },
+  "controlled_profile_options": {
+    "-physics": "ns",
+    "-nu": "0.03",
+    "-dt": "0.001",
+    "-outlet_bc": "rc",
+    "-outlet_wk_consistent_jacobian": true,
+    "-outlet_wk_pv": "0",
+    "-petscpartitioner_type": "parmetis",
+    "-dm_plex_hash_location": true,
+    "-mesh_fine_overlap": "1",
+    "-mesh_coarse_overlap": "1",
+    "-vel_petscspace_degree": "1",
+    "-pres_petscspace_degree": "1",
+    "-stabilization": true,
+    "-ts_type": "bdf",
+    "-ts_bdf_order": "2",
+    "-ts_adapt_type": "none",
+    "-ts_max_steps": "1",
+    "-ts_max_snes_failures": "1",
+    "-ts_max_step_rejections": "0",
+    "-ts_monitor": true,
+    "-ts_converged_reason": true,
+    "-snes_type": "newtonls",
+    "-snes_rtol": "1e-4",
+    "-snes_atol": "1e-6",
+    "-snes_stol": "0",
+    "-snes_max_it": "20",
+    "-snes_monitor_short": true,
+    "-snes_converged_reason": true,
+    "-ksp_type": "gmres",
+    "-ksp_pc_side": "right",
+    "-ksp_gmres_restart": "30",
+    "-ksp_rtol": "1e-4",
+    "-ksp_atol": "1e-6",
+    "-ksp_max_it": "600",
+    "-ksp_converged_reason": true,
+    "-pc_type": "asm",
+    "-pc_asm_type": "restrict",
+    "-pc_asm_dm_subdomains": true,
+    "-sub_ksp_type": "preonly",
+    "-sub_pc_type": "ilu",
+    "-sub_pc_factor_levels": "1",
+    "-sub_pc_factor_shift_type": "nonzero"
+  },
+  "existing_PETSc_identity_support": {
+    "audit": "stabilization-aux-966-independent-actual-audit-002.json",
+    "bytes": 56239,
+    "sha256": "f5f97815c894cc60af9010709f01c30ecfdc12ae05a8b32c5af069d640376493",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "scope": "Previously audited build/current dependency fingerprints and main helper final launch identity at P1/P2/P4; not a new PDE result."
+  },
+  "limits": [
+    "No claim that all FEM is unchanged or that old and corrected numerical matrices/RHS are equal.",
+    "Frozen timing/state and unchanged PC composition do not prove production Jacobian correctness.",
+    "Three accepted steps must still be observed exactly, rejected zero and final time .003 under dt=.001; all SNES/TS reasons and every KSP original true-residual target require actual logs.",
+    "No new scheduler job or native status polling; actual production J/RHS/TS and large PDE remain separate gates."
+  ],
+  "independent_script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-previews\\review-f623-protocol.py",
+    "sha256": "be2ee42bfe85fb9237dec3a20834144a9cd1881a7aacf14a5af6a38c27e7d294"
+  }
+}

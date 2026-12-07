@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stream_prepare_resource_failure_audit",
+  "job_id": "2183009",
+  "observed_utc": "2026-11-19T16:58:46.677305+00:00",
+  "scope": "Native allocation/bootstrap resource evidence and pre-oracle controller failure only; not large import/scaling evidence",
+  "submission": {
+    "file": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/submission.json",
+      "bytes": 2678,
+      "sha256": "cd372c6399e23c63fe944490310f1e431e2eb2b0f5cf1566016f2437a4b2032f"
+    },
+    "requested_ranks": 1,
+    "requested_nodes": 1,
+    "reserved_cores_per_rank": 16,
+    "memory_mb_per_rank": 262144,
+    "exclusive": true,
+    "submission_command": [
+      "dsub",
+      "-n",
+      "ddconf37mstream",
+      "-q",
+      "q_hpcapp",
+      "--mpi",
+      "hmpi",
+      "-N",
+      "1",
+      "-R",
+      "core=16,mem=262144MB",
+      "-nn",
+      "1",
+      "-rpn",
+      "1",
+      "-T",
+      "21600",
+      "--cwd",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/ns-exo",
+      "-oo",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/scheduler.log",
+      "--exclusive",
+      "job",
+      "bash",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/job.sh"
+    ]
+  },
+  "allocation_entry": {
+    "file": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/allocation-entry/cn12052-62650.json",
+      "bytes": 2614,
+      "sha256": "2df50b569e4154659ba1024110e8a316fb27c2d41e8f333152ca2a0dde20d9d9"
+    },
+    "host": "cn12052",
+    "pid": 62650,
+    "cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "scheduler_environment": {
+      "CCS_JOB_ID": "2183009",
+      "CCS_ALLOC_FILE": "/opt/batch/agent/work/container_2183009_rg0_00000000_e01/2183009_allocfile",
+      "DONAU_AFFINITY_FILE": null,
+      "CCS_REPLICA_ID": null,
+      "CCS_TASK_ID": null,
+      "CCS_STEP_ID": null,
+      "SLURM_JOB_ID": null,
+      "SLURM_PROCID": null
+    },
+    "process_context": {
+      "status_masks": {
+        "Cpus_allowed_list": "0-15",
+        "Mems_allowed_list": "0-31"
+      },
+      "cgroup": "13:rdma:/\n12:pids:/system.slice/batch-agent.service\n11:devices:/system.slice/batch-agent.service\n10:files:/\n9:blkio:/\n8:memory:/batch/container_2183009_rg0_00000000_e01\n7:hugetlb:/\n6:perf_event:/\n5:freezer:/batch/container_2183009_rg0_00000000_e01\n4:cpu,cpuacct:/batch/container_2183009_rg0_00000000_e01\n3:cpuset:/batch/container_2183009_rg0_00000000_e01\n2:net_cls,net_prio:/\n1:name=systemd:/system.slice/batch-agent.service\n",
+      "cpuset_files": {},
+      "cgroup_mounts": [
+        {
+          "type": "cgroup",
+          "root": "/",
+          "mount": "/sys/fs/cgroup/cpuset"
+        }
+      ],
+      "cpuset_read_errors": {
+        "/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.cpus.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.cpus.effective'",
+        "/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.effective_cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.effective_cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.mems.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.mems.effective'",
+        "/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.effective_mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.effective_mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2183009_rg0_00000000_e01/cpuset.mems'"
+      }
+    }
+  },
+  "resource_guard": {
+    "file": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/stream-proof/prepare-001/resource-guard.json",
+      "bytes": 1055,
+      "sha256": "2e6515aa84680b89aaea4ad8698dfad639e033f67742c055233b42016235d95d"
+    },
+    "passed": true,
+    "parent_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "memory_snapshot": {
+      "MemTotal": 606664724480,
+      "MemAvailable": 567721709568
+    },
+    "requested_memory_bytes": 274877906944,
+    "available_bytes": 328493571825664,
+    "scratch_cap_bytes": 1099511627776,
+    "cgroup_memory_limit_status": "unknown"
+  },
+  "resource_snapshot": {
+    "file": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/controls/prepare-resource.json",
+      "bytes": 77523,
+      "sha256": "e96f872348cb29fd3fa344701b601b0640ebe833481d1048b3393031a474ddd5"
+    },
+    "source_commit": "f65143dbdcddb19e73a465edff03b96a4fbe7704",
+    "source_status": ""
+  },
+  "failure": {
+    "file": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/stream-proof/prepare-001/controller-failure.json",
+      "bytes": 119,
+      "sha256": "df12b8953615626e60dba9893f26ec2511b12444067a40b8d6029a5920416e3d"
+    },
+    "passed": false,
+    "error": "Scratch tree contains a symlink",
+    "scheduler_log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/scheduler.log",
+      "bytes": 363,
+      "sha256": "c6b399a456e55874ada2fc017f950f215072f6bfe573e3f5f87b2e7e2070f5f2"
+    }
+  },
+  "progress": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v7-20261120/stream-proof/prepare-001/controller-progress.jsonl",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "code_path_evidence": {
+    "oracle_command_exists": false,
+    "oracle_output_directory_exists": false,
+    "controller_progress_bytes": 0,
+    "any_step_execution_receipt": false
+  },
+  "links": {
+    "count": 60,
+    "examples": [
+      "ns-exo/cases/boundary/cl-paper/mesh.e",
+      "ns-exo/cases/boundary/cl-paper/outlets.csv",
+      "ns-exo/cases/boundary/round-tube/mesh.exo"
+    ],
+    "scope": "Existing frozen repository input/recipe links, not generated payload links."
+  },
+  "ccs_allocation_file_contents_retained": false,
+  "limitations": [
+    "CCS_ALLOC_FILE path is retained by allocation entry; its compute-node-local contents were not copied before this pre-oracle failure. No post-allocation compute-node access was attempted.",
+    "/proc effective CPU mask was 0-15 and job cgroup matched, but raw cpuset cgroup files were permission denied; kernel memory cap remains unknown.",
+    "MemAvailable is a one-node snapshot, not an observed solver memory requirement.",
+    "Failure occurred before source oracle/Exodus conversion/MPI work, and is not a mesh or transport result."
+  ],
+  "native_djob": {
+    "file": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\stream-prepare-2183009-native-djob.txt",
+      "bytes": 8340,
+      "sha256": "7d6bf13371b762324787635b497db5ed0ce60948d21a8da381bc280cb355d21c"
+    },
+    "command": [
+      "djob",
+      "-l",
+      "2183009"
+    ],
+    "state": "FAILED",
+    "job_exit_code": 1,
+    "system_exit_code": 10001,
+    "replica": 1,
+    "nodes": 1,
+    "alloc_cpu": 16,
+    "alloc_mem_mb": 262144,
+    "requested_affinity": "core[count=16]",
+    "exclusive": true,
+    "exec_node": "cn12052",
+    "timeout_seconds": 21600
+  },
+  "checks": {
+    "native_replica_one_core16": true,
+    "native_memory256GiB": true,
+    "entry_affinity16_matches_guard": true,
+    "job_cgroup_identity_present": true,
+    "guard_passed": true,
+    "no_oracle_started": true
+  },
+  "passed": false,
+  "status": "controller_failed_before_oracle",
+  "allocation_resource_checks_passed": true
+}

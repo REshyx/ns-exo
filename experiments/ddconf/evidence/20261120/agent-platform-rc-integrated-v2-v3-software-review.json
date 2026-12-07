@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_integrated_software_build_archive_review",
+  "scope": "independent original-byte metadata closure of isolated v2/v3 software attempts; no numerical acceptance",
+  "passed": true,
+  "created_utc": "2026-11-20T07:22:59.467477+00:00",
+  "attempts": [
+    {
+      "version": "v2",
+      "scope": "isolated j2 FEM software compilation and local-owned-process utilities only",
+      "source_commit": "ac773dcbd44c4599cb1da8aac73015584725901d",
+      "dev_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/ns-exo",
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/ns-exo/build/ddconf-build.json",
+        "bytes": 7870,
+        "sha256": "5dcea3a08de65ba4561bc45296e27ac83d496ac7e827d7dfdb3eb639eb294e35"
+      },
+      "compile_command": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/controls/compile-command.json",
+        "bytes": 1355,
+        "sha256": "7d37bc56776c16faa391813e52dae469d82b86046ba6eac0135a211f4b543143"
+      },
+      "compile_execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/controls/compile-execution.json",
+        "bytes": 13811,
+        "sha256": "6e57e3ad1a1a3ff99f8a4792eefe9649ef3b33bd8fcc98d4f917766d0e1140d2"
+      },
+      "compile_summary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/controls/compile-summary.json",
+        "bytes": 16028,
+        "sha256": "99f8628d880419c8f80c3ad35ed0e24e50f91ac59b56bd02bd04afdf188dcec5"
+      },
+      "compile_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/controls/compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "execution_passed": false,
+      "execution_exit_code": null,
+      "execution_error": "ProcessLookupError: [Errno 3] No such process: '/proc/4088216/task'",
+      "execution_wall_seconds": 11.467199611943215,
+      "execution_deadline_seconds": 650,
+      "owned_cleanup_passed": true,
+      "remaining_running": [],
+      "build_passed": false,
+      "build_status": "running",
+      "source_before": {
+        "commit": "ac773dcbd44c4599cb1da8aac73015584725901d",
+        "branch": "codex/ddconf-rc-integrated-build-v2",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "source_after": null,
+      "numerical_source_before": "36c85da02e15fda104bf94119394e59ceac1cfe07912635bbb0b7911dc17d53a",
+      "numerical_source_after": null,
+      "binary_identity_from_receipt": null,
+      "physical_binary_presence_independently_inspected": false,
+      "profile_after": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "bytes": 3602,
+        "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+      },
+      "new_MPI_launches": 0,
+      "new_native_submissions": 0,
+      "new_scheduler_queries": 0,
+      "new_RC_tuple_qualified": false,
+      "PDE_qualified": false,
+      "performance_qualified": false,
+      "failure_origin": "orchestration_owned_process_task_scan_ESRCH",
+      "compiler_diagnostic_failure_proved": false,
+      "classification": "Failed orchestration/ownership tracking interrupted compile; no closed software receipt; physical binary existence unknown"
+    },
+    {
+      "version": "v3",
+      "scope": "isolated j2 FEM software compilation and local-owned-process utilities only",
+      "source_commit": "e14faf1e2f041680a460f0a4bc4d63afaff40e3d",
+      "dev_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/ns-exo",
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/ns-exo/build/ddconf-build.json",
+        "bytes": 22168,
+        "sha256": "402087c14acf1bbb4417d776a77138e5f1b8443d5d47182e6762261476319938"
+      },
+      "compile_command": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/controls/compile-command.json",
+        "bytes": 1355,
+        "sha256": "570c754493b70e842e0159640d80ba5158640b4fd24e0a5cb0b58dd64accd5da"
+      },
+      "compile_execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/controls/compile-execution.json",
+        "bytes": 22054,
+        "sha256": "82854bc3cb3cbd5f5892b37a30c9f9e0d64ab65e44cf2ee52aefc87a001bb961"
+      },
+      "compile_summary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/controls/compile-summary.json",
+        "bytes": 26486,
+        "sha256": "f68a4068af1ebc08b837d27aafd77d35c39676b2dea526f50c5e08570bec32a1"
+      },
+      "compile_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/controls/compile.log",
+        "bytes": 148,
+        "sha256": "0cbd64c4e076bb5f046033e9e99b9ec544f28cc2fc2e771a7524ed71bee7da91"
+      },
+      "execution_passed": true,
+      "execution_exit_code": 0,
+      "execution_error": null,
+      "execution_wall_seconds": 25.071812459966168,
+      "execution_deadline_seconds": 650,
+      "owned_cleanup_passed": true,
+      "remaining_running": [],
+      "build_passed": true,
+      "build_status": "passed",
+      "source_before": {
+        "commit": "e14faf1e2f041680a460f0a4bc4d63afaff40e3d",
+        "branch": "codex/ddconf-rc-integrated-build-v3",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "source_after": {
+        "commit": "e14faf1e2f041680a460f0a4bc4d63afaff40e3d",
+        "branch": "codex/ddconf-rc-integrated-build-v3",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "numerical_source_before": "36c85da02e15fda104bf94119394e59ceac1cfe07912635bbb0b7911dc17d53a",
+      "numerical_source_after": "36c85da02e15fda104bf94119394e59ceac1cfe07912635bbb0b7911dc17d53a",
+      "binary_identity_from_receipt": {
+        "path": "ns_fem",
+        "sha256": "b3da0cd2ff57948e9b39f5780c1edb1d378ee092a1fba7483faf49ab7eb10be6",
+        "bytes": 714920
+      },
+      "physical_binary_presence_independently_inspected": false,
+      "profile_after": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "bytes": 3602,
+        "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+      },
+      "new_MPI_launches": 0,
+      "new_native_submissions": 0,
+      "new_scheduler_queries": 0,
+      "new_RC_tuple_qualified": false,
+      "PDE_qualified": false,
+      "performance_qualified": false,
+      "classification": "Software build PASS for e14/NUM36c only; no generic/geometry/BC/PDE qualification",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "owned_processes_source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+        "bytes": 5271,
+        "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+      },
+      "actual_common_source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_common.py",
+        "bytes": 23035,
+        "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+      },
+      "race_controls": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/ns-exo/build/owned-process-race-check.json",
+        "bytes": 4147,
+        "sha256": "68ae8002f841090063b66a0a7036ddb2979512fa092b15ee1b8b8449e9462f5b"
+      },
+      "race_execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v3-dev-20261120/controls/race-execution.json",
+        "bytes": 1842,
+        "sha256": "26bbb3ee7ccb84df98dc5bc9584e5d2fe04ab4988cf8fdb8dbda1ea4deb5906c"
+      },
+      "actual_ARM_race_controls": 24,
+      "actual_local_owned_cleanup_executions": 2,
+      "remote_numerical_exit_verified": false
+    }
+  ],
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-integrated-v2-v3-software-audit-001\\archive-index.json",
+      "bytes": 28004,
+      "sha256": "69da3a453e9564e111b48205e7e8765df94e2f031fe37ce6ef244bf2ee5f799a"
+    },
+    "raw_closed_tar": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-integrated-v2-v3-software-audit-001\\raw-closed.tar.gz",
+      "bytes": 20113,
+      "sha256": "e6b63c4faf376b2b7f253827686a880367c1fa2cd971be7247f7f95fefb53adf"
+    },
+    "files": 50,
+    "bytes": 153380,
+    "all_SHA_verified": true,
+    "remote_capture": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-integrated-v2-v3-software-audit-001\\remote-capture.json",
+      "bytes": 11438,
+      "sha256": "d562be9460a387e6789bba9d4f61cb7c96999b8ce53beac5ac97dd83c8d4195a"
+    },
+    "missing_remote": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v2-dev-20261120/ns-exo/build/owned-process-race-check.json",
+        "reason": "absent; no binary existence inference"
+      }
+    ],
+    "collector_source": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\collect_rc_integrated_software_001.py",
+      "bytes": 5187,
+      "sha256": "ab03d09a2bb293b2b1b5b96b33ad023ae5d1b76bb88d50e8bc6bfb62d81ae56b"
+    },
+    "origin_scope": "Remote originals means exact already-existing file bytes; does not assert which wrapper produced JSON. Existing root-local copies/postmortems remain separately labelled."
+  },
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "binary_or_library_payloads_read": false,
+  "large_mesh_inputs_read": false,
+  "all_old_attempts_preserved": true,
+  "v2_promoted": false,
+  "v3_new_861_4527_tuple_qualified": false,
+  "new_cohort_qualification_granted": false,
+  "limitations": [
+    "v2 ESRCH came from orchestration/owned task discovery, not a demonstrated C++ compiler diagnosis.",
+    "The v2 running receipt is incomplete; absent executable metadata does not prove no physical binary existed.",
+    "v3 is compile-only for e14/NUM36c. New shared4527/project861 and subsequent source tuples require fresh builds and independent actual gates.",
+    "Existing logs/receipts were copied without changing old source or failure status. No binary or library payload was rehashed for this archive.",
+    "The ARM race fixture executed bounded local non-MPI descendants; it is not a compute allocation, numerical or scaling experiment."
+  ]
+}

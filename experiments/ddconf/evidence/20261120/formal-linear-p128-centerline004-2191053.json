@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_formal_p128_centerline004_closed_result",
+  "job_id": "2191053",
+  "status": "passed",
+  "scope": "Single frozen linear formal solve, original baseline source4c/NUMf623; no transient steps or candidate RC v4 qualification",
+  "source": {
+    "commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "numerical_source": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6"
+  },
+  "native": {
+    "state": "SUCCEEDED",
+    "job_exit_code": 0,
+    "system_exit_code": 0,
+    "actual_host": "cn19540",
+    "start_utc": "2026-11-20T09:25:01Z",
+    "end_utc": "2026-11-20T11:51:37Z"
+  },
+  "acceptance": {
+    "passed": true,
+    "performance_qualified": true,
+    "numerical_and_original_evidence_acceptance": true,
+    "runtime_contract_passed": true,
+    "classification": "accepted_requested_scope"
+  },
+  "metrics": {
+    "fine_cells": 37563960,
+    "free_dofs": 23151328,
+    "coarse_1d_dofs": 7665,
+    "ready_setup_s": 764.217792343,
+    "first_IJacobian_window_s": 7532.5,
+    "full_system_assembly_s": 7566.681143418,
+    "linear_solve_s": 231.613796431,
+    "complete_frozen_s": 285.663275609,
+    "public_solver_process_s": 8690.414966196055,
+    "outer_main_command_s": 8761.754737867042,
+    "iterations": 48,
+    "reason": "CONVERGED_RTOL",
+    "true_residual": 3.6914537908948415e-05,
+    "target": 4.0588483525900625e-05,
+    "true_relative": 9.094830528810529e-05,
+    "max_rank_hwm_complete_bytes": 2461323264,
+    "sum_rank_hwm_complete_bytes": 295390343168
+  },
+  "references": {
+    "canonical_runtime": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/runtime-evidence/linear-p128-centerline-004/runtime-execution.json",
+      "bytes": 2583,
+      "sha256": "761a328de7dea64730025a86c61ce1cfbcacb9a9ac71b5d12b8609feb0106dba"
+    },
+    "one_shot_final": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-monitor-2191053/finalize-001.json",
+      "bytes": 32255,
+      "sha256": "9e7b840ac0b2862c7fd192bcb8f8e67bf7faa604292718aa8f7630d0087a8487"
+    },
+    "native_terminal": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-monitor-2191053/native-000146.stdout",
+      "bytes": 4294,
+      "sha256": "4619b54032dc8061f62a80a4822da34da217312e9e38bbab627854741e20aebf"
+    },
+    "controller_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/execution/solver-execution.json",
+      "bytes": 86030,
+      "sha256": "1ce3093c2e8fe70af80202676d9d4c228f82e062c085278a02479f2411d8cf7a"
+    },
+    "public_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004/result.json",
+      "bytes": 1404109,
+      "sha256": "768a29f1525e9e987ce7cb6f1bf80826b8ac9047ba1c0861045fbd2828dd2640"
+    },
+    "public_run": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004/run.json",
+      "bytes": 49390,
+      "sha256": "0d2c4b8d78419a153813c8ae652347e6aead67631cec33633fba45fb2b05ff40"
+    },
+    "public_solve_log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004/solve.log",
+      "bytes": 59619,
+      "sha256": "7e2e8b84ff6d5a28847e55f3fc365d9781f7c7b611800c4d451dd2e57bcc1c03"
+    },
+    "public_launch": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004/launch-evidence.json",
+      "bytes": 1235105,
+      "sha256": "cb43d1480c4f70cd6e770304da0f2c75ae9ce21b68ef284d25ad07321bcc1651"
+    },
+    "preparation": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/preparation.json",
+      "bytes": 52376,
+      "sha256": "ab10160ad23162d1ed1eba28c0d4cbd1368947e1db65646ab464d9a3602e0b07"
+    }
+  },
+  "original_final_plan": {
+    "bytes": 66034,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p128-time-budget-001/final-audit-plan.json",
+    "sha256": "c633c9c0fe18f65c53ba6680e06ad3cb19904a75c677ada786300d52a5cc7c1f"
+  },
+  "independent_local_arithmetic": {
+    "BENCH_linear_records": 1,
+    "original_RTOL": 0.0001,
+    "recomputed_target": 4.0588483525900625e-05,
+    "true_residual": 3.6914537908948415e-05,
+    "within_original_target": true,
+    "accepted_TS_steps": 0,
+    "scope": "Direct archived solve.log arithmetic only; original frozen runtime/numeric gate remains authoritative"
+  },
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p128-centerline004-actual-monitor-001\\proof-resolution-index.json",
+      "bytes": 535891,
+      "sha256": "8eff6297f997ff40c1c5655fed8c675ca437c13b05bdec32ee88211db06ff6df"
+    },
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p128-centerline004-actual-monitor-001\\centerline-closed-001\\hash-index.json",
+      "bytes": 380084,
+      "sha256": "8cd185d8c0343c59fcabc98f46642709431cbdc9fa7d4088f323f723d12de855"
+    },
+    "archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\formal-linear-p128-centerline004-actual-monitor-001\\centerline-closed-001.tar.gz",
+      "bytes": 745642,
+      "sha256": "7aac68359f6fb4654a58e3d25bd9d198d0bb932c0ea7812f5cf91f092e98c5f0"
+    },
+    "files": 920,
+    "raw_bytes": 13802078,
+    "all_original_SHA_verified": true
+  },
+  "scope_limits": [
+    "One formal frozen linear, not TS3 or a repeat distribution",
+    "No new qualification for RC candidate v4 source",
+    "Assembly includes unsegmented FEM/RC work; no timing attribution from the quiet interval",
+    "Timing is this cn19540 run. Shared storage overlaps and other jobs remain distinct observations."
+  ],
+  "new_scheduler_queries_during_closure": 0,
+  "new_MPI_or_submissions_during_closure": 0
+}

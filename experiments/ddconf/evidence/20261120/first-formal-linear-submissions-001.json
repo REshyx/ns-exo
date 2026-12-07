@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_root_first_formal_linear_submission_wave",
+  "scope": "Actual independent submissions and pre-main failure boundary; no large numerical success accepted by this record.",
+  "common_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+  "common_manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+  "frozen_plan_sha256": "118ae6ac1c39cbe6fd20c75b6aedddc3ef47984e19c94a17d252527ce56f8d22",
+  "actual_large_PDE_success": false,
+  "first_pass_setup_may_share_DTFS": true,
+  "runs": [
+    {
+      "id": "linear-p128-ras-001",
+      "native_job": "2187146",
+      "submitted_utc": "2026-11-20T02:25:50.675964+00:00",
+      "submission_sha256": "d26c73e7caa8560053d73ebbf619584b643d2552fac00a23d683e90235a1d6fa",
+      "root_review_sha256": "c820c36d33c65e94013f221a5cd293a19d12528e61ab12416d1910ba1a9f5d4d",
+      "root_observer_execution_sha256": "173619bc35a2ec027f99fc6e1520dde24af0e56ce23a98ca0c96c96ccec6e525",
+      "observer_passed": true,
+      "status_at_record": "main_running_construction_completed_linear_not_yet_accepted"
+    },
+    {
+      "id": "linear-p128-centerline-001",
+      "native_job": "2187172",
+      "submitted_utc": "2026-11-20T02:29:03.941649+00:00",
+      "submission_sha256": "f74b6d99249b50270d637e53e7fa2125d5ffeb24ca577ac9fa1611368d85bcb2",
+      "root_review_sha256": "2f4b3d189c5476bfdbff2f7bcd2b0751c3203b046b55f6cbf2aec6497579594e",
+      "root_observer_execution_sha256": "fc3159d99824d104a1c64cee7c4e6bc2b9a60108d3fd88478389efe6c2071c60",
+      "observer_passed": true,
+      "status_at_record": "main_running_not_numerically_accepted"
+    },
+    {
+      "id": "linear-p128-hand-001",
+      "native_job": "2187175",
+      "submitted_utc": "2026-11-20T02:29:30.246336+00:00",
+      "submission_sha256": "dc469a8c9637cbd69c219dbadb1869b298fa4de2ff21eecf9708c95d2eede646",
+      "root_review_sha256": "eeaab6b2a891571a969cb5ec148245799d5f2170ffb51b72129dadbb58000680",
+      "root_observer_execution_sha256": "c932ed5f597a058f39e16755d19cd9d2c058a90d3b65d9a7645f13c0bbf61c9f",
+      "observer_passed": true,
+      "status_at_record": "original_failed_before_public_main",
+      "native_state": "FAILED",
+      "native_exit_code": 10001,
+      "native_job_exit_code": 1,
+      "public_solver_launched": false,
+      "original_hardware_producer_qualified": true,
+      "runtime_startup_records": 128,
+      "runtime_sample_envelopes": 256,
+      "runtime_time_windows": 2,
+      "rejection": "Frozen consumer requires exactly P runtime envelopes and rejects complete multiple-window representation.",
+      "original_failed_finalize_sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c",
+      "readonly_diagnostic_sha256": "e3e9e6a3135814064634a221d53eefbeeaf3fd5c9d2cea8be5b39a4cb0350c60",
+      "failure_relabelled_success": false,
+      "future_fix_scope": "New immutable runtime consumer must validate every envelope/sample; retain this failure and use an explicit new attempt ID."
+    }
+  ],
+  "observer_pre_request_wait_seconds": 300,
+  "compute_native_observation_wait_seconds": 90,
+  "original_physics_or_tolerances_changed": false,
+  "automatic_resubmissions": 0
+}

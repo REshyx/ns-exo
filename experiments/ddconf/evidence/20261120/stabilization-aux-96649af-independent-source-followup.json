@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabilization_aux_independent_coordinate_field_source_followup",
+  "passed": true,
+  "scope": "source-only exact formula preservation and callback forwarding; no PETSc/MPI/PDE execution",
+  "review_clone": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke",
+  "review_head": "96649af8be69989f41684aa2c0ff38550fab495f",
+  "working_source_differs_from_head": false,
+  "legacy_commit": "96175f85fc7ac622962c293b51baa8182b64e1e7",
+  "legacy_source": {
+    "bytes": 234106,
+    "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8"
+  },
+  "review_source": {
+    "path": "src/fem/ns_exo_overlap_test.cxx",
+    "bytes": 238205,
+    "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf"
+  },
+  "checks": [
+    {
+      "function": "StabComputeMetricCell",
+      "line": 1015,
+      "body_bytes_equal": true,
+      "body_sha256": "484f1031aa58788c2601570cf040f0ef21fde22f7decebbe39a0c74ee3ec2bff"
+    },
+    {
+      "function": "ComputeTauM",
+      "line": 1137,
+      "body_bytes_equal": true,
+      "body_sha256": "891eac8f9ed741e48b4c75aeba6c33b162372be524a4e7a4adaf98163c3ec0c5"
+    },
+    {
+      "function": "ComputeTauC",
+      "line": 1158,
+      "body_bytes_equal": true,
+      "body_sha256": "0f2cb6918009185cf9f83b1b75b6324152ab17eb091fc6e4c970fbf92e52e7ae"
+    },
+    {
+      "function": "StabComputeTauDeriv",
+      "line": 1169,
+      "body_bytes_equal": true,
+      "body_sha256": "740f7cbe75281400e7a65bbcb5093d10a016e8759f320431f09e91a8cc52e110"
+    },
+    {
+      "function": "StabComputeMomentumResidual",
+      "line": 1227,
+      "body_bytes_equal": true,
+      "body_sha256": "95e8891010496936d927684da03ccc1b0bc5b59ad8ce61fec1f3b9e4d87fd7f3"
+    },
+    {
+      "function": "f1_stab_momentum_u",
+      "line": 1254,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "f1_stab_continuity_p",
+      "line": 1266,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "f1_stab_graddiv_u",
+      "line": 1276,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "g2_stab_uu",
+      "line": 1290,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "g3_stab_uu",
+      "line": 1317,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "g3_stab_up",
+      "line": 1336,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "g2_stab_pu",
+      "line": 1347,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "g3_stab_pu",
+      "line": 1364,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "g3_stab_pp",
+      "line": 1376,
+      "body_equal_after_only_aux_argument_removal": true,
+      "aux_forward_calls": 1
+    },
+    {
+      "function": "StabUpdateState",
+      "line": 1238,
+      "body_equal_after_only_lookup_replacement": true
+    }
+  ],
+  "lookup_checks": {
+    "line": 1123,
+    "no_volume_identity": true,
+    "aux_required": true,
+    "finite_required": true
+  },
+  "script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-previews\\review-stab-aux-source.py",
+    "sha256": "9324f1cfaa630ccd5cf2631e8cae3d06dfc8a1ba7830fce053491d5adb5f02f4"
+  },
+  "limits": [
+    "An unchanged formula does not prove the new auxiliary section/FE is evaluated correctly.",
+    "Runtime callback, ghost, empty-rank and fine/coarse behavior require separate actual PETSc probes.",
+    "Earlier frozen-source algebraic residual gates do not validate the old volume-keyed metric."
+  ],
+  "actual_compute_execution": false,
+  "status": "source_review_passed_new_runtime_gate_pending",
+  "blocking_source_findings": [],
+  "previous_source_review": "stabilization-aux-independent-review-a1f2bb6.json",
+  "previous_failed_actual_audit": {
+    "path": "stabilization-aux-422-independent-actual-audit.json",
+    "bytes": 62162,
+    "sha256": "6680b61598676f350caed036ff9ca1f78fa90d200d3c54395804f81497f16ebb"
+  },
+  "reviewed_delta": "Five lines add DMField local variable, eager collective DMGetCoordinateField(dm), and explicit nonnull check before auxiliary clone; original metric/tau/residual/Jacobian formulas unchanged.",
+  "collective_call_paths": [
+    "SetupDiscretization -> SetupProblem -> fine StabPrecomputeMetrics on all ranks when common stabilization flag is true.",
+    "SetupDiscretization coarse-chain loop -> DMCopyDisc or CoarseCopyDiscNoBoundary -> own coarse StabPrecomputeMetrics on all ranks of that DM.",
+    "MetricProbeEvaluate -> StabPrecomputeMetrics before rank-local empty-cell residual early return."
+  ],
+  "collective_contract": [
+    "First setup of each DM has no installed marker on every participating rank, reaches MeshIsSimplexCollective then eager DMGetCoordinateField before integration.",
+    "Repeated same-DM setup returns via installed marker consistently after first collective initialization.",
+    "Stabilization flag, primary degree, coarse hierarchy and setup state must be consistent across participating ranks.",
+    "The actual zero-cell rank must have a coordinate field or explicitly fail the new nonnull check."
+  ],
+  "runtime_gate_limits": [
+    "No fresh candidate compute result is claimed.",
+    "Fresh P4 empty-rank callback success is still required; old P1/P2 successes do not prove it.",
+    "Old 422 failure and missing-final fatal identity remain unchanged and independently retained.",
+    "No actual nine-production-callback, boundary, mixed-field Jacobian or transient PDE gate established by this source-only followup."
+  ]
+}

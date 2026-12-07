@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "scope": "read-only installed PETSc configuration and candidate build-tree reader logging audit; no execution or modification",
+  "collected_utc": "2026-11-19T15:07:29.429148+00:00",
+  "installed": {
+    "petscconf": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscconf.h",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscconf.h",
+      "bytes": 8561,
+      "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b"
+    },
+    "petscvariables": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/petsc/conf/petscvariables",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/petsc/conf/petscvariables",
+      "bytes": 19896,
+      "sha256": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10"
+    },
+    "actual_library": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    "macros": {
+      "PETSC_USE_DEBUG": null,
+      "PETSC_USE_INFO": "1",
+      "PETSC_USE_LOG": "1",
+      "PETSC_HAVE_EXODUSII": "1",
+      "PETSC_HAVE_HDF5": "1",
+      "PETSC_HAVE_HDF5_PARALLEL": null
+    },
+    "configured_with_debugging_zero": true,
+    "configure_options": "PETSC_ARCH=arch-arm64-gcc-kml-opt --prefix=/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt --with-debugging=0 --with-shared-libraries=1 --with-scalar-type=real --with-precision=double --with-64-bit-indices=0 --with-openmp=1 --with-autoreconf-exec=/usr/bin/autoreconf --with-libtoolize-exec=/usr/bin/libtoolize --with-cc=/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin/mpicc --with-cxx=/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin/mpicxx --with-fc=/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin/mpif90 --with-mpiexec=/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin/mpiexec COPTFLAGS=\\\"-O3 -mcpu=tsv110\\\" CXXOPTFLAGS=\\\"-O3 -mcpu=tsv110\\\" FOPTFLAGS=\\\"-O3 -mcpu=tsv110\\\" LDFLAGS=-Wl,--enable-new-dtags --with-blaslapack-lib=\\\"-L/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi -lkblas -L/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon -lklapack -lklapack_full -lkservice -L/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch -lkm\\\" --with-scalapack-lib=\\\"-L/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon -lkscalapack -lkscalapack_full\\\" --with-make-np=8 --with-packages-build-dir=/tmp/ns-exo-deps-29408-20261119.nNcCnV --download-cmake=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/cmake-4.3.4.tar.gz --download-metis=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/pkg-metis-v5.1.0-p12.tar.gz --download-parmetis=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/pkg-parmetis-v4.0.3-p9.tar.gz --download-bison=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/bison-3.8.2.tar.gz --download-ptscotch=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/scotch-v7.0.12.tar.gz --download-ctetgen=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/ctetgen-0.11.tar.gz --download-mmg=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/mmg-v5.8.0.tar.gz --download-parmmg=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/parmmg-v1.5.0.tar.gz --download-hypre=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/hypre-85b7795.tar.gz --download-p4est=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/p4est-2.8.7-with-sc.tar.gz --download-zlib=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/zlib-1.3.2.tar.gz --download-hdf5=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/hdf5-1.14.6.tar.gz --download-netcdf=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/netcdf-c-4.9.2-p1.tar.gz --download-pnetcdf=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/pnetcdf-1.14.1.tar.gz --download-exodusii=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/seacas-v2024-06-27.tar.gz --download-mumps=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/MUMPS_5.9.0.tar.gz --download-slepc=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/slepc-965a777.tar.gz --download-hpddm=/home/share/nsls_chenrl/ns-exo-port-20261119/downloads/hpddm-b79bf2a.tar.gz"
+  },
+  "candidate_build_tree": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc",
+    "arch": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt",
+    "library": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/libpetsc.so",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    "petscconf": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/include/petscconf.h",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/include/petscconf.h",
+      "bytes": 8561,
+      "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b"
+    },
+    "petscvariables": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/petsc/conf/petscvariables",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/petsc/conf/petscvariables",
+      "bytes": 20464,
+      "sha256": "f8130e133a29f2b7d7a8ca31bb513e82022642bc57c1b89beb1e58d16d0738e3"
+    },
+    "version_header": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/include/petscversion.h",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/include/petscversion.h",
+      "bytes": 1510,
+      "sha256": "6a7f835dd4de36cb07aba3b15699e6917ba4b6f4d36103bf70c0304aeb7bb5ef"
+    },
+    "reconfigure": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/petsc/conf/reconfigure-arch-arm64-gcc-kml-opt.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/petsc/conf/reconfigure-arch-arm64-gcc-kml-opt.py",
+      "bytes": 3379,
+      "sha256": "7941a242f1ac0d468ddcf7b3f8f869f73666357838abf1b5ee1e68c97ad35b03"
+    },
+    "configure_log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/petsc/conf/configure.log",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/petsc/conf/configure.log",
+      "bytes": 3188555,
+      "sha256": "f54ad0c31b0e03a0621fdcc5ad0c6c10ed4315b418857b6057fc30dc1266f630"
+    }
+  },
+  "source_excerpts": {
+    "exodus": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/exodusii/plexexodusii2.c",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/exodusii/plexexodusii2.c",
+      "bytes": 81041,
+      "sha256": "d5ccf6f11796d2b69f327afc05e04d5f1c030cb9b39e7156e5cb1fa554220d91",
+      "excerpts": [
+        {
+          "line": 1688,
+          "text": "  PetscFunctionBegin;"
+        },
+        {
+          "line": 1689,
+          "text": "  PetscCallMPI(MPI_Comm_rank(comm, &rank));"
+        },
+        {
+          "line": 1690,
+          "text": "  PetscCallMPI(MPI_Comm_size(comm, &num_proc));"
+        },
+        {
+          "line": 1691,
+          "text": "  PetscCall(DMCreate(comm, dm));"
+        },
+        {
+          "line": 1692,
+          "text": "  PetscCall(DMSetType(*dm, DMPLEX));"
+        },
+        {
+          "line": 1693,
+          "text": "  /* Open EXODUS II file and read basic information on rank 0, then broadcast to all processors */"
+        },
+        {
+          "line": 1694,
+          "text": "  if (rank == 0) {"
+        },
+        {
+          "line": 1695,
+          "text": "    PetscCall(PetscMemzero(title, PETSC_MAX_PATH_LEN + 1));"
+        },
+        {
+          "line": 1696,
+          "text": "    PetscCallExternal(ex_get_init, exoid, title, &dimEmbed, &numVertices, &numCells, &num_cs, &num_vs, &num_fs);"
+        },
+        {
+          "line": 1788,
+          "text": "  PetscCall(DMPlexSymmetrize(*dm));"
+        },
+        {
+          "line": 1789,
+          "text": "  PetscCall(DMPlexStratify(*dm));"
+        },
+        {
+          "line": 1790,
+          "text": "  if (interpolate) {"
+        },
+        {
+          "line": 1791,
+          "text": "    DM idm;"
+        },
+        {
+          "line": 1792,
+          "text": ""
+        },
+        {
+          "line": 1793,
+          "text": "    PetscCall(DMPlexInterpolate(*dm, &idm));"
+        },
+        {
+          "line": 1794,
+          "text": "    PetscCall(DMDestroy(dm));"
+        },
+        {
+          "line": 1795,
+          "text": "    *dm = idm;"
+        },
+        {
+          "line": 1796,
+          "text": "  }"
+        },
+        {
+          "line": 1858,
+          "text": "  if (rank == 0 && interpolate && (num_fs > 0)) {"
+        },
+        {
+          "line": 1859,
+          "text": "    int fs, f, voff;"
+        },
+        {
+          "line": 1860,
+          "text": "    /* Read from ex_get_side_set_ids() */"
+        },
+        {
+          "line": 1861,
+          "text": "    int *fs_id;"
+        },
+        {
+          "line": 1886,
+          "text": "      for (f = 0, voff = 0; f < num_side_in_set; ++f) {"
+        },
+        {
+          "line": 1887,
+          "text": "        const PetscInt *faces    = NULL;"
+        },
+        {
+          "line": 1888,
+          "text": "        PetscInt        faceSize = fs_vertex_count_list[f], numFaces;"
+        },
+        {
+          "line": 1889,
+          "text": "        PetscInt        faceVertices[4], v;"
+        },
+        {
+          "line": 1890,
+          "text": ""
+        },
+        {
+          "line": 1891,
+          "text": "        PetscCheck(faceSize <= 4, comm, PETSC_ERR_ARG_WRONG, \"ExodusII side cannot have %\" PetscInt_FMT \" > 4 vertices\", faceSize);"
+        },
+        {
+          "line": 1892,
+          "text": "        for (v = 0; v < faceSize; ++v, ++voff) faceVertices[v] = fs_vertex_list[voff] + numCells - 1;"
+        },
+        {
+          "line": 1893,
+          "text": "        PetscCall(DMPlexGetFullJoin(*dm, faceSize, faceVertices, &numFaces, &faces));"
+        },
+        {
+          "line": 1894,
+          "text": "        PetscCheck(numFaces == 1, comm, PETSC_ERR_ARG_WRONG, \"Invalid ExodusII side %d in set %d maps to %\" PetscInt_FMT \" faces\", f, fs, numFaces);"
+        },
+        {
+          "line": 1895,
+          "text": "        PetscCheck(dim == 1 || faces[0] >= numCells + numVertices, comm, PETSC_ERR_ARG_WRONG, \"Invalid ExodusII side %d in set %d maps to point %\" PetscInt_FMT \" which is not a face\", f, fs, faces[0]);"
+        },
+        {
+          "line": 1896,
+          "text": "        PetscCall(DMSetLabelValue_Fast(*dm, &faceSets, \"Face Sets\", faces[0], fs_id[fs]));"
+        },
+        {
+          "line": 1897,
+          "text": "        /* Only add the label if one has been detected for this side set. */"
+        },
+        {
+          "line": 1898,
+          "text": "        if (!fs_name_err) PetscCall(DMSetLabelValue(*dm, fs_name, faces[0], fs_id[fs]));"
+        },
+        {
+          "line": 1899,
+          "text": "        PetscCall(DMPlexRestoreJoin(*dm, faceSize, faceVertices, &numFaces, &faces));"
+        },
+        {
+          "line": 1900,
+          "text": "      }"
+        },
+        {
+          "line": 1901,
+          "text": "      PetscCall(PetscFree3(fs_vertex_count_list, fs_vertex_list, fs_side_list));"
+        }
+      ]
+    },
+    "interpolate": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexinterpolate.c",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexinterpolate.c",
+      "bytes": 87785,
+      "sha256": "e396c4184b00dd920a8ca9038ba2a88d5739099173bd3f3063a34a3c81d8b937",
+      "excerpts": [
+        {
+          "line": 1199,
+          "text": "  PetscCall(DMPlexGetOverlap(dm, &ov));"
+        },
+        {
+          "line": 1200,
+          "text": "  PetscCheck(!ov, comm, PETSC_ERR_SUP, \"Interpolation of overlapped DMPlex not implemented yet\");"
+        },
+        {
+          "line": 1201,
+          "text": "  PetscCall(PetscOptionsHasName(NULL, ((PetscObject)dm)->prefix, \"-dmplex_interp_debug\", &debug));"
+        },
+        {
+          "line": 1202,
+          "text": "  PetscCall(PetscObjectViewFromOptions((PetscObject)dm, NULL, \"-dm_interp_pre_view\"));"
+        },
+        {
+          "line": 1203,
+          "text": "  PetscCall(PetscObjectViewFromOptions((PetscObject)pointSF, NULL, \"-petscsf_interp_pre_view\"));"
+        },
+        {
+          "line": 1204,
+          "text": "  PetscCall(PetscLogEventBegin(DMPLEX_InterpolateSF, dm, 0, 0, 0));"
+        },
+        {
+          "line": 1538,
+          "text": "  PetscFunctionBegin;"
+        },
+        {
+          "line": 1539,
+          "text": "  PetscValidHeaderSpecific(dm, DM_CLASSID, 1);"
+        },
+        {
+          "line": 1540,
+          "text": "  PetscAssertPointer(dmInt, 2);"
+        },
+        {
+          "line": 1541,
+          "text": "  PetscCall(PetscLogEventBegin(DMPLEX_Interpolate, dm, 0, 0, 0));"
+        },
+        {
+          "line": 1542,
+          "text": "  PetscCall(DMPlexGetDepth(dm, &depth));"
+        },
+        {
+          "line": 1543,
+          "text": "  PetscCall(DMGetDimension(dm, &dim));"
+        },
+        {
+          "line": 1642,
+          "text": "  }"
+        },
+        {
+          "line": 1643,
+          "text": "  PetscCall(DMPlexCopy_Internal(dm, PETSC_TRUE, PETSC_TRUE, idm));"
+        },
+        {
+          "line": 1644,
+          "text": "  *dmInt = idm;"
+        },
+        {
+          "line": 1645,
+          "text": "  PetscCall(PetscLogEventEnd(DMPLEX_Interpolate, dm, 0, 0, 0));"
+        },
+        {
+          "line": 1646,
+          "text": "  PetscFunctionReturn(PETSC_SUCCESS);"
+        }
+      ]
+    },
+    "info": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/sys/info/verboseinfo.c",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/sys/info/verboseinfo.c",
+      "bytes": 26461,
+      "sha256": "baa05d7f8fcf8f27f25ef1a6c2e20e7dd5cc48bed19b3867ebab10fd820d0750",
+      "excerpts": [
+        {
+          "line": 537,
+          "text": ". -info [filename][:[~]list,of,classnames[:[~]self]] - specify which informative messages are printed"
+        },
+        {
+          "line": 538,
+          "text": ""
+        },
+        {
+          "line": 539,
+          "text": "  Level: intermediate"
+        },
+        {
+          "line": 540,
+          "text": ""
+        },
+        {
+          "line": 541,
+          "text": "  Notes:"
+        },
+        {
+          "line": 542,
+          "text": "  `PetscInfo()` prints only from the first processor in the communicator of `obj`."
+        },
+        {
+          "line": 543,
+          "text": "  If `obj` is `NULL`, the `PETSC_COMM_SELF` communicator is used, i.e. every rank of `PETSC_COMM_WORLD` prints the message."
+        },
+        {
+          "line": 544,
+          "text": ""
+        },
+        {
+          "line": 545,
+          "text": "  The optional <list,of,classnames> is a comma separated list of enabled classes, e.g. `vec,mat,ksp`."
+        },
+        {
+          "line": 546,
+          "text": "  If this list is not specified, all classes are enabled."
+        },
+        {
+          "line": 571,
+          "text": ".vb"
+        },
+        {
+          "line": 572,
+          "text": "    -info or -info :: prints `msg` to `PETSC_STDOUT`, for any PETSc `obj` regardless class or communicator"
+        },
+        {
+          "line": 573,
+          "text": "    -info :mat:self prints `msg` to `PETSC_STDOUT` only if class of `obj` is `Mat`, and its communicator has size = 1"
+        },
+        {
+          "line": 574,
+          "text": "    -info myInfoFileName:~vec:~self prints `msg` to file named `myInfoFileName`, only if the `obj`'s class is `NULL` or other than `Vec`, and `obj`'s communicator has size > 1"
+        },
+        {
+          "line": 575,
+          "text": "    -info :sys prints to `PETSC_STDOUT` only if `obj` is `NULL`"
+        },
+        {
+          "line": 576,
+          "text": "    -info :sys:~self deactivates all info messages because `sys` means `obj` = `NULL` which implies `PETSC_COMM_SELF` but `~self` filters out everything on `PETSC_COMM_SELF`."
+        }
+      ]
+    },
+    "create": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexcreate.c",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexcreate.c",
+      "bytes": 341377,
+      "sha256": "f8980f331abfb018c4de224c5dae56a35dc2526b6ae7a542d7a30054e1215d42",
+      "excerpts": [
+        {
+          "line": 4905,
+          "text": ""
+        },
+        {
+          "line": 4906,
+          "text": "    PetscCall(PetscObjectGetName((PetscObject)dm, &name));"
+        },
+        {
+          "line": 4907,
+          "text": "    PetscCall(DMPlexCreateFromFile(PetscObjectComm((PetscObject)dm), filename, nameflg ? plexname : name, interpolate, &dmnew));"
+        },
+        {
+          "line": 4908,
+          "text": "    PetscCall(DMPlexCopy_Internal(dm, PETSC_FALSE, PETSC_FALSE, dmnew));"
+        },
+        {
+          "line": 5469,
+          "text": "    PetscCall(PetscOptionsBool(\"-dm_plex_partition_balance\", \"Attempt to evenly divide points on partition boundary between processes\", \"DMPlexSetPartitionBalance\", use_partition_balance, &use_partition_balance, &flg));"
+        },
+        {
+          "line": 5470,
+          "text": "    if (flg) PetscCall(DMPlexSetPartitionBalance(dm, use_partition_balance));"
+        },
+        {
+          "line": 5471,
+          "text": "    PetscCall(DMPlexDistribute(dm, overlap, &sfMigration, &pdm));"
+        },
+        {
+          "line": 5472,
+          "text": "    if (pdm) {"
+        },
+        {
+          "line": 5473,
+          "text": "      // Delete the local section to force the existing one to be rebuilt with the distributed DM"
+        }
+      ]
+    }
+  },
+  "assessment": {
+    "debug_build": false,
+    "installed_and_arch_library_identical": true,
+    "installed_and_arch_petscconf_identical": true,
+    "source_to_binary_immutable_proof": false,
+    "source_to_binary_note": "Same arch library and configuration hashes support this candidate tree; no immutable manifest proves every current source file byte was compiled into that library.",
+    "reader_independent_progress_info": false,
+    "available_interpolation_events": [
+      "DMPLEX_Interpolate",
+      "DMPLEX_InterpolateSF"
+    ],
+    "separate_sideset_fulljoin_event_in_reader": false,
+    "bounded_phase_progress_option_found": false,
+    "logging_note": "The inspected Exodus routine has no PetscInfo or PetscLogEvent calls. Interpolation events can contribute to completed -log_view summaries, not an independently flushed progress report before forced termination. -info accepts class filtering but does not add messages absent from these two segments.",
+    "avoid_large_output_options": [
+      "-log_trace",
+      "-dmplex_interp_debug",
+      "-dm_interp_pre_view",
+      "-petscsf_interp_pre_view",
+      "-interp_root_degree_view",
+      "full mesh/label ASCII views"
+    ],
+    "next_design_only": "A separately reviewed converter could add constant-count timestamps around reader/interpolation/SideSet conversion, or read native topology HDF5; no change or new job made by this audit.",
+    "reader_log_calls_in_inspected_routine": [],
+    "complete_reader_function_checked": {
+      "start_line": 1675,
+      "next_function_start_line": 1922,
+      "PetscInfo_or_PetscLogEvent_calls": []
+    }
+  },
+  "build_receipt_crosscheck": {
+    "receipt_sha256": "3fea495e6694d5b5fb86db22b6f41a79671811a146f2f73eec2e37846ea6ee78",
+    "petscconf_matches": true,
+    "petscvariables_matches": true,
+    "actual_library_matches": true,
+    "failed_job_final_runtime_dependencies_verified": false,
+    "note": "This read-only installed dependency audit is not a replacement for the missing job launch-evidence.json."
+  }
+}

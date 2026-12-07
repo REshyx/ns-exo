@@ -1,0 +1,236 @@
+{
+  "kind": "ns_exo_petsc_mesh_distribution_events",
+  "scope": "Native mesh-only runs. PETSc Main Stage inclusive event time is the maximum over ranks. Partition and migration include all event calls. Overlapping events and rank maxima are not additive or exclusive I/O measurements.",
+  "runs": [
+    {
+      "job": "2186480",
+      "ranks": 128,
+      "hosts": {
+        "cn12108": 128
+      },
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "cache": [
+        5650099066,
+        "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+      ],
+      "exodus": [
+        975748264,
+        "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+      ],
+      "fine_setup_window_seconds": 774.712945206,
+      "ready_seconds": 821.586870749,
+      "events": {
+        "DMLoad": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 663.66,
+          "max_to_min_rank_time": 1.0
+        },
+        "DMPlexDistribute": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 108.04,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Partition": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 20.924,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Migration": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 108.14,
+          "max_to_min_rank_time": 1.0
+        }
+      },
+      "final": {
+        "bytes": 210927,
+        "sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/independent-observation-001/capacity-final-001.json"
+      },
+      "public_run": {
+        "bytes": 47939,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p128-002/ras-mesh/run.json",
+        "sha256": "a2428104f367cba82104dc0a95843988aa729ab29fb62bb5f175294d9e7cd575"
+      },
+      "petsc_log": {
+        "bytes": 20110,
+        "sha256": "4a89bdb207a9f8fe0750e758167f398ec38d22f0564c93a6c6bc5da4ceed00e9",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p128-002/ras-mesh/petsc.log"
+      }
+    },
+    {
+      "job": "2187120",
+      "ranks": 256,
+      "hosts": {
+        "cn12115": 128,
+        "cn12132": 128
+      },
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "cache": [
+        5650099066,
+        "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+      ],
+      "exodus": [
+        975748264,
+        "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+      ],
+      "fine_setup_window_seconds": 1256.821711291,
+      "ready_seconds": 1287.127375387,
+      "events": {
+        "DMLoad": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 634.67,
+          "max_to_min_rank_time": 1.0
+        },
+        "DMPlexDistribute": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 619.93,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Partition": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 319.88,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Migration": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 305.46,
+          "max_to_min_rank_time": 1.0
+        }
+      },
+      "final": {
+        "bytes": 412100,
+        "sha256": "16f1e9824c8c8de8b81a032927d4ec6423e87228ed54e2f544c842274d9fb3ed",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/independent-observation-001/capacity-final-001.json"
+      },
+      "public_run": {
+        "bytes": 50188,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p256-001/ras-mesh/run.json",
+        "sha256": "68a185c5686552ec1dfbf83aefc55e112a347ab8b3fa599a45be923b6f126895"
+      },
+      "petsc_log": {
+        "bytes": 20109,
+        "sha256": "10239b6b125220be6d76a345354cbec586ba26786ebc50b008e0d183ceb5c09b",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p256-001/ras-mesh/petsc.log"
+      }
+    },
+    {
+      "job": "2191708",
+      "ranks": 128,
+      "hosts": {
+        "cn12057": 128
+      },
+      "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "cache": [
+        5650099066,
+        "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+      ],
+      "exodus": [
+        975748264,
+        "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+      ],
+      "fine_setup_window_seconds": 766.544319128,
+      "ready_seconds": 807.995725916,
+      "events": {
+        "DMLoad": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 707.95,
+          "max_to_min_rank_time": 1.0
+        },
+        "DMPlexDistribute": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 56.049,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Partition": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 19.595,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Migration": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 57.358,
+          "max_to_min_rank_time": 1.0
+        }
+      },
+      "final": {
+        "bytes": 212641,
+        "sha256": "c792a6075197b7fba1a4f28a0f29395cff3cf9912637b6c50f03922ceab13bad",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/independent-observation-2191708/capacity-final.json"
+      },
+      "public_run": {
+        "bytes": 50239,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/rc-v4-capacity-p128-003/ras-mesh/run.json",
+        "sha256": "376f43bc1295f1758cd3d3c85d82e4f016feee16f728863af4a1246128b0f771"
+      },
+      "petsc_log": {
+        "bytes": 20139,
+        "sha256": "ac2d97d4ead089f3b418b3032c510322ab9b65f56055d24fb0b5cd29d710595d",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/rc-v4-capacity-p128-003/ras-mesh/petsc.log"
+      }
+    },
+    {
+      "job": "2192059",
+      "ranks": 256,
+      "hosts": {
+        "cn12098": 128,
+        "cn19546": 128
+      },
+      "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "cache": [
+        5650099066,
+        "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+      ],
+      "exodus": [
+        975748264,
+        "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+      ],
+      "fine_setup_window_seconds": 1558.017701748,
+      "ready_seconds": 1591.560820778,
+      "events": {
+        "DMLoad": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 725.22,
+          "max_to_min_rank_time": 1.0
+        },
+        "DMPlexDistribute": {
+          "calls_per_rank": 1,
+          "max_rank_seconds": 830.08,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Partition": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 354.41,
+          "max_to_min_rank_time": 1.0
+        },
+        "Mesh Migration": {
+          "calls_per_rank": 2,
+          "max_rank_seconds": 476.81,
+          "max_to_min_rank_time": 1.0
+        }
+      },
+      "final": {
+        "bytes": 413817,
+        "sha256": "c183dce030c5dfda13609fc0965f873d5a80ce347d21529f4bb36dec1ca25693",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p256-003/independent-observation-2192059/capacity-final.json"
+      },
+      "public_run": {
+        "bytes": 51777,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/rc-v4-capacity-p256-003/ras-mesh/run.json",
+        "sha256": "77904e8d12cc4a18b38df1b56a483d4d0d3b53b9705759122a3af6182700c06d"
+      },
+      "petsc_log": {
+        "bytes": 20140,
+        "sha256": "113b97d36fab21877767b4673cc64e10f53f664abe9fa6b65a4a8dbe47f9fc80",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/rc-v4-capacity-p256-003/ras-mesh/petsc.log"
+      }
+    }
+  ]
+}

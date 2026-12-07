@@ -1,0 +1,523 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_coarse_cache_actual_closed_result",
+  "scope": "Actual tiny synthetic project-cache API lifecycle; no geometry/BC/FEM/PDE/performance qualification",
+  "job_id": "2190956",
+  "actual_native_passed": true,
+  "actual_original_batch_passed": true,
+  "actual_independent_frozen_checker_passed": true,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "root_registration_still_required": true,
+  "native": {
+    "state": "SUCCEEDED",
+    "exitCode": 0,
+    "jobExitCode": 0,
+    "startTime": "2026-11-20T09:10:29Z",
+    "endTime": "2026-11-20T09:11:30Z",
+    "taskExecNodes": "cn19540"
+  },
+  "candidate": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+    "source": {
+      "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "branch": "codex/ddconf-rc-integrated-build-v4",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "numerical_sources_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "fem_binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/ns_fem",
+      "bytes": 714920,
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "fem_build": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 22165,
+      "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "source_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/centerline_pc.cxx",
+        "bytes": 72297,
+        "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/centerline_pc.hxx",
+        "bytes": 3285,
+        "sha256": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+        "bytes": 13452,
+        "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 28025,
+        "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer.cxx",
+        "bytes": 18319,
+        "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer.hxx",
+        "bytes": 356,
+        "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer_remote.cxx",
+        "bytes": 14330,
+        "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer_remote.hxx",
+        "bytes": 1103,
+        "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/Makefile",
+        "bytes": 1539,
+        "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7"
+      }
+    ]
+  },
+  "independent_driver_source": {
+    "commit": "10031f823b4ab7f3665535eb49a64309818a568e",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "independent_driver": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/build/coarse-cache-004/coarse_cache_lifecycle",
+    "bytes": 367400,
+    "sha256": "86c8778c767c96235df11f51b6ae1fb4e4e97cddee08bfb2fc3322fb547ca464"
+  },
+  "independent_driver_build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/build/coarse-cache-004/build.json",
+    "bytes": 104377,
+    "sha256": "1e55d8a649cadf39c0be65709b5c7e72086401c51fa12d933bc3dbcbda2969d6"
+  },
+  "independent_driver_not_FEM_binary": true,
+  "actual_libpetsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "original_gate_contract": {
+    "result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/execution/batch/validation.json",
+      "bytes": 1332,
+      "sha256": "44050b33e2e533ac140d1bc7eded43757f46fe77fd614cf55e9c77f64aac47b7"
+    },
+    "kind": "ns_exo_coarse_cache_lifecycle_validation",
+    "scope": "synthetic_centerline_cache_api_lifecycle_only",
+    "native_terminal": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/native-002.stdout",
+      "bytes": 4232,
+      "sha256": "8b3ddbf2f92e8076f160067996d12f8287cb963a33d75ab8341c858d36859c46"
+    },
+    "native_job_id": "2190956"
+  },
+  "original_execution": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/execution/native-execution.json",
+    "bytes": 8465,
+    "sha256": "de8edc4da465c6a379669e09fff5f193dfcdab0d50f51a1fda8d971530b7a4e5"
+  },
+  "descriptor": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/closed-original-evidence-002.json",
+    "bytes": 13148,
+    "sha256": "e4ec75b79a88a6e35ceae526710e4fb403a7554467ad3ac19911b8d910dc9928"
+  },
+  "runs": [
+    {
+      "ranks": 1,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p1/result.json",
+        "bytes": 19845,
+        "sha256": "08a7810c4de2f4a1bda9b93de933f84876f21b4b053902f6d2688fa970039d0d"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p1/independent-check.json",
+        "bytes": 18938,
+        "sha256": "a7fc8c0d2b1a9c51604cbe7d754718e60452571f910eb99641e545e02c43eae2"
+      },
+      "postcheck": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/independent-postcheck-p1-002.json",
+        "bytes": 18938,
+        "sha256": "a7fc8c0d2b1a9c51604cbe7d754718e60452571f910eb99641e545e02c43eae2"
+      },
+      "case_rows": 4,
+      "true_residual_records_recomputed": 26,
+      "precise_SUP_refusals": 3,
+      "observer_preflight_rows": 1,
+      "calibration_algorithms": [
+        "scalable"
+      ],
+      "calibrated_fine_dependency_counts": [
+        1
+      ],
+      "all_final_metadata_owner_baselines_restored": true,
+      "original_launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p1/launch/launch-evidence.json",
+        "bytes": 25530,
+        "sha256": "6482efb5dacc5325231146b7359553bf38294d2c282498c94d12df75fa5c738a"
+      }
+    },
+    {
+      "ranks": 2,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p2/result.json",
+        "bytes": 29233,
+        "sha256": "0c43de0fdc22bdeea1fb5e37855759d7a4c33cd196858d0ee3c1d4aa16352073"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p2/independent-check.json",
+        "bytes": 37513,
+        "sha256": "d439bb920641feed8f4f99bf5d47cc1b91c799e54fb567091373695fa0e878b0"
+      },
+      "postcheck": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/independent-postcheck-p2-002.json",
+        "bytes": 37513,
+        "sha256": "d439bb920641feed8f4f99bf5d47cc1b91c799e54fb567091373695fa0e878b0"
+      },
+      "case_rows": 8,
+      "true_residual_records_recomputed": 52,
+      "precise_SUP_refusals": 6,
+      "observer_preflight_rows": 2,
+      "calibration_algorithms": [
+        "nonscalable"
+      ],
+      "calibrated_fine_dependency_counts": [
+        1
+      ],
+      "all_final_metadata_owner_baselines_restored": true,
+      "original_launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p2/launch/launch-evidence.json",
+        "bytes": 34264,
+        "sha256": "c8b35ee20974d815c1239973f615ed641cf3edb0043b9478b4b3d0f94818f034"
+      }
+    },
+    {
+      "ranks": 4,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p4/result.json",
+        "bytes": 48937,
+        "sha256": "fd9efcbddb66a78c95c1075ee3ee700670d235da60c09fa9197a79d3336a027f"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p4/independent-check.json",
+        "bytes": 74551,
+        "sha256": "d8064c88885ded9445172b5b3ddcfb5a43e24892680d506fb3e48eb86fd7e679"
+      },
+      "postcheck": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/independent-postcheck-p4-002.json",
+        "bytes": 74551,
+        "sha256": "d8064c88885ded9445172b5b3ddcfb5a43e24892680d506fb3e48eb86fd7e679"
+      },
+      "case_rows": 16,
+      "true_residual_records_recomputed": 104,
+      "precise_SUP_refusals": 12,
+      "observer_preflight_rows": 4,
+      "calibration_algorithms": [
+        "nonscalable"
+      ],
+      "calibrated_fine_dependency_counts": [
+        1
+      ],
+      "all_final_metadata_owner_baselines_restored": true,
+      "original_launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/ns-exo/runs/ddconf/coarse-cache-lifecycle-004/p4/launch/launch-evidence.json",
+        "bytes": 50735,
+        "sha256": "dd8cba424adc3d8c8da73c93aff906924b90366c73537179ddd6ebad433e4a5e"
+      }
+    }
+  ],
+  "counts": {
+    "executed_ranks": [
+      1,
+      2,
+      4
+    ],
+    "rank_case_rows": 28,
+    "positive_rank_case_rows": 21,
+    "precise_expected_unsupported_rank_case_rows": 7,
+    "original_target_fine_and_coarse_true_residuals": 182,
+    "precise_SUP_refusals": 21,
+    "independent_unset_preflight_rows": 7
+  },
+  "independent_offline_checks": [
+    {
+      "name": "1156_original_files_all_SHA",
+      "passed": true
+    },
+    {
+      "name": "native_actual_SUCCEEDED_0_0",
+      "passed": true
+    },
+    {
+      "name": "original_outer_batch_source_profile_closure",
+      "passed": true
+    },
+    {
+      "name": "all_original_config_small_FP_content",
+      "passed": true
+    },
+    {
+      "name": "P1_actual_frozen_dense_checker_replayed",
+      "passed": true
+    },
+    {
+      "name": "P1_child_exit_and_owned_cleanup",
+      "passed": true
+    },
+    {
+      "name": "P1_actual_rank_host_TCP_binding_lib",
+      "passed": true
+    },
+    {
+      "name": "P2_actual_frozen_dense_checker_replayed",
+      "passed": true
+    },
+    {
+      "name": "P2_child_exit_and_owned_cleanup",
+      "passed": true
+    },
+    {
+      "name": "P2_actual_rank_host_TCP_binding_lib",
+      "passed": true
+    },
+    {
+      "name": "P4_actual_frozen_dense_checker_replayed",
+      "passed": true
+    },
+    {
+      "name": "P4_child_exit_and_owned_cleanup",
+      "passed": true
+    },
+    {
+      "name": "P4_actual_rank_host_TCP_binding_lib",
+      "passed": true
+    },
+    {
+      "name": "all_28_actual_rank_case_rows",
+      "passed": true
+    },
+    {
+      "name": "all_182_original_target_true_residuals",
+      "passed": true
+    },
+    {
+      "name": "all_28_six_owner_baselines_and_fine_handles",
+      "passed": true
+    },
+    {
+      "name": "all_small_full_CSR_cross_P_closed_models",
+      "passed": true
+    }
+  ],
+  "full_small_matrix_cross_P": [
+    {
+      "case": "ptap_shared",
+      "phase": "cold",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "cold",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "cold_numeric",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "cold_numeric",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "warm",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "warm",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "warm_numeric",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_shared",
+      "phase": "warm_numeric",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "cold",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "cold",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "cold_numeric",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "cold_numeric",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "warm",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "warm",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "warm_numeric",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_alias",
+      "phase": "warm_numeric",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_independent_post",
+      "phase": "cold",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "ptap_independent_post",
+      "phase": "cold",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "cold",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "cold",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "cold_numeric",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "cold_numeric",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "warm",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "warm",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "warm_numeric",
+      "matrix": "fine",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    },
+    {
+      "case": "physical_shared",
+      "phase": "warm_numeric",
+      "matrix": "coarse",
+      "max_abs_value_difference_across_P_and_ranks": 0.0
+    }
+  ],
+  "factor_event_scope": "Per-rank current-stage aggregate; MatLUFactorNum combines fine ILU and coarse LU. Individual factors also have actual public IDs/state and full child CSR, but global event counts are not split per consumer.",
+  "physical_case_scope": "Independent fixed diagonal coarse operator retained under fine graph changes; this is not real 1D Stokes or anatomical geometry.",
+  "empty_coarse_rank_scope": "Global three-row coarse system on P4 implies at least one empty coarse rank under the actual distributed PETSc path; no separate per-rank coarse owned-row count was exported.",
+  "old_failures_retained": [
+    {
+      "job_id": "2190199",
+      "stage": "Matrix package events not initialized before observer lookup",
+      "gate_passed": false
+    },
+    {
+      "job_id": "2190314",
+      "stage": "Fine metadata factory lacked DMPlex owner; first Ensure rejected75",
+      "gate_passed": false
+    },
+    {
+      "job_id": "2190856",
+      "stage": "Pending observer incorrectly read factor after NULL-reset; rejected73",
+      "gate_passed": false
+    }
+  ],
+  "independent_postcheck_startup_failure": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/postcheck-preflight-failed-001.json",
+    "bytes": 628,
+    "sha256": "7eabfc75d41d12e3bc3d04158833dec802eac2a449c60680d94dc32c72312348"
+  },
+  "independent_postcheck_correction": "Fresh002 sources original a0c profile; raw original gate is unchanged.",
+  "archive": {
+    "remote_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-evidence-20261120/native-passed-2190956-001",
+    "local_root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-cache-2190956-passed-001",
+    "files": 1156,
+    "file_bytes": 17287605,
+    "index_bytes": 433755,
+    "index_sha256": "6c2a4c78e285ab9ecb5b219b5ff7346b2cd72f53c29c3e23fa992b5357f46323",
+    "tar_bytes": 3383117,
+    "tar_sha256": "c0c36572b00a8ac720c188c2533d50c15c0616f0da7518b9f167e64cdad6cfde"
+  }
+}

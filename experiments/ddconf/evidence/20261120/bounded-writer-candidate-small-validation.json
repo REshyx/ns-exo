@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_bounded_writer_candidate_small_validation",
+  "passed": true,
+  "status": "candidate_not_deployed",
+  "parent_source_commit": "8b718bb4dfe1f4caa97b2024d0c1cde2662915dd",
+  "source_pins": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-io-validation-001\\baseline.cxx",
+      "bytes": 37646,
+      "sha256": "c07fe7874dd2ca0503608865cae82ea0df0c90bbf60c8fe25ca081e8abe02700"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\mesh_stream_tool.cxx",
+      "bytes": 38225,
+      "sha256": "76fc6f95bbf1d0aa3724ec367d3d649043effc5e666802c54761d30856bdbbeb"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\mesh_stream_format.hxx",
+      "bytes": 8284,
+      "sha256": "5673d48f2c0d41c8a85dbddbc66ed17b00f33c9f61d852fa7002065d60a27479"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\mesh_stream_sha256.hxx",
+      "bytes": 7021,
+      "sha256": "854605f8d3f99d6782bd4ca98c55ccf7e6c51c83cd64e3e881d4e289a20d6323"
+    }
+  ],
+  "verifier": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\verify\\check-stream-writer-buffer.py",
+    "bytes": 5119,
+    "sha256": "caf1447075599c87b25d8e91eb515486a9a362f717f03d26f068a9e698c4e5b9"
+  },
+  "requested_buffer_bytes_per_writer": 65536,
+  "partition_writer_count_upper": 192,
+  "partition_buffer_requested_bytes_upper": 12582912,
+  "regression_logs": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-io-validation-001\\baseline-regression.log",
+      "bytes": 197,
+      "sha256": "8d3c973d4353e9c83171fbb29158b5b39cf62c853de17a08c8b2d6a62bbdd6bd"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-io-validation-001\\buffered-regression.log",
+      "bytes": 197,
+      "sha256": "8d3c973d4353e9c83171fbb29158b5b39cf62c853de17a08c8b2d6a62bbdd6bd"
+    }
+  ],
+  "compile_logs": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-io-validation-001\\baseline-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-io-validation-001\\buffered-compile.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "actual_compile_argv": [
+    "g++",
+    "-O2",
+    "-std=c++17",
+    "-DDDCONF_NO_NETCDF"
+  ],
+  "standalone_backend": "portable",
+  "split_fixture": {
+    "shards": 128,
+    "input_files": 384,
+    "buckets_per_kind": 64,
+    "records": {
+      "E": 47593,
+      "I": 41472,
+      "L": 107282
+    },
+    "input_bytes": 23131928
+  },
+  "split_result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-io-validation-001\\shards128\\result.json",
+    "bytes": 177296,
+    "sha256": "972d0d55c8bee6a1ad38b506a3a4399b8775a8da402724e1a1989047c6d8a809"
+  },
+  "drivers": [
+    {
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-io-validation-001/baseline",
+      "bytes": 205488,
+      "sha256": "8b60554025fc747c0b0e211e54a8190b2dcedd047592474efbc5400a582c5f24"
+    },
+    {
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-io-validation-001/buffered",
+      "bytes": 205496,
+      "sha256": "8f00a89832d3c5af8ba02bb7e48ab4c105e04ab2c676b3fb2dfeda4f9fb6e432"
+    }
+  ],
+  "byte_identical_canonical_streams": true,
+  "source_and_input_semantics_unchanged": "Only output buffering is changed; record validity, SHA/counts, quotas, sorting/merge/geometry/checked close and private scratch policy stay on the same code path.",
+  "limitations": [
+    "Standalone WSL sorter regression only; not EVP/libnetcdf/MPI/full C5 backend validation.",
+    "No measured speedup or identification of the current large sort bottleneck.",
+    "No active frozen source/controller/driver was changed and no large payload was read.",
+    "Before any fresh large attempt, build an immutable native candidate and qualify it through the complete small backend gate.",
+    "The currently running A37 reader003 keeps its original finite cap and all evidence."
+  ]
+}

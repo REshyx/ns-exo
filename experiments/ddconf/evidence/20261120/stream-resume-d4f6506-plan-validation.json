@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_closed_reader_resume_preflight_validation",
+  "passed": true,
+  "scope": "Guard/command and read-only plan validation only; no new native allocation, MPI, sort, comparison or admission was executed.",
+  "controller_commit": "d4f65063c4e53b08d65b252d7a35453183e66a91",
+  "immutable_remote_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-resume-d4f6506-20261120/ns-exo",
+  "source_bundle": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-resume-d4f6506-20261120/source-002.bundle",
+    "bytes": 2037993,
+    "sha256": "cd51a8d8c90b84e53b45ed0ea2aad075ce0108b3583931469668767b5757dee6",
+    "clone_clean": true,
+    "clone_no_hardlinks": true
+  },
+  "bounded_checks": {
+    "command": "python3 -B verify/check-ddconf-stream-resume.py",
+    "platform": "WSL Linux",
+    "passed": true,
+    "tests": 10,
+    "includes": [
+      "serial one-replica receipt versus reused P128 separation",
+      "outer completed exit/cleanup/P/cache/driver rejection cases",
+      "explicit embedded-stream plan-only restriction",
+      "all oracle/prewrite/reader bytewise pair commands",
+      "real clean/dirty/exact-commit Git guard",
+      "current-validator source/binary/build/netCDF/crypto binding",
+      "metadata mutation retention and rejection",
+      "real nested-new-session child timeout with no orphan and restored application root"
+    ]
+  },
+  "actual_C5_plan": {
+    "plan": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "bytes": 44249,
+      "sha256": "9dc6a1cd3dcd64a796cfb2064a13e8ba2c5869c27a6f5f1b60f1aac4a3729b21",
+      "local_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\resume-d4f6506-plan-validation\\ddconf-stream-validation-evp-dev-20261120\\controls\\resume-d4f6506-plan-001\\plan.json"
+    },
+    "application": {
+      "application_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo",
+      "git": {
+        "commit": "07c0a052548e9d64373fe5e80d59f39495528ff4",
+        "branch": "codex/ddconf-fast-validator-review",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "scope": "Frozen application identity guard only; no FEM or numerical-source execution."
+    },
+    "reader_execution_kind": "embedded-completed-reader-execution-plan-only",
+    "reader_ranks": 4,
+    "expected_reader_ranks": [
+      1,
+      2,
+      4
+    ],
+    "comparison_pairs": 4,
+    "current_validator_small_gate": {
+      "gate": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/backend-gate.json",
+        "bytes": 19349,
+        "sha256": "c40ae7108b40e43c646838b9ad8360ba42959c10a437258d237eb697e4602ed5"
+      },
+      "validator_identity": {
+        "source_commit": "37b6b6d3fa888d850ec05a76becc6dc657f7274a",
+        "binary": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validator-perf-dev-20261120/ns-exo/build/validator-evp-o2-001/mesh_stream_tool",
+          "bytes": 246512,
+          "sha256": "0e01d62311fa2305db73d1d3317f95dc8fb05385637efd597abc2599daab53f9"
+        },
+        "build_receipt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validator-perf-dev-20261120/ns-exo/build/validator-evp-o2-001/build.json",
+          "bytes": 15653,
+          "sha256": "b6b64541deec17ade354333c4e5c21eba45041a789ee4915fb4c21c672c122e8"
+        },
+        "actual_libnetcdf": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+          "bytes": 1564448,
+          "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6",
+          "source": "ldd"
+        },
+        "crypto": {
+          "sha256_backend": "openssl-evp",
+          "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+          "actual_libcrypto": {
+            "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+            "bytes": 2832848,
+            "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+            "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+          }
+        }
+      },
+      "small_sorted_controls": 5,
+      "negative_controls": [
+        "bad-facet",
+        "changed-coordinate",
+        "ghost-duplicate",
+        "missing-label",
+        "wrong-filehash"
+      ],
+      "scope": "Current utility small correctness gate only; no large admission."
+    },
+    "prepared_scope": "Explicit new metadata projection from the original C5 passed full comparison; original C5 receipts were not edited.",
+    "prospective_output_created": false
+  },
+  "actual_large003_plan": {
+    "plan": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "relative_path": "campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "bytes": 130501,
+      "sha256": "cc74107d7152383efb4349e98e8732b657fc0a1a8d1f62166f4855ada3a0f9b7",
+      "local_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\resume-d4f6506-plan-validation\\campaigns\\ddconf-large-stream-v9-20261120\\controls\\resume-d4f6506-plan-001\\plan.json"
+    },
+    "application": {
+      "application_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+      "git": {
+        "commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "scope": "Frozen application identity guard only; no FEM or numerical-source execution."
+    },
+    "reader_execution_kind": "completed-allocation-reader-stage",
+    "reader_ranks": 128,
+    "reused_reader": {
+      "stream": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/stream.json",
+        "bytes": 209018,
+        "sha256": "a9ed4ea43ae64befe4407dc1499b52f6b506c5b2eac17101e88fce07ba65ff0b"
+      },
+      "outer_execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-execution.json",
+        "bytes": 4511,
+        "sha256": "baebeb89760474bcd972e4c12dc87879c88d084194117bf4ee5a6ba46ea5ff36"
+      },
+      "execution_kind": "completed-allocation-reader-stage",
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/launch/launch-evidence.json",
+        "bytes": 880536,
+        "sha256": "64fc904707b18ce259c9d2c5d8add948883420f8e0245e1017ab27e9ce12c8da"
+      },
+      "actual_ranks": 128,
+      "actual_hosts": [
+        "cn12060"
+      ],
+      "producer": {
+        "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+        "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+        "sha256_backend": "openssl-evp",
+        "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+        "actual_libcrypto": {
+          "exists": true,
+          "path": "/usr/lib64/libcrypto.so.1.1",
+          "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+          "bytes": 2832848,
+          "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+          "source": "dladdr",
+          "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.1034334609284997
+        },
+        "build_receipt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+          "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c",
+          "bytes": 24259
+        }
+      },
+      "records": {
+        "E": 168359060,
+        "I": 150255840,
+        "L": 381752560
+      },
+      "owned_tets_checked": 37563960,
+      "new_MPI_launches": 0
+    },
+    "expected_reader_ranks": [
+      128
+    ],
+    "comparison_pairs": 2,
+    "comparison_actual_payload_reads": 330209587840,
+    "proof_file_count": 356,
+    "large_input_hashes_rechecked": false,
+    "prospective_output_created": false,
+    "planned_serial_replicas": 1,
+    "planned_reserved_cores": 16,
+    "planned_memory_mib": 65536,
+    "planned_controller_total_seconds": 7200
+  },
+  "new895c_with_old_C5_gate_negative": {
+    "passed_expected_negative": true,
+    "returncode": 1,
+    "error": "{\"passed\": false, \"error\": \"ValueError: Small gate did not exercise the selected validator binary/build/libraries\", \"new_MPI_launches\": 0}\n",
+    "prospective_output_created": false,
+    "plan_created": false,
+    "candidate_binary_sha256": "895c373836f0e0049a374b6ccfa06e7c3d8e32af8b5d6164435f9302f30a665f",
+    "scope": "Specific identity rejection; not a candidate numerical/geometry test failure."
+  },
+  "closed_metadata_files": [
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/argv.json",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/argv.json",
+      "bytes": 2785,
+      "sha256": "fe2c300dd3fac8d355937b2509a546a6e605820202e790d48aaa50f475369d36"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/argv.json",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/argv.json",
+      "bytes": 2853,
+      "sha256": "c4eedc22365b31602c0913c97436275e8355e4eaefe06748b55acef3c0b124f9"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/stderr.txt",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/stderr.txt",
+      "bytes": 139,
+      "sha256": "7c13b63da573356d59cc01ee4c764e5ff4239b0004d8ce12e6320e28a7aacc37"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/stdout.txt",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/summary.json",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/candidate-mismatch/summary.json",
+      "bytes": 285,
+      "sha256": "ffdf526ea1ed5aecda1ced5fa3588e8329bef28f9e2d1739ac612ec416ebd6b9"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "bytes": 44249,
+      "sha256": "9dc6a1cd3dcd64a796cfb2064a13e8ba2c5869c27a6f5f1b60f1aac4a3729b21"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/prepared-projection.json",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/prepared-projection.json",
+      "bytes": 2300,
+      "sha256": "46c0eb8d01d42508306020ebe05bf0cfc45f90af89286f94a060f94de50614a8"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/stderr.txt",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/stdout.txt",
+      "relative_path": "ddconf-stream-validation-evp-dev-20261120/controls/resume-d4f6506-plan-001/stdout.txt",
+      "bytes": 393,
+      "sha256": "94b6d4240769be33b8e1cadc3fc4decb967c195af3113b17f68f7b265908756e"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/argv.json",
+      "relative_path": "campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/argv.json",
+      "bytes": 2352,
+      "sha256": "85ecef8a2fcfa9dece2bcdc09800b46b3f255a5c2789753ba79e703cf6c6a1ed"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/evaluation-summary.json",
+      "relative_path": "campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/evaluation-summary.json",
+      "bytes": 1271,
+      "sha256": "cbe81a90529d2389f262ae9edb3a7f321e873c96b61a1240964c48b22ca75e50"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "relative_path": "campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/plan.json",
+      "bytes": 130501,
+      "sha256": "cc74107d7152383efb4349e98e8732b657fc0a1a8d1f62166f4855ada3a0f9b7"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/stderr.txt",
+      "relative_path": "campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/stdout.txt",
+      "relative_path": "campaigns/ddconf-large-stream-v9-20261120/controls/resume-d4f6506-plan-001/stdout.txt",
+      "bytes": 394,
+      "sha256": "c66807dc18379b09559cccb6745a17ab420dfca7467d142d98f672db6b71b01a"
+    }
+  ],
+  "local_archive": {
+    "path": "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-evidence/resume-d4f6506-plan-validation",
+    "files": 14,
+    "bytes": 187522,
+    "all_bytes_sha256_verified": true
+  },
+  "limitations": [
+    "Formal serial --run has not been executed; runtime Donau guard and post-stage admission publication still require actual allocation evidence.",
+    "Candidate 895c requires its own complete C6 validator gate; the old C5 A37 gate is not inherited.",
+    "Native scheduler deadline must be reviewed as at least the declared controller total plus an explicit bootstrap/receipt margin; this first version does not hard-check receipt.timeout_seconds.",
+    "The original 2185618 attempt remains unchanged and was still sorting when these plans were evaluated.",
+    "These checks do not establish P128 admission, actual FEM free DOF, PDE accuracy or scalability."
+  ]
+}

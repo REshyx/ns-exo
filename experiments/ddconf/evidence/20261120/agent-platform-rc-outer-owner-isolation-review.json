@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_agent_rc_outer_owner_isolation_review",
+  "passed": true,
+  "source_commit": "2ee9bded5a06f071de0011add1d24d950f1ac4f2",
+  "scope": "Existing original hardware metadata replay and tool import isolation only; no capacity/PDE qualification",
+  "production_changes": [
+    "RC outer controllers fingerprint frozen SDK sources without importing their worker modules.",
+    "Outer helper initializes only the registered APP common at its real pinned path. Existing foreign module remains untouched and is rejected, including equal bytes at another path.",
+    "Original SDK002 replay uses its own fresh Python interpreter. Parent accepts only successful owned exit/cleanup and exact SDK/result/config/launch/raw proof identities.",
+    "Legacy loader and in-process replay remain separate; hardware worker sources, four original gates and FEM do not change."
+  ],
+  "source_fingerprints": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/ns-exo/experiments/ddconf/mesh_capacity_gate.py",
+      "bytes": 75371,
+      "sha256": "01e44661a7aedbe0df29a6807c244aa140d2802fda19fb515b7013dd924250c4"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/ns-exo/experiments/ddconf/final_solver_gate.py",
+      "bytes": 50849,
+      "sha256": "ff86c44de11c8a34200cc1ad3c98964ac0b4fe6dc5f31b6d1f062b9b93fc250c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/ns-exo/experiments/ddconf/rc_gate_policy.py",
+      "bytes": 17483,
+      "sha256": "6c807fcdd69a1ede56792a8ac0a43a045884dfa477cf11df5504b9e5db7f68e6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/ns-exo/verify/check-rc-outer-owner.py",
+      "bytes": 10837,
+      "sha256": "4fd83b6819dcfa00fbd00ffd8d82574d161990b997bca84fad7b6600e390103e"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_common.py",
+      "bytes": 23035,
+      "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+      "bytes": 5271,
+      "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+    }
+  ],
+  "actual_python": "3.9.9 (main, Jul 29 2025, 11:26:21) \n[GCC 10.3.1]",
+  "executable": "/usr/bin/python3.9",
+  "actual_report": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/result.json",
+    "bytes": 43638,
+    "sha256": "82710ada28498bf8162e8848781a5ceef22621493de16fd02ef577f4d09bd201"
+  },
+  "actual_cases": [
+    {
+      "case": "capacity-owner",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/capacity-owner.json",
+        "bytes": 4249,
+        "sha256": "5dad89eeeb74bc4f28e5bbfdde47cbb63479f42bc2ec3c9dbc5a37f7030ff1d5"
+      },
+      "passed": true,
+      "original_raw_proof_count": null,
+      "original_probe_matches": null,
+      "parent_import_unchanged": null,
+      "expected_rejection": null
+    },
+    {
+      "case": "formal-owner",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/formal-owner.json",
+        "bytes": 7292,
+        "sha256": "fe894c023988c7c3cf225b791d4f17abeaaaa6d05c0a6ac99a416015bde31afc"
+      },
+      "passed": true,
+      "original_raw_proof_count": null,
+      "original_probe_matches": null,
+      "parent_import_unchanged": null,
+      "expected_rejection": null
+    },
+    {
+      "case": "legacy-sdk002",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/legacy-sdk002.json",
+        "bytes": 3418,
+        "sha256": "bb872f58922ef6197696390cdc5642c80e09aa5fdbe6ac3528d6d2e789642372"
+      },
+      "passed": true,
+      "original_raw_proof_count": null,
+      "original_probe_matches": null,
+      "parent_import_unchanged": null,
+      "expected_rejection": null
+    },
+    {
+      "case": "foreign-sdk002",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/foreign-sdk002.json",
+        "bytes": 1095,
+        "sha256": "d988f6d33ab46a9829c182ff9c0b51bc42b5d3346c1595d86b9143ef70559093"
+      },
+      "passed": true,
+      "original_raw_proof_count": null,
+      "original_probe_matches": null,
+      "parent_import_unchanged": null,
+      "expected_rejection": "RC_POLICY_UNQUALIFIED: outer helper common is not the registered APP source"
+    },
+    {
+      "case": "foreign-sdk004",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/foreign-sdk004.json",
+        "bytes": 1095,
+        "sha256": "3751ccc230411c1ad9279043e157e50ec9c37c4f40e6cacc60449e0003dbec79"
+      },
+      "passed": true,
+      "original_raw_proof_count": null,
+      "original_probe_matches": null,
+      "parent_import_unchanged": null,
+      "expected_rejection": "RC_POLICY_UNQUALIFIED: outer helper common is not the registered APP source"
+    },
+    {
+      "case": "replay128",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/replay128.json",
+        "bytes": 5964,
+        "sha256": "3a55965bddcc756e0cfc9a7fdd54802c0f6490e51643df2c0ba70b4e0976057d"
+      },
+      "passed": true,
+      "original_raw_proof_count": 268,
+      "original_probe_matches": true,
+      "parent_import_unchanged": true,
+      "expected_rejection": null
+    },
+    {
+      "case": "replay256",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/replay256.json",
+        "bytes": 5964,
+        "sha256": "d1d83358acee5c4f1fb908f6f59410f514a0c2c648adc3173f1bbda99fd949bd"
+      },
+      "passed": true,
+      "original_raw_proof_count": 530,
+      "original_probe_matches": true,
+      "parent_import_unchanged": true,
+      "expected_rejection": null
+    },
+    {
+      "case": "child-failure",
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/controls/child-failure.json",
+        "bytes": 4631,
+        "sha256": "00f8d649903ab873daeb6be836b68e6472cd55e5c3baa8019e059f6aff63a553"
+      },
+      "passed": true,
+      "original_raw_proof_count": null,
+      "original_probe_matches": null,
+      "parent_import_unchanged": null,
+      "expected_rejection": "isolated original SDK002 replay failed"
+    }
+  ],
+  "source_after_equal": true,
+  "original_controls": {
+    "Windows": {
+      "fixed_policy": 91,
+      "formal": 54,
+      "capacity": 85,
+      "final_plan": 30,
+      "publisher": 40,
+      "outer_isolation": 15
+    },
+    "ARM39": {
+      "fixed_policy": 91,
+      "formal": 54,
+      "capacity": 90,
+      "final_plan": 30,
+      "publisher": 42,
+      "outer_isolation": 15
+    }
+  },
+  "wall_seconds": 17.814565123990178,
+  "all_owned_cleanup_passed": true,
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-outer-owner-isolation-001\\raw\\archive-index.json",
+      "bytes": 51744,
+      "sha256": "c7b48455c1cf2f4e6aaa74687ac01ea58b90f06a2b5dda1e5556be797bc14f5c"
+    },
+    "files": 144,
+    "bytes": 4759841,
+    "all_sha_rechecked": true
+  },
+  "registration_modified_by_patch": false,
+  "new_hardware_probes": 0,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "new_actual_capacity_preparations": 0,
+  "capacity_success": null,
+  "pde_success": null,
+  "performance_qualified": false
+}

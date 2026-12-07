@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "kind": "formal_frozen_linear_batch_audit",
+  "observed_utc": "2026-11-19T14:06:04.757930+00:00",
+  "campaign": "foundation-v3-szcs-e5-fine1-np32-r1",
+  "batch_id": "controlled-linear-fine1-np32-r1",
+  "stage": "e5-strong-pilot",
+  "passed": false,
+  "batch_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/batch.json",
+    "sha256": "c70c4978cdd458c246f0cc5bc8ba9fbb859027c85ac201ea1d9d104196f70693",
+    "bytes": 3399
+  },
+  "summary_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/summary.json",
+    "sha256": "d377d6fccaf633e1129bef5cf83f5ddf4580efedb559f00df767b870793b892c",
+    "bytes": 15118
+  },
+  "plan_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/plan.json",
+    "sha256": "daabe67b9c9860e9586a72a04d5c1173e43c999e787a3b4574848adf483aa58c",
+    "bytes": 15598
+  },
+  "scheduler": {
+    "job_id": "2180789",
+    "state": "FAILED",
+    "exit_code": "1",
+    "exclusive_requested": true,
+    "exclusive_reported": "true",
+    "exec_nodes": "cn12067",
+    "start_time": "2026/11/19 21:27:34",
+    "end_time": "2026/11/19 21:54:38",
+    "requested_ranks": 32,
+    "requested_nodes": 1,
+    "memory_mb_per_rank": 2048,
+    "time_limit_seconds": 3000,
+    "submission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e5-fine1-np32-r1/submission.json",
+      "sha256": "c1fccfc90e7c29bb45778b5a2f1b176d4c8726dd5c6f4c22b18359a138d12166",
+      "bytes": 2487
+    },
+    "raw": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e5-fine1-np32-r1/djob-final.txt",
+      "sha256": "fd98b8c3eb03fab0a49f3f0af2765ee7bc6516d04f77e86f962770dc7d2343a8",
+      "bytes": 8269
+    }
+  },
+  "resources": {
+    "before": {
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e5-fine1-np32-r1/resource-before.json",
+        "sha256": "20b4634c9dabe7ba4430bea94eb2927586957d3c737e103ff38e38539e27f6d2",
+        "bytes": 77612
+      },
+      "host": "cn12067",
+      "memory_kb": {
+        "MemTotal": 592446012,
+        "MemAvailable": 469298476
+      },
+      "initial_cpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "after": {
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e5-fine1-np32-r1/resource-after.json",
+        "sha256": "83d3de54376aefdc4e6dd1f513ef01036571260906616b756c617aa87bd50bd6",
+        "bytes": 77617
+      },
+      "host": "cn12067",
+      "memory_kb": {
+        "MemTotal": 592446012,
+        "MemAvailable": 469019200
+      },
+      "initial_cpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    }
+  },
+  "rows": [
+    {
+      "method": "ras",
+      "role": "formal",
+      "formal_accepted": false,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "6dcd3de388fec027c6902754392d46ebf0ded205c32f12fc83c204c257f8b20c",
+      "composition": "multiplicative",
+      "ranks": 32,
+      "requested_ranks": 32,
+      "actual_hosts": [
+        "cn12067"
+      ],
+      "launch_passed": false,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-ras-controlled-linear-np32-rep1/run.json",
+        "sha256": "baa122d626f2e7e2083af2008877d974263353b4850be343b8893cd125d61532",
+        "bytes": 40198
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-ras-controlled-linear-np32-rep1/result.json",
+        "sha256": "2b10bbd2ebea48aede7b55a2c2806b73b00b7becc51dccbeb89ee328953f7255",
+        "bytes": 263420
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-ras-controlled-linear-np32-rep1/solve.log",
+        "sha256": "ff676fe69c1a4e711f9c4b71ab48856df399240cfe6bfa26a320c5696d05eedc",
+        "bytes": 28849
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-ras-controlled-linear-np32-rep1/launch-evidence.json",
+        "sha256": "cb24e54f76460c10823c3255fbb338cdea984e41f4de8099d3e76a5378c88cea",
+        "bytes": 227264
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+          "bytes": 247312680,
+          "sha256": "25105276ea61fc739a0268863047d5fab0bf29a67aad16ef8e6f191dcfe198b1"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 4695495,
+      "fine_dofs": 2646221,
+      "coarse_cells": 0.0,
+      "coarse_dofs": 0,
+      "iterations": 600,
+      "converged_reason": "DIVERGED_ITS",
+      "true_residual": 0.03649743002647078,
+      "true_relative": 0.04080104545100654,
+      "target": 8.945219325396089e-05,
+      "setup_seconds": 148.306354276,
+      "system_assembly_seconds": 107.744109814,
+      "transfer_seconds": null,
+      "coarse_rap_factor_seconds": null,
+      "pc_setup_and_solve_seconds": 78.500505434,
+      "iteration_solve_seconds": 64.609702004,
+      "process_seconds": 361.5319032580592,
+      "owned_vertices": null,
+      "snapped_vertices": null,
+      "max_snap_cm": null,
+      "remote_moved_vertices": null,
+      "remote_queries": null,
+      "remote_repaired": null,
+      "remote_unresolved": null,
+      "remote_payload_bytes": null,
+      "remote_comm_max_seconds": null,
+      "max_rank_hwm_bytes": 2953150464.0,
+      "sum_rank_hwm_bytes": 32408035328.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "62a0a00ecd8b5dfe",
+      "asm_signature": "13e5a668b84b0bb7",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.89452193253960877",
+        "jacobian_probe_norm": "30.532589505504532",
+        "assembly_s": "107.744109814"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "135.334321330",
+        "coarse_generate_load_s": "0.000000800",
+        "overlap_wrap_s": "5.322721591"
+      },
+      "effective_composition": "none",
+      "numerical_errors": [
+        "process exit 255",
+        "a linear solve failed the explicit residual acceptance"
+      ],
+      "execution": {
+        "exit_code": 255,
+        "error": null,
+        "wall_seconds": 361.5319032580592
+      },
+      "failure_class": "ksp_iteration_limit",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 334.550969524
+    },
+    {
+      "method": "hand",
+      "role": "formal",
+      "formal_accepted": false,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "6dcd3de388fec027c6902754392d46ebf0ded205c32f12fc83c204c257f8b20c",
+      "composition": "multiplicative",
+      "ranks": null,
+      "requested_ranks": 32,
+      "actual_hosts": [],
+      "launch_passed": null,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/run.json",
+        "sha256": "e2146ab8eb578ce68889d659647f0e952a258594785c493a419833ca70dab9bf",
+        "bytes": 40873
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/result.json",
+        "sha256": "0155968dba29d3d95feea72c3a99101bd0201d494509f5e17f85204d1e29c9fc",
+        "bytes": 8533
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/solve.log",
+        "sha256": "1a962c1ba42a03e0c7bf9d2795b1a4d9e24eb3043850e49e26444d336ce9ed7c",
+        "bytes": 38795
+      },
+      "launch_evidence": null,
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+          "bytes": 13960420,
+          "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+          "bytes": 247312680,
+          "sha256": "25105276ea61fc739a0268863047d5fab0bf29a67aad16ef8e6f191dcfe198b1"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 4695495,
+      "fine_dofs": 2646221,
+      "coarse_cells": 156679.0,
+      "coarse_dofs": 71611.0,
+      "iterations": null,
+      "converged_reason": null,
+      "true_residual": null,
+      "true_relative": null,
+      "target": null,
+      "setup_seconds": 533.687333249,
+      "system_assembly_seconds": null,
+      "transfer_seconds": 12.120109238,
+      "coarse_rap_factor_seconds": null,
+      "pc_setup_and_solve_seconds": null,
+      "iteration_solve_seconds": null,
+      "process_seconds": 600.0162567528896,
+      "owned_vertices": 1010795.0,
+      "snapped_vertices": 462056.0,
+      "max_snap_cm": 0.21820427949716706,
+      "remote_moved_vertices": 462627.0,
+      "remote_queries": 528673.0,
+      "remote_repaired": 571.0,
+      "remote_unresolved": 462056.0,
+      "remote_payload_bytes": 71899528.0,
+      "remote_comm_max_seconds": 3.78464242,
+      "max_rank_hwm_bytes": 2952855552.0,
+      "sum_rank_hwm_bytes": 15003320320.0,
+      "ras_comparability": "no",
+      "comparison_errors": [
+        "missing measured asm.signature",
+        "missing measured system.t",
+        "missing measured system.shift",
+        "missing measured system.rhs_norm",
+        "missing measured system.jacobian_probe_norm"
+      ],
+      "fine_layout": "62a0a00ecd8b5dfe",
+      "asm_signature": null,
+      "system": {},
+      "mesh_time": {
+        "fine_load_partition_s": "135.422693835",
+        "coarse_generate_load_s": "3.108029662",
+        "overlap_wrap_s": "374.407491310"
+      },
+      "effective_composition": null,
+      "numerical_errors": [
+        "process exit -15",
+        "missing independently checkable linear residual records",
+        "TimeoutExpired: Command '['bash', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/experiments/ddconf/platforms/launch.sh', 'szcs', '32', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/solver', '-skip_petscrc', '-physics', 'ns', '-nu', '0.03', '-dt', '0.001', '-outlet_bc', 'rc', '-outlet_wk_consistent_jacobian', '-outlet_wk_pv', '0', '-petscpartitioner_type', 'parmetis', '-dm_plex_hash_location', '-mesh_fine_overlap', '1', '-mesh_coarse_overlap', '1', '-vel_petscspace_degree', '1', '-pres_petscspace_degree', '1', '-stabilization', '-ts_type', 'bdf', '-ts_bdf_order', '2', '-ts_adapt_type', 'none', '-ts_max_steps', '1', '-ts_max_snes_failures', '1', '-ts_max_step_rejections', '0', '-ts_monitor', '-ts_converged_reason', '-snes_type', 'newtonls', '-snes_rtol', '1e-4', '-snes_atol', '1e-6', '-snes_stol', '0', '-snes_max_it', '20', '-snes_monitor_short', '-snes_converged_reason', '-ksp_type', 'gmres', '-ksp_pc_side', 'right', '-ksp_gmres_restart', '30', '-ksp_rtol', '1e-4', '-ksp_atol', '1e-6', '-ksp_max_it', '600', '-ksp_converged_reason', '-pc_type', 'asm', '-pc_asm_type', 'restrict', '-pc_asm_dm_subdomains', '-sub_ksp_type', 'preonly', '-sub_pc_type', 'ilu', '-sub_pc_factor_levels', '1', '-sub_pc_factor_shift_type', 'nonzero', '-mesh', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_cm.e', '-bc_config', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/cases/boundary/cl-paper/boundary.json', '-bench_phase', 'linear', '-bench_composition', 'multiplicative', '-mesh_coarse', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e', '-mesh_coarse_repart', 'wrap', '-bench_coarse_weight', '1', '-options_view_file', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/options.txt', '-log_view', ':/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/petsc.log']' timed out after 600 seconds"
+      ],
+      "execution": {
+        "exit_code": -15,
+        "error": "TimeoutExpired: Command '['bash', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/experiments/ddconf/platforms/launch.sh', 'szcs', '32', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/solver', '-skip_petscrc', '-physics', 'ns', '-nu', '0.03', '-dt', '0.001', '-outlet_bc', 'rc', '-outlet_wk_consistent_jacobian', '-outlet_wk_pv', '0', '-petscpartitioner_type', 'parmetis', '-dm_plex_hash_location', '-mesh_fine_overlap', '1', '-mesh_coarse_overlap', '1', '-vel_petscspace_degree', '1', '-pres_petscspace_degree', '1', '-stabilization', '-ts_type', 'bdf', '-ts_bdf_order', '2', '-ts_adapt_type', 'none', '-ts_max_steps', '1', '-ts_max_snes_failures', '1', '-ts_max_step_rejections', '0', '-ts_monitor', '-ts_converged_reason', '-snes_type', 'newtonls', '-snes_rtol', '1e-4', '-snes_atol', '1e-6', '-snes_stol', '0', '-snes_max_it', '20', '-snes_monitor_short', '-snes_converged_reason', '-ksp_type', 'gmres', '-ksp_pc_side', 'right', '-ksp_gmres_restart', '30', '-ksp_rtol', '1e-4', '-ksp_atol', '1e-6', '-ksp_max_it', '600', '-ksp_converged_reason', '-pc_type', 'asm', '-pc_asm_type', 'restrict', '-pc_asm_dm_subdomains', '-sub_ksp_type', 'preonly', '-sub_pc_type', 'ilu', '-sub_pc_factor_levels', '1', '-sub_pc_factor_shift_type', 'nonzero', '-mesh', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/geometry/patient/cm/clipAndRemeshFine1_cm.e', '-bc_config', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/cases/boundary/cl-paper/boundary.json', '-bench_phase', 'linear', '-bench_composition', 'multiplicative', '-mesh_coarse', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e', '-mesh_coarse_repart', 'wrap', '-bench_coarse_weight', '1', '-options_view_file', '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/options.txt', '-log_view', ':/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-hand-controlled-linear-np32-rep1/petsc.log']' timed out after 600 seconds",
+        "wall_seconds": 600.0162567528896
+      },
+      "failure_class": "wall_timeout",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": null
+    },
+    {
+      "method": "centerline",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "6dcd3de388fec027c6902754392d46ebf0ded205c32f12fc83c204c257f8b20c",
+      "composition": "multiplicative",
+      "ranks": 32,
+      "requested_ranks": 32,
+      "actual_hosts": [
+        "cn12067"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-centerline-controlled-linear-np32-rep1/run.json",
+        "sha256": "8a8f51167e68dc66ce53b6774390cdf57ff438a08944d24b8e58785acb3d6e4a",
+        "bytes": 40894
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-centerline-controlled-linear-np32-rep1/result.json",
+        "sha256": "eb3bb94c74ba6755375463e3b8d9417046f9a6d77e922f5c7466140981006040",
+        "bytes": 253502
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-centerline-controlled-linear-np32-rep1/solve.log",
+        "sha256": "4ceb096e1a125c1dc02aa38c98514746dd608f6a5b606006a201061783fd751f",
+        "bytes": 33415
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-centerline-controlled-linear-np32-rep1/launch-evidence.json",
+        "sha256": "1345294854ac22a7bdedc7e6faae01860408342f2d32c87c3550c616137af872",
+        "bytes": 219714
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/centerline_graph.txt",
+          "bytes": 203482,
+          "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+          "bytes": 247312680,
+          "sha256": "25105276ea61fc739a0268863047d5fab0bf29a67aad16ef8e6f191dcfe198b1"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 4695495,
+      "fine_dofs": 2646221,
+      "coarse_cells": 0.0,
+      "coarse_dofs": 7665.0,
+      "iterations": 21,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 6.790821482101504e-05,
+      "true_relative": 7.591565097595648e-05,
+      "target": 8.945219325396089e-05,
+      "setup_seconds": 148.07003933,
+      "system_assembly_seconds": 108.391580068,
+      "transfer_seconds": 0.08200572,
+      "coarse_rap_factor_seconds": 0.242832552,
+      "pc_setup_and_solve_seconds": 20.341142365,
+      "iteration_solve_seconds": 12.571354144,
+      "process_seconds": 298.547465381911,
+      "owned_vertices": null,
+      "snapped_vertices": null,
+      "max_snap_cm": null,
+      "remote_moved_vertices": null,
+      "remote_queries": null,
+      "remote_repaired": null,
+      "remote_unresolved": null,
+      "remote_payload_bytes": null,
+      "remote_comm_max_seconds": null,
+      "max_rank_hwm_bytes": 2952495104.0,
+      "sum_rank_hwm_bytes": 32888578048.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "62a0a00ecd8b5dfe",
+      "asm_signature": "13e5a668b84b0bb7",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.89452193253960877",
+        "jacobian_probe_norm": "30.532589505504532",
+        "assembly_s": "108.391580068"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "135.513054870",
+        "coarse_generate_load_s": "0.000001850",
+        "overlap_wrap_s": "5.269229703"
+      },
+      "effective_composition": "multiplicative",
+      "numerical_errors": [],
+      "execution": {
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 298.547465381911
+      },
+      "failure_class": "passed",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 276.802761763
+    },
+    {
+      "method": "parmmg",
+      "role": "formal",
+      "formal_accepted": false,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "6dcd3de388fec027c6902754392d46ebf0ded205c32f12fc83c204c257f8b20c",
+      "composition": "multiplicative",
+      "ranks": 32,
+      "requested_ranks": 32,
+      "actual_hosts": [
+        "cn12067"
+      ],
+      "launch_passed": false,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-parmmg-controlled-linear-np32-rep1/run.json",
+        "sha256": "15f85e3e93c6e9ab9de99f5577668512cbad2f4c3fa58dd6e5ef47a53e2af010",
+        "bytes": 40729
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-parmmg-controlled-linear-np32-rep1/result.json",
+        "sha256": "38525590278614260a7668dda7702b99b68df3d7675a6a092c3f76278b12b797",
+        "bytes": 264896
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-parmmg-controlled-linear-np32-rep1/solve.log",
+        "sha256": "4eebf0a3beb66f0fe330c68fe457b0afa8753002e2ffcd8e5ef05c1bb1621246",
+        "bytes": 35795
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/e5-strong-pilot-fine1-parmmg-controlled-linear-np32-rep1/launch-evidence.json",
+        "sha256": "06d024ac52fcc5d7ba4fd050b66b666cce735f26addf601234b89888b9b8ebd5",
+        "bytes": 227627
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+          "bytes": 247312680,
+          "sha256": "25105276ea61fc739a0268863047d5fab0bf29a67aad16ef8e6f191dcfe198b1"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e5-fine1-np32-r1/batches/controlled-linear-fine1-np32-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 4695495,
+      "fine_dofs": 2646221,
+      "coarse_cells": 150523.0,
+      "coarse_dofs": 85134.0,
+      "iterations": 30,
+      "converged_reason": "DIVERGED_BREAKDOWN",
+      "true_residual": 0.24960826272447562,
+      "true_relative": 0.27904096439068937,
+      "target": 8.945219325396089e-05,
+      "setup_seconds": 169.958475348,
+      "system_assembly_seconds": 107.625942251,
+      "transfer_seconds": 5.163101458,
+      "coarse_rap_factor_seconds": 3.544280927,
+      "pc_setup_and_solve_seconds": 27.895246921,
+      "iteration_solve_seconds": 15.823311347,
+      "process_seconds": 329.2720177951269,
+      "owned_vertices": 1010795.0,
+      "snapped_vertices": 430860.0,
+      "max_snap_cm": 0.31131347643885626,
+      "remote_moved_vertices": 430860.0,
+      "remote_queries": 442335.0,
+      "remote_repaired": 0.0,
+      "remote_unresolved": 430860.0,
+      "remote_payload_bytes": 60157560.0,
+      "remote_comm_max_seconds": 0.903292766,
+      "max_rank_hwm_bytes": 2953572352.0,
+      "sum_rank_hwm_bytes": 37545017344.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "62a0a00ecd8b5dfe",
+      "asm_signature": "13e5a668b84b0bb7",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.89452193253960877",
+        "jacobian_probe_norm": "30.532589505504532",
+        "assembly_s": "107.625942251"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "135.406279728",
+        "coarse_generate_load_s": "15.100357612",
+        "overlap_wrap_s": "6.348874632"
+      },
+      "effective_composition": "multiplicative",
+      "numerical_errors": [
+        "process exit 255",
+        "a linear solve failed the explicit residual acceptance"
+      ],
+      "execution": {
+        "exit_code": 255,
+        "error": null,
+        "wall_seconds": 329.2720177951269
+      },
+      "failure_class": "other_failure",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 305.47966452000003
+    }
+  ],
+  "time_definitions": {
+    "setup_seconds": "BENCH ready setup_s: mesh/partition/overlap/BC/discretization/transfer preparation.",
+    "system_assembly_seconds": "BENCH system assembly_s: frozen residual and Jacobian assembly.",
+    "transfer_seconds": "BENCH transfer wall_s: P/transfer construction; excludes later RAP/factor.",
+    "coarse_rap_factor_seconds": "BENCH coarse_factor wall_s: coarse operator formation and coarse solver setup together; these parts are not separately instrumented.",
+    "pc_setup_and_solve_seconds": "BENCH frozen wall_s: KSPSolve including initial PC setup.",
+    "iteration_solve_seconds": "BENCH linear wall_s: monitor-measured solve interval; excludes initial PC setup.",
+    "process_seconds": "Public runner elapsed launch interval; includes MPI startup and platform evidence collection, excludes some driver preparation.",
+    "accounted_phase_seconds": "Sum of setup+system assembly+PC setup and solve; partial accounted phases, not a separately measured end-to-end timer."
+  },
+  "limitations": [
+    "One repetition; frozen BDF startup linear system, not a completed transient run.",
+    "Packaged coarse-on/off are different coarse meshes, not a matched-point edge-constraint ablation.",
+    "A true-residual pass does not assert zero geometric projection. Snap/unresolved counts remain explicit."
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stream_cache_validation_attempt",
+  "scope": "small-y30-streaming-exhaustive-and-frozen-system-pilot",
+  "passed": false,
+  "job_id": "2182883",
+  "scheduler_state": "FAILED",
+  "allocation": {
+    "requested_ranks": 4,
+    "requested_nodes": 1,
+    "memory_mb_per_rank": 2048,
+    "timeout_seconds": 1800,
+    "exclusive": true
+  },
+  "source": {
+    "commit": "69d1265ad2d2f2f46e70d045b179c84e19b6138d",
+    "branch": "codex/ddconf-stream-admission",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "solver": {
+    "binary": {
+      "path": "ns_fem",
+      "sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+      "bytes": 578200
+    },
+    "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+    "build_receipt": {
+      "bytes": 20843,
+      "sha256": "f35388e29f08dfdc95c428957d59f0b35187750a2fdb99bcb3d7d29bd1e33b1f",
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-dev-20261120/ns-exo/build/ddconf-build.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2182883\\solver-build.json"
+    }
+  },
+  "tools": {
+    "raw_oracle": {
+      "source": {
+        "commit": "9c7e4f3a186bdc92f7f45d675d98c28bb6967cbd",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/build/stream-oracle-001/mesh_stream_tool",
+        "bytes": 241944,
+        "sha256": "bc89b178bf8fb61c72dd94d22c272d22e1df641f954bdf0ad5e42206d57f1b4e"
+      },
+      "no_petsc_linked": true,
+      "actual_libnetcdf": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+        "bytes": 1564448,
+        "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6",
+        "source": "ldd"
+      }
+    },
+    "cache_producer": {
+      "source": {
+        "commit": "5d70c0933116ed78ea2f8bfca6a26973069f69be",
+        "branch": "codex/ddconf-stream-cache",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/build/cache-stream-003/mesh_cache",
+        "sha256": "1d5637bf23c4fca4a3c6809c889dd929134b089b8b9544ff566f93522c597caf",
+        "bytes": 154936
+      },
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      }
+    },
+    "fingerprints": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/experiments/ddconf/mesh_cache.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/experiments/ddconf/mesh_cache.py",
+        "exists": true,
+        "sha256": "4ce7b3990e9be7aebac6f91500fb2aa6b07537e012edb22902c1440c598b9ca1",
+        "bytes": 28544,
+        "source": null
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/build/cache-stream-003/mesh_cache",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/build/cache-stream-003/mesh_cache",
+        "exists": true,
+        "sha256": "1d5637bf23c4fca4a3c6809c889dd929134b089b8b9544ff566f93522c597caf",
+        "bytes": 154936,
+        "source": null
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/build/cache-stream-003/build.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-cache-budget-dev-20261120/ns-exo/build/cache-stream-003/build.json",
+        "exists": true,
+        "sha256": "0b7e14c6f0878af8eb4a680c1bcfc96ddf472cb9fc2f0e0b63251a671d0466a7",
+        "bytes": 11394,
+        "source": null
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/experiments/ddconf/mesh_stream.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/experiments/ddconf/mesh_stream.py",
+        "exists": true,
+        "sha256": "79e76181952ead55aed2e2d28222eb065363f7461c016c41950e78d2ab073621",
+        "bytes": 30196,
+        "source": null
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/build/stream-oracle-001/mesh_stream_tool",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/build/stream-oracle-001/mesh_stream_tool",
+        "exists": true,
+        "sha256": "bc89b178bf8fb61c72dd94d22c272d22e1df641f954bdf0ad5e42206d57f1b4e",
+        "bytes": 241944,
+        "source": null
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/build/stream-oracle-001/build.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-oracle-dev-20261120/ns-exo/build/stream-oracle-001/build.json",
+        "exists": true,
+        "sha256": "6bc6a7a56f0ea18a377fd264f44e96ccfbc4c0ca229e22ddc382040345090f45",
+        "bytes": 5573,
+        "source": null
+      }
+    ]
+  },
+  "raw_oracle": {
+    "passed": true,
+    "counts": {
+      "vertices": 2176,
+      "edges": 12120,
+      "faces": 18422,
+      "tetrahedra": 8477,
+      "boundary_faces": 2936
+    },
+    "records": {
+      "E": 41195,
+      "I": 33908,
+      "L": 96739
+    },
+    "geometry": {
+      "passed": true,
+      "face_incidence_1_or_2": true,
+      "boundary_covered_once": true,
+      "positive_volumes": true,
+      "finite_positive_boundary_area": true,
+      "absolute_volume": 2.661301299105712,
+      "min_absolute_cell_volume": 9.613224134612674e-06,
+      "face_sets": {
+        "11": {
+          "faces": 102,
+          "area": 0.5466738532951102,
+          "area_normal": [
+            -0.5466738532951102,
+            0,
+            0
+          ]
+        },
+        "21": {
+          "faces": 2714,
+          "area": 14.812308582319215,
+          "area_normal": [
+            0.06725440731919778,
+            -0.03763180006036369,
+            -7.699153761023734e-18
+          ]
+        },
+        "101": {
+          "faces": 67,
+          "area": 0.31442474624929795,
+          "area_normal": [
+            0.2722998178303679,
+            0.15721237312464897,
+            2.830379026707546e-17
+          ]
+        },
+        "102": {
+          "faces": 53,
+          "area": 0.2391611461285706,
+          "area_normal": [
+            0.2071196281455445,
+            -0.1195805730642853,
+            -2.2352367368875665e-17
+          ]
+        }
+      }
+    },
+    "sorted_receipt": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2182883\\oracle\\sorted.json",
+      "bytes": 74584,
+      "sha256": "cda64023d2ecb97a8db7f1caaff13dd1646ac09ab3422cf46b9952caf4ae7416"
+    }
+  },
+  "failure": {
+    "stage": "generate/prewrite owned-cell geometry",
+    "controller_returncode": -15,
+    "controller_error": "KeyboardInterrupt: ",
+    "native_message": "Owned cell has nonpositive or nonfinite PETSc FEM detJ",
+    "mpi_abort_errorcode": 62,
+    "root_cause": "Cache producer passed J=NULL to DMPlexComputeCellGeometryFEM. The installed implicit tetrahedron implementation sets detJ=0 and only computes its determinant in if(J).",
+    "root_cause_evidence": {
+      "method": "read-only actual PETSc source inspection",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexgeometry.c",
+      "function": "DMPlexComputeTetrahedronGeometry_Internal",
+      "line": 2146
+    },
+    "positive_geometry_threshold_unchanged": true,
+    "cache_generated": false,
+    "admission_generated": false,
+    "pde_run": false
+  },
+  "remote_run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-001",
+  "local_archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2182883",
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2182883\\hash-index.json",
+      "bytes": 10307,
+      "sha256": "db8370d765157537e84766d28aba55d921d10e22ba779a47ab00b867e8130870"
+    },
+    "files": 24
+  },
+  "limitations": [
+    "Failed conversion is retained independently of any later successful attempt.",
+    "Raw y30 geometry passed; this failure is not a PDE or input-geometry failure.",
+    "No HDF5 cache, admission, large-grid proof, performance speedup or P128/P256 solve is established."
+  ]
+}

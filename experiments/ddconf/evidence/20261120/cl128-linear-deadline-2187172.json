@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_formal_cl128_deadline_evidence",
+  "run_id": "linear-p128-centerline-001",
+  "job_id": "2187172",
+  "role": "formal",
+  "method": "centerline",
+  "phase": "linear",
+  "original_failed_state_retained": true,
+  "native_state": "FAILED",
+  "native_exit_code": 10001,
+  "native_job_exit_code": 1,
+  "native_start": "2026-11-20T02:29:07Z",
+  "native_end": "2026-11-20T04:31:01Z",
+  "classification": "runtime_deadline_during_IJacobian_before_linear_records",
+  "construction_completed": true,
+  "main_solver_attempted": true,
+  "frozen_system_completed": false,
+  "linear_acceptance": false,
+  "mathematical_convergence_assessed": false,
+  "linear_KSP_reason_observed": false,
+  "linear_true_residual_observed": false,
+  "three_step_transient_attempted": false,
+  "performance_qualified": false,
+  "speedup_denominator_eligible": false,
+  "deadline_seconds": 7200,
+  "original_public_wall_seconds": 7200.032730412902,
+  "original_public_exit_code": -15,
+  "original_public_reported_passed": false,
+  "original_finalize_passed": false,
+  "original_finalize_classification": "missing_or_mismatched_original_evidence",
+  "independent_audit_classification": "runtime_deadline",
+  "independent_audit_passed": false,
+  "independent_audit_errors": [
+    "saved options missing original -ksp_rtol",
+    "saved options missing original -ksp_atol",
+    "saved options missing original -dt",
+    "actual launch binary/option tail differs from recorded argv",
+    "missing independently checkable linear solves",
+    "requires exactly one completed frozen system, not replay/composition comparison",
+    "actual active composition differs from this method/request",
+    "frozen startup t/shift differ from dt/2 and 2/dt",
+    "build/runtime petscconf content identity differs",
+    "build/runtime petscvariables content identity differs",
+    "build/runtime libpetsc content identity differs",
+    "build/runtime actual_libpetsc content identity differs",
+    "actual loader-selected PETSc library was not captured",
+    "actual runtime dynamic-library resolution differs from the build/prelaunch capture",
+    "public evidence did not preserve passed",
+    "actual launch/rank acceptance did not pass",
+    "raw launch evidence differs from the embedded result",
+    "process did not complete normally",
+    "original overall run is not accepted",
+    "complete phase timing is unavailable or invalid"
+  ],
+  "source_cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "original_formal_sdk": "sdk-001",
+  "original_controller": {
+    "bytes": 48588,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/ns-exo/experiments/ddconf/final_solver_gate.py",
+    "sha256": "6ba58c7183ed0399ba7d850163b27a37e2fc0f14f3b28e6493e2cd54f0157729"
+  },
+  "unchanged_guards": {
+    "source_unchanged": true,
+    "input_unchanged": true,
+    "cache_proofs_unchanged": true,
+    "executable_unchanged": true
+  },
+  "strict_probe_observation": {
+    "passed": true,
+    "hardware_observed": true,
+    "hardware_qualification_passed": true,
+    "rank_count": 128,
+    "hosts": [
+      "cn12104"
+    ],
+    "ranks_per_host": {
+      "cn12104": 128
+    },
+    "kernel_cpuset_status": "unknown_unreadable",
+    "scope": "Completed pre-main hardware proof; not complete main runtime closure or PDE acceptance."
+  },
+  "main_runtime_limitations": {
+    "original_launch_evidence_saved": false,
+    "original_options_saved": false,
+    "original_petsc_log_saved": false,
+    "main_runtime_contract_fully_accepted": false
+  },
+  "actual_mesh": {
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_layout": "40dbe21c9f9b220a"
+  },
+  "coarse_workload": {
+    "cells": 3772,
+    "dofs": 7665,
+    "counts_kind": "graph_segments_and_1d_dofs",
+    "count_source": "actual graph and BENCH transfer prints",
+    "geometry": {
+      "status": "known_input_graph_basis",
+      "identity": "e1fb5c42cce9f4bc42424495903543c4dfd289a19208274890b5a848d1c53b6a",
+      "definition": {
+        "kind": "graph_1d_coarse_space",
+        "graph": {
+          "bytes": 203482,
+          "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+        },
+        "actual_modes": {
+          "search": "bvh",
+          "velocity_basis": "nodal",
+          "operator": "1D Stokes beta=0",
+          "pressure_support": "lumen",
+          "gamma_printed": "0x1.0000000000000p+0"
+        },
+        "effective_parameters": {},
+        "actual_graph_counts": {
+          "nodes": 3773,
+          "segments": 3772,
+          "terminals": 60,
+          "inlets": 4,
+          "outlets": 56,
+          "dofs": 7665
+        }
+      },
+      "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation"
+    },
+    "mesh_record_counts_diagnostic": {
+      "coarse_cells": 0,
+      "coarse_dofs": 0
+    }
+  },
+  "BC_coordinate_sample": {
+    "observed": true,
+    "records": [
+      {
+        "checked": 20,
+        "mismatches": 0,
+        "rank": 0,
+        "raw": "BcDataVerifyMeshCoords: checked 20 vertices, mismatches 0 (rank 0)"
+      }
+    ],
+    "errors": [],
+    "no_observed_mismatch": true,
+    "global_bc_coverage_proved": false,
+    "scope": "optional rank0 sample of at most20 local vertices; zero mismatches does not prove global BC sampling or inlet coverage"
+  },
+  "observed_phase_lines": [
+    "BENCH mesh fine_cells=37563960 fine_dofs=23151328 coarse_cells=0 coarse_dofs=0 fine_layout=40dbe21c9f9b220a",
+    "BENCH transfer coarse_dofs=7665 wall_s=0.355111464 weight=1",
+    "BENCH ready setup_s=769.799515115",
+    "BENCH memory stage=ready available=1 min_rank_hwm_bytes=1092636672 max_rank_hwm_bytes=1311649792 sum_rank_hwm_bytes=157258465280"
+  ],
+  "last_timing_lines": [],
+  "stage_limitations": [
+    "The timeout did not provide a completed Jacobian assembly duration or FEM/RC split.",
+    "No KSP convergence or divergence was observed; no coarse-factor success/failure was observed.",
+    "Ready-stage HWM is not a completed solve peak.",
+    "Failed elapsed time cannot be a successful speedup denominator."
+  ],
+  "originals": {
+    "native_terminal": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-centerline-001/independent-observation-001/native-125.stdout",
+      "bytes": 4330,
+      "sha256": "925d6b06424e52b5efbcbb5ab688bc7069242b3c0237a668d8faf4bf570557ee"
+    },
+    "monitor_terminal": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-centerline-001/independent-observation-001/monitor-terminal.json",
+      "bytes": 1229,
+      "sha256": "d0313fbfbe296996faa843ebe290cdf8f07c0d21741bcd92431a216eba644f40"
+    },
+    "public_run": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001/run.json",
+      "bytes": 46706,
+      "sha256": "862d2b7a84e2da7197b05bdbfbaf1236e359dcd7e2d3591a4376f06ad59f692b"
+    },
+    "public_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001/result.json",
+      "bytes": 14272,
+      "sha256": "5f3ba3615027ec811044b972205660f18142a836c5d42198d19290468b145f90"
+    },
+    "solve_log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001/solve.log",
+      "bytes": 58664,
+      "sha256": "5174be77e608f0cd40c26e617424aadf4ad7a5d942e7f77b9418214a14efd1a1"
+    },
+    "original_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/solver-execution.json",
+      "bytes": 87727,
+      "sha256": "4187ea0a0d7bfc142b098e066808478fd1ea6da11316aa0b8b9fd268d73d6521"
+    },
+    "original_finalize": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-centerline-001/independent-observation-001/linear-final-001.json",
+      "bytes": 366,
+      "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+    },
+    "original_finalize_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-centerline-001/independent-observation-001/finalize-execution-001.json",
+      "bytes": 1040,
+      "sha256": "0f42fd66edbbf4422739607f62816b4e5a3d9438acd5bcd6b5342d87427e6d0a"
+    },
+    "independent_audit": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-centerline-001/independent-observation-001/independent-public-audit-001.json",
+      "bytes": 11542,
+      "sha256": "e4054ad298ad69427fdc4c447f21ba423464f24ff2e51dcd1e0f1e273e1d264d"
+    },
+    "probe_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/hardware-probe/result.json",
+      "bytes": 394983,
+      "sha256": "548fbf0dfc23fae90696129d448fd4e90001067d30baeccf780efb8716f2e68f"
+    },
+    "probe_config": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/hardware-probe/config.json",
+      "bytes": 14525,
+      "sha256": "fd11d0daafeacb63de02177dead95c3e0b3e8cec461da9274078ba387f48dfda"
+    }
+  },
+  "new_scheduler_queries_for_postaudit": 0,
+  "new_MPI": 0,
+  "new_submissions": 0,
+  "new_retries": 0,
+  "independent_offline_recheck": {
+    "scope": "Evidence/classification checks on already downloaded original bytes; passing these checks does not accept the failed PDE run.",
+    "checks": {
+      "original_formal_linear_centerline_p128": true,
+      "original_APP4c_numf623_buildfb1_binary923": true,
+      "original_profile_intent_unmodified": true,
+      "native_actual_own_job_FAILED_nonzero": true,
+      "original_public_runtime_deadline7200": true,
+      "pre_main_probe_actual128_and_strict_passed": true,
+      "kernel_unknown_retained_despite_explicit_native_policy": true,
+      "construction_actual37563960tet_23151328DOF": true,
+      "actual1Dgraph_dofs7665_not_tetra": true,
+      "setup_completed_before_deadline": true,
+      "raw_IFunction_done_IJacobian_begin_without_end": true,
+      "no_completed_system_or_linear_record": true,
+      "no_independent_true_residual_or_KSP_reason": true,
+      "original_finalize_once_failed_not_promoted": true,
+      "independent_original_auditor_retains_runtime_deadline": true,
+      "source_input_cache_binary_unchanged_guards": true,
+      "profile_before_after_exact_a0c_but_failed_closure_retained": true,
+      "local_owned_cleanup_complete_scope_not_remote_proof": true,
+      "missing_main_launch_options_log_evidence_not_fabricated": true,
+      "BC_print_is_only20vertex_rank0_sample": true,
+      "full_original_control_public_submission_raw_captured": true,
+      "archived_original_solver_binary_matches_frozen923": true
+    },
+    "checks_passed": 22,
+    "new_scheduler_queries": 0,
+    "new_MPI": 0
+  },
+  "raw_timing_tail_lines": [
+    "      [timing t=  52.206s + 52.206s] IFunction begin",
+    "      [timing t=  79.686s + 27.480s] IFunction 22.540s",
+    "      [timing t=  83.211s +  3.526s] IJacobian begin"
+  ],
+  "derived_archive_summary_note": "The remote derived summary used a case-sensitive TIMING selection and its last_timing_lines is empty. This separately frozen recheck records the actual lowercase timing lines from the unchanged raw log.",
+  "original_profile_closure": {
+    "fingerprint": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/profile-closure.json",
+      "bytes": 38235,
+      "sha256": "940e1ee49a34b8bfd3a02023da6822af17e44d27d5461d4d14585db2e56dbbc6"
+    },
+    "original_passed": false,
+    "profile_before_after_identical": true,
+    "bootstrap_exit_code": 1,
+    "consumer_exit_code": 1
+  },
+  "raw_archive": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/cl128-2187172-deadline-001/raw.tar.gz",
+    "bytes": 1017289,
+    "sha256": "63e64c34621c984d2fb0fb1bebb276ecb92b879a01795b25820ac78949d3c7f4"
+  },
+  "raw_archive_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/cl128-2187172-deadline-001/index.json",
+    "bytes": 367726,
+    "sha256": "00ac8a639ce0f9489ed05f46a5839c450d929d46cc9d09b7669b5f24b9c3881c"
+  },
+  "raw_archive_files": 917,
+  "raw_archive_total_bytes": 11361255,
+  "archive_scope": "All regular small files under original control/public/submission directories plus bounded source/metadata closure. No historical record was altered; no full mesh/library payload rehash or new runtime qualification.",
+  "archive_closure_omitted_descriptors": 88,
+  "raw_all917files_SHA_rechecked": true
+}

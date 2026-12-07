@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_run_audit_demonstration",
+  "passed": true,
+  "scope": "real small evidence replay and synthetic protocol/comparison fixtures; no P128/P256 success",
+  "source_commit": "2d7004125f4546b49291bda4521bb9291eb7908c",
+  "source_clean": true,
+  "real_report": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-large-audit-dev-20261120/ns-exo/runs/ddconf-audit-small/real-replay.json",
+    "bytes": 50419,
+    "sha256": "34eb251173ccd356d9e43295f844179f2d65162d7a375df3f32fc02bc784eb34"
+  },
+  "fixture_report": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-large-audit-dev-20261120/ns-exo/runs/ddconf-audit-small/fixtures.json",
+    "bytes": 2872,
+    "sha256": "20cbe75ca4c680e952386f4a0ad237d7a81f6fbbef4f20d730e1ea359730609a"
+  },
+  "auditor_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-large-audit-dev-20261120/ns-exo/experiments/ddconf/numerics/large_run_audit.py",
+    "bytes": 38900,
+    "sha256": "e8d3f63aa3cfd9bb1a77dd51d1880485cbae26c37dd65d665ae4de76240fdfaf"
+  },
+  "actual_small_runs": [
+    {
+      "run_id": "mesh-cache",
+      "role": "validation",
+      "phase": "mesh",
+      "passed": true,
+      "classification": "passed"
+    },
+    {
+      "run_id": "frozen-exodus",
+      "role": "validation",
+      "phase": "linear",
+      "passed": true,
+      "classification": "passed"
+    },
+    {
+      "run_id": "frozen-cache",
+      "role": "validation",
+      "phase": "linear",
+      "passed": true,
+      "classification": "passed"
+    }
+  ],
+  "synthetic_failures": 15,
+  "fixtures_passed": true,
+  "planned_scaling_layouts": {
+    "128": [
+      128
+    ],
+    "256": [
+      128,
+      128
+    ]
+  },
+  "numerical_protocol": {
+    "linear_target": "max(original_atol, original_rtol * this BENCH rhs_norm)",
+    "transient": "exactly 3 accepted, 0 rejected, finite solution and t0+3dt; fixed dt; no unmeasured dynamic KSP tolerance assumption"
+  },
+  "comparison_protocol": {
+    "observed_policy_ratio": "fixed fine problem, same method/policy and verified explicit runtime design; coarse workload differences/unknown geometry remain visible",
+    "strict_coarse_work_ratio": "requires equal measured coarse cells/DOFs and known geometry identity",
+    "same_layout_repeats": "different actual rank/node layout shapes are never pooled",
+    "failed_time_ratio": "never computed"
+  },
+  "limitations": [
+    "Actual data are only job 2182987: one construction and two frozen solves at P4.",
+    "The three-step positive fixture and all P128/P256 layout comparisons are synthetic test artifacts, not executed large PDE runs.",
+    "No MPI, new solver run, large matrix export, or full large input/library rehash was performed."
+  ]
+}

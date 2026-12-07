@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "kind": "rc_public_pc_pattern_lifecycle_source_audit",
+  "status": "read-only-static-design-evidence",
+  "actual_runtime_policy_qualified": false,
+  "installed_library_identity": {
+    "bytes": 33054712,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "source_binding_limit": "Current configured PETSc tree plus previously checked installed/arch binary tie; not a complete historical source-to-library inventory",
+  "primary_snapshot_files": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-public-pc-source-audit-001.json",
+      "bytes": 30153,
+      "sha256": "af0ea901a58feaa4682c8d7182804a8ecede6f7d1a7908f376a42e3aa481c277"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-public-pc-source-audit-002.json",
+      "bytes": 5649,
+      "sha256": "9214eeeae4e61674b2b71bbb9e7abe75f92be53968c6dcb666a305f4695e28c1"
+    }
+  ],
+  "primary_file_functions": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/interface/matrix.c",
+      "bytes": 469995,
+      "sha256": "2c2dae1167e3a678bd25f1a8b572897b04ce08ee181167e22df79b2e42ca0766",
+      "functions": [
+        {
+          "name": "MatDuplicate",
+          "first_line": 5088,
+          "last_line": 5133
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/interface/precon.c",
+      "bytes": 72542,
+      "sha256": "372439e11191e9d46703997205f88ec774772ccf6ceec4d0f0bc762099c51b91",
+      "functions": [
+        {
+          "name": "PCSetOperators",
+          "first_line": 1269,
+          "last_line": 1302
+        },
+        {
+          "name": "PCSetUp",
+          "first_line": 1078,
+          "last_line": 1127
+        },
+        {
+          "name": "PCReset",
+          "first_line": 106,
+          "last_line": 118
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/asm/asm.c",
+      "bytes": 76651,
+      "sha256": "301f3ba7ef6fc713d175721d36e2d380384d41d1771abc832eb08e194b4b446b",
+      "functions": [
+        {
+          "name": "PCSetUp_ASM",
+          "first_line": 153,
+          "last_line": 408
+        },
+        {
+          "name": "PCReset_ASM",
+          "first_line": 645,
+          "last_line": 680
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/shell/shellpc.c",
+      "bytes": 36567,
+      "sha256": "ae7f2889300c7bea3be5dbaeb35dca7172193bce7012491ba720fccc9ef06e26",
+      "functions": []
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/interface/matproduct.c",
+      "bytes": 54041,
+      "sha256": "b80b047287518d655e61a808833c757b52930f104de80dff57d0e3bafb2338ac",
+      "functions": [
+        {
+          "name": "MatProductReplaceMats",
+          "first_line": 229,
+          "last_line": 285
+        },
+        {
+          "name": "MatProductNumeric",
+          "first_line": 659,
+          "last_line": 708
+        },
+        {
+          "name": "MatProductClear",
+          "first_line": 998,
+          "last_line": 1016
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/interface/matrix.c",
+      "bytes": 469995,
+      "sha256": "2c2dae1167e3a678bd25f1a8b572897b04ce08ee181167e22df79b2e42ca0766",
+      "functions": [
+        {
+          "name": "MatGalerkin",
+          "first_line": 11522,
+          "last_line": 11556
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/shell/shellpc.c",
+      "bytes": 36567,
+      "sha256": "ae7f2889300c7bea3be5dbaeb35dca7172193bce7012491ba720fccc9ef06e26",
+      "functions": [
+        {
+          "name": "PCCreate_Shell",
+          "first_line": 915,
+          "last_line": 964
+        }
+      ]
+    }
+  ],
+  "aij_type_sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-graph-preallocation-source-001\\src\\mat\\impls\\aij\\seq\\aij.c",
+      "bytes": 208790,
+      "sha256": "51dbecc5f5d2e41cc5ca63b4687f7a435dc62ace29cead23f36e3dee59cc267d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-graph-preallocation-source-001\\src\\mat\\impls\\aij\\mpi\\mpiaij.c",
+      "bytes": 342950,
+      "sha256": "4cddfc720ed09f579b9fd2c84ec1d01cff3ec31d65f0f6254a62afdc972a83e7"
+    }
+  ],
+  "application_shell": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\src\\fem\\centerline_pc.cxx",
+    "bytes": 59730,
+    "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+  },
+  "conclusions": {
+    "duplicate_common_does_not_copy_variable_blocks_or_three_nullspace_fields": true,
+    "seq_aij_duplicate_explicitly_copies_nonzero_state_line": 4944,
+    "mpi_aij_duplicate_does_not_explicitly_copy_parent_nonzero_state": true,
+    "new_duplicate_runtime_counter_not_measured": true,
+    "public_null_operator_roundtrip_resets_one_direct_pc_state_cache": {
+      "source": "precon.c",
+      "lines": [
+        1288,
+        1292
+      ],
+      "runtime_qualified": false,
+      "preconditions": [
+        "hold A/P strong refs through detach",
+        "reuse-preconditioner false",
+        "fixed matrix/DOF layout",
+        "known direct PC type"
+      ]
+    },
+    "asm_different_rebuilds_submatrices_but_retains_existing_domains": {
+      "source": "asm.c",
+      "lines": [
+        277,
+        298,
+        403
+      ]
+    },
+    "full_pc_reset_asm_also_destroys_domains_and_resets_child_ksp": {
+      "source": "asm.c",
+      "lines": [
+        645,
+        679
+      ]
+    },
+    "shell_constructor_has_no_reset_operation": {
+      "source": "shellpc.c",
+      "lines": [
+        915,
+        963
+      ]
+    },
+    "application_child_inner_post_same_pointer_forwarding": {
+      "source": "centerline_pc.cxx",
+      "lines": [
+        1093,
+        1149
+      ]
+    },
+    "application_3d_galerkin_reuses_existing_product": {
+      "source": "centerline_pc.cxx",
+      "lines": [
+        304,
+        1155
+      ]
+    },
+    "generic_product_replace_not_a_changed_graph_symbolic_guarantee": {
+      "source": "matproduct.c",
+      "lines": [
+        229,
+        285
+      ]
+    },
+    "outer_pc_only_reset_is_insufficient_for_application_shell": true,
+    "registration_must_define_mat_pc_reference_cycle_breaking": true
+  },
+  "measured_state_diagnostic_reference": {
+    "job_id": 2188693,
+    "scope": "P1 callback2 before/replacement/historyMax all2; original nonzero exit retained; not generic qualification",
+    "versioned_audit": "experiments/ddconf/evidence/20261120/rc-graph-state-2188693-diagnostic.json"
+  },
+  "no_mpi_or_scheduler_or_observer_invocations_for_this_audit": true,
+  "no_numerical_or_active_source_changes": true
+}

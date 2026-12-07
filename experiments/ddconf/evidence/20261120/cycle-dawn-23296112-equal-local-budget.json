@@ -1,0 +1,893 @@
+{
+  "kind": "ns_exo_cycle_eight_closed_compact",
+  "passed": true,
+  "job_id": "23296112",
+  "native_status": "COMPLETED",
+  "native_exit_code": "0:0",
+  "host": "g09r3n07",
+  "numerical_APP_source": "287745a06e99cf214f0e80ddb32bfc0f04911a65",
+  "numerical_inventory_sha256": "0bf7f3543bc6501ad23fea3eb6269c735ecad8fbec73facd5d96decbceda17dd",
+  "binary_sha256": "a445000e1f5fd06262f2c735202b42c44ad75e3cfeeb8b27b36d4ebf50d99b3d",
+  "build_sha256": "202245a2cec460f70b19f93eef0c13d601daaa07ecee886238cb7c30c68e768d",
+  "controller_source": "0bb060fbb3379cfc5d5b53d12ba100b65cf63ff7",
+  "actual_unit_check": {
+    "passed": true,
+    "scope": "Actual one-rank/explicit SELF four-DOF ASM(ILU0) action and counts; not geometric-domain/coarse/PDE qualification",
+    "checks": [
+      {
+        "cycle": "ras",
+        "counts": {
+          "passed": true,
+          "errors": [],
+          "cycle": "ras",
+          "scope": "Actual successful action calls; setup requests are not factor event counts"
+        },
+        "maximum_action_error": 0.0,
+        "difference_from_2B": 0.3276190476190476,
+        "difference_from_B": 0.0,
+        "operators": [
+          {
+            "phase": "bound",
+            "cycle": "ras",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "1",
+            "A_id": "1",
+            "P_id": "1",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "1",
+            "A_id": "1",
+            "P_id": "1",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          }
+        ],
+        "operator_flags": [
+          {
+            "phase": "bound",
+            "cycle": "ras",
+            "before_A": "0",
+            "before_P": "0",
+            "after_A": "1",
+            "after_P": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras",
+            "after_A": "1",
+            "after_P": "1"
+          }
+        ]
+      },
+      {
+        "cycle": "ras2",
+        "counts": {
+          "passed": true,
+          "errors": [],
+          "cycle": "ras2",
+          "scope": "Actual successful action calls; setup requests are not factor event counts"
+        },
+        "maximum_action_error": 5.551115123125783e-17,
+        "difference_from_2B": 0.32761904761904753,
+        "difference_from_B": 0.022857142857142864,
+        "operators": [
+          {
+            "phase": "bound",
+            "cycle": "ras2",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "43",
+            "A_id": "43",
+            "P_id": "43",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras2",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "43",
+            "A_id": "43",
+            "P_id": "43",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          }
+        ],
+        "operator_flags": [
+          {
+            "phase": "bound",
+            "cycle": "ras2",
+            "before_A": "0",
+            "before_P": "0",
+            "after_A": "1",
+            "after_P": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras2",
+            "after_A": "1",
+            "after_P": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "same_fine_layout": {
+    "fine_cells": "8477",
+    "fine_dofs": "4432",
+    "fine_layout": "211bf4a4a3dbf023"
+  },
+  "same_actual_ASM": {
+    "subdomains": "4",
+    "outer_dofs": "5513",
+    "inner_dofs": "4432",
+    "signature": "4f59bf58d1dac5c4"
+  },
+  "same_actual_local_solver": [
+    {
+      "subdomains": "4",
+      "ilu": "1",
+      "ksp": "preonly",
+      "pc": "ilu",
+      "asm": "restrict",
+      "post_object": "reuse"
+    }
+  ],
+  "original_files_verified": 501,
+  "original_bytes_verified": 32655451,
+  "numerical_Git_blobs": 24,
+  "software_Git_blobs": 7,
+  "controller_seconds": 61.11850570421666,
+  "scope": "Actual SELF matrix action + eight same-local-budget frozen Y30 pipelines, same J/RHS/ASM/config and original targets; not TS or formal hardware/performance qualification",
+  "limitations": [
+    "Local work means successful calls of the global ASM action per rank, not subdomain inner FLOPs.",
+    "Collective coarse calls use common rank counts; P-rank sum is not P independent coarse epochs.",
+    "Only internal fine-residual MatMult is directly counted; outer Krylov/diagnostic totals are not inferred.",
+    "Same local budget per PCApply does not mean identical whole-solve work.",
+    "One shared-node observation; do not pool old/SZ timings or infer factor counts from setup requests.",
+    "This coarse-on input is the legacy Y30 geometry, not new same-PLC E6 construction."
+  ],
+  "performance_qualified": false,
+  "remote_stage": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-cycle-controls-20261120/attempt-002",
+  "proofs": {
+    "independent_review": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\independent-closed-review-002.json",
+      "bytes": 118230,
+      "sha256": "89c77a104eb4ce0ad0d6072c56d632173c366c82229ff350bcfce22555e4dc87"
+    },
+    "replay_program": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\replay_closed.py",
+      "bytes": 11759,
+      "sha256": "aab15ca4c5f0a375831e6ceee7c66a4fe54b97c1ee501246c347f4e35419ab02"
+    },
+    "archive_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\archive-index.json",
+      "bytes": 192821,
+      "sha256": "7a6bb354d835c59effb6a739f2593e26ac713a633a700224133b463716b8c915"
+    },
+    "proof_resolution_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\proof-resolution-index-windows-002.json",
+      "bytes": 290113,
+      "sha256": "8b6d9b26ba6cbbeae167703b3da5d75044b13db95ac0916ebe528b7cf1601522"
+    },
+    "native_terminal": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\monitor-001\\native-002.stdout",
+      "bytes": 1512,
+      "sha256": "892e546f0f9661423f3be493138e70b891fef0e708857fa6e811d8eb9bc505a9"
+    },
+    "source_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\controller-sdk-002\\source-index.json",
+      "bytes": 1486,
+      "sha256": "acf92369d8a631f4b7d47ab7195b3c0609b5340c6dff03e85fbc9991cdba574d"
+    },
+    "publication": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\controller-sdk-002\\publication.json",
+      "bytes": 1277,
+      "sha256": "ef6544bbb92f3a50a926dd0a7d6cadb70a7b23dacf7c1fc9a75f4eb25e00b965"
+    },
+    "public_and_controller_result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\ns-exo\\runs\\ddconf\\e7-cycle-y30-p4-002\\execution\\result.json",
+      "bytes": 213648,
+      "sha256": "21eb66289724fab427bb99b9c8c1944c8aa54d24112844b9f719780b947c57b8"
+    },
+    "unit_check": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\closed-originals-001\\ns-exo\\runs\\ddconf\\e7-cycle-y30-p4-002\\execution\\action-check.json",
+      "bytes": 2937,
+      "sha256": "edcb36b43a6ef454a17eb56267130a912f03c4b8f8c2bf3cc338cfb3283cac95"
+    }
+  },
+  "rows": [
+    {
+      "run_id": "ras1",
+      "method": "ras",
+      "cycle": "ras",
+      "iterations": 23,
+      "actual_calls_per_rank": {
+        "apply": 24,
+        "local_pre": 24,
+        "local_post": 0,
+        "coarse": 0,
+        "fine_residual_matmult": 0,
+        "restriction": 0,
+        "coarse_solve": 0,
+        "prolongation": 0
+      },
+      "total_local_apply_calls_per_rank": 24,
+      "source_local_budget_per_apply": 1,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "ras",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "0",
+        "started_min": "24",
+        "started_max": "24",
+        "started_sum": "96",
+        "apply_min": "24",
+        "apply_max": "24",
+        "apply_sum": "96",
+        "local_pre_min": "24",
+        "local_pre_max": "24",
+        "local_pre_sum": "96",
+        "local_post_min": "0",
+        "local_post_max": "0",
+        "local_post_sum": "0",
+        "coarse_min": "0",
+        "coarse_max": "0",
+        "coarse_sum": "0",
+        "fine_residual_matmult_min": "0",
+        "fine_residual_matmult_max": "0",
+        "fine_residual_matmult_sum": "0",
+        "restriction_min": "0",
+        "restriction_max": "0",
+        "restriction_sum": "0",
+        "coarse_solve_min": "0",
+        "coarse_solve_max": "0",
+        "coarse_solve_sum": "0",
+        "prolongation_min": "0",
+        "prolongation_max": "0",
+        "prolongation_sum": "0"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 2.7333526742215852e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.132329288,
+      "nested_linear_hook_seconds": 0.009327209,
+      "ready_setup_seconds": 0.268941912,
+      "system_assembly_seconds": 0.393244249,
+      "public_process_seconds": 3.271404879167676,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "ras2",
+      "method": "ras",
+      "cycle": "ras2",
+      "iterations": 15,
+      "actual_calls_per_rank": {
+        "apply": 16,
+        "local_pre": 16,
+        "local_post": 16,
+        "coarse": 0,
+        "fine_residual_matmult": 16,
+        "restriction": 0,
+        "coarse_solve": 0,
+        "prolongation": 0
+      },
+      "total_local_apply_calls_per_rank": 32,
+      "source_local_budget_per_apply": 2,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "ras2",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "0",
+        "started_min": "16",
+        "started_max": "16",
+        "started_sum": "64",
+        "apply_min": "16",
+        "apply_max": "16",
+        "apply_sum": "64",
+        "local_pre_min": "16",
+        "local_pre_max": "16",
+        "local_pre_sum": "64",
+        "local_post_min": "16",
+        "local_post_max": "16",
+        "local_post_sum": "64",
+        "coarse_min": "0",
+        "coarse_max": "0",
+        "coarse_sum": "0",
+        "fine_residual_matmult_min": "16",
+        "fine_residual_matmult_max": "16",
+        "fine_residual_matmult_sum": "64",
+        "restriction_min": "0",
+        "restriction_max": "0",
+        "restriction_sum": "0",
+        "coarse_solve_min": "0",
+        "coarse_solve_max": "0",
+        "coarse_solve_sum": "0",
+        "prolongation_min": "0",
+        "prolongation_max": "0",
+        "prolongation_sum": "0"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 9.777272311265201e-06,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.140337727,
+      "nested_linear_hook_seconds": 0.014921096,
+      "ready_setup_seconds": 0.26287468,
+      "system_assembly_seconds": 0.39746791,
+      "public_process_seconds": 3.2287289714440703,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "hand-add",
+      "method": "coarse-on",
+      "cycle": "additive",
+      "iterations": 10,
+      "actual_calls_per_rank": {
+        "apply": 11,
+        "local_pre": 11,
+        "local_post": 0,
+        "coarse": 11,
+        "fine_residual_matmult": 0,
+        "restriction": 11,
+        "coarse_solve": 11,
+        "prolongation": 11
+      },
+      "total_local_apply_calls_per_rank": 11,
+      "source_local_budget_per_apply": 1,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "additive",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "1",
+        "started_min": "11",
+        "started_max": "11",
+        "started_sum": "44",
+        "apply_min": "11",
+        "apply_max": "11",
+        "apply_sum": "44",
+        "local_pre_min": "11",
+        "local_pre_max": "11",
+        "local_pre_sum": "44",
+        "local_post_min": "0",
+        "local_post_max": "0",
+        "local_post_sum": "0",
+        "coarse_min": "11",
+        "coarse_max": "11",
+        "coarse_sum": "44",
+        "fine_residual_matmult_min": "0",
+        "fine_residual_matmult_max": "0",
+        "fine_residual_matmult_sum": "0",
+        "restriction_min": "11",
+        "restriction_max": "11",
+        "restriction_sum": "44",
+        "coarse_solve_min": "11",
+        "coarse_solve_max": "11",
+        "coarse_solve_sum": "44",
+        "prolongation_min": "11",
+        "prolongation_max": "11",
+        "prolongation_sum": "44"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 2.5648239653594965e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.161714189,
+      "nested_linear_hook_seconds": 0.013576283,
+      "ready_setup_seconds": 0.607709728,
+      "system_assembly_seconds": 0.392594065,
+      "public_process_seconds": 3.572182963602245,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "hand-pre",
+      "method": "coarse-on",
+      "cycle": "pre-coarse",
+      "iterations": 5,
+      "actual_calls_per_rank": {
+        "apply": 6,
+        "local_pre": 6,
+        "local_post": 0,
+        "coarse": 6,
+        "fine_residual_matmult": 6,
+        "restriction": 6,
+        "coarse_solve": 6,
+        "prolongation": 6
+      },
+      "total_local_apply_calls_per_rank": 6,
+      "source_local_budget_per_apply": 1,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "pre-coarse",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "1",
+        "started_min": "6",
+        "started_max": "6",
+        "started_sum": "24",
+        "apply_min": "6",
+        "apply_max": "6",
+        "apply_sum": "24",
+        "local_pre_min": "6",
+        "local_pre_max": "6",
+        "local_pre_sum": "24",
+        "local_post_min": "0",
+        "local_post_max": "0",
+        "local_post_sum": "0",
+        "coarse_min": "6",
+        "coarse_max": "6",
+        "coarse_sum": "24",
+        "fine_residual_matmult_min": "6",
+        "fine_residual_matmult_max": "6",
+        "fine_residual_matmult_sum": "24",
+        "restriction_min": "6",
+        "restriction_max": "6",
+        "restriction_sum": "24",
+        "coarse_solve_min": "6",
+        "coarse_solve_max": "6",
+        "coarse_solve_sum": "24",
+        "prolongation_min": "6",
+        "prolongation_max": "6",
+        "prolongation_sum": "24"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 1.2911303345417262e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.176543342,
+      "nested_linear_hook_seconds": 0.0182694,
+      "ready_setup_seconds": 0.615966555,
+      "system_assembly_seconds": 0.395705537,
+      "public_process_seconds": 4.375798103399575,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "hand-full",
+      "method": "coarse-on",
+      "cycle": "pre-coarse-post",
+      "iterations": 4,
+      "actual_calls_per_rank": {
+        "apply": 5,
+        "local_pre": 5,
+        "local_post": 5,
+        "coarse": 5,
+        "fine_residual_matmult": 10,
+        "restriction": 5,
+        "coarse_solve": 5,
+        "prolongation": 5
+      },
+      "total_local_apply_calls_per_rank": 10,
+      "source_local_budget_per_apply": 2,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "pre-coarse-post",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "1",
+        "started_min": "5",
+        "started_max": "5",
+        "started_sum": "20",
+        "apply_min": "5",
+        "apply_max": "5",
+        "apply_sum": "20",
+        "local_pre_min": "5",
+        "local_pre_max": "5",
+        "local_pre_sum": "20",
+        "local_post_min": "5",
+        "local_post_max": "5",
+        "local_post_sum": "20",
+        "coarse_min": "5",
+        "coarse_max": "5",
+        "coarse_sum": "20",
+        "fine_residual_matmult_min": "10",
+        "fine_residual_matmult_max": "10",
+        "fine_residual_matmult_sum": "40",
+        "restriction_min": "5",
+        "restriction_max": "5",
+        "restriction_sum": "20",
+        "coarse_solve_min": "5",
+        "coarse_solve_max": "5",
+        "coarse_solve_sum": "20",
+        "prolongation_min": "5",
+        "prolongation_max": "5",
+        "prolongation_sum": "20"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 5.10294402628362e-07,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.177590632,
+      "nested_linear_hook_seconds": 0.013292211,
+      "ready_setup_seconds": 0.669690352,
+      "system_assembly_seconds": 0.406404271,
+      "public_process_seconds": 4.177177152596414,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "cl-add",
+      "method": "centerline",
+      "cycle": "additive",
+      "iterations": 30,
+      "actual_calls_per_rank": {
+        "apply": 31,
+        "local_pre": 31,
+        "local_post": 0,
+        "coarse": 31,
+        "fine_residual_matmult": 0,
+        "restriction": 31,
+        "coarse_solve": 31,
+        "prolongation": 31
+      },
+      "total_local_apply_calls_per_rank": 31,
+      "source_local_budget_per_apply": 1,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "additive",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "1",
+        "started_min": "31",
+        "started_max": "31",
+        "started_sum": "124",
+        "apply_min": "31",
+        "apply_max": "31",
+        "apply_sum": "124",
+        "local_pre_min": "31",
+        "local_pre_max": "31",
+        "local_pre_sum": "124",
+        "local_post_min": "0",
+        "local_post_max": "0",
+        "local_post_sum": "0",
+        "coarse_min": "31",
+        "coarse_max": "31",
+        "coarse_sum": "124",
+        "fine_residual_matmult_min": "0",
+        "fine_residual_matmult_max": "0",
+        "fine_residual_matmult_sum": "0",
+        "restriction_min": "31",
+        "restriction_max": "31",
+        "restriction_sum": "124",
+        "coarse_solve_min": "31",
+        "coarse_solve_max": "31",
+        "coarse_solve_sum": "124",
+        "prolongation_min": "31",
+        "prolongation_max": "31",
+        "prolongation_sum": "124"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 2.651197274931587e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.190129865,
+      "nested_linear_hook_seconds": 0.04468471,
+      "ready_setup_seconds": 0.312020409,
+      "system_assembly_seconds": 0.423017034,
+      "public_process_seconds": 4.8769993567839265,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "cl-pre",
+      "method": "centerline",
+      "cycle": "pre-coarse",
+      "iterations": 10,
+      "actual_calls_per_rank": {
+        "apply": 11,
+        "local_pre": 11,
+        "local_post": 0,
+        "coarse": 11,
+        "fine_residual_matmult": 11,
+        "restriction": 11,
+        "coarse_solve": 11,
+        "prolongation": 11
+      },
+      "total_local_apply_calls_per_rank": 11,
+      "source_local_budget_per_apply": 1,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "pre-coarse",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "1",
+        "started_min": "11",
+        "started_max": "11",
+        "started_sum": "44",
+        "apply_min": "11",
+        "apply_max": "11",
+        "apply_sum": "44",
+        "local_pre_min": "11",
+        "local_pre_max": "11",
+        "local_pre_sum": "44",
+        "local_post_min": "0",
+        "local_post_max": "0",
+        "local_post_sum": "0",
+        "coarse_min": "11",
+        "coarse_max": "11",
+        "coarse_sum": "44",
+        "fine_residual_matmult_min": "11",
+        "fine_residual_matmult_max": "11",
+        "fine_residual_matmult_sum": "44",
+        "restriction_min": "11",
+        "restriction_max": "11",
+        "restriction_sum": "44",
+        "coarse_solve_min": "11",
+        "coarse_solve_max": "11",
+        "coarse_solve_sum": "44",
+        "prolongation_min": "11",
+        "prolongation_max": "11",
+        "prolongation_sum": "44"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 2.658726104036346e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.16456031,
+      "nested_linear_hook_seconds": 0.019795027,
+      "ready_setup_seconds": 0.290173007,
+      "system_assembly_seconds": 0.410393234,
+      "public_process_seconds": 4.283284256234765,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    },
+    {
+      "run_id": "cl-full",
+      "method": "centerline",
+      "cycle": "pre-coarse-post",
+      "iterations": 8,
+      "actual_calls_per_rank": {
+        "apply": 9,
+        "local_pre": 9,
+        "local_post": 9,
+        "coarse": 9,
+        "fine_residual_matmult": 18,
+        "restriction": 9,
+        "coarse_solve": 9,
+        "prolongation": 9
+      },
+      "total_local_apply_calls_per_rank": 18,
+      "source_local_budget_per_apply": 2,
+      "actual_counts_min_max_sum": {
+        "scope": "solve",
+        "solve": "1",
+        "cycle": "pre-coarse-post",
+        "ranks": "4",
+        "passed": "1",
+        "local_factor_policy": "reuse",
+        "local_setup_requests": "1",
+        "eager_block_requests": "1",
+        "coarse_setup_requests_in_shell": "1",
+        "started_min": "9",
+        "started_max": "9",
+        "started_sum": "36",
+        "apply_min": "9",
+        "apply_max": "9",
+        "apply_sum": "36",
+        "local_pre_min": "9",
+        "local_pre_max": "9",
+        "local_pre_sum": "36",
+        "local_post_min": "9",
+        "local_post_max": "9",
+        "local_post_sum": "36",
+        "coarse_min": "9",
+        "coarse_max": "9",
+        "coarse_sum": "36",
+        "fine_residual_matmult_min": "18",
+        "fine_residual_matmult_max": "18",
+        "fine_residual_matmult_sum": "72",
+        "restriction_min": "9",
+        "restriction_max": "9",
+        "restriction_sum": "36",
+        "coarse_solve_min": "9",
+        "coarse_solve_max": "9",
+        "coarse_solve_sum": "36",
+        "prolongation_min": "9",
+        "prolongation_max": "9",
+        "prolongation_sum": "36"
+      },
+      "local_configuration": [
+        {
+          "subdomains": "4",
+          "ilu": "1",
+          "ksp": "preonly",
+          "pc": "ilu",
+          "asm": "restrict",
+          "post_object": "reuse"
+        }
+      ],
+      "true_residual": {
+        "true_residual": 4.2316839796549395e-06,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "complete_KSPSolve_seconds": 0.176041644,
+      "nested_linear_hook_seconds": 0.024015007,
+      "ready_setup_seconds": 0.28456118,
+      "system_assembly_seconds": 0.404931339,
+      "public_process_seconds": 4.777489907108247,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670
+    }
+  ],
+  "physical_comparisons": {
+    "all_pairs": 28,
+    "own_cross_residual_evaluations": 112,
+    "complete_stored_CSR_graph_including_zeros_equal": true,
+    "maximum_J_error": 0.0,
+    "maximum_RHS_error": 0.0,
+    "passed": true,
+    "legacy_8256_comparisons": 8,
+    "legacy_maximum_J_error": 0.0,
+    "legacy_maximum_RHS_error": 0.0
+  },
+  "component_vector_scope": {
+    "FEM_x_RAS_saved": false,
+    "FEM_intermediate_residual_saved": false,
+    "FEM_coarse_correction_saved": false,
+    "saved": [
+      "each PDE full frozen J/RHS/final step/physical DOF mapping",
+      "SELF four-DOF full B/J/R1/R2 action matrices"
+    ],
+    "cannot_reconstruct_unexported_FEM_components": true
+  },
+  "previous_failed_attempt": {
+    "job_id": "23296039",
+    "unchanged": true,
+    "evidence": "experiments/ddconf/evidence/20261120/cycle-dawn-23296039-self-setup-failure.json",
+    "PDE_rows_executed": 0,
+    "new_cycle_shell_actions": 0,
+    "reference_ASM_basis_calls_reached_by_control_flow": 4,
+    "reference_B_export_missing": true
+  },
+  "replay": {
+    "command": [
+      "C:/ProgramData/miniconda3/python.exe",
+      "-B",
+      "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-002\\replay_closed.py",
+      "--output",
+      "NEW_ABSOLUTE_JSON_PATH",
+      "--resolution-output",
+      "NEW_ABSOLUTE_INDEX_PATH"
+    ],
+    "new_MPI": 0,
+    "new_scheduler_queries": 0,
+    "all_results_same_as_original_review_001": true
+  }
+}

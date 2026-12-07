@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_registered_capacity_outer_import_isolation_revision",
+  "passed": true,
+  "previous": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/finalizer-revision-001/registration.json",
+    "bytes": 5659,
+    "sha256": "fa152e9969708f97c32bc78f581be6d29938dc964f6cb5d874a416bdabfa5b62"
+  },
+  "registration": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/finalizer-revision-002/registration.json",
+    "bytes": 5659,
+    "sha256": "f5559e13592825d6491b7e045f111ef10718da10288583d1e6751d8320d6f533"
+  },
+  "failing_preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-001/preparation-failed.json",
+    "bytes": 438,
+    "sha256": "9046de7d83c8a3ed8ca1ef74106b0a22864dd784d13f797b8abc7ee8dfec8f61"
+  },
+  "qualification_bundle": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+    "bytes": 5903,
+    "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+  },
+  "coarse_replay": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/coarse-replay.json",
+    "bytes": 8627,
+    "sha256": "1e7f43712ed3d9f75edc61ef83c8c351315811ca564603b4fc0ed923986a1fbb"
+  },
+  "application": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+  },
+  "old_finalizer": "7f5377d9c446d1bab6855bd5077af43cd9e68c2a81b72854b9b3cd925ca6b44d",
+  "new_finalizer": "01e44661a7aedbe0df29a6807c244aa140d2802fda19fb515b7013dd924250c4",
+  "source": {
+    "mesh_capacity_gate.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\mesh_capacity_gate.py",
+      "bytes": 75371,
+      "sha256": "01e44661a7aedbe0df29a6807c244aa140d2802fda19fb515b7013dd924250c4"
+    },
+    "final_solver_gate.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\final_solver_gate.py",
+      "bytes": 50849,
+      "sha256": "ff86c44de11c8a34200cc1ad3c98964ac0b4fe6dc5f31b6d1f062b9b93fc250c"
+    },
+    "rc_gate_policy.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\rc_gate_policy.py",
+      "bytes": 17483,
+      "sha256": "d3503904d2ee8cb81c5b68d6a3b0d15264c8a71bde8411dd53d109a1cf57fa3c"
+    }
+  },
+  "regressions": {
+    "root-outer-registered-windows-001": {
+      "checks": 15,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-outer-registered-windows-001.json",
+        "bytes": 1661,
+        "sha256": "c1d8db1bd7ae698ceff2b85d953c856dc8b43cb7ceda55804414336837dd1baf"
+      }
+    },
+    "root-outer-registered-linux-001": {
+      "checks": 15,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-outer-registered-linux-001.json",
+        "bytes": 1661,
+        "sha256": "c1d8db1bd7ae698ceff2b85d953c856dc8b43cb7ceda55804414336837dd1baf"
+      }
+    },
+    "root-outer-fixed-win-001": {
+      "checks": 91,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-outer-fixed-win-001.json",
+        "bytes": 16466,
+        "sha256": "658a98848f0c252a6b141bb5fee7109e8cecb900d7abefeef6d47de192dc25d2"
+      }
+    },
+    "root-outer-mesh-win-001": {
+      "checks": 85,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-outer-mesh-win-001.json",
+        "bytes": 8445,
+        "sha256": "61c6a5250d07f72b547879b93ab174ac11039d9eab98f832712a8ed8b1642022"
+      }
+    },
+    "root-outer-formal-win-001": {
+      "checks": 54,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-outer-formal-win-001.json",
+        "bytes": 5924,
+        "sha256": "c1bd5bf92975bc0d266fd69c23c5c87bbaca50280ae369bcab947c0216a20a2f"
+      }
+    }
+  },
+  "actual_frozen_hardware_replays_and_refusals": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-outer-owner-isolation-dev-20261120/attempt-001/result.json",
+    "bytes": 43638,
+    "sha256": "82710ada28498bf8162e8848781a5ceef22621493de16fd02ef577f4d09bd201"
+  },
+  "execution_scope": "Registered outer process uses its verified common module. The original SDK002 hardware metadata validator runs in a separate interpreter. Both worker SDKs retain their own sources.",
+  "current_candidate_capacity": null,
+  "current_candidate_linear": null,
+  "current_candidate_TS": null
+}

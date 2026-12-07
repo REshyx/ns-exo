@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "title": "New large patient mesh: staged construction and solver tests",
+  "limitations": [
+    "Input construction is accepted; no PDE success or actual free DOF is inferred.",
+    "Uniform refinement increases resolution, not anatomical complexity.",
+    "Setup and converged linear measurements must remain separate.",
+    "Coarse geometry projection and remote support statistics remain explicit."
+  ],
+  "profiles": {
+    "controlled": {
+      "base": "controlled",
+      "description": "Unchanged common controlled physical/solver profile.",
+      "set_options": {}
+    }
+  },
+  "stages": {
+    "e5-new-large": {
+      "experiment_id": "E5",
+      "cases": [
+        "fine1-red1"
+      ],
+      "methods": [
+        "ras",
+        "hand",
+        "centerline",
+        "parmmg"
+      ],
+      "ranks": [
+        128,
+        256,
+        512,
+        1024
+      ],
+      "phases": [
+        "setup",
+        "linear"
+      ],
+      "requires_explicit_phase_for_execution": true,
+      "mesh_scope": "New validated 37,563,960-tetrahedron input; actual free DOFs measured by PETSc",
+      "scaling_kind": "new-mesh-staged-scaling",
+      "review_before_execution": [
+        "Valid input admission and matching immutable build",
+        "Allocation memory rechecked including 489,615,520 BC bytes/rank",
+        "Start with mesh/setup, then a converged frozen linear system"
+      ]
+    }
+  },
+  "szcs_resources": {
+    "128": {
+      "nodes": 1,
+      "ranks_per_node": 128,
+      "initial_memory_mb_per_rank": 3072
+    },
+    "256": {
+      "nodes": 2,
+      "ranks_per_node": 128,
+      "review_required": true
+    },
+    "512": {
+      "nodes": 4,
+      "ranks_per_node": 128,
+      "review_required": true
+    },
+    "1024": {
+      "nodes": 8,
+      "ranks_per_node": 128,
+      "review_required": true
+    }
+  }
+}

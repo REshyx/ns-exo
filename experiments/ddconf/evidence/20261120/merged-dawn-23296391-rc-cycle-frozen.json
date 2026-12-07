@@ -1,0 +1,1962 @@
+{
+  "kind": "ns_exo_integrated_rc_cycle_frozen_replay",
+  "job": "23296391",
+  "scope": "Combined source regression on Y30, same four ranks. No patient/scaling timing qualification.",
+  "source": "d132a1ab996138f4f1a0b4151a4b0738eeab52ac",
+  "binary": {
+    "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-003/ns-exo/ns_fem",
+    "bytes": 822168,
+    "sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+  },
+  "native": {
+    "job": "23296391",
+    "state": "COMPLETED",
+    "terminal": true,
+    "native_rows": [
+      [
+        "23296391",
+        "COMPLETED",
+        "0:0",
+        "42",
+        "i02r2n05"
+      ],
+      [
+        "23296391.batch",
+        "COMPLETED",
+        "0:0",
+        "42",
+        "i02r2n05"
+      ],
+      [
+        "23296391.extern",
+        "COMPLETED",
+        "0:0",
+        "44",
+        "i02r2n05"
+      ],
+      [
+        "23296391.0",
+        "COMPLETED",
+        "0:0",
+        "0",
+        "i02r2n05"
+      ],
+      [
+        "23296391.1",
+        "COMPLETED",
+        "0:0",
+        "2",
+        "i02r2n05"
+      ],
+      [
+        "23296391.2",
+        "COMPLETED",
+        "0:0",
+        "2",
+        "i02r2n05"
+      ],
+      [
+        "23296391.3",
+        "COMPLETED",
+        "0:0",
+        "3",
+        "i02r2n05"
+      ],
+      [
+        "23296391.4",
+        "COMPLETED",
+        "0:0",
+        "2",
+        "i02r2n05"
+      ],
+      [
+        "23296391.5",
+        "COMPLETED",
+        "0:0",
+        "2",
+        "i02r2n05"
+      ],
+      [
+        "23296391.6",
+        "COMPLETED",
+        "0:0",
+        "4",
+        "i02r2n05"
+      ],
+      [
+        "23296391.7",
+        "COMPLETED",
+        "0:0",
+        "3",
+        "i02r2n05"
+      ],
+      [
+        "23296391.8",
+        "COMPLETED",
+        "0:0",
+        "2",
+        "i02r2n05"
+      ],
+      [
+        "23296391.9",
+        "COMPLETED",
+        "0:0",
+        "3",
+        "i02r2n05"
+      ]
+    ],
+    "archive": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-003/closed-raw.tar.gz",
+      "bytes": 19042393,
+      "sha256": "2ea6c2527eb504cd2cbfb889a360060d352300bb6f9eeefe0ecafdaf74e54801"
+    },
+    "files": 445
+  },
+  "archive_files": 445,
+  "source_tree_clean": true,
+  "layout": {
+    "fine_cells": "8477",
+    "fine_dofs": "4432",
+    "fine_layout": "211bf4a4a3dbf023"
+  },
+  "solver_rows": [
+    {
+      "run": "ras2-off",
+      "iterations": 15,
+      "explicit_cycle": "ras2",
+      "actual_per_rank": {
+        "apply": 16,
+        "local_pre": 16,
+        "local_post": 16,
+        "coarse": 0,
+        "fine_residual_matmult": 16
+      },
+      "true_residual": {
+        "true_residual": 9.777272311265201e-06,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\ras2-off\\solve.log",
+        "bytes": 14096,
+        "sha256": "10a12a77845b9571fe514d65558a90dea66f0a81ccd41fea343cf9a47ca3fdca"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\ras2-off\\result.json",
+        "bytes": 77728,
+        "sha256": "95a8b0fb9240b549980b0194047ee4a561ac456a838bdd3a1e9bc19d2cd3858f"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "hand-legacy-off",
+      "iterations": 4,
+      "explicit_cycle": null,
+      "actual_per_rank": null,
+      "true_residual": {
+        "true_residual": 5.10294402628362e-07,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-legacy-off\\solve.log",
+        "bytes": 14284,
+        "sha256": "079dcefa8f26e335449183b3d817594185a70de715661e3290b76df180603963"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-legacy-off\\result.json",
+        "bytes": 73576,
+        "sha256": "ac7711d2359a0dcd107019c2b77785b1d526504354dde1c7512d222c81d22bda"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "hand-pre-off",
+      "iterations": 5,
+      "explicit_cycle": "pre-coarse",
+      "actual_per_rank": {
+        "apply": 6,
+        "local_pre": 6,
+        "local_post": 0,
+        "coarse": 6,
+        "fine_residual_matmult": 6
+      },
+      "true_residual": {
+        "true_residual": 1.2911303345417262e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-pre-off\\solve.log",
+        "bytes": 17317,
+        "sha256": "6eda250510ce27a58da1f31bf2c91e1d0dda878ec270879eede1ce4abc499bae"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-pre-off\\result.json",
+        "bytes": 79681,
+        "sha256": "20c2444a6ca111cfa1aec02341da310b548d81848b37ca7e09acdd090b30aeb0"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "cl-pre-off",
+      "iterations": 10,
+      "explicit_cycle": "pre-coarse",
+      "actual_per_rank": {
+        "apply": 11,
+        "local_pre": 11,
+        "local_post": 0,
+        "coarse": 11,
+        "fine_residual_matmult": 11
+      },
+      "true_residual": {
+        "true_residual": 2.658726104036346e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\cl-pre-off\\solve.log",
+        "bytes": 15295,
+        "sha256": "e088d0760a8c1a89b0ca44b3ea958d82999c47097119373802b1a5c648601f9a"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\cl-pre-off\\result.json",
+        "bytes": 78313,
+        "sha256": "d797e9728403d9527e0f31ee34be20261ab775737f97a214981bd4114f12963b"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "ras2-on",
+      "iterations": 15,
+      "explicit_cycle": "ras2",
+      "actual_per_rank": {
+        "apply": 16,
+        "local_pre": 16,
+        "local_post": 16,
+        "coarse": 0,
+        "fine_residual_matmult": 16
+      },
+      "true_residual": {
+        "true_residual": 9.777272311265201e-06,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [
+        "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=138 added_unique_entries=7470 union_performed=1 elapsed_min_s=6.195020000e-03 elapsed_max_s=6.961251000e-03 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=44126208 max_rank_hwm_bytes=47910912 sum_rank_hwm_bytes=183021568 hwm_scope=since_process_start_at_ensure_end"
+      ],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\ras2-on\\solve.log",
+        "bytes": 15127,
+        "sha256": "b1628aa514ac4e4ecc88851b018680d986adc2e006e8fe9907090025643d6d42"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\ras2-on\\result.json",
+        "bytes": 79355,
+        "sha256": "34a36d721772192eb8dd1f6d67fe446e517de52e097886d3b80b9f16c2b7f249"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "hand-legacy-on",
+      "iterations": 4,
+      "explicit_cycle": null,
+      "actual_per_rank": null,
+      "true_residual": {
+        "true_residual": 5.10294402628362e-07,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [
+        "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=138 added_unique_entries=7470 union_performed=1 elapsed_min_s=5.531796000e-03 elapsed_max_s=6.795398000e-03 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=46989312 max_rank_hwm_bytes=53555200 sum_rank_hwm_bytes=197570560 hwm_scope=since_process_start_at_ensure_end"
+      ],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-legacy-on\\solve.log",
+        "bytes": 15315,
+        "sha256": "50b5b27f85f1be1c6ecda9c009a29d50eafccb304dfe815c213c15410894ce9b"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-legacy-on\\result.json",
+        "bytes": 75201,
+        "sha256": "147ef2e3b5aa603802405914ad61efd86b924511e014c600222570810bad7822"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "hand-pre-on",
+      "iterations": 5,
+      "explicit_cycle": "pre-coarse",
+      "actual_per_rank": {
+        "apply": 6,
+        "local_pre": 6,
+        "local_post": 0,
+        "coarse": 6,
+        "fine_residual_matmult": 6
+      },
+      "true_residual": {
+        "true_residual": 1.2911303345417262e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [
+        "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=138 added_unique_entries=7470 union_performed=1 elapsed_min_s=5.416296000e-03 elapsed_max_s=6.694089000e-03 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=47214592 max_rank_hwm_bytes=51634176 sum_rank_hwm_bytes=195833856 hwm_scope=since_process_start_at_ensure_end"
+      ],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-pre-on\\solve.log",
+        "bytes": 18350,
+        "sha256": "9406c7c0af50544ef436e6cdb47db851f4f9eb481a11a25a49085894c79006c4"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-pre-on\\result.json",
+        "bytes": 81312,
+        "sha256": "ff4a01437932e462b7a4c9c332cd1094ce60421c0858b0e17d77e5197677e3bf"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "cl-pre-on",
+      "iterations": 10,
+      "explicit_cycle": "pre-coarse",
+      "actual_per_rank": {
+        "apply": 11,
+        "local_pre": 11,
+        "local_post": 0,
+        "coarse": 11,
+        "fine_residual_matmult": 11
+      },
+      "true_residual": {
+        "true_residual": 2.658726104036346e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [
+        "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=138 added_unique_entries=7470 union_performed=1 elapsed_min_s=5.759744000e-03 elapsed_max_s=7.011335000e-03 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=44507136 max_rank_hwm_bytes=48295936 sum_rank_hwm_bytes=184475648 hwm_scope=since_process_start_at_ensure_end"
+      ],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\cl-pre-on\\solve.log",
+        "bytes": 16326,
+        "sha256": "d4604cbc1956266434bd1ffd8f9d46a4cca013add22a2fd3a5effc470abd27fe"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\cl-pre-on\\result.json",
+        "bytes": 79945,
+        "sha256": "afe486c7dad80234cbdb6bdbf8674ce0c84742fcbdd1038254adc9db6ecd4977"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    },
+    {
+      "run": "hand-full-on",
+      "iterations": 4,
+      "explicit_cycle": "pre-coarse-post",
+      "actual_per_rank": {
+        "apply": 5,
+        "local_pre": 5,
+        "local_post": 5,
+        "coarse": 5,
+        "fine_residual_matmult": 10
+      },
+      "true_residual": {
+        "true_residual": 5.10294402628362e-07,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "graph_events": [
+        "BENCH rc_graph_preallocation enabled=1 callback=1 matrix=JacP owned_row_visits=138 added_unique_entries=7470 union_performed=1 elapsed_min_s=5.556688000e-03 elapsed_max_s=6.829310000e-03 policy=controlled_real_cpu_aij_actual_graph_each_callback malloc_counter_scope=new_storage_after_header_replacement hwm_available_all=1 min_rank_hwm_bytes=47071232 max_rank_hwm_bytes=51580928 sum_rank_hwm_bytes=195866624 hwm_scope=since_process_start_at_ensure_end"
+      ],
+      "log": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-full-on\\solve.log",
+        "bytes": 18425,
+        "sha256": "638e1a47b0816d92439f62f4d406c51644b82168f3c91bd1d81e4ede67056813"
+      },
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-003\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-003\\hand-full-on\\result.json",
+        "bytes": 81413,
+        "sha256": "b54c27edc5b41bab5a63c287014602c5b8d05c7daa7e7c94a1735c2f416fad05"
+      },
+      "binary_sha256": "985c924e8d05142429432d62016aa5b277a3f3c20f9703dc326f6a66e1e0a4b6"
+    }
+  ],
+  "pairs": 36,
+  "own_cross_residuals": 144,
+  "pairs_against_prior_Dawn": [
+    {
+      "reference": "ras2-off",
+      "actual": "ras2",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-off",
+      "actual": "cl-pre",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "hand-pre",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "hand-full",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "maximum_matrix_difference": 0.0,
+  "maximum_RHS_difference": 0.0,
+  "max_graph_symmetric_difference": 0,
+  "comparisons": [
+    {
+      "reference": "ras2-off",
+      "actual": "hand-legacy-off",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01501783680578228,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "hand-pre-off",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.012528599324468814,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "cl-pre-off",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01624850964617508,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "ras2-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "hand-legacy-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01501783680578228,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "hand-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.012528599324468814,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01624850964617508,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-off",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01501783680578228,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "hand-pre-off",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0025137416714642313,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "cl-pre-off",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0012975253976037493,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "ras2-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01501783680578228,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "hand-legacy-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "hand-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0025137416714642313,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0012975253976037493,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-off",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "cl-pre-off",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0037704481082982966,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "ras2-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.012528599324468814,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "hand-legacy-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0025137416714642313,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "hand-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0037704481082982966,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-off",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0025137416714642313,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-off",
+      "actual": "ras2-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01624850964617508,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-off",
+      "actual": "hand-legacy-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0012975253976037493,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-off",
+      "actual": "hand-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0037704481082982966,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-off",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-off",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0012975253976037493,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-on",
+      "actual": "hand-legacy-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01501783680578228,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-on",
+      "actual": "hand-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.012528599324468814,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-on",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01624850964617508,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "ras2-on",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.01501783680578228,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 9.777272311265201e-06,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-on",
+      "actual": "hand-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0025137416714642313,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-on",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0012975253976037493,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-legacy-on",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-on",
+      "actual": "cl-pre-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0037704481082982966,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "hand-pre-on",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0025137416714642313,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.2911303345417262e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    {
+      "reference": "cl-pre-on",
+      "actual": "hand-full-on",
+      "stored_graph_symmetric_difference": 0,
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0012975253976037493,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 5.10294402628362e-07,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.658726104036346e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "passed": true
+}

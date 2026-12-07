@@ -1,0 +1,570 @@
+{
+  "schema_version": 1,
+  "kind": "rc_graph_lifecycle_software_preparation_audit",
+  "status": "prepared-not-run",
+  "software_build_passed": true,
+  "generic_lifecycle_mpi_qualification": null,
+  "pde_or_constraint_qualification": false,
+  "performance_qualification": false,
+  "scope": "Standalone diagnostic source, isolated native builds and metadata-only P1/P2/P4 allocation draft; no worker result",
+  "final_source_commit": "3871a43f23cf7bbe04bc35594f2f7c679c9430ce",
+  "final_candidate_commit": "ef3bd4f71ba9c39ba867e142e498f72605ee55a2",
+  "candidate_header": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-prealloc-ef3bd4f-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+    "bytes": 21553,
+    "sha256": "28f04fd19f1951cc0a2ed2183c8d2a1843a2b378a6ba05ad97e5e281b08be422"
+  },
+  "root_request": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-smalljob-draft-001/root-request.json",
+    "bytes": 6625,
+    "sha256": "b8583fe9e6951af3aedc2fb4333ec889c9fe77fb4933d7d09ff0839211cfa725"
+  },
+  "preparation_summary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-smalljob-draft-001/preparation-summary.json",
+    "bytes": 5643,
+    "sha256": "69b0be21c0466f31604752cc7f068ac90068796984d944f5b8e5e569951f3e68"
+  },
+  "final_build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/ns-exo/build/rc-lifecycle-001/build.json",
+    "bytes": 81997,
+    "sha256": "201b185a62575ab247f52bee198f1272f11930b79242b513a127f2e3e785e281"
+  },
+  "final_binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/ns-exo/build/rc-lifecycle-001/rc_graph_lifecycle",
+    "bytes": 155264,
+    "sha256": "0f610b2fac6fe0d182a4b674f06bc26cf71138f5eda3713fe9d80a8e7a59af59"
+  },
+  "plans": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-compile-001/plan-p1.json",
+      "bytes": 7879,
+      "sha256": "cc50a0518b1440093ad85a8dc9cd995cd127aa3ef05ae00807980c83c1bb17ba"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-compile-001/plan-p2.json",
+      "bytes": 7879,
+      "sha256": "f61b4633ac346aff645de4a3b7a120fe8cffa7f29f2d4a81c7e3b980afb463d5"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-compile-001/plan-p4.json",
+      "bytes": 7879,
+      "sha256": "98b6ebafc9d18e8363eb055e779958e127979f60351baf4a86e5c0f7dc0d249f"
+    }
+  ],
+  "controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-smalljob-draft-001/matrix-controller.py",
+    "bytes": 2811,
+    "sha256": "d8d0ece9f646de0854d4ecbd60bb77684b276e235d384f2e0fcb215bb0f66849"
+  },
+  "bootstrap": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-smalljob-draft-001/bootstrap.sh",
+    "bytes": 427,
+    "sha256": "0580b1a7c5a80583cd6a9ba38ab7d822c08b4c30559725266c452d1548114af5"
+  },
+  "native_preview": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-smalljob-draft-001/native-preview.json",
+    "bytes": 2750,
+    "sha256": "53bce930a632129a9709582744e3c59f867acbc28d0de7f23c5644a774cf559e"
+  },
+  "proposed_resources": {
+    "replicas": 4,
+    "nodes": 1,
+    "ranks_per_node": 4,
+    "cores_per_replica": 1,
+    "memory_mib_per_replica": 2048,
+    "native_seconds": 900,
+    "controller_seconds": 780,
+    "child_seconds_each": 180,
+    "exclusive": true,
+    "node_list": "!cn12062"
+  },
+  "all_future_run_and_submission_paths_absent_at_preparation_snapshot": true,
+  "actual_libpetsc_ldd": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "compiler_header_fingerprints": 336,
+  "build_attempts_preserved": [
+    {
+      "attempt": "001",
+      "classification": "failed_make_compiler_variable_no_binary",
+      "build": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/ns-exo/build/rc-lifecycle-001/build.json",
+        "bytes": 4056,
+        "sha256": "1492db9b0180ee6ec4acb047febdb90b845d1de077f7c4be4f01d8e5cbec4e69"
+      },
+      "source": {
+        "commit": "ee72668964d7fecc308fa0fb6b6f263850322fc9",
+        "branch": "codex/ddconf-rc-lifecycle-driver",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate": {
+        "commit": "7a38a4c96db4de5e35ff639f4e9a277478a0d3fa",
+        "branch": "codex/ddconf-rc-graph-preallocation",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate_header": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-prealloc-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 21402,
+        "sha256": "af403b57dd53a5b512124ee2cd7589b0a7db8e8b0f43aa4bd513449ca37ad58e"
+      },
+      "passed": false,
+      "binary": null,
+      "execution": {
+        "argv": [
+          "make",
+          "-f",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/ns-exo/build/rc-lifecycle-001/build.mk",
+          "all"
+        ],
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 0.10384605103172362,
+        "timeout_seconds": 180,
+        "cleanup": {
+          "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+          "before": [],
+          "signals": [],
+          "remaining_running": [],
+          "known": [
+            {
+              "pid": 3332490,
+              "ppid": 3332389,
+              "session": 3332490,
+              "start_ticks": 166396342,
+              "state": "D",
+              "depth": 0
+            }
+          ],
+          "tracking_errors": [],
+          "passed": true,
+          "remote_process_exit_independently_verified": false
+        },
+        "passed": true
+      },
+      "scope": "generic-graph-and-pc-lifecycle-diagnostic",
+      "driver_executed": false,
+      "numerical_application_compiled": false
+    },
+    {
+      "attempt": "002",
+      "classification": "compiled_7a_header_software_only",
+      "build": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-002/ns-exo/build/rc-lifecycle-001/build.json",
+        "bytes": 81983,
+        "sha256": "9569b7a63d309569c35427645d8a0fb62272373b219f68768867414bc05419f4"
+      },
+      "source": {
+        "commit": "4b092af4029d7f93f997a8ad6ae49d19fda5877f",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate": {
+        "commit": "7a38a4c96db4de5e35ff639f4e9a277478a0d3fa",
+        "branch": "codex/ddconf-rc-graph-preallocation",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate_header": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-prealloc-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 21402,
+        "sha256": "af403b57dd53a5b512124ee2cd7589b0a7db8e8b0f43aa4bd513449ca37ad58e"
+      },
+      "passed": true,
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-002/ns-exo/build/rc-lifecycle-001/rc_graph_lifecycle",
+        "bytes": 155264,
+        "sha256": "852924f622cfdd5e2414e4be2b23cb1dd279d8e4b9804ac871ad2d7a0aa72955"
+      },
+      "execution": {
+        "argv": [
+          "make",
+          "-f",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-002/ns-exo/build/rc-lifecycle-001/build.mk",
+          "all"
+        ],
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 5.5629807049408555,
+        "timeout_seconds": 180,
+        "cleanup": {
+          "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+          "before": [],
+          "signals": [],
+          "remaining_running": [],
+          "known": [
+            {
+              "pid": 3340918,
+              "ppid": 3340884,
+              "session": 3340918,
+              "start_ticks": 166400861,
+              "state": "S",
+              "depth": 0
+            },
+            {
+              "pid": 3340919,
+              "ppid": 3340918,
+              "session": 3340918,
+              "start_ticks": 166400864,
+              "state": "S",
+              "depth": 1
+            },
+            {
+              "pid": 3340920,
+              "ppid": 3340919,
+              "session": 3340918,
+              "start_ticks": 166400869,
+              "state": "S",
+              "depth": 2
+            },
+            {
+              "pid": 3340921,
+              "ppid": 3340920,
+              "session": 3340918,
+              "start_ticks": 166400872,
+              "state": "R",
+              "depth": 3
+            },
+            {
+              "pid": 3341622,
+              "ppid": 3340920,
+              "session": 3340918,
+              "start_ticks": 166401371,
+              "state": "R",
+              "depth": 3
+            },
+            {
+              "pid": 3341623,
+              "ppid": 3340920,
+              "session": 3340918,
+              "start_ticks": 166401379,
+              "state": "S",
+              "depth": 3
+            },
+            {
+              "pid": 3341624,
+              "ppid": 3341623,
+              "session": 3340918,
+              "start_ticks": 166401382,
+              "state": "R",
+              "depth": 4
+            }
+          ],
+          "tracking_errors": [],
+          "passed": true,
+          "remote_process_exit_independently_verified": false
+        },
+        "passed": true
+      },
+      "scope": "generic-graph-and-pc-lifecycle-diagnostic",
+      "driver_executed": false,
+      "numerical_application_compiled": false
+    },
+    {
+      "attempt": "003",
+      "classification": "compiled_ef3_unexecuted_draft_superseded",
+      "build": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-003/ns-exo/build/rc-lifecycle-001/build.json",
+        "bytes": 81998,
+        "sha256": "4a55179c788a73a5ef26b7cdceccd8f20ff84ef31e7b10823a191ccee1e7ae7c"
+      },
+      "source": {
+        "commit": "da799e2adcc6dd4d8b66845d49efddccb046e75e",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate": {
+        "commit": "ef3bd4f71ba9c39ba867e142e498f72605ee55a2",
+        "branch": "codex/ddconf-rc-graph-preallocation",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate_header": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-prealloc-ef3bd4f-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 21553,
+        "sha256": "28f04fd19f1951cc0a2ed2183c8d2a1843a2b378a6ba05ad97e5e281b08be422"
+      },
+      "passed": true,
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-003/ns-exo/build/rc-lifecycle-001/rc_graph_lifecycle",
+        "bytes": 155264,
+        "sha256": "6d6ea39ec34fd454c2315379e435f193dd4646d6dfd5eb86eda9d4cac3c4486b"
+      },
+      "execution": {
+        "argv": [
+          "make",
+          "-f",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-003/ns-exo/build/rc-lifecycle-001/build.mk",
+          "all"
+        ],
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 5.775890161981806,
+        "timeout_seconds": 180,
+        "cleanup": {
+          "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+          "before": [],
+          "signals": [],
+          "remaining_running": [],
+          "known": [
+            {
+              "pid": 3383103,
+              "ppid": 3383085,
+              "session": 3383103,
+              "start_ticks": 166428796,
+              "state": "S",
+              "depth": 0
+            },
+            {
+              "pid": 3383104,
+              "ppid": 3383103,
+              "session": 3383103,
+              "start_ticks": 166428800,
+              "state": "S",
+              "depth": 1
+            },
+            {
+              "pid": 3383132,
+              "ppid": 3383104,
+              "session": 3383103,
+              "start_ticks": 166428806,
+              "state": "S",
+              "depth": 2
+            },
+            {
+              "pid": 3383161,
+              "ppid": 3383132,
+              "session": 3383103,
+              "start_ticks": 166428809,
+              "state": "R",
+              "depth": 3
+            },
+            {
+              "pid": 3383908,
+              "ppid": 3383132,
+              "session": 3383103,
+              "start_ticks": 166429319,
+              "state": "R",
+              "depth": 3
+            },
+            {
+              "pid": 3383929,
+              "ppid": 3383132,
+              "session": 3383103,
+              "start_ticks": 166429330,
+              "state": "S",
+              "depth": 3
+            },
+            {
+              "pid": 3383930,
+              "ppid": 3383929,
+              "session": 3383103,
+              "start_ticks": 166429333,
+              "state": "R",
+              "depth": 4
+            }
+          ],
+          "tracking_errors": [],
+          "passed": true,
+          "remote_process_exit_independently_verified": false
+        },
+        "passed": true
+      },
+      "scope": "generic-graph-and-pc-lifecycle-diagnostic",
+      "driver_executed": false,
+      "numerical_application_compiled": false
+    },
+    {
+      "attempt": "004",
+      "classification": "final_ef3_software_and_plans_prepared_not_run",
+      "build": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/ns-exo/build/rc-lifecycle-001/build.json",
+        "bytes": 81997,
+        "sha256": "201b185a62575ab247f52bee198f1272f11930b79242b513a127f2e3e785e281"
+      },
+      "source": {
+        "commit": "3871a43f23cf7bbe04bc35594f2f7c679c9430ce",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate": {
+        "commit": "ef3bd4f71ba9c39ba867e142e498f72605ee55a2",
+        "branch": "codex/ddconf-rc-graph-preallocation",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "candidate_header": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-prealloc-ef3bd4f-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 21553,
+        "sha256": "28f04fd19f1951cc0a2ed2183c8d2a1843a2b378a6ba05ad97e5e281b08be422"
+      },
+      "passed": true,
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/ns-exo/build/rc-lifecycle-001/rc_graph_lifecycle",
+        "bytes": 155264,
+        "sha256": "0f610b2fac6fe0d182a4b674f06bc26cf71138f5eda3713fe9d80a8e7a59af59"
+      },
+      "execution": {
+        "argv": [
+          "make",
+          "-f",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/ns-exo/build/rc-lifecycle-001/build.mk",
+          "all"
+        ],
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 5.66420392296277,
+        "timeout_seconds": 180,
+        "cleanup": {
+          "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+          "before": [],
+          "signals": [],
+          "remaining_running": [],
+          "known": [
+            {
+              "pid": 3412903,
+              "ppid": 3412894,
+              "session": 3412903,
+              "start_ticks": 166449212,
+              "state": "S",
+              "depth": 0
+            },
+            {
+              "pid": 3412904,
+              "ppid": 3412903,
+              "session": 3412903,
+              "start_ticks": 166449217,
+              "state": "S",
+              "depth": 1
+            },
+            {
+              "pid": 3412938,
+              "ppid": 3412904,
+              "session": 3412903,
+              "start_ticks": 166449223,
+              "state": "S",
+              "depth": 2
+            },
+            {
+              "pid": 3412940,
+              "ppid": 3412938,
+              "session": 3412903,
+              "start_ticks": 166449226,
+              "state": "R",
+              "depth": 3
+            },
+            {
+              "pid": 3413870,
+              "ppid": 3412938,
+              "session": 3412903,
+              "start_ticks": 166449724,
+              "state": "R",
+              "depth": 3
+            },
+            {
+              "pid": 3413871,
+              "ppid": 3412938,
+              "session": 3412903,
+              "start_ticks": 166449733,
+              "state": "S",
+              "depth": 3
+            },
+            {
+              "pid": 3413892,
+              "ppid": 3413871,
+              "session": 3412903,
+              "start_ticks": 166449736,
+              "state": "D",
+              "depth": 4
+            }
+          ],
+          "tracking_errors": [],
+          "passed": true,
+          "remote_process_exit_independently_verified": false
+        },
+        "passed": true
+      },
+      "scope": "generic-graph-and-pc-lifecycle-diagnostic",
+      "driver_executed": false,
+      "numerical_application_compiled": false
+    }
+  ],
+  "bounded_checks": {
+    "windows": {
+      "passed": true,
+      "assertions": 32
+    },
+    "wsl": {
+      "passed": true,
+      "assertions": 32
+    },
+    "szcs_python39": {
+      "passed": true,
+      "assertions": 32,
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-004/controls-compile-001/stdlib.stdout",
+        "bytes": 90,
+        "sha256": "8782a6ba6c641a79617566b7606c8606251f7a8eaf6e63c93207d6fa19fdd698"
+      }
+    },
+    "python39_grammar": true,
+    "compiler_or_mpi_calls_in_bounded_checks": 0
+  },
+  "expected_contract": {
+    "positive_callbacks": 7,
+    "precise_negatives_per_rank": 5,
+    "ranks": [
+      1,
+      2,
+      4
+    ],
+    "empty_matrix_rank_in_p4": true,
+    "full_stored_csr_including_explicit_zeros": true,
+    "closed_dyadic_numeric_oracle": true,
+    "four_own_cross_true_residuals": true,
+    "actual_factor_event_counters": [
+      "MatILUFactorSym",
+      "MatLUFactorNum"
+    ],
+    "persistent_ksp_pc": true,
+    "external_pattern_policy": "Require explicit PETSC_ERR_SUP/RC_GRAPH_EXTERNAL_PATTERN_CHANGE without mutation after MatEliminateZeros plus explicit parent Assembly; not support for arbitrary unannounced external modification",
+    "public_reference_counts_before_after_and_after_cleanup": true
+  },
+  "no_actual_driver_or_mpi_or_submission_by_this_agent": true,
+  "source_app_or_active_job_changes": false,
+  "archives": [
+    {
+      "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-lifecycle-compile-preparation-001",
+      "index": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-lifecycle-compile-preparation-001\\archive-index.json",
+        "bytes": 15418,
+        "sha256": "dd29671dc194d0f5f1e1d811d25e8e6f2e64f54a9821a705e9e8faf22f6557ae"
+      },
+      "files": 49,
+      "original_bytes": 824769,
+      "all_original_byte_hashes_verified": true
+    },
+    {
+      "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-lifecycle-compile-preparation-002",
+      "index": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-lifecycle-compile-preparation-002\\archive-index.json",
+        "bytes": 10646,
+        "sha256": "b953c69b465c02b4a1273c6045fd6f7e7b0da173eb751ea99e876463ad4b8645"
+      },
+      "files": 33,
+      "original_bytes": 509785,
+      "all_original_byte_hashes_verified": true
+    }
+  ],
+  "source_identity_limit": "Configured PETSc headers/config and ldd-resolved installed lib48 are fingerprinted; no complete historical PETSc source inventory is asserted",
+  "native_qualification_pending": "ROOT alone can submit. Adoption requires native SUCCEEDED0/0, matrix controller and all three diagnostic results/independent checks; compile/dry-run is not numerical evidence"
+}

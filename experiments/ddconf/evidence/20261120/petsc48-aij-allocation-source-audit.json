@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "kind": "readonly-source-and-binary-mechanism-audit",
+  "scope": "static-aij-allocation-and-application-graph-audit-only",
+  "observed_utc": "2026-11-20T03:21:10.256320+00:00",
+  "physical_or_performance_acceptance": false,
+  "active_job": {
+    "job_id": 2187146,
+    "changes": [],
+    "new_mpi_or_scheduler_actions": 0,
+    "phase_at_audit": "last-visible-IJacobian-begin",
+    "cause_classification": "unknown"
+  },
+  "library_identity": {
+    "installed": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "mtime_ns": 1795058152605097000,
+      "inode": 45036236916643008,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    "source_arch": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/libpetsc.so",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/arch-arm64-gcc-kml-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "mtime_ns": 1795058148811935690,
+      "inode": 126101028523837376,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    "arch_and_prefix_binary_equal": true
+  },
+  "source_build_correspondence": {
+    "complete_historical_source_inventory_available": false,
+    "configured_source_tree": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc",
+    "git_head_attempt": {
+      "argv": [
+        "git",
+        "-C",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc",
+        "rev-parse",
+        "HEAD"
+      ],
+      "rc": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any parent up to mount point /home)\nStopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).\n"
+    },
+    "source_version": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/include/petscversion.h",
+      "bytes": 1510,
+      "sha256": "6a7f835dd4de36cb07aba3b15699e6917ba4b6f4d36103bf70c0304aeb7bb5ef",
+      "text": "#if !defined(PETSCVERSION_H)\n#define PETSCVERSION_H\n#include <petscconf.h>\n\n/* MANSEC = Sys */\n\n#define PETSC_VERSION_RELEASE    0\n#define PETSC_VERSION_MAJOR      3\n#define PETSC_VERSION_MINOR      25\n#define PETSC_VERSION_SUBMINOR   3\n#define PETSC_RELEASE_DATE       \"Mar 30, 2026\"\n#define PETSC_VERSION_DATE       \"unknown\"\n\n#if !defined(PETSC_VERSION_GIT)\n#define PETSC_VERSION_GIT        \"unknown\"\n#endif\n\n#if !defined(PETSC_VERSION_DATE_GIT)\n#define PETSC_VERSION_DATE_GIT   \"unknown\"\n#endif\n\n#define PETSC_VERSION_EQ(MAJOR,MINOR,SUBMINOR) \\\n  ((PETSC_VERSION_MAJOR == (MAJOR)) &&       \\\n   (PETSC_VERSION_MINOR == (MINOR)) &&       \\\n   (PETSC_VERSION_SUBMINOR == (SUBMINOR)) && \\\n   (PETSC_VERSION_RELEASE  == 1))\n\n#define PETSC_VERSION_ PETSC_VERSION_EQ\n\n#define PETSC_VERSION_LT(MAJOR,MINOR,SUBMINOR)          \\\n  (PETSC_VERSION_RELEASE == 1 &&                        \\\n   (PETSC_VERSION_MAJOR < (MAJOR) ||                    \\\n    (PETSC_VERSION_MAJOR == (MAJOR) &&                  \\\n     (PETSC_VERSION_MINOR < (MINOR) ||                  \\\n      (PETSC_VERSION_MINOR == (MINOR) &&                \\\n       (PETSC_VERSION_SUBMINOR < (SUBMINOR)))))))\n\n#define PETSC_VERSION_LE(MAJOR,MINOR,SUBMINOR) \\\n  (PETSC_VERSION_LT(MAJOR,MINOR,SUBMINOR) ||   \\\n   PETSC_VERSION_EQ(MAJOR,MINOR,SUBMINOR))\n\n#define PETSC_VERSION_GT(MAJOR,MINOR,SUBMINOR) \\\n  (0 == PETSC_VERSION_LE(MAJOR,MINOR,SUBMINOR))\n\n#define PETSC_VERSION_GE(MAJOR,MINOR,SUBMINOR) \\\n  (0 == PETSC_VERSION_LT(MAJOR,MINOR,SUBMINOR))\n\n#endif\n"
+    },
+    "installed_version": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscversion.h",
+      "bytes": 1510,
+      "sha256": "6a7f835dd4de36cb07aba3b15699e6917ba4b6f4d36103bf70c0304aeb7bb5ef",
+      "text": "#if !defined(PETSCVERSION_H)\n#define PETSCVERSION_H\n#include <petscconf.h>\n\n/* MANSEC = Sys */\n\n#define PETSC_VERSION_RELEASE    0\n#define PETSC_VERSION_MAJOR      3\n#define PETSC_VERSION_MINOR      25\n#define PETSC_VERSION_SUBMINOR   3\n#define PETSC_RELEASE_DATE       \"Mar 30, 2026\"\n#define PETSC_VERSION_DATE       \"unknown\"\n\n#if !defined(PETSC_VERSION_GIT)\n#define PETSC_VERSION_GIT        \"unknown\"\n#endif\n\n#if !defined(PETSC_VERSION_DATE_GIT)\n#define PETSC_VERSION_DATE_GIT   \"unknown\"\n#endif\n\n#define PETSC_VERSION_EQ(MAJOR,MINOR,SUBMINOR) \\\n  ((PETSC_VERSION_MAJOR == (MAJOR)) &&       \\\n   (PETSC_VERSION_MINOR == (MINOR)) &&       \\\n   (PETSC_VERSION_SUBMINOR == (SUBMINOR)) && \\\n   (PETSC_VERSION_RELEASE  == 1))\n\n#define PETSC_VERSION_ PETSC_VERSION_EQ\n\n#define PETSC_VERSION_LT(MAJOR,MINOR,SUBMINOR)          \\\n  (PETSC_VERSION_RELEASE == 1 &&                        \\\n   (PETSC_VERSION_MAJOR < (MAJOR) ||                    \\\n    (PETSC_VERSION_MAJOR == (MAJOR) &&                  \\\n     (PETSC_VERSION_MINOR < (MINOR) ||                  \\\n      (PETSC_VERSION_MINOR == (MINOR) &&                \\\n       (PETSC_VERSION_SUBMINOR < (SUBMINOR)))))))\n\n#define PETSC_VERSION_LE(MAJOR,MINOR,SUBMINOR) \\\n  (PETSC_VERSION_LT(MAJOR,MINOR,SUBMINOR) ||   \\\n   PETSC_VERSION_EQ(MAJOR,MINOR,SUBMINOR))\n\n#define PETSC_VERSION_GT(MAJOR,MINOR,SUBMINOR) \\\n  (0 == PETSC_VERSION_LE(MAJOR,MINOR,SUBMINOR))\n\n#define PETSC_VERSION_GE(MAJOR,MINOR,SUBMINOR) \\\n  (0 == PETSC_VERSION_LT(MAJOR,MINOR,SUBMINOR))\n\n#endif\n"
+    },
+    "qualification": "Current configured source plus equal arch/prefix library and actual-ELF disassembly; not a complete historical source-build proof."
+  },
+  "current_source_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/seq/aij.h",
+      "bytes": 34446,
+      "sha256": "f90aeef804654401e95f0878a83889e298206eb7f9d74bc0dcc3c645db3362d0",
+      "anchors": [
+        {
+          "line": 236,
+          "text": "#define MatSeqXAIJReallocateAIJ(Amat, AM, BS2, NROW, ROW, COL, RMAX, AA, AI, AJ, RP, AP, AIMAX, NONEW, datatype) \\"
+        },
+        {
+          "line": 238,
+          "text": "    if (NROW >= RMAX) { \\"
+        },
+        {
+          "line": 240,
+          "text": "      PetscInt    CHUNKSIZE = 15, new_nz = AI[AM] + CHUNKSIZE, len, *new_i = NULL, *new_j = NULL; \\"
+        },
+        {
+          "line": 245,
+          "text": "      PetscCall(PetscShmgetAllocateArray(BS2 * new_nz, sizeof(PetscScalar), (void **)&new_a)); \\"
+        },
+        {
+          "line": 246,
+          "text": "      PetscCall(PetscShmgetAllocateArray(new_nz, sizeof(PetscInt), (void **)&new_j)); \\"
+        },
+        {
+          "line": 247,
+          "text": "      PetscCall(PetscShmgetAllocateArray(AM + 1, sizeof(PetscInt), (void **)&new_i)); \\"
+        },
+        {
+          "line": 252,
+          "text": "      for (ii = ROW + 1; ii < AM + 1; ii++) new_i[ii] = AI[ii] + CHUNKSIZE; \\"
+        },
+        {
+          "line": 253,
+          "text": "      PetscCall(PetscArraycpy(new_j, AJ, AI[ROW] + NROW)); \\"
+        },
+        {
+          "line": 255,
+          "text": "      PetscCall(PetscArraycpy(new_j + AI[ROW] + NROW + CHUNKSIZE, PetscSafePointerPlusOffset(AJ, AI[ROW] + NROW), len)); \\"
+        },
+        {
+          "line": 256,
+          "text": "      PetscCall(PetscArraycpy(new_a, AA, BS2 * (AI[ROW] + NROW))); \\"
+        },
+        {
+          "line": 258,
+          "text": "      PetscCall(PetscArraycpy(new_a + BS2 * (AI[ROW] + NROW + CHUNKSIZE), PetscSafePointerPlusOffset(AA, BS2 * (AI[ROW] + NROW)), BS2 * len)); \\"
+        },
+        {
+          "line": 260,
+          "text": "      PetscCall(MatSeqXAIJFreeAIJ(A, &Ain->a, &Ain->j, &Ain->i)); \\"
+        },
+        {
+          "line": 268,
+          "text": "      RMAX = AIMAX[ROW] = AIMAX[ROW] + CHUNKSIZE; \\"
+        },
+        {
+          "line": 270,
+          "text": "      Ain->reallocs++; \\"
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/seq/aij.c",
+      "bytes": 208790,
+      "sha256": "51dbecc5f5d2e41cc5ca63b4687f7a435dc62ace29cead23f36e3dee59cc267d",
+      "anchors": [
+        {
+          "line": 402,
+          "text": "PetscErrorCode MatSetValues_SeqAIJ(Mat A, PetscInt m, const PetscInt im[], PetscInt n, const PetscInt in[], const PetscScalar v[], InsertMode is)"
+        },
+        {
+          "line": 458,
+          "text": "        MatSeqXAIJReallocateAIJ(A, A->rmap->n, 1, nrow, row, col, rmax, aa, ai, aj, rp, ap, imax, nonew, MatScalar);"
+        },
+        {
+          "line": 464,
+          "text": "      PetscCall(PetscArraymove(rp + i + 1, rp + i, N - i + 1));"
+        },
+        {
+          "line": 467,
+          "text": "        PetscCall(PetscArraymove(ap + i + 1, ap + i, N - i + 1));"
+        },
+        {
+          "line": 1159,
+          "text": "  A->info.mallocs += a->reallocs;"
+        },
+        {
+          "line": 1160,
+          "text": "  a->reallocs         = 0;"
+        },
+        {
+          "line": 2032,
+          "text": "static PetscErrorCode MatGetInfo_SeqAIJ(Mat A, MatInfoType flag, MatInfo *info)"
+        },
+        {
+          "line": 2042,
+          "text": "  info->mallocs      = A->info.mallocs;"
+        },
+        {
+          "line": 2043,
+          "text": "  info->memory       = 0; /* REVIEW ME */"
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/mpi/mpiaij.c",
+      "bytes": 342950,
+      "sha256": "4cddfc720ed09f579b9fd2c84ec1d01cff3ec31d65f0f6254a62afdc972a83e7",
+      "anchors": [
+        {
+          "line": 431,
+          "text": "    MatSeqXAIJReallocateAIJ(A, am, 1, nrow1, row, col, rmax1, aa, ai, aj, rp1, ap1, aimax, nonew, MatScalar); \\"
+        },
+        {
+          "line": 475,
+          "text": "    MatSeqXAIJReallocateAIJ(B, bm, 1, nrow2, row, col, rmax2, ba, bi, bj, rp2, ap2, bimax, nonew, MatScalar); \\"
+        },
+        {
+          "line": 526,
+          "text": "PetscErrorCode MatSetValues_MPIAIJ(Mat mat, PetscInt m, const PetscInt im[], PetscInt n, const PetscInt in[], const PetscScalar v[], InsertMode addv)"
+        },
+        {
+          "line": 535,
+          "text": "  Mat         A     = aij->A;"
+        },
+        {
+          "line": 539,
+          "text": "  Mat         B                 = aij->B;"
+        },
+        {
+          "line": 576,
+          "text": "          MatSetValues_SeqAIJ_A_Private(row, col, value, addv, im[i], in[j]);"
+        },
+        {
+          "line": 590,
+          "text": "              PetscCall(MatDisAssemble_MPIAIJ(mat, PETSC_FALSE));  /* Change aij->B from reduced/local format to expanded/global format */"
+        },
+        {
+          "line": 614,
+          "text": "          MatSetValues_SeqAIJ_B_Private(row, col, value, addv, im[i], in[j]);"
+        },
+        {
+          "line": 1606,
+          "text": "static PetscErrorCode MatGetInfo_MPIAIJ(Mat matin, MatInfoType flag, MatInfo *info)"
+        },
+        {
+          "line": 1614,
+          "text": "  PetscCall(MatGetInfo(A, MAT_LOCAL, info));"
+        },
+        {
+          "line": 1622,
+          "text": "  PetscCall(MatGetInfo(B, MAT_LOCAL, info));"
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plex.c",
+      "bytes": 494254,
+      "sha256": "d3d3ccc49389a7f7a66e6ed929ab55ba2155346bb0fda71807d9572089013671",
+      "anchors": [
+        {
+          "line": 3018,
+          "text": "PetscErrorCode DMCreateMatrix_Plex(DM dm, Mat *J)"
+        },
+        {
+          "line": 3137,
+          "text": "      PetscCall(DMPlexPreallocateOperator(dm, bs, dnz, onz, dnzu, onzu, *J, fillMatrix));"
+        }
+      ]
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexpreallocate.c",
+      "bytes": 43428,
+      "sha256": "6ac368489fa11189b143c6a42ed81f6d5e7da06d8d68e6274e5e2a7af586534f",
+      "anchors": [
+        {
+          "line": 823,
+          "text": "PetscErrorCode DMPlexPreallocateOperator(DM dm, PetscInt bs, PetscInt dnz[], PetscInt onz[], PetscInt dnzu[], PetscInt onzu[], Mat A, PetscBool fillMatrix)"
+        },
+        {
+          "line": 879,
+          "text": "  if (Nf < 1 || bs > 1) {"
+        },
+        {
+          "line": 880,
+          "text": "    PetscCall(DMGetBasicAdjacency(dm, &useCone, &useClosure));"
+        },
+        {
+          "line": 886,
+          "text": "      PetscCall(DMGetAdjacency(dm, f, &useCone, &useClosure));"
+        },
+        {
+          "line": 889,
+          "text": "      PetscCall(DMPlexUpdateAllocation_Static(dm, rLayout, bs, f, sectionAdj[idx], cols[idx], dnz, onz, dnzu, onzu));"
+        },
+        {
+          "line": 894,
+          "text": "  PetscCall(MatXAIJSetPreallocation(A, bs, dnz, onz, dnzu, onzu));"
+        },
+        {
+          "line": 895,
+          "text": "  PetscCall(MatSetOption(A, MAT_NEW_NONZERO_ALLOCATION_ERR, PETSC_TRUE));"
+        }
+      ]
+    }
+  ],
+  "application_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+    "bytes": 238205,
+    "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+    "anchors": [
+      {
+        "line": 604,
+        "text": "    s.globalDofs.resize(total);"
+      },
+      {
+        "line": 606,
+        "text": "    PetscCallMPI(MPI_Allgatherv(dofs.data(), count, MPIU_INT, s.globalDofs.data(), counts.data(), displs.data(), MPIU_INT, comm));"
+      },
+      {
+        "line": 624,
+        "text": "static PetscErrorCode WkAddOutletJacobian(WkOutlet *wk, Mat J)"
+      },
+      {
+        "line": 629,
+        "text": "  PetscCall(MatSetOption(J, MAT_NEW_NONZERO_ALLOCATION_ERR, PETSC_FALSE));"
+      },
+      {
+        "line": 638,
+        "text": "      PetscCall(MatSetValues(J, 1, &s.globalDofs[row], count, s.globalDofs.data(), values.data(), ADD_VALUES));"
+      },
+      {
+        "line": 642,
+        "text": "  PetscCall(MatAssemblyEnd(J, MAT_FINAL_ASSEMBLY));"
+      },
+      {
+        "line": 4600,
+        "text": "  PetscCall(DMCreateMatrix(dm, &J));"
+      },
+      {
+        "line": 4604,
+        "text": "  PetscCall(TSComputeIJacobian(ts, time, initial, udot, shift, J, J, PETSC_FALSE));"
+      }
+    ]
+  },
+  "actual_library_disassembly": {
+    "binary_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "command": [
+      "objdump",
+      "-d",
+      "--disassemble=<function>",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3"
+    ],
+    "artifacts": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\petsc48-aij-static-evidence\\MatSetValues_MPIAIJ.asm",
+        "bytes": 81227,
+        "sha256": "367790e1adfa4c98f463db1a71ac949a4711bf6de5b810a30e227a2a2907eaab",
+        "disassembly_lines": [
+          "  587648:\t11003c03 \tadd\tw3, w0, #0xf",
+          "  587670:\t97f0e97c \tbl\t1c1c60 <PetscShmgetAllocateArray@plt>",
+          "  587698:\t97f0e972 \tbl\t1c1c60 <PetscShmgetAllocateArray@plt>",
+          "  5876c4:\t97f0e967 \tbl\t1c1c60 <PetscShmgetAllocateArray@plt>",
+          "  5877d0:\t97f0e61c \tbl\t1c1040 <memcpy@plt>",
+          "  58782c:\t97f0e605 \tbl\t1c1040 <memcpy@plt>",
+          "  58785c:\t97f0e5f9 \tbl\t1c1040 <memcpy@plt>",
+          "  5878d4:\t97f0e5db \tbl\t1c1040 <memcpy@plt>",
+          "  587bc4:\t97f110db \tbl\t1cbf30 <PetscShmgetDeallocateArray@plt>"
+        ]
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\petsc48-aij-static-evidence\\MatSetValues_SeqAIJ.asm",
+        "bytes": 45413,
+        "sha256": "76afa6d0ada4a46a241fd7d93896aba4e8f5389f04c78bd67da3aeb32b3c17cd",
+        "disassembly_lines": [
+          "  62a404:\t11003c00 \tadd\tw0, w0, #0xf",
+          "  62a424:\t97ee5e0f \tbl\t1c1c60 <PetscShmgetAllocateArray@plt>",
+          "  62a444:\t97ee5e07 \tbl\t1c1c60 <PetscShmgetAllocateArray@plt>",
+          "  62a470:\t97ee5dfc \tbl\t1c1c60 <PetscShmgetAllocateArray@plt>",
+          "  62a530:\t97ee5ac4 \tbl\t1c1040 <memcpy@plt>",
+          "  62a588:\t97ee5aae \tbl\t1c1040 <memcpy@plt>",
+          "  62a5b4:\t97ee5aa3 \tbl\t1c1040 <memcpy@plt>",
+          "  62a620:\t97ee5a88 \tbl\t1c1040 <memcpy@plt>",
+          "  62a9c4:\t97ee855b \tbl\t1cbf30 <PetscShmgetDeallocateArray@plt>"
+        ]
+      }
+    ],
+    "qualification": "Confirms allocation/copy mechanism exists in actual library, not that it was invoked or measured in job 2187146."
+  },
+  "conclusions": {
+    "row_capacity_growth_slots": 15,
+    "reallocation_copy_scope": "whole local SeqAIJ A-or-B submatrix arrays, not just one row and not global MPI matrix",
+    "within_capacity_new_location_scope": "row-tail shift",
+    "application_explicit_union_of_FE_and_RC_graph_found": false,
+    "all_RC_locations_absent_from_FE_graph_claimed": false,
+    "pending_reallocs_in_MatInfo_before_assembly": false,
+    "MatInfo_memory_is_RSS": false,
+    "current_bottleneck_established": false
+  },
+  "future_only": {
+    "instrumentation": [
+      "bounded per-phase begin/end and rank elapsed min/max",
+      "actual matrix type",
+      "MatInfo mallocs/nz_used/nz_allocated after FEM assembly and after RC assembly",
+      "owned/free outlet stencil support and unique-column counts"
+    ],
+    "candidate": "explicit FE union RC preallocation with owned-row unique columns split by actual column ownership",
+    "required_validation": "same physical J/RHS/BC/constrained DOFs and original true-residual target, fresh cohort",
+    "implemented_or_deployed": false
+  },
+  "local_originals": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\petsc48-allocation-inventory.json",
+      "bytes": 14208,
+      "sha256": "ce5727c4edbd8b99cd8687ec2f2061b4e7f389d02a63514cd23f0a89f3a4a325"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\petsc48-aij-static-evidence\\transport.json",
+      "bytes": 980933,
+      "sha256": "ef1bf802d93d8f12717bb181b8e094f6605a946d66d28d63bcbe1a9fa7f90f21"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\petsc48-aij-static-evidence\\plex-transport.json",
+      "bytes": 720451,
+      "sha256": "1f5fb6e1d150c9cf6dd3852aba516d40c09b3144e984cee3d68044072a5ea957"
+    }
+  ],
+  "verification": {
+    "source_hashes_and_line_anchors_checked": true,
+    "actual_elf_instruction_anchors_checked": true,
+    "runtime_reallocation_counts_or_timing_available": false
+  }
+}

@@ -1,0 +1,8 @@
+# Tumor inlet-scale sweep: steady multiplier 25 x the accepted v1 amplitude.
+# u_inlet(t) = exo_profile * inlet_scale * scale(t); a negative table value means inflow
+# along the stored normal.  The nodal profile is not a unit normal, so the flow rate is
+# Q = 0.0107479 * |scale| = 0.268698 mL/s = 16.12 mL/min (measured, not assumed).
+# Everything else (boundary.json ids 5/6/7, rc outlet row) is identical to cases/boundary/tumor.
+
+0.0	-25.0
+1.0	-25.0

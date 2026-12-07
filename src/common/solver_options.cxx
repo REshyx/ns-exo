@@ -35,7 +35,8 @@ static std::string Replacement(const std::string &name, const char value[], Pets
       name != "centerline_setup_only" && name != "centerline_gamma" &&
       name != "centerline_galerkin" && name != "centerline_residual" &&
       name != "centerline_diagnostic" && name != "centerline_full_pressure" &&
-      name != "centerline_search" && name != "centerline_velocity_basis") {
+      name != "centerline_search" && name != "centerline_velocity_basis" &&
+      name != "centerline_pressure_radius") {
     return "For the paper setup use -coarse_" + name.substr(centerlinePrefix.size()) + " with -coarse_factor_solver petsc_default. Keep the coarse_ options if -bench_coarse_weight was already supplied.";
   }
   if (name == "pin_pressure") return "Remove this flag. It had no effect on pressure assembly.";

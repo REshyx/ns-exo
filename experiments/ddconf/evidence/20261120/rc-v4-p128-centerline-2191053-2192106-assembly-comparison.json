@@ -1,0 +1,188 @@
+{
+  "kind": "ns_exo_same_layout_frozen_assembly_comparison",
+  "scope": "Observed first-callback and frozen-system assembly clocks; one job per build.",
+  "method": "centerline",
+  "ranks": 128,
+  "matching_physical_inputs": {
+    "cases/boundary/cl-paper/boundary.json": [
+      834,
+      "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+    ],
+    "cases/boundary/cl-paper/inlet_1.dat": [
+      3613,
+      "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+    ],
+    "cases/boundary/cl-paper/inlet_2.dat": [
+      3613,
+      "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+    ],
+    "cases/boundary/cl-paper/inlet_3.dat": [
+      2069,
+      "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+    ],
+    "cases/boundary/cl-paper/inlet_4.dat": [
+      2069,
+      "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+    ],
+    "cases/boundary/outlets.csv": [
+      3694,
+      "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+    ],
+    "geometry/patient/cm/centerline_graph.txt": [
+      203482,
+      "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+    ],
+    "geometry/patient/cm/clipAndRemeshFine1_red1_cm.e": [
+      975748264,
+      "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    ]
+  },
+  "matching_cache_bytes_sha256": [
+    5650099066,
+    "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+  ],
+  "matching_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+  "matching_runtime_fingerprint": "d1a6e2dc863a729c6e86f1333dd5423e972f78d63744d96cf0f4f50ab28ce74a",
+  "baseline": {
+    "job": "2191053",
+    "state": "SUCCEEDED",
+    "exits": [
+      0,
+      0
+    ],
+    "native_hosts": [
+      "cn19540"
+    ],
+    "native_raw_sha256": "4619b54032dc8061f62a80a4822da34da217312e9e38bbab627854741e20aebf",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "executable": {
+      "source_path": "ns_fem",
+      "sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b"
+    },
+    "actual_process_exit": 0,
+    "originals": {
+      "run.json": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004/run.json",
+        "bytes": 49390,
+        "sha256": "0d2c4b8d78419a153813c8ae652347e6aead67631cec33633fba45fb2b05ff40"
+      },
+      "solve.log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004/solve.log",
+        "bytes": 59619,
+        "sha256": "7e2e8b84ff6d5a28847e55f3fc365d9781f7c7b611800c4d451dd2e57bcc1c03"
+      }
+    },
+    "mesh": {
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "coarse_cells": "0",
+      "coarse_dofs": "0",
+      "fine_layout": "40dbe21c9f9b220a"
+    },
+    "system": {
+      "t": "0.00050000000000000001",
+      "shift": "2000",
+      "rhs_norm": "0.4058848352590062",
+      "jacobian_probe_norm": "11.855541142874991",
+      "assembly_s": "7566.681143418"
+    },
+    "first_jacobian_seconds": 7532.5,
+    "frozen_assembly_seconds": 7566.681143418,
+    "graph_preallocation": [],
+    "linear": {
+      "composition": "multiplicative",
+      "solve": "1",
+      "iterations": "48",
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": "0.4058848352590062",
+      "estimated_residual": "3.691453791076158e-05",
+      "true_residual": "3.6914537908948415e-05",
+      "true_relative": "9.0948305288105286e-05",
+      "target": "4.0588483525900625e-05",
+      "passed": "1",
+      "wall_s": "231.613796431"
+    },
+    "observed_true_residual_within_target": true
+  },
+  "preallocated": {
+    "job": "2192106",
+    "state": "SUCCEEDED",
+    "exits": [
+      0,
+      0
+    ],
+    "native_hosts": [
+      "cn12098"
+    ],
+    "native_raw_sha256": "c81dea12df79eccf46e87efd8f9afdc8b8ff11f1b914db691ebdde80f6bca409",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "executable": {
+      "source_path": "ns_fem",
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "actual_process_exit": 0,
+    "originals": {
+      "run.json": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/run.json",
+        "bytes": 51017,
+        "sha256": "e65eb1c8ebcd2369d2a4d495f1e8e73d9b6806fd723219bbaedde6956cd08760"
+      },
+      "solve.log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/solve.log",
+        "bytes": 60704,
+        "sha256": "378b389479199ab1187879d0543b369f11d68afde73d50a5c674709d8dd4e378"
+      }
+    },
+    "mesh": {
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "coarse_cells": "0",
+      "coarse_dofs": "0",
+      "fine_layout": "40dbe21c9f9b220a"
+    },
+    "system": {
+      "t": "0.00050000000000000001",
+      "shift": "2000",
+      "rhs_norm": "0.4058848352590062",
+      "jacobian_probe_norm": "11.855541142874991",
+      "assembly_s": "114.897319976"
+    },
+    "first_jacobian_seconds": 80.874,
+    "frozen_assembly_seconds": 114.897319976,
+    "graph_preallocation": [
+      {
+        "enabled": "1",
+        "callback": "1",
+        "matrix": "JacP",
+        "owned_row_visits": "18228",
+        "added_unique_entries": "5929110",
+        "union_performed": "1",
+        "elapsed_min_s": "1.768000304e+00",
+        "elapsed_max_s": "1.849503230e+00",
+        "policy": "controlled_real_cpu_aij_actual_graph_each_callback",
+        "malloc_counter_scope": "new_storage_after_header_replacement",
+        "hwm_available_all": "1",
+        "min_rank_hwm_bytes": "2125512704",
+        "max_rank_hwm_bytes": "2349584384",
+        "sum_rank_hwm_bytes": "287812145152",
+        "hwm_scope": "since_process_start_at_ensure_end"
+      }
+    ],
+    "linear": {
+      "composition": "multiplicative",
+      "solve": "1",
+      "iterations": "48",
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": "0.4058848352590062",
+      "estimated_residual": "3.6914537902910255e-05",
+      "true_residual": "3.6914537905319488e-05",
+      "true_relative": "9.0948305279164507e-05",
+      "target": "4.0588483525900625e-05",
+      "passed": "1",
+      "wall_s": "219.935777357"
+    },
+    "observed_true_residual_within_target": true
+  },
+  "observed_first_jacobian_time_ratio": 93.13870959764573,
+  "observed_frozen_assembly_time_ratio": 65.85602819107133
+}

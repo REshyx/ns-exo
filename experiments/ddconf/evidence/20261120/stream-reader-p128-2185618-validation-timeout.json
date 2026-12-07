@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_reader_validation_deadline_audit",
+  "job_id": "2185618",
+  "attempt": 3,
+  "classification": "standalone_canonical_validation_stage_timeout_after_successful_MPI_reader",
+  "overall_attempt_passed": false,
+  "P128_admission_passed": false,
+  "PDE_executed": false,
+  "application_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "native_terminal": {
+    "jobId": "2185618",
+    "jobName": "stream-reader-p128-tcp-003",
+    "user": "nsls_chenrl",
+    "state": "FAILED",
+    "currentOperation": "EMPTY",
+    "createTime": "2026-11-19T21:33:35Z",
+    "startTime": "2026-11-19T21:33:36Z",
+    "endTime": "2026-11-19T23:02:10Z",
+    "exitCode": 10001,
+    "exitMessage": "Job command execution failed, errCode: 1",
+    "totalResUsage": {
+      "userCpuTimeTotal": 17536,
+      "systemCpuTimeTotal": 2048,
+      "memswMaxTotal": 71830,
+      "memMaxTotal": 71830,
+      "wallclockDurationTotal": 5302,
+      "sstoppedTimeTotal": 0,
+      "preHookRunTime": 0,
+      "postHookRunTime": 0,
+      "hostPreHookRunTime": 11,
+      "hostPostHookRunTime": 0,
+      "coreHours": 3223616
+    },
+    "resGroups": [
+      {
+        "taskGroupName": "rg0",
+        "replica": 128,
+        "nnodes": "1",
+        "ntasksPerNode": 128,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=1]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 3072,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "affResource": {
+            "core": 1
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 1,
+          "mem": 3072,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn12060",
+            "resIndex": "0/128",
+            "userCpuTime": 17536,
+            "systemCpuTime": 2048,
+            "memswMax": 88626,
+            "memMax": 88626,
+            "memAvg": 28169,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 26912,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 11,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 5302,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 372,
+            "cpuUtilRecent": 24,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-36,38-74,76-112,114-130",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ],
+    "taskExecNodes": "cn12060",
+    "cmd": "bash /home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-003/job.sh"
+  },
+  "native_scope": "Scheduler aggregate accounting for completed reader plus incomplete validation; not a per-rank RSS or a completed-configuration upper bound.",
+  "native_request_seconds": 11400,
+  "native_command_exit": 1,
+  "native_system_exit": 10001,
+  "reader_stage": {
+    "passed": true,
+    "wall_seconds": 763.5437602479942,
+    "actual_ranks": 128,
+    "hosts": [
+      "cn12060"
+    ],
+    "rank0_load_seconds": 672.142691394,
+    "rank0_stream_seconds": 17.129071086,
+    "owned_tets_checked": 37563960,
+    "payload_bytes": 82552396960,
+    "max_individual_rank_hwm_bytes": 557486080,
+    "closed_metadata_audit_commit": "b9ed6047066203dd9ac9b7f9afdf1c1ad9a54891"
+  },
+  "sort_stage": {
+    "passed": false,
+    "error": "stage_timeout",
+    "wall_seconds": 4500.677708087023,
+    "stage_deadline_seconds": 4500,
+    "allocation_remaining_seconds": 5504.039948947029,
+    "exit_code": -15,
+    "deadline_unchanged": true,
+    "terminated_by": "Existing AllocationRunner finite stage deadline; no operator cancellation.",
+    "last_native_progress": {
+      "stage": "sort-E-b007",
+      "records": 0,
+      "maxrss_native_KiB": 272496,
+      "user_seconds": 751.68,
+      "system_seconds": 490.804
+    },
+    "progress_is_final_CPU_upper_bound": false,
+    "completed_input_shards": 384,
+    "completed_input_bytes": 82552396960,
+    "completed_input_scope": "Every source shard reached its next native Stage, after full SHA and record-format validation; full canonical geometry/equality was not completed.",
+    "full_canonical_geometry_or_comparison_or_admission_completed": false,
+    "process_cleanup": {
+      "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+      "before": [
+        {
+          "pid": 2315278,
+          "ppid": 2235236,
+          "session": 2315278,
+          "start_ticks": 127883203,
+          "state": "R",
+          "depth": 0
+        },
+        {
+          "pid": 2315513,
+          "ppid": 2315278,
+          "session": 2315513,
+          "start_ticks": 127883445,
+          "state": "D",
+          "depth": 1
+        }
+      ],
+      "signals": [
+        {
+          "pid": 2315513,
+          "start_ticks": 127883445,
+          "signal": 15
+        },
+        {
+          "pid": 2315278,
+          "start_ticks": 127883203,
+          "signal": 15
+        }
+      ],
+      "remaining_running": [],
+      "known": [
+        {
+          "pid": 2315278,
+          "ppid": 2235236,
+          "session": 2315278,
+          "start_ticks": 127883203,
+          "state": "R",
+          "depth": 0
+        },
+        {
+          "pid": 2315508,
+          "ppid": 2315278,
+          "session": 2315278,
+          "start_ticks": 127883432,
+          "state": "R",
+          "depth": 1
+        },
+        {
+          "pid": 2315513,
+          "ppid": 2315278,
+          "session": 2315513,
+          "start_ticks": 127883445,
+          "state": "R",
+          "depth": 1
+        }
+      ],
+      "tracking_errors": [],
+      "passed": true,
+      "remote_process_exit_independently_verified": false
+    },
+    "aggregate_after": {
+      "bytes": 477206698756,
+      "files": 2375
+    },
+    "aggregate_scope": "Whole shared campaign tree, including concurrent new resume files; not this old attempt alone."
+  },
+  "preserved_partial_binaries": {
+    "files": 214,
+    "logical_bytes": 86517817432,
+    "inventory": {
+      "remote_path": null,
+      "relative_path": "partial-binary-stat-inventory.json",
+      "bytes": 59256,
+      "sha256": "4c66f60b1ab44739ce22aa1d70216c14624ddc786fdfba738e36d2c39d1ed79a"
+    },
+    "payload_hashes_recomputed": false,
+    "deleted_or_overwritten": false,
+    "scope": "Stat-only after native terminal; partial binaries retained unmodified, not canonical validation or integrity proof."
+  },
+  "recovery_is_a_separate_attempt": {
+    "job_id": "2186080",
+    "output": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001",
+    "new_MPI_launches": 0,
+    "old_status_not_repaired": true,
+    "state_at_audit": "RUNNING; no adoption conclusion"
+  },
+  "overlap": {
+    "old_host": "cn12060",
+    "new_host": "cn12091",
+    "new_native_start_UTC": "2026-11-19T22:44:17Z",
+    "old_native_end_UTC": "2026-11-19T23:02:10Z",
+    "shared_DTFS_overlap_seconds": 1073,
+    "isolated_buffer_speedup_claim_permitted": false
+  },
+  "primary_files": [
+    {
+      "remote_path": null,
+      "relative_path": "native/native-final.json",
+      "bytes": 4311,
+      "sha256": "fb37ef7f6acca8bb4f33826a90b2a1ac0bbb402a6457b132fe8e72168e9c4554"
+    },
+    {
+      "remote_path": null,
+      "relative_path": "native/native-detail.json",
+      "bytes": 4311,
+      "sha256": "a4aa0895bb16a2defc9c01e20e429745fe6109dde018f7caeb83e9d12085c560"
+    },
+    {
+      "remote_path": null,
+      "relative_path": "native/query.json",
+      "bytes": 380,
+      "sha256": "941d9cf26dfea4a93980c41d190311f4143585bff061d246cbb986afa6230864"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/controller-failure.json",
+      "relative_path": "controller-failure.json",
+      "bytes": 171,
+      "sha256": "e9ec8a3a208fada788a34ae707e74e1b9ac514bf141d11962c8f690e3804f721"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/sort-reader-command.json",
+      "relative_path": "sort-reader-command.json",
+      "bytes": 841,
+      "sha256": "404b879a15be357c6bec8441b160a589154657a210fc8139fa79f7bc3fc78f07"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/sort-reader-execution.json",
+      "relative_path": "sort-reader-execution.json",
+      "bytes": 2747,
+      "sha256": "fd8d3a195cd2a34f877367c1bb3acd61c2715757ab58a49573f158867b9f896e"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-execution.json",
+      "relative_path": "reader-execution.json",
+      "bytes": 4511,
+      "sha256": "baebeb89760474bcd972e4c12dc87879c88d084194117bf4ee5a6ba46ea5ff36"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/controller-progress.jsonl",
+      "relative_path": "controller-progress.jsonl",
+      "bytes": 49295,
+      "sha256": "81f47f4202088fdd2e1434bc6c25e0e8fcdd0d7d9da034990e41f0e9c4a49728"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-sorted/process.log",
+      "relative_path": "reader-sorted/process.log",
+      "bytes": 54159,
+      "sha256": "cc62b6eb8b36967474312375387816a81725ca8889f0e0e14f0890113068270a"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-sorted/input-plan.tsv",
+      "relative_path": "reader-sorted/input-plan.tsv",
+      "bytes": 96353,
+      "sha256": "7623a482ce85fa3ee8d2f22fcd3cc93c92376e3948ec262e84435a988cd1f906"
+    }
+  ],
+  "archive": {
+    "path": "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-evidence/2185618-terminal",
+    "files": 19,
+    "bytes": 328736,
+    "all_archived_bytes_sha256_verified": true,
+    "GB_payloads_downloaded_or_rehashed": false
+  },
+  "monitor_archives": [
+    "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-evidence/2185618-live-monitor",
+    "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-evidence/2185618-2186080-live-monitor"
+  ],
+  "limitations": [
+    "The timeout diagnoses this bounded standalone validation attempt; it does not establish an invalid mesh or PDE convergence failure.",
+    "The successful reader stage alone cannot supply P128 schema2 admission.",
+    "Last native progress CPU/HWM is a prefix observation, not whole-run maximum or completed timing.",
+    "The original partial data and failure status remain immutable; the buffered serial resume requires its own complete success and native closure."
+  ]
+}

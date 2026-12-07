@@ -1,0 +1,189 @@
+{
+  "kind": "ns_exo_preserved_candidate_formal_failures",
+  "runs": [
+    {
+      "job": "2191858",
+      "run_id": "linear-p128-hand-001",
+      "state": "FAILED",
+      "exits": [
+        10001,
+        1
+      ],
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/independent-observation-2191858/formal-final.json",
+        "bytes": 366,
+        "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/independent-observation-2191858/native-20261120T104355531495Z.stdout",
+        "bytes": 4265,
+        "sha256": "ac7cbb57a3407084dc81e71386580788decb9a8443f78b982a02da1544508b0c"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/preparation.json",
+        "bytes": 58680,
+        "sha256": "bbbf74c0b4cdcd654ee697f39c0f46627bf13ecf05b1fff8365f5ff60bd104c4"
+      },
+      "execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/solver-execution.json",
+        "bytes": 36231,
+        "sha256": "987bc91ac3a6d19017767440e7b805c173f3dc4fd2ee12a7ffeb3aca9a77a313"
+      },
+      "hardware_probe": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/result.json",
+        "bytes": 392585,
+        "sha256": "e00095759f4df3ceaa4f7fba9e66e559fa0045f53047b2a7c3006ba5ecd85062"
+      },
+      "config": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/config.json",
+        "bytes": 14530,
+        "sha256": "1a1a25dec3e07b403917a0660fc76a777110f252d5b9777fe26c9bb5ed33c894"
+      },
+      "host_witness": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/worker-records/host-cn12115.json",
+        "bytes": 12103,
+        "sha256": "8741f84757c166c2e08b3e6919eb23965d7b95000a0dbae28de024e6497dcd76"
+      },
+      "hardware_probe_passed": true,
+      "hosts": [
+        "cn12115"
+      ],
+      "ranks": 128,
+      "raw_config_petSc_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "raw_host_petSc_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt//lib/libpetsc.so.3.025",
+      "seven_reviewed_current_dependency_files_match": true,
+      "error": "ValueError: Host PETSc loader path differs",
+      "successfully_executed_commands": [
+        "hardware_probe"
+      ],
+      "public_solver_started": false,
+      "linear_success": null,
+      "full_archive": {
+        "files": 381,
+        "bytes": 7607663,
+        "archive_sha256": "53dfdc9fe5e9e2403fb7e7c2b6d8ed22704fe1bcb091ccda7d326c7b474b90cb",
+        "index_sha256": "425133e2afd9d4a0e06a000177b9253ed0d31c4b087e839edabf2c7fe692254f"
+      },
+      "additional_prepare_inputs": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-hand-001.budget.json",
+          "bytes": 2170,
+          "sha256": "2d46bdabb366149d5d174ab759b7ee6136e5e9379eefcab22e9db38c4ac06657"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-hand-001.prepare-execution.json",
+          "bytes": 1207,
+          "sha256": "a4c62aa38365753518586d765c1164e4ca68c3a8f5187cb3d55c6a0e7fe6187f"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-hand-001.request.json",
+          "bytes": 4732,
+          "sha256": "3d8749279e936c3c9fa795fb90842918353806517b9686b8e66a3fa6efc7862f"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-hand-001.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-hand-001.stdout",
+          "bytes": 77,
+          "sha256": "f0a588d19c01e2a23c2e8207af83749701ae8d4916d48da7550ebb2e129a8b47"
+        }
+      ],
+      "additional_prepare_archive_sha256": "8933369d42bab944f24b3336aa9d2a8096f3820dedc436c3a37de249b84dc1b0"
+    },
+    {
+      "job": "2191876",
+      "run_id": "linear-p128-centerline-001",
+      "state": "FAILED",
+      "exits": [
+        10001,
+        1
+      ],
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/independent-observation-2191876/formal-final.json",
+        "bytes": 366,
+        "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/independent-observation-2191876/native-20261120T104522541758Z.stdout",
+        "bytes": 4292,
+        "sha256": "0ef81d8b982a08510ebf4798f3a3b7ab1b699ec3f156ec165646f88bed9b015d"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/preparation.json",
+        "bytes": 58427,
+        "sha256": "ba110b746e4f3dec626ff64bd55a9f8c215ab753bef355cfbe2457eacc88b476"
+      },
+      "execution": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/solver-execution.json",
+        "bytes": 42299,
+        "sha256": "16f44471e11cf758ee06bc9054c28597c52fa44832a1ae14f7970831438dc3b7"
+      },
+      "hardware_probe": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/hardware-probe/result.json",
+        "bytes": 397132,
+        "sha256": "c946a25b4133640137b3f4c3f1d4207f8d50e7ddf9f89937a70b6dd15e188a8f"
+      },
+      "config": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/hardware-probe/config.json",
+        "bytes": 14578,
+        "sha256": "de7afbcc0370728026be9b99550579b639d6ca0ab7c9c17ada11c8110c500a7a"
+      },
+      "host_witness": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-001/execution/hardware-probe/worker-records/host-cn12104.json",
+        "bytes": 12114,
+        "sha256": "21c6000a4a6cb8212983f4d60bc4540435586c479a5dbc7c6c29167a7c390027"
+      },
+      "hardware_probe_passed": true,
+      "hosts": [
+        "cn12104"
+      ],
+      "ranks": 128,
+      "raw_config_petSc_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "raw_host_petSc_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt//lib/libpetsc.so.3.025",
+      "seven_reviewed_current_dependency_files_match": true,
+      "error": "ValueError: Host PETSc loader path differs",
+      "successfully_executed_commands": [
+        "hardware_probe"
+      ],
+      "public_solver_started": false,
+      "linear_success": null,
+      "full_archive": {
+        "files": 386,
+        "bytes": 8264414,
+        "archive_sha256": "c3bb92e914bba3aa8a9efd8f6052af7308387b9b91e4ef2d70ffa5c255920141",
+        "index_sha256": "1f151083f3e585fbb168a83773e39ed042a837f4cba477b72f508593615f4f8a"
+      },
+      "additional_prepare_inputs": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-centerline-001.budget.json",
+          "bytes": 2176,
+          "sha256": "d4d6bb6e917a33174215d6941163c405a348c13eac254e827900e584b30b3065"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-centerline-001.prepare-execution.json",
+          "bytes": 1231,
+          "sha256": "f0d1248c05a1faf8e6661653b0f291439fffc7cb316a250e989b46affa6db419"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-centerline-001.request.json",
+          "bytes": 4762,
+          "sha256": "587b61d27f18053807246a37a4d222e939e6d9831c6c3e501ee362a5111e972f"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-centerline-001.stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-formal-requests-v4-001/linear-p128-centerline-001.stdout",
+          "bytes": 77,
+          "sha256": "f0a588d19c01e2a23c2e8207af83749701ae8d4916d48da7550ebb2e129a8b47"
+        }
+      ],
+      "additional_prepare_archive_sha256": "08643ec0350eb5b034bb4f30544ba6c948883528fbbeb2c03e8f46ddc6c7ae3e"
+    }
+  ]
+}

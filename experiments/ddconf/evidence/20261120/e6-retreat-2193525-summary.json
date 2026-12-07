@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_e6_retreat_actual_closed_summary",
+  "native_job_id": "2193525",
+  "native_state": "FAILED",
+  "native_exit_code": 10001,
+  "job_exit_code": 1,
+  "actual_host": "cn12038",
+  "native_started_utc": "2026-11-20T13:58:12Z",
+  "native_finished_utc": "2026-11-20T14:05:43Z",
+  "original_controller_passed": false,
+  "original_batch_promoted": false,
+  "scientific_readonly_review_completed": true,
+  "actual_MPI_children": 4,
+  "actual_new_TetGen_children": 2,
+  "source_input_library_recorded_closure": true,
+  "bootstrap_four_file_identity_closure": true,
+  "original_bootstrap_passed": false,
+  "rows": [
+    {
+      "factor": 0.25,
+      "original_row_passed": false,
+      "coarse_tetrahedra": 5230,
+      "fine_dofs": 5705,
+      "coarse_dofs": 2145,
+      "exact_empty_columns": 3,
+      "diagnostic_columns_below_1e_12": 4,
+      "endpoint_xyz_cm": [
+        -2.395,
+        0.0,
+        0.0
+      ],
+      "endpoint_velocity_nonzero_rows": [
+        0,
+        0,
+        0
+      ],
+      "endpoint_pressure_nonzero_rows": 2,
+      "endpoint_velocity_L2": 0.0,
+      "endpoint_pressure_L2": 5.5368373163506104e-17,
+      "min_dihedral_degrees": 0.3274774675799961,
+      "mean_ratio_median": 0.37893954778478034,
+      "min_mean_ratio": 0.027057101481903326,
+      "tets_below_one_degree": 8,
+      "volume_cm3": 2.6638230783601213,
+      "mesh": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/coarse.e",
+        "bytes": 200768,
+        "sha256": "2229604b61e5cc5f77be9b853b2f4bfe4200eabf5e627882c477bbbc72dc3dab"
+      }
+    },
+    {
+      "factor": 0.5,
+      "original_row_passed": true,
+      "coarse_tetrahedra": 5282,
+      "fine_dofs": 5705,
+      "coarse_dofs": 2145,
+      "exact_empty_columns": 0,
+      "diagnostic_columns_below_1e_12": 0,
+      "endpoint_xyz_cm": [
+        -2.29,
+        0.0,
+        0.0
+      ],
+      "endpoint_velocity_nonzero_rows": [
+        33,
+        33,
+        33
+      ],
+      "endpoint_pressure_nonzero_rows": 53,
+      "endpoint_velocity_L2": 1.8888396350181793,
+      "endpoint_pressure_L2": 1.8888396350181793,
+      "min_dihedral_degrees": 0.6323998183434867,
+      "mean_ratio_median": 0.3747528406609548,
+      "min_mean_ratio": 0.03006560261395285,
+      "tets_below_one_degree": 5,
+      "volume_cm3": 2.6638230783601298,
+      "mesh": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/050/coarse.e",
+        "bytes": 201600,
+        "sha256": "c55197c53c8c5fe2075997f6a53bfd7c6b766a2e1a4b34d4e1fc97e68cefdd3d"
+      }
+    },
+    {
+      "factor": 1.0,
+      "original_row_passed": true,
+      "coarse_tetrahedra": 5295,
+      "fine_dofs": 5705,
+      "coarse_dofs": 2145,
+      "exact_empty_columns": 0,
+      "diagnostic_columns_below_1e_12": 0,
+      "endpoint_xyz_cm": [
+        -2.08,
+        0.0,
+        0.0
+      ],
+      "endpoint_velocity_nonzero_rows": [
+        61,
+        61,
+        61
+      ],
+      "endpoint_pressure_nonzero_rows": 86,
+      "endpoint_velocity_L2": 2.925497881552967,
+      "endpoint_pressure_L2": 2.925497881552967,
+      "min_dihedral_degrees": 0.18499370706106788,
+      "mean_ratio_median": 0.36960923956962977,
+      "min_mean_ratio": 0.016356243813572167,
+      "tets_below_one_degree": 4,
+      "volume_cm3": 2.663823078360112,
+      "mesh": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/100/coarse.e",
+        "bytes": 201808,
+        "sha256": "9e8b948c45f821f988e0da0523f1b86b0c96e20acdc30b74f5bcec250834e0c5"
+      }
+    }
+  ],
+  "quarter_E_same_physical_graph": true,
+  "quarter_E_compared_stored_entries": 15302,
+  "quarter_E_failing_entries": 0,
+  "quarter_E_max_entry_difference": 8.667796515234982e-15,
+  "quarter_E_rtol": 1e-11,
+  "quarter_E_atol": 1e-12,
+  "quarter_exact_zero_failure_explanation": "Pressure column has two floating tails with L1 6.594931162542104e-17;all three velocity columns are still exact zero. Old/new full E passes original numeric comparison.",
+  "diagnostic_threshold_not_used_to_modify_gate": true,
+  "physics_and_sampling": {
+    "surface_points": 1751,
+    "marked_triangles": 3498,
+    "interior_points": 64,
+    "branch_quotas": [
+      22,
+      22,
+      19
+    ],
+    "factors": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "policy": "P-only fixed arclength quotas;all branch points redistributed;no E constraints/no V rerun"
+  },
+  "APP": {
+    "binary": {
+      "bytes": 714920,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/ns_fem",
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "build": {
+      "bytes": 22165,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "numerical_sources": {
+      "files": [
+        {
+          "bytes": 1539,
+          "path": "Makefile",
+          "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7"
+        },
+        {
+          "bytes": 41,
+          "path": "config/petsc/commit.txt",
+          "sha256": "6e64632a8f52e57f340e9c178e04603849e5e7f97b738be3af8aa0d855b66eaa"
+        },
+        {
+          "bytes": 2371,
+          "path": "config/petsc/configure-options.txt",
+          "sha256": "304b0bfbfc1244763d953af795fe90d79df52024ecab25315ebbb029d2473322"
+        },
+        {
+          "bytes": 271,
+          "path": "config/petsc/source-status.txt",
+          "sha256": "5ce3449f5310191724cdd885c755c601103d16a676da502f9ac22b19f5acc55e"
+        },
+        {
+          "bytes": 34178,
+          "path": "config/petsc/source.patch",
+          "sha256": "ad61acff521a539aea9f84cf0d46b8761c04602c74e1caa0ce003ad8a92dcea5"
+        },
+        {
+          "bytes": 13379,
+          "path": "src/common/bc_config.cxx",
+          "sha256": "8a7a1b7b033f5d9651cf585d7c710a0fbe7a70f2f2a844fd8a1f7bcffd980fb3"
+        },
+        {
+          "bytes": 1039,
+          "path": "src/common/bc_config.hxx",
+          "sha256": "7fb90dc0902b6bbe195c7b89cecb40ca37e7f227f5ddb009b90e42ca31c78ea2"
+        },
+        {
+          "bytes": 30508,
+          "path": "src/common/bc_data.cxx",
+          "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348"
+        },
+        {
+          "bytes": 2840,
+          "path": "src/common/bc_data.hxx",
+          "sha256": "704b6c801b639c0e1da1530d8ea9b72814de2d3666fac1baa6cff7b45b1bb654"
+        },
+        {
+          "bytes": 5408,
+          "path": "src/common/mesh_serial.cxx",
+          "sha256": "4201f0855b057b91a27520a30f9ac20423cb2840b0236a3298132201089382bf"
+        },
+        {
+          "bytes": 89,
+          "path": "src/common/mesh_serial.hxx",
+          "sha256": "34f217c4757f4687fdc370b5c61da0f372a9c47abc663a5530433222b068a4a3"
+        },
+        {
+          "bytes": 5108,
+          "path": "src/common/solver_options.cxx",
+          "sha256": "03c680c522f39dfc46136baf1135ba3198f21180f122c5f9b0fa4a8eae6c52bf"
+        },
+        {
+          "bytes": 138,
+          "path": "src/common/solver_options.hxx",
+          "sha256": "cc0f4cdb06d995651fb89b78cbf83a06b5f05f97c482645824170042508b584d"
+        },
+        {
+          "bytes": 4296,
+          "path": "src/fem/bench_ijacobian_stages.hxx",
+          "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e"
+        },
+        {
+          "bytes": 72297,
+          "path": "src/fem/centerline_pc.cxx",
+          "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8"
+        },
+        {
+          "bytes": 3285,
+          "path": "src/fem/centerline_pc.hxx",
+          "sha256": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7"
+        },
+        {
+          "bytes": 13452,
+          "path": "src/fem/fine_pattern_pc.hxx",
+          "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+        },
+        {
+          "bytes": 18319,
+          "path": "src/fem/mesh_transfer.cxx",
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+        },
+        {
+          "bytes": 356,
+          "path": "src/fem/mesh_transfer.hxx",
+          "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea"
+        },
+        {
+          "bytes": 14330,
+          "path": "src/fem/mesh_transfer_remote.cxx",
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+        },
+        {
+          "bytes": 1103,
+          "path": "src/fem/mesh_transfer_remote.hxx",
+          "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480"
+        },
+        {
+          "bytes": 246747,
+          "path": "src/fem/ns_exo_overlap_test.cxx",
+          "sha256": "c99cb8dcf0787e2e154c5b6755e1652735b0eb0fab788744dbed99050b2847fc"
+        },
+        {
+          "bytes": 28025,
+          "path": "src/fem/wk_rc_graph_preallocation.hxx",
+          "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+        },
+        {
+          "bytes": 74140,
+          "path": "src/fvm/ns_exo.cxx",
+          "sha256": "78680b0e3c3ea1ba778ce4bfa04b80f285bc7b3b182a7fded27247af86f46158"
+        }
+      ],
+      "sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70"
+    },
+    "state": {
+      "branch": "codex/ddconf-rc-integrated-build-v4",
+      "clean": true,
+      "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "status_porcelain": ""
+    }
+  },
+  "actual_source_commit": "4f18036cc1955b043644ca983165100fc8d0e36c",
+  "post_replay_commit": "8d2e5ed08bba6df867af1ba8df878bd2df684d29",
+  "archive": {
+    "remote": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/closed-compute-2193525-001",
+    "files": 324,
+    "bytes": 24241993,
+    "index_bytes": 101853,
+    "index_sha256": "dca382f6512ac44c59d6c3fc0af0426cd62ebac4f51eb5f2bdbeea00d66ef7f4",
+    "tar_bytes": 6689011,
+    "tar_sha256": "0f29f6457d27318a038e6f60e185bbb8cf56d1bffa49ce91f6a075ac85a63de9"
+  },
+  "originals": {
+    "native-terminal.stdout": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/independent-monitor-2193525/native-000006.stdout",
+      "bytes": 4112,
+      "sha256": "87caaf12a13ed611bdc1ebe40410055cef19776a61d363d1c96c7b5d4728c58e"
+    },
+    "original-result.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/result.json",
+      "bytes": 181745,
+      "sha256": "f8116cb7a7e1d03c375135f21c0c15876107b6a9abe1d440fbbdffedcc247d8a"
+    },
+    "bootstrap-before.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/bootstrap-before.json",
+      "bytes": 1126,
+      "sha256": "8d9fad624058cdae78c24584f61e324ae43cad6b060eb354df97bb067dbd9c4a"
+    },
+    "bootstrap-closure.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/bootstrap-closure.json",
+      "bytes": 2276,
+      "sha256": "081fc2f5a2b9018adda7aaf1f2cc3e578a0a3212beab26b975e3316f08192c61"
+    },
+    "original-submission.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/native-001/submission.json",
+      "bytes": 2645,
+      "sha256": "db006c5d5732e6726281a30f4ed2adea6ee4af1d984ecdf517b5b4e588035140"
+    },
+    "source-index.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/source-index.json",
+      "bytes": 3349,
+      "sha256": "a5590db3f7a65e59b7613c7f6cd3788c7807ea9fbb52bf720d04a72d70583033"
+    },
+    "publication.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/publication.json",
+      "bytes": 3977,
+      "sha256": "f7d219fb55096f5d55f3a83b11be30f192ad2494312c63744b01e28a22d02a01"
+    }
+  },
+  "cross_platform_offline_replay_all_fields_equal": true,
+  "PDE_qualified": false,
+  "performance_qualified": false,
+  "limitations": [
+    "Original exact-zero calibration and FAILED overall remain unchanged.",
+    "Quality has no monotonic improvement across retreat factors.",
+    "Zero empty columns do not prove a nonsingular coarse operator,convergence or speedup.",
+    "Dawn vs SZ baseline is physical E calibration,not a shared performance cohort."
+  ]
+}

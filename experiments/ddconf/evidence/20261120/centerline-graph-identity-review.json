@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_centerline_audit_identity_fixture",
+  "passed": true,
+  "scope": "real small graph metadata identity plus synthetic counterexamples; no new MPI or PDE result",
+  "source": {
+    "script": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-centerline-audit-identity.py",
+      "bytes": 9536,
+      "sha256": "f5643d02cec05bf9b15f616ebf8ab3fdad1a14d2bf652768e2c20858629efecb"
+    },
+    "auditor": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_run_audit.py",
+      "bytes": 44405,
+      "sha256": "c19af9fd3b6e96e292bad8c0cb44b767295150dfdaff9e7c4459214631203f36"
+    }
+  },
+  "real_inputs": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\run.json",
+      "bytes": 40145,
+      "sha256": "0a0a13fb2ae11487801ab81190378d4cad665da94db20a52a59f36a62b924310"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\solve.log",
+      "bytes": 10733,
+      "sha256": "13cd3fa7e84e2a4232bf3804938ea413cca35749a9666f78fdd283ed9aeee4bb"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\options.txt",
+      "bytes": 3327,
+      "sha256": "ae370e6138baa511450cd3b25cbce022a93e10793f9067bf568ec4e2f6891f7b"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\index.json",
+      "bytes": 1001,
+      "sha256": "64116e6fafe0e7f816c29edb07bdf2913727f4293a4e1418c9cd69b74954d1d3"
+    }
+  ],
+  "centerline_source_binding": {
+    "actual_build_inventory": {
+      "path": "src/fem/centerline_pc.cxx",
+      "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c",
+      "bytes": 59730
+    },
+    "current_reviewed_source": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\centerline_pc.cxx",
+      "bytes": 59730,
+      "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+    },
+    "same_bytes": true
+  },
+  "real_observed": {
+    "status": "known_input_graph_basis",
+    "identity": "d77de13dd18228587fd8a5ce9647ff3a5bba5ed59ba4bc7baad52f44aef5d3f1",
+    "definition": {
+      "kind": "graph_1d_coarse_space",
+      "graph": {
+        "bytes": 3233,
+        "sha256": "f7b9e24ab76c330d71331c7ae99e9df9649c23b232284afbbc1cbbe5bf87e959"
+      },
+      "actual_modes": {
+        "search": "bvh",
+        "velocity_basis": "nodal",
+        "operator": "1D Stokes beta=0",
+        "pressure_support": "lumen",
+        "gamma_printed": "0x1.0000000000000p+0"
+      },
+      "effective_parameters": {
+        "-centerline_full_pressure": true
+      },
+      "actual_graph_counts": {
+        "nodes": 76,
+        "segments": 75,
+        "terminals": 3,
+        "inlets": 1,
+        "outlets": 2,
+        "dofs": 154
+      }
+    },
+    "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation"
+  },
+  "synthetic_cases": [
+    {
+      "fixture": "same-counts-changed-graph-bytes",
+      "outcome": "different_known_identity"
+    },
+    {
+      "fixture": "path-relocation-same-graph-bytes",
+      "outcome": "same_identity"
+    },
+    {
+      "fixture": "same-graph-segment-basis",
+      "outcome": "different_known_identity"
+    },
+    {
+      "fixture": "same-graph-bin-search",
+      "outcome": "different_known_identity"
+    },
+    {
+      "fixture": "same-graph-galerkin",
+      "outcome": "different_known_identity"
+    },
+    {
+      "fixture": "same-graph-disk-pressure-support",
+      "outcome": "different_known_identity"
+    },
+    {
+      "fixture": "same-graph-changed-gamma",
+      "outcome": "different_known_identity"
+    },
+    {
+      "fixture": "missing-runtime-basis",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "conflicting-runtime-basis",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "runtime-option-basis-mismatch",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "runtime-option-operator-mismatch",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "runtime-option-pressure-mismatch",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "actual-coarse-count-mismatch",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "missing-actual-transfer-count",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "actual-fine-count-mismatch",
+      "outcome": "unknown_never_inferred"
+    },
+    {
+      "fixture": "missing-graph-fingerprint",
+      "outcome": "unknown_never_inferred"
+    }
+  ],
+  "synthetic_scaling_contract_checks": [
+    "known_graph_and_actual_counts_allow_declared_layout_strict_ratio",
+    "different_layouts_never_repeat_pool",
+    "undeclared_cross_node_design_refused",
+    "unknown_graph_allows_policy_only",
+    "changed_actual_dofs_allows_policy_only",
+    "graph_segments_not_tetrahedron_count",
+    "wrong_actual_layout_refused",
+    "failed_time_never_ratio_denominator"
+  ],
+  "limitations": [
+    "Graph bytes are identified by captured run input fingerprints, not a new large-file scan.",
+    "Strict cross-P work also requires actual coarse counts and all physical/runtime/control gates; a graph identity alone proves no timing ratio."
+  ],
+  "result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\identity-fixtures-003.json",
+    "bytes": 5827,
+    "sha256": "4c93bf60f0958102939c45936d2a6d8c643aba4aa8dc1bcc80e5f832dcd0e986"
+  },
+  "captured_real_small_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y30-np4-r1/e3-synthetic-y30-centerline-controlled-linear-np4-rep1/run.json",
+      "bytes": 40145,
+      "sha256": "0a0a13fb2ae11487801ab81190378d4cad665da94db20a52a59f36a62b924310"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y30-np4-r1/e3-synthetic-y30-centerline-controlled-linear-np4-rep1/solve.log",
+      "bytes": 10733,
+      "sha256": "13cd3fa7e84e2a4232bf3804938ea413cca35749a9666f78fdd283ed9aeee4bb"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y30-np4-r1/e3-synthetic-y30-centerline-controlled-linear-np4-rep1/options.txt",
+      "bytes": 3327,
+      "sha256": "ae370e6138baa511450cd3b25cbce022a93e10793f9067bf568ec4e2f6891f7b"
+    }
+  ],
+  "large_auditor_regression": {
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\centerline-identity-real-y30\\large-audit-regression-001.json",
+      "bytes": 2892,
+      "sha256": "14cfcca608288c55e70c3f5eca4bb2cb50668e55e6619e1323ad1826426d9bb5"
+    },
+    "report": {
+      "schema_version": 1,
+      "kind": "ns_exo_large_run_audit_fixture_check",
+      "passed": true,
+      "scope": "real small evidence replay plus explicitly synthetic counterexamples; no large-run success",
+      "real_runs": [
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\solvers\\frozen-cache",
+          "passed": true,
+          "phase": "linear"
+        },
+        {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\solvers\\mesh-cache",
+          "passed": true,
+          "phase": "mesh"
+        }
+      ],
+      "negative_controls": [
+        {
+          "fixture": "forged-passed-residual",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "forged-displayed-target",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "iteration-cap-reason",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "invented-convergence-reason",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "nan-residual",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "missing-linear-solve",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "raw-log-disagrees-with-json",
+          "rejected": true,
+          "classification": "provenance_or_record_failure"
+        },
+        {
+          "fixture": "deadline-not-math-failure",
+          "rejected": true,
+          "classification": "runtime_deadline"
+        },
+        {
+          "fixture": "unmeasured-dynamic-ksp-tolerance",
+          "rejected": true,
+          "classification": "linear_residual_or_incomplete_failure"
+        },
+        {
+          "fixture": "stale-final-admission",
+          "rejected": true,
+          "classification": "provenance_or_record_failure"
+        },
+        {
+          "fixture": "two-steps",
+          "rejected": true,
+          "classification": "transient_not_completed"
+        },
+        {
+          "fixture": "one-rejection",
+          "rejected": true,
+          "classification": "transient_not_completed"
+        },
+        {
+          "fixture": "wrong-endpoint",
+          "rejected": true,
+          "classification": "transient_not_completed"
+        },
+        {
+          "fixture": "nan-solution",
+          "rejected": true,
+          "classification": "transient_not_completed"
+        },
+        {
+          "fixture": "failed-ts",
+          "rejected": true,
+          "classification": "transient_not_completed"
+        }
+      ],
+      "benign_warning_preserves_success": true,
+      "synthetic_three_step_protocol_positive": true,
+      "declared_layout_and_policy_vs_strict_coarse_checks": true
+    }
+  },
+  "c5_archive_supplement": {
+    "scope": "additive options/txt/tsv/csv capture; original archive index unchanged",
+    "original_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\hash-index.json",
+      "bytes": 128784,
+      "sha256": "cdd6c51a20d227c6960948d4c052c04393657852aa180fb3e7ebc6f6cf4b6a38"
+    },
+    "additional_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\options-hash-index.json",
+      "bytes": 11656,
+      "sha256": "ecf93931a3e012302c67752a3cea397fb86fda7f045cafa6ce5a93b88494c720"
+    },
+    "additional_files": 25,
+    "additional_bytes": 27108,
+    "total_archived_original_files": 301,
+    "total_archived_original_bytes": 8811052
+  }
+}

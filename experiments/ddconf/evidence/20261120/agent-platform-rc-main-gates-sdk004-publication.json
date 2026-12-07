@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_formal_loader_sdk004_publication",
+  "passed": true,
+  "source_commit": "2281a7c9d2a827252b45c1418222f3dc99651efe",
+  "base_source_commit": "bc23281b77ee36ed8bbcbd6a3550e8a819ec559b",
+  "single_cherry_pick": "bbfa67d9c429c8efac0f15c8cada81ce0eb7f997",
+  "changed_paths": [
+    "experiments/ddconf/numerics/large_runtime_audit.py",
+    "verify/check-large-runtime-audit.py",
+    "doc/ddconf-runtime-loader-spelling.md",
+    "experiments/ddconf/evidence/20261120/runtime-loader-2191858-spelling-replay.json"
+  ],
+  "release_scope": "Formal runtime-consumer-only fix; unchanged capacity/APP/FEM/physics/four gates/registered cohort/probe sources. No new actual capacity or PDE claimed.",
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/publication.json",
+    "bytes": 61868,
+    "sha256": "0c454ebde8b35e58f0e5a94b8501e6843f74406cd675ef5237333b13191160c3"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/source-index.json",
+    "bytes": 305099,
+    "sha256": "f509ee108a595550535b8be2c6f582b8870cc9995aabdddc3f65bd0ac95c35da"
+  },
+  "installed_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo",
+  "raw_archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-main-gates-sdk004-publication-actual-001\\raw\\archive-index.json",
+    "bytes": 62928,
+    "sha256": "1c8684d467af11ad67f0a0143a1786c7a9d70283d85f53fcffa1c88b58fa14a1"
+  },
+  "raw_files": 177,
+  "raw_bytes": 1602140,
+  "all_local_raw_sha_verified": true,
+  "actual_readonly_install": {
+    "regular_files": 782,
+    "directories": 90,
+    "symbolic_links_skipped": 60,
+    "policy": "regular clear write bits preserving execute; real directories 0555; symlink targets untouched"
+  },
+  "actual_without_B_import": {
+    "passed": true,
+    "dont_write_bytecode": false,
+    "bytecode_environment_unset": true,
+    "source_directories_not_writable": true,
+    "no_pyc_or_pycache": true,
+    "modules": [
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/mesh_capacity_gate.py",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/final_solver_gate.py"
+    ]
+  },
+  "source_before": {
+    "schema_version": 1,
+    "kind": "ns_exo_rc_sdk_installed_source_check",
+    "passed": true,
+    "source_commit": "2281a7c9d2a827252b45c1418222f3dc99651efe",
+    "source_index": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/source-index.json",
+      "bytes": 305099,
+      "sha256": "f509ee108a595550535b8be2c6f582b8870cc9995aabdddc3f65bd0ac95c35da"
+    },
+    "checked_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo",
+    "regular_files": 782,
+    "symbolic_links": 60,
+    "installed_path_observed": true,
+    "scope": "source/proof closure only; no software tests, MPI, capacity, PDE or performance acceptance",
+    "symlink_targets_followed": false,
+    "new_MPI_launches": 0,
+    "new_native_submissions": 0,
+    "new_scheduler_queries": 0,
+    "capacity_success": null,
+    "large_pde_success": null,
+    "performance_qualified": false
+  },
+  "source_after": {
+    "schema_version": 1,
+    "kind": "ns_exo_rc_sdk_installed_source_check",
+    "passed": true,
+    "source_commit": "2281a7c9d2a827252b45c1418222f3dc99651efe",
+    "source_index": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/source-index.json",
+      "bytes": 305099,
+      "sha256": "f509ee108a595550535b8be2c6f582b8870cc9995aabdddc3f65bd0ac95c35da"
+    },
+    "checked_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo",
+    "regular_files": 782,
+    "symbolic_links": 60,
+    "installed_path_observed": true,
+    "scope": "source/proof closure only; no software tests, MPI, capacity, PDE or performance acceptance",
+    "symlink_targets_followed": false,
+    "new_MPI_launches": 0,
+    "new_native_submissions": 0,
+    "new_scheduler_queries": 0,
+    "capacity_success": null,
+    "large_pde_success": null,
+    "performance_qualified": false
+  },
+  "registered_checks": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "actual_registered_literal_and_selector",
+        "passed": true
+      },
+      {
+        "name": "actual_legacy_selection_still_separate",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_policy",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_cohort",
+        "passed": true
+      },
+      {
+        "name": "caller_cannot_choose_profile",
+        "passed": true
+      },
+      {
+        "name": "unknown_schema_no_fallback",
+        "passed": true
+      },
+      {
+        "name": "actual_protected_manifest_profile",
+        "passed": true
+      },
+      {
+        "name": "actual_four_original_gates_and_native_proofs",
+        "passed": true
+      },
+      {
+        "name": "overflow_float",
+        "passed": true
+      },
+      {
+        "name": "duplicate_JSON",
+        "passed": true
+      }
+    ],
+    "cohort": {
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+      "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+      "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+      "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+    },
+    "qualification_bundle": {
+      "bytes": 5903,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+      "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+    },
+    "scope": "Actual installed registered-source and small originals only; no application preparation or numerical execution"
+  },
+  "all_owned_steps_cleanup_passed": true,
+  "owned_steps": 28,
+  "publication_wall_s": 21.723952422151342,
+  "capacity_source_unchanged": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/mesh_capacity_gate.py",
+    "bytes": 77497,
+    "sha256": "bccc1a7d0fde4c502576a9993bf1d912e875ef513cb06a216d5c76274598b4c7"
+  },
+  "formal_controller_source_unchanged": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/final_solver_gate.py",
+    "bytes": 51458,
+    "sha256": "9ec25f6da34483cc2d49ffd6c1f4c8ceb1f509efad1044ab52c82b50def29841"
+  },
+  "runtime_consumer_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/ns-exo/experiments/ddconf/numerics/large_runtime_audit.py",
+    "bytes": 52302,
+    "sha256": "1704f3adfe1d38d156ba575607c40c6ad9895658fb6abe19ec973028b1d32e53"
+  },
+  "new_installed_ARM59_controls": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-sdk-publication-staging-20261120/attempt-005/controls/runtime-loader-59-controls-001.json",
+    "bytes": 14353,
+    "sha256": "fa030d2967147c3615641dc0445da0fc1a978d186e75833c3f9d0117e42f2d15"
+  },
+  "new_installed_ARM59_count": 59,
+  "closed_actual_probe_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-loader-release-2281-cold-001\\result.json",
+    "bytes": 7734,
+    "sha256": "8cfbbdd0d355af86ab9b951f18795581368f9cf2729ab74d0d0c1763cc1667cb"
+  },
+  "closed_probe_replay_scope": "153 original files/3112099B, all128 ranks/cn12115 plus5 wrong-library derived negatives; original2191858 premain failure remains failed, no PDE/performance promotion",
+  "closed_probe_comparison": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-loader-path-consumer-review-001\\report.json",
+    "bytes": 8985,
+    "sha256": "0a146ab89c058ee3bb02dfc603f8f43fa7ee88b175c4caf90cb8083254eb6935"
+  },
+  "archive_first_attempt": "archive-001.stderr preserved: a synthetic Git object basename changed across release sources; no publication failure or source change. actual controls tree separately archived by bounded traversal.",
+  "new_MPI": 0,
+  "new_scheduler_queries": 0,
+  "new_native_submissions": 0,
+  "actual_large_prepare": false
+}

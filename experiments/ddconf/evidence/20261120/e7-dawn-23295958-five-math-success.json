@@ -1,0 +1,302 @@
+{
+  "kind": "ns_exo_E7_Dawn_five_method_math_closed",
+  "passed": true,
+  "job_id": "23295958",
+  "native_status": "COMPLETED",
+  "native_exit_code": "0:0",
+  "actual_host": "g09r3n07",
+  "source": {
+    "commit": "8256b5b437e8d7264873ec7c9696a386649cb120",
+    "branch": "codex/transfer-point-diagnostic",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "binary_sha256": "7240558721884af3a82dce59f0b6aebeb0b5ac146d349d654b272339d419100e",
+  "build_sha256": "32a045df4c4b1cbc6f010a9ab0aec559b0c139bd29c3238b0950728b21993e02",
+  "PETSc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+  "controlled_profile": "controlled; RC preallocation implementation absent/off",
+  "execution_controller_source": "ff63b67bbd0382cd1dd9a530a1a822a1895119df",
+  "rows": [
+    {
+      "run_id": "ras",
+      "method": "ras",
+      "composition": "multiplicative",
+      "fine_tets": 8477,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670,
+      "coarse_3D_tets": 0,
+      "coarse_3D_DOF": 0,
+      "transfer": [],
+      "iterations": 23,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.7333526736788136e-05,
+      "original_target": 3.4128732018213734e-05,
+      "complete_KSPSolve_seconds": 0.151106935,
+      "nested_linear_hook_seconds": 0.022761072,
+      "ready_setup_seconds": 0.305559485,
+      "system_assembly_seconds": 0.407864758,
+      "public_process_seconds": 3.6247397642582655,
+      "source_local_applies_per_PC_apply": 1,
+      "total_local_applies_measured": false
+    },
+    {
+      "run_id": "hand-add",
+      "method": "coarse-on",
+      "composition": "additive",
+      "fine_tets": 8477,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670,
+      "coarse_3D_tets": 1432,
+      "coarse_3D_DOF": 670,
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.029640305",
+          "weight": "1"
+        }
+      ],
+      "iterations": 10,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.564823965394456e-05,
+      "original_target": 3.4128732018213734e-05,
+      "complete_KSPSolve_seconds": 0.177598064,
+      "nested_linear_hook_seconds": 0.044935374,
+      "ready_setup_seconds": 0.634710742,
+      "system_assembly_seconds": 0.40423396,
+      "public_process_seconds": 3.825005339458585,
+      "source_local_applies_per_PC_apply": 1,
+      "total_local_applies_measured": false
+    },
+    {
+      "run_id": "hand-mul",
+      "method": "coarse-on",
+      "composition": "multiplicative",
+      "fine_tets": 8477,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670,
+      "coarse_3D_tets": 1432,
+      "coarse_3D_DOF": 670,
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.029664959",
+          "weight": "1"
+        }
+      ],
+      "iterations": 4,
+      "reason": "CONVERGED_ATOL",
+      "true_residual": 5.1029440077288e-07,
+      "original_target": 3.4128732018213734e-05,
+      "complete_KSPSolve_seconds": 0.178865142,
+      "nested_linear_hook_seconds": 0.043663827,
+      "ready_setup_seconds": 0.638202489,
+      "system_assembly_seconds": 0.403342056,
+      "public_process_seconds": 3.873898435384035,
+      "source_local_applies_per_PC_apply": 2,
+      "total_local_applies_measured": false
+    },
+    {
+      "run_id": "cl-add",
+      "method": "centerline",
+      "composition": "additive",
+      "fine_tets": 8477,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670,
+      "coarse_3D_tets": 0,
+      "coarse_3D_DOF": 0,
+      "transfer": [
+        {
+          "coarse_dofs": "154",
+          "wall_s": "0.001654253",
+          "weight": "1"
+        }
+      ],
+      "iterations": 30,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 2.6511972749831884e-05,
+      "original_target": 3.4128732018213734e-05,
+      "complete_KSPSolve_seconds": 0.190250702,
+      "nested_linear_hook_seconds": 0.062358249,
+      "ready_setup_seconds": 0.281496757,
+      "system_assembly_seconds": 0.412254078,
+      "public_process_seconds": 3.4752724058926105,
+      "source_local_applies_per_PC_apply": 1,
+      "total_local_applies_measured": false
+    },
+    {
+      "run_id": "cl-mul",
+      "method": "centerline",
+      "composition": "multiplicative",
+      "fine_tets": 8477,
+      "physical_free_DOF": 4432,
+      "stored_CSR_entries": 186670,
+      "coarse_3D_tets": 0,
+      "coarse_3D_DOF": 0,
+      "transfer": [
+        {
+          "coarse_dofs": "154",
+          "wall_s": "0.001424033",
+          "weight": "1"
+        }
+      ],
+      "iterations": 8,
+      "reason": "CONVERGED_RTOL",
+      "true_residual": 4.231683980834068e-06,
+      "original_target": 3.4128732018213734e-05,
+      "complete_KSPSolve_seconds": 0.168345582,
+      "nested_linear_hook_seconds": 0.045621852,
+      "ready_setup_seconds": 0.294825141,
+      "system_assembly_seconds": 0.413124778,
+      "public_process_seconds": 3.9247723976150155,
+      "source_local_applies_per_PC_apply": 2,
+      "total_local_applies_measured": false
+    }
+  ],
+  "independent_checks": {
+    "full_stored_graph_including_explicit_zeros_equal": true,
+    "all_pair_comparisons": 10,
+    "own_cross_original_true_residual_checks": 40,
+    "max_physical_J_difference": 0.0,
+    "max_physical_RHS_difference": 0.0,
+    "source_Git_blobs": 23,
+    "software_Git_blobs": 6,
+    "actual_compute_library_snapshots": 12
+  },
+  "compute_dependency_cohort": "e83909c4613b31922b511e13eb3e42c79c8dbe34f2542a915ed74f274ebdb4d4",
+  "actual_numerical_loader_identities": {
+    "libpetsc.so.3.025": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+      "bytes": 38905248,
+      "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+      "observed_ldd_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+      "source": "ldd"
+    },
+    "libscalapack.so.2.2": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscalapack.so.2.2.3",
+      "bytes": 7002936,
+      "sha256": "d1ab983e448dea6cd39104b429b7f3161bf0b2a1e33dc3ecf945f3afced5c58e",
+      "observed_ldd_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscalapack.so.2.2",
+      "source": "ldd"
+    },
+    "libmpifort.so.12": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpifort.so.12.6.1",
+      "bytes": 1135704,
+      "sha256": "eea46b966df7541434bc92affe563782ab7629f96cf80ab1fb5e28c1e998c244",
+      "observed_ldd_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpifort.so.12",
+      "source": "ldd"
+    },
+    "libmpi.so.12": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12.6.1",
+      "bytes": 6386304,
+      "sha256": "f7b3016938562b61a8d73fcb489dfa82369786053273e5cd00aeed28bf7956ed",
+      "observed_ldd_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12",
+      "source": "ldd"
+    },
+    "libmpicxx.so.12": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpicxx.so.12.6.1",
+      "bytes": 185232,
+      "sha256": "178fc569e7869011656ad404ef055991447d18e0c279b39bfad43aca2ea595af",
+      "observed_ldd_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpicxx.so.12",
+      "source": "ldd"
+    }
+  },
+  "compute_system_difference_from_login": {
+    "libcurl.so.4": [
+      "bytes",
+      "sha256"
+    ],
+    "libdw.so.1": [
+      "path",
+      "bytes",
+      "sha256"
+    ],
+    "libelf.so.1": [
+      "path",
+      "bytes",
+      "sha256"
+    ],
+    "libgcc_s.so.1": [
+      "bytes",
+      "sha256"
+    ],
+    "libgssapi_krb5.so.2": [
+      "bytes",
+      "sha256"
+    ],
+    "libk5crypto.so.3": [
+      "bytes",
+      "sha256"
+    ],
+    "libkrb5.so.3": [
+      "bytes",
+      "sha256"
+    ],
+    "libkrb5support.so.0": [
+      "bytes",
+      "sha256"
+    ],
+    "libquadmath.so.0": [
+      "bytes",
+      "sha256"
+    ],
+    "libssh2.so.1": [
+      "bytes",
+      "sha256"
+    ],
+    "libstdc++.so.6": [
+      "bytes",
+      "sha256"
+    ]
+  },
+  "dependency_scope": "All26 non-system/shared-prefix libraries retain prepared full identity; all72 names fixed, computing node system content establishes its own explicit mathematical cohort and all12 actual snapshots match. Current11 system differences are not retroactively assigned to the original23295942 unrecorded table.",
+  "source_scope": "Exact libpetsc ELF and pinned PETSc config; static BLAS archive historic-link provenance not reconstructed.",
+  "timing_scope": "One small shared-node mathematical control, no timing pooling or performance qualification. BENCH frozen brackets complete KSPSolve including first setup and its hooks, before matrix exports; nested linear hook is not added. ready/system/fullKSPSolve are separate source windows. Multiplicative has2 local applies per outerPC versus1 additive/RAS; no pure-coarse or equal-sweep claim.",
+  "controller_wall_seconds": 36.31919016316533,
+  "original_native": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-003/monitor-001/native-002.stdout",
+    "bytes": 1426,
+    "sha256": "a0bbaa55a7078ce0198fe91ea378107e5bbfdd7aa8a56f5a6f7d466abee53044"
+  },
+  "original_controller": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-003/ns-exo/runs/ddconf/e7-dawn-y30-p4-math-003/execution/result.json",
+    "bytes": 120101,
+    "sha256": "6f9d6b55086d6a9e7497161c626e6bcf3e9f81a477e6adccb9f218140f8fa0ee"
+  },
+  "original_math_check": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-003/ns-exo/runs/ddconf/e7-dawn-y30-p4-math-003/execution/math-check.json",
+    "bytes": 151683,
+    "sha256": "c36b7a41d23d28debf89e15356c77cb4dfa8bc105edbfe96b74a098ad50d2d4d"
+  },
+  "preparation": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-003/ns-exo/runs/ddconf/controls/e7-dawn-y30-p4-math-003/preparation.json",
+    "bytes": 44990,
+    "sha256": "d0b4a86ce1f4820fd568c7d553a42c0dfd793b514ddfdaa7a12edc2852b29ecf"
+  },
+  "source_index": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-003/sdk/source-index.json",
+    "bytes": 1296,
+    "sha256": "d6dad1b3bdabb3037fec9e4dac9ee5a779c4ce8ea4aa7a7c2df8a5214fd8b168"
+  },
+  "independent_audit": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-e7-math-003\\independent-closed-review-001.json",
+    "bytes": 73417,
+    "sha256": "c5f33c70a1192886e09ca8055554d30cc9b2470e5992baf461c36e9b3f5e3517"
+  },
+  "archive": {
+    "local_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-e7-math-003\\closed-originals-001",
+    "proof_resolution_index": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-e7-math-003\\closed-originals-001\\proof-resolution-index-windows.json",
+    "files_verified": 324,
+    "bytes_verified": 20475675,
+    "all_original_SHA256_verified": true
+  },
+  "old_23295942_failure_preserved": true,
+  "old_operator_attempt002_preserved": true,
+  "qualification": {
+    "mathematical": true,
+    "TS": false,
+    "performance": false
+  },
+  "new_native_queries_during_archive_and_review": 0
+}

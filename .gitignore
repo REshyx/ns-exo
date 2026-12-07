@@ -1,7 +1,7 @@
 /baseline/
 /build/
 /runs/
-/ns_fem
+/ns_fem*
 /ns_fvm
 /dist/
 
@@ -14,6 +14,9 @@
 *.d
 *.log
 *.logview
+*.vtu
+*.pvtu
+*.vtkhdf
 *.tar
 *.tar.gz
 *.tgz
@@ -22,10 +25,16 @@
 *.tmp
 *.swp
 
+# Policy: binary inputs at or above 10 MiB stay outside Git.  Never force-add
+# one; add its path here and record its checksum in the directory manifest.
+# verify/check-repo-hygiene.py rejects tracked files that match this file or
+# tracked blobs over 8 MiB.
+#
 # Current large input files (at least 10 MiB).
 # Keep small meshes, metadata, wave tables and relative input symlinks in Git.
 /geometry/patient/cm/clipAndRemeshCoarse1_cm.e
 /geometry/patient/cm/clipAndRemeshFine1_cm.e
+/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e
 /geometry/patient/cm/clipAndRemesh_petsc_cm.e
 /geometry/patient/mm/clipAndRemesh.e
 /geometry/patient/mm/clipAndRemeshCoarse1.e
@@ -38,3 +47,16 @@
 /geometry/patient/mm/clipAndRemeshFine1_petsc.e
 /geometry/patient/mm/clipAndRemesh_petsc.e
 /geometry/round-tube/Tube_ref_fluid3_ns_petsc.exo
+/geometry/wholebody/wholebodyCoarse_cm.e
+/geometry/wholebody/wholebodyFine_cm.e
+/geometry/branch/Branch_Fine.e
+/cache_probe
+*.h5
+*.h5.lock
+*.loc
+geometry/patient/cm/fine1_h5/
+geometry/wholebody/wholebody_h5/
+
+# local benchmark artifacts (meshes, caches, submission tars)
+campaigns/
+geometry/**/*.h5

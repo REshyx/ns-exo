@@ -1,0 +1,497 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_small_ijacobian_stage_pair_closed_audit",
+  "job_id": "2188084",
+  "passed": true,
+  "performance_qualified": false,
+  "scope": "Actual isolated P4 y30 cache diagnostic off/on numerical and bounded-observer validation only. No large-case stage attribution or performance qualification.",
+  "native": {
+    "jobId": "2188084",
+    "jobName": "ijac-stage-y30-p4-003",
+    "user": "nsls_chenrl",
+    "state": "SUCCEEDED",
+    "currentOperation": "EMPTY",
+    "startTime": "2026-11-20T04:16:20Z",
+    "endTime": "2026-11-20T04:17:11Z",
+    "jobExitCode": 0,
+    "exitCode": 0,
+    "jobWallClockLimit": 1800,
+    "taskExecNodes": "cn12040",
+    "resGroups": [
+      {
+        "taskGroupName": "rg0",
+        "replica": 4,
+        "nnodes": "1",
+        "ntasksPerNode": 4,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=1]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 2048,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "affResource": {
+            "core": 1
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 1,
+          "mem": 2048,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn12040",
+            "resIndex": "0/4",
+            "userCpuTime": 24,
+            "systemCpuTime": 8,
+            "memswMax": 423,
+            "memMax": 423,
+            "memAvg": 4,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 15,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 10,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 40,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 92,
+            "cpuUtilRecent": 92,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-3",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ],
+    "totalResUsage": {
+      "userCpuTimeTotal": 24,
+      "systemCpuTimeTotal": 8,
+      "memswMaxTotal": 0,
+      "memMaxTotal": 0,
+      "wallclockDurationTotal": 40,
+      "sstoppedTimeTotal": 0,
+      "preHookRunTime": 0,
+      "postHookRunTime": 0,
+      "hostPreHookRunTime": 10,
+      "hostPostHookRunTime": 0,
+      "coreHours": 24320
+    }
+  },
+  "application_source": {
+    "commit": "07eed9b4246d00353e0c6fb3f8f70560212c8f70",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "numerical_source_sha256": "5df70c1ad29fa3955247a3fca5558f8d1f6a2bee3a51ee700dec1b37e2d191f1",
+  "binary_sha256": "afd15e2cfa54d39f6f0981ff06832db5a9cd5e4594fec3d81e75b1e0cc102d08",
+  "petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+  "CPP": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+    "bytes": 241419,
+    "sha256": "d9bb7e311f1e5a8670726291ce26f3a2e0f2cef589806ab671108ac86adc03f5",
+    "local_file": "objects\\00140-ns_exo_overlap_test.cxx"
+  },
+  "helper": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/src/fem/bench_ijacobian_stages.hxx",
+    "bytes": 4296,
+    "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e",
+    "local_file": "objects\\00139-bench_ijacobian_stages.hxx"
+  },
+  "source_build_binary_53pins_before_after_equal": true,
+  "seven_libraries_compute_content_before_after_equal": true,
+  "seven_library_pins": [
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "bytes": 26677224,
+      "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "bytes": 33371080,
+      "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "bytes": 11715768,
+      "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "bytes": 27530616,
+      "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "bytes": 38229960,
+      "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "bytes": 67680,
+      "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "bytes": 791064,
+      "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+    }
+  ],
+  "profile_scope": "Pinned NEON profile and seven library contents; old loader-review APP4c build is not used as the diagnostic binary identity. Per-rank loaded-seven witness is not claimed; no performance qualification.",
+  "role": "validation",
+  "layout": {
+    "fine_cells": "8477",
+    "fine_dofs": "4432",
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_layout": "bf43b5e2d05bd6df"
+  },
+  "original_numerical_options": {
+    "KSP": "right GMRES30, max_it600",
+    "sub_pc": "ILU1",
+    "rtol": 0.0001,
+    "atol": 1e-06
+  },
+  "off_linear_record": {
+    "composition": "none",
+    "solve": "1",
+    "iterations": "23",
+    "reason": "CONVERGED_RTOL",
+    "rhs_norm": "0.34128732018213737",
+    "estimated_residual": "1.8489991074404651e-05",
+    "true_residual": "1.8489991050683205e-05",
+    "true_relative": "5.4177198967765671e-05",
+    "target": "3.4128732018213741e-05",
+    "passed": "1",
+    "wall_s": "0.015659571"
+  },
+  "on_linear_record": {
+    "composition": "none",
+    "solve": "1",
+    "iterations": "23",
+    "reason": "CONVERGED_RTOL",
+    "rhs_norm": "0.34128732018213737",
+    "estimated_residual": "1.8489991074404651e-05",
+    "true_residual": "1.8489991050683205e-05",
+    "true_relative": "5.4177198967765671e-05",
+    "target": "3.4128732018213741e-05",
+    "passed": "1",
+    "wall_s": "0.022306123"
+  },
+  "independent_physical_replay": {
+    "kind": "independent-closed-small-ijacobian-replay",
+    "passed": true,
+    "source_comparator": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/experiments/ddconf/numerics/compare_frozen.py",
+      "bytes": 8909,
+      "sha256": "62818e300efeb5e61d1e2bb04feec1a8f5e5cee215171fd34a858397eeb30b5f",
+      "local_file": "objects\\00016-compare_frozen.py"
+    },
+    "physical_comparison": {
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 0.0,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 1.8489991056101123e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.8489991056101123e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.8489991056101123e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 1.8489991056101123e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    },
+    "same_physical_global_order": true,
+    "stored_CSR_graph": {
+      "passed": true,
+      "rows": 4432,
+      "columns": 4432,
+      "stored_entries": 186670,
+      "explicit_zero_entries": 114,
+      "row_lengths_exact": true,
+      "stored_columns_exact": true,
+      "stored_values_exact": true,
+      "whole_matrix_binary_exact": true,
+      "scope": "Complete exported stored AIJ graph including zero-valued positions. Not DM DAG, unallocated capacity, or a large-mesh graph claim."
+    }
+  },
+  "local_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\ijac-stage-p4-independent-replay-001\\replay-result.json",
+    "bytes": 1970,
+    "sha256": "5431b5c7c328e00fe6d87815fe512e976f1fdd5958306719e537d59d04f1f1d0"
+  },
+  "stage_log": {
+    "passed": true,
+    "records": 13,
+    "callback_limit": 1,
+    "stages": [
+      [
+        "wk_update",
+        "none"
+      ],
+      [
+        "fem",
+        "Jac_JacP"
+      ],
+      [
+        "rc_insert",
+        "JacP"
+      ],
+      [
+        "rc_assembly",
+        "JacP"
+      ]
+    ],
+    "matrix_info": [
+      {
+        "diagnostic": "1",
+        "callback": "1",
+        "stage": "after_fem",
+        "matrix": "JacP",
+        "mat_type_rank0": "mpiaij",
+        "assembled_all": "1",
+        "getinfo_supported_all": "1",
+        "info_status": "measured",
+        "scope": "assembled_cumulative",
+        "mallocs_min": "0.000000000e+00",
+        "mallocs_max": "0.000000000e+00",
+        "mallocs_sum": "0.000000000e+00",
+        "nz_used_min": "3.565400000e+04",
+        "nz_used_max": "4.939000000e+04",
+        "nz_used_sum": "1.792000000e+05",
+        "nz_allocated_min": "3.565400000e+04",
+        "nz_allocated_max": "4.939000000e+04",
+        "nz_allocated_sum": "1.792000000e+05"
+      },
+      {
+        "diagnostic": "1",
+        "callback": "1",
+        "stage": "after_rc_assembly",
+        "matrix": "JacP",
+        "mat_type_rank0": "mpiaij",
+        "assembled_all": "1",
+        "getinfo_supported_all": "1",
+        "info_status": "measured",
+        "scope": "assembled_cumulative",
+        "mallocs_min": "0.000000000e+00",
+        "mallocs_max": "3.630000000e+02",
+        "mallocs_sum": "5.670000000e+02",
+        "nz_used_min": "3.831800000e+04",
+        "nz_used_max": "5.010900000e+04",
+        "nz_used_sum": "1.866700000e+05",
+        "nz_allocated_min": "3.871400000e+04",
+        "nz_allocated_max": "5.074800000e+04",
+        "nz_allocated_sum": "1.877050000e+05"
+      }
+    ],
+    "performance_qualified": false
+  },
+  "stage_log_scope": "4 closed stages, one callback, actual MPIAIJ MatInfo only after assembly. Per-stage timing has observer synchronization overhead.",
+  "small_case_allocation_observation": {
+    "after_FEM_cumulative_MatInfo_mallocs_sum": 0,
+    "after_RC_cumulative_MatInfo_mallocs_sum": 567,
+    "nz_used_before": 179200,
+    "nz_used_after": 186670,
+    "scope": "Observed PETSc cumulative mallocs-field delta in this small case; not a counted OS malloc total, copied-byte measurement, or attribution of the 37M case."
+  },
+  "matrix_binary_off": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/ijac-stage-y30-p4-003/linear-ras-off/frozen-jacobian.bin",
+    "bytes": 2257784,
+    "sha256": "3d00bf0b97a07a6dbf385d0599e4c12d445f4e199b6dada99c9aaa5b907fcbcb",
+    "local_file": "objects\\00064-frozen-jacobian.bin"
+  },
+  "matrix_binary_on": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/ijac-stage-y30-p4-003/linear-ras-on/frozen-jacobian.bin",
+    "bytes": 2257784,
+    "sha256": "3d00bf0b97a07a6dbf385d0599e4c12d445f4e199b6dada99c9aaa5b907fcbcb",
+    "local_file": "objects\\00099-frozen-jacobian.bin"
+  },
+  "bootstrap": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/execution/bootstrap-result.json",
+    "bytes": 49717,
+    "sha256": "9ff15a351a0c4673fb01c85e1018c98413a38a9b497269912a7f3034f8c88529",
+    "local_file": "objects\\00034-bootstrap-result.json"
+  },
+  "pair": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/execution/pair-result.json",
+    "bytes": 12833,
+    "sha256": "821d2c0bef6898faa809d98125f9f4675a9cbd96283fa0a37be93c24b3556f8a",
+    "local_file": "objects\\00041-pair-result.json"
+  },
+  "evidence": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/preparation.json",
+      "bytes": 36827,
+      "sha256": "277a3d869b029b9ae4b2b4d2cf81834a9a23a6ab203ff392df4101edcaa964a2",
+      "local_file": "objects\\00055-preparation.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/root-request.json",
+      "bytes": 3816,
+      "sha256": "62dcfbf8c0833ef15387c8c484517b24aba332d77d1e04c01b12a0ae54c79bd6",
+      "local_file": "objects\\00057-root-request.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/root-final-review.json",
+      "bytes": 5054,
+      "sha256": "38f7ac7f88e742a85c8d2463be3d4a2aa517e7633c6fcb0941923e1529e94668",
+      "local_file": "objects\\00056-root-final-review.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/native-preview.json",
+      "bytes": 2745,
+      "sha256": "cffc2f93d96f7f1615562d296807d5f7597aab75d9f213d7251a69faa3991874",
+      "local_file": "objects\\00045-native-preview.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/job.sh",
+      "bytes": 601,
+      "sha256": "ca54e993a28f48fdbab5e56e11770e5e50f40ad8afe8893209690612c88f5452",
+      "local_file": "objects\\00042-job.sh"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/bootstrap.py",
+      "bytes": 5907,
+      "sha256": "ddab85408a7e7347580071e6b2475cba477c3b2d5ed4d59993c8c2c36c58a2fd",
+      "local_file": "objects\\00030-bootstrap.py"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/pair-checker.py",
+      "bytes": 11466,
+      "sha256": "fa0c9cbe788cf4d2e3de30463815799c831f97b366995d95c187b96f23f4e007",
+      "local_file": "objects\\00054-pair-checker.py"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/execution/bootstrap-result.json",
+      "bytes": 49717,
+      "sha256": "9ff15a351a0c4673fb01c85e1018c98413a38a9b497269912a7f3034f8c88529",
+      "local_file": "objects\\00034-bootstrap-result.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/execution/pair-result.json",
+      "bytes": 12833,
+      "sha256": "821d2c0bef6898faa809d98125f9f4675a9cbd96283fa0a37be93c24b3556f8a",
+      "local_file": "objects\\00041-pair-result.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/execution/off.json",
+      "bytes": 7247,
+      "sha256": "8489f398b29886d8b937cd60da6623d3531e3c101dfdef11489af28d51dbaeb1",
+      "local_file": "objects\\00035-off.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/execution/on.json",
+      "bytes": 8007,
+      "sha256": "9021dc4824402183a20f88deeaae5aac7aa3417569d3eeb5e20da696135bb469",
+      "local_file": "objects\\00037-on.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/controls/ijac-stage-y30-p4-003/agent-archive-001/native-terminal.json",
+      "bytes": 4193,
+      "sha256": "4ca7bd05da20959d89e160eca9677665053e38b36d1bec4c9f278e1a696d5c08",
+      "local_file": "objects\\00028-native-terminal.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/runs/ddconf/submissions/ijac-stage-y30-p4-003/submission.json",
+      "bytes": 2862,
+      "sha256": "34dffc431a035a2fad2386d1fe9833a0d96f87e5fd127a2e458fa99b177eeaae",
+      "local_file": "objects\\00138-submission.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 21217,
+      "sha256": "6fcd9a87b9d92d1496ffbd6e34b8eeeda740b6a4d9490959ad18b49831f8e7d0",
+      "local_file": "objects\\00012-ddconf-build.json"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/ns_fem",
+      "bytes": 578312,
+      "sha256": "afd15e2cfa54d39f6f0981ff06832db5a9cd5e4594fec3d81e75b1e0cc102d08",
+      "local_file": "objects\\00027-ns_fem"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 241419,
+      "sha256": "d9bb7e311f1e5a8670726291ce26f3a2e0f2cef589806ab671108ac86adc03f5",
+      "local_file": "objects\\00140-ns_exo_overlap_test.cxx"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-ijac-stage-diagnostics-dev-20261120/ns-exo/src/fem/bench_ijacobian_stages.hxx",
+      "bytes": 4296,
+      "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e",
+      "local_file": "objects\\00139-bench_ijacobian_stages.hxx"
+    }
+  ],
+  "archive": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\ijac-stage-p4-2188084-terminal-flat",
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\ijac-stage-p4-2188084-terminal-flat\\archive-index.json",
+      "bytes": 72288,
+      "sha256": "5e98da68c335211c178b43fc6a7e745257b2a33a2f806a542c229398a9579e09"
+    },
+    "original_files": 144,
+    "original_bytes": 10471940,
+    "all_original_bytes_sha256_reproduced": true,
+    "frozen_exports_included": 22,
+    "scope": "Closed metadata plus small J/RHS/step/coordinate exports and the small input copy. No GB payload scan; no new MPI/observer/query/submit by replay."
+  },
+  "diagnostic_CPP_not_deployed_to_existing_big_jobs": true,
+  "unchanged_old_RAS_failure": true,
+  "not_claimed": [
+    "diagnostic timing speedup",
+    "large Jacobian bottleneck diagnosis",
+    "full SDK004 performance/hardware qualification",
+    "matrix allocation-capacity graph equality",
+    "successful 37M PDE"
+  ]
+}

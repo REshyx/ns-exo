@@ -1,0 +1,651 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_final_runtime_audit_readiness",
+  "passed": true,
+  "scope": "source-bound small metadata/parser readiness, prior actual failure and launcher replays; no new compute, hardware qualification or P128/P256 PDE success",
+  "reviewed_probe_source_commit": "cfd8b7b1ad3d393d47fdd8d8370ccca97147c8fb",
+  "actual_new_solver_executions": 0,
+  "actual_future_formal_runs_accepted": 0,
+  "final_P128_P256_certificate_available_to_this_task": false,
+  "new_math_profile_or_FEM_changes": false,
+  "strict_runtime_checks": [
+    {
+      "accepted": true,
+      "errors": [],
+      "name": "schema2-native-election-null-local-rank-positive",
+      "passed": true,
+      "performance_qualified": true
+    },
+    {
+      "accepted": true,
+      "errors": [],
+      "name": "native-exclusive-unknown-kernel-separate",
+      "passed": true,
+      "performance_qualified": true
+    },
+    {
+      "accepted": true,
+      "errors": [],
+      "name": "observation-only-has-no-timing-qualification",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Unsupported actual probe schema/protocol"
+      ],
+      "name": "old-schema1-refused",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Unsupported actual probe schema/protocol"
+      ],
+      "name": "wrong-witness-protocol",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Launcher does not belong to the same native allocation"
+      ],
+      "name": "different-probe-job",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual probe source implementation differs from declaration"
+      ],
+      "name": "wrong-probe-source",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual probe input differs: profile"
+      ],
+      "name": "profile-drift",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Worker/launcher host/PID/local-rank identity differs"
+      ],
+      "name": "bad-worker-pid",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Worker/launcher host/PID/local-rank identity differs"
+      ],
+      "name": "conflicting-local-rank",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Worker source closure differs"
+      ],
+      "name": "worker-source-drift",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Worker CPU/transport changed"
+      ],
+      "name": "worker-moved-cpu",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: CPU class disagrees with actual raw fields"
+      ],
+      "name": "forged-cpu-class",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Known kernel cpuset contradicts the actual CPU"
+      ],
+      "name": "known-mask-contradiction",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Rank loader paths differ within a host"
+      ],
+      "name": "same-host-loader-environment-differs",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Election does not identify exactly one actual live worker"
+      ],
+      "name": "bad-election-owner",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Election does not identify exactly one actual live worker"
+      ],
+      "name": "wrong-election-pid",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual per-host KML current file contents differ"
+      ],
+      "name": "fake-library-content",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual KML loader paths differ"
+      ],
+      "name": "wrong-library-loader-path",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual per-host KML current file contents differ"
+      ],
+      "name": "missing-seven-libraries",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Probe process or owned cleanup failed"
+      ],
+      "name": "probe-cleanup-incomplete",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Launcher does not belong to the same native allocation"
+      ],
+      "name": "different-main-job",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Complete actual runtime-affinity samples are required"
+      ],
+      "name": "missing-main-runtime-sample",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Physical CPU topology is incomplete"
+      ],
+      "name": "main-runtime-migrated",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Main/probe runtime CPU migrated beyond its witnessed binding"
+      ],
+      "name": "main-probe-cpu-not-covered",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Native exclusive/core1/P/N submission differs"
+      ],
+      "name": "native-not-exclusive",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Literal native resource command differs"
+      ],
+      "name": "native-literal-resource-cpu-instead-core",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Own native job did not finish successfully"
+      ],
+      "name": "native-final-failed",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Native actual job id differs"
+      ],
+      "name": "native-wrong-job",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Same-job actual profile bootstrap closure did not pass"
+      ],
+      "name": "closure-old-no-job-binding",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Same-job actual profile bootstrap closure did not pass"
+      ],
+      "name": "closure-other-job",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Profile closure is not bound to this main/probe and unchanged runtime profile"
+      ],
+      "name": "closure-profile-changed",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Runtime execution belongs to another main solver run"
+      ],
+      "name": "runtime-execution-other-directory",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Typed native probe observation differs from its raw evidence"
+      ],
+      "name": "native-snapshot-wrong-job",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Typed native probe observation differs from its raw evidence"
+      ],
+      "name": "native-snapshot-wrong-class-of-resource",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Typed native probe observation differs from its raw evidence"
+      ],
+      "name": "native-snapshot-other-host",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual native observation command or owned cleanup did not pass"
+      ],
+      "name": "native-capture-command-wrong-job",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Actual native observation command or owned cleanup did not pass"
+      ],
+      "name": "native-capture-owned-child-remains",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Probe native observation was not captured in its own running allocation"
+      ],
+      "name": "native-running-snapshot-is-not-running",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "accepted": false,
+      "errors": [
+        "ValueError: Known kernel cpuset contradicts the actual CPU"
+      ],
+      "name": "native-kernel-configured-mask-contradiction",
+      "passed": true,
+      "performance_qualified": false
+    },
+    {
+      "name": "observation-retains-numerical-acceptance-no-ratio",
+      "passed": true
+    },
+    {
+      "name": "batch-mocked-numeric-require_performance",
+      "passed": true
+    },
+    {
+      "name": "batch-runtime-missing-keeps-original-numeric-acceptance-require_performance",
+      "passed": true
+    },
+    {
+      "name": "batch-mocked-numeric-observation_only",
+      "passed": true
+    },
+    {
+      "name": "batch-runtime-missing-keeps-original-numeric-acceptance-observation_only",
+      "passed": true
+    }
+  ],
+  "materializer_checks": [
+    {
+      "name": "synthetic-final-metadata-twelve-rows-no-payload-scan",
+      "passed": true
+    },
+    {
+      "name": "wrong-manifest-pin",
+      "rejected": true
+    },
+    {
+      "name": "wrong-admission-pin",
+      "rejected": true
+    },
+    {
+      "name": "wrong-runtime-contract-pin",
+      "rejected": true
+    },
+    {
+      "name": "generation-is-not-admission",
+      "rejected": true
+    },
+    {
+      "name": "early-128-certificate-excluded",
+      "rejected": true
+    },
+    {
+      "name": "toy-reader-set-excluded",
+      "rejected": true
+    },
+    {
+      "name": "failed-admission",
+      "rejected": true
+    },
+    {
+      "name": "wrong-small-comparison-hash",
+      "rejected": true
+    },
+    {
+      "name": "declared-source-identity-differs",
+      "rejected": true
+    },
+    {
+      "name": "unpassed-manifest-provenance",
+      "rejected": true
+    },
+    {
+      "name": "missing-manifest-provenance",
+      "rejected": true
+    },
+    {
+      "name": "different-built-binary",
+      "rejected": true
+    },
+    {
+      "name": "changed-profile-refused",
+      "rejected": true
+    },
+    {
+      "name": "undeclared-repeat-refused",
+      "rejected": true
+    },
+    {
+      "name": "stale-proof-content-refused",
+      "rejected": true
+    },
+    {
+      "name": "actual-reader-layout-differs",
+      "rejected": true
+    },
+    {
+      "name": "failed-pre-mpi-attempt-and-future-repeats-retained",
+      "passed": true
+    },
+    {
+      "name": "unclassified-public-run-not-silently-hidden",
+      "rejected": true
+    },
+    {
+      "name": "mocked-strict-linear-prerequisite-not-blocked-by-future-transient",
+      "passed": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-1",
+      "rejected": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-2",
+      "rejected": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-3",
+      "rejected": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-4",
+      "rejected": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-5",
+      "rejected": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-6",
+      "rejected": true
+    },
+    {
+      "name": "mocked-nonstrict-linear-prerequisite-7",
+      "rejected": true
+    },
+    {
+      "name": "wrong-P-prerequisite",
+      "rejected": true
+    },
+    {
+      "name": "optional-bc-sample-absent-zero-and-mismatch-not-global-coverage",
+      "passed": true
+    }
+  ],
+  "prior_actual_failed_observation_replay": {
+    "actual_global_ranks": 4,
+    "actual_job_id": "2186117",
+    "actual_startup_failures": 4,
+    "hardware_qualified": false,
+    "index": {
+      "bytes": 7450,
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk001-actual-p4-failure-001\\index.json",
+      "sha256": "8043680f6c3f1ad8d5c525013e4424533fd8e3a528113fc55c355d800eab7fdb"
+    },
+    "local_rank_known": false,
+    "native_state": "FAILED",
+    "no_cpu_or_host_library_witness": true,
+    "original_files_unchanged": true,
+    "original_probe_passed": false,
+    "proofs": {
+      "config": {
+        "bytes": 9925,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/config.json",
+        "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/config.json",
+        "sha256": "9366a1e69d03d7f139dfcacf4759853bb040e09943802fa56356745bfaba598a"
+      },
+      "launch": {
+        "bytes": 29082,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/launch-evidence.json",
+        "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/launch-evidence.json",
+        "sha256": "8aba7238d3404fa98ccaff14e37225a6d119898c84902358a5cb54e9987d0643"
+      },
+      "native": {
+        "bytes": 4231,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-001/root-observation-001/native.stdout",
+        "relative_path": "runs/ddconf/controls/runtime-hardware-p4-001/root-observation-001/native.stdout",
+        "sha256": "2d6a1b12ff1588b1f5d38cbf56991d6980b39df22eb77c9039d00bb08688ad75"
+      },
+      "result": {
+        "bytes": 27154,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/result.json",
+        "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/result.json",
+        "sha256": "65c0d025ad0776fcda8f9318b7cf99d04ef736b7b1cfcc06207304960356e603"
+      }
+    },
+    "schema2_contract_refused": true,
+    "scope": "real failed SDK001 observation replay; not a new probe, CPU/library witness or PDE test"
+  },
+  "prior_actual_main_binding_replay": {
+    "actual_compute_execution_started_by_this_audit": false,
+    "hardware_qualified_by_this_replay": false,
+    "index": {
+      "bytes": 2064594,
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2185842\\hash-index.json",
+      "sha256": "fa39d7d040b97b9ad4289cd43da7381dd1f8903d7189392ccc2571f76f88404a"
+    },
+    "main_bindings_accepted": 3,
+    "proofs": [
+      {
+        "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2185842\\raw\\project\\runs\\ddconf\\stream-y30-buffered-p4-pilot-006-solvers\\frozen-cache\\launch-evidence.json",
+        "bytes": 53179,
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/stream-y30-buffered-p4-pilot-006-solvers/frozen-cache/launch-evidence.json",
+        "sha256": "ea7519b75d2ea3653614692a96a552738157e72ff54c4d0e41f980702d0cf178"
+      },
+      {
+        "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2185842\\raw\\project\\runs\\ddconf\\stream-y30-buffered-p4-pilot-006-solvers\\frozen-exodus\\launch-evidence.json",
+        "bytes": 52945,
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/stream-y30-buffered-p4-pilot-006-solvers/frozen-exodus/launch-evidence.json",
+        "sha256": "aedb9709ba712aca574779c79ed1869084e2eb06b259ed98956b4b53e105fb67"
+      },
+      {
+        "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2185842\\raw\\project\\runs\\ddconf\\stream-y30-buffered-p4-pilot-006-solvers\\mesh-cache\\launch-evidence.json",
+        "bytes": 52938,
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/stream-y30-buffered-p4-pilot-006-solvers/mesh-cache/launch-evidence.json",
+        "sha256": "78210bce521f4216f0fb6f67244e005411629d0bc231b44219ac2cf13ced3d05"
+      }
+    ],
+    "scope": "existing C6 three real public solver launcher/runtime-sample schema replay; no CPU class/library/performance qualification inferred"
+  },
+  "legacy_replays": {
+    "run_fixture": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\strict-legacy-run-ready-001.json",
+      "bytes": 4955,
+      "sha256": "4cf9a8f9693ac43d1620c3af5b2341eff0a77e0de7e7b2e30688f7fd24d81f2d"
+    },
+    "batch_fixture": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\strict-legacy-batch-ready-001.json",
+      "bytes": 5724,
+      "sha256": "62e6f31c55c8588de3ebd81707f868f0ae1a66a4c86a85ac3ea483a057243221"
+    },
+    "run_synthetic_counterexamples": 28,
+    "batch_execution_transfer_counterexamples": 15,
+    "actual_small_scope": "C6 existing mesh/frozen cache, not new PDE or performance evidence"
+  },
+  "raw_test_outputs": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\strict-runtime-ready-001.json",
+      "bytes": 15470,
+      "sha256": "4b460461280f83a18542221ea47bc39c73b6698e86c2c9c52f1ab61414e1cd05"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\final-plan-ready-001.json",
+      "bytes": 3833,
+      "sha256": "c33de54a762420f87124e51f47b74aad2211d35d0e8f38939b2a2df1ec8b1805"
+    }
+  ],
+  "sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_runtime_audit.py",
+      "bytes": 40982,
+      "sha256": "33fbb81e30dc4421e99c6ab3eed0f6c617227782723256556618642839aa4cb8"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_final_audit_plan.py",
+      "bytes": 24767,
+      "sha256": "eb92f75decff52701a5759e59e46c04286546c1d4efc466491b9639780c727d7"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_run_audit.py",
+      "bytes": 64748,
+      "sha256": "46046cada2bdad803dca5d96b5ba4291d4a20125836e3afee6864bb0829e9e5c"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_batch_audit.py",
+      "bytes": 11999,
+      "sha256": "818df15b402289fd8c0d74a8b78cc5fe9390e843e1040a39a42727345392f66a"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-runtime-audit.py",
+      "bytes": 28434,
+      "sha256": "515ee468c50c54c34ec3500155644b035c33d1f4619f8ee9b67bcebf1c4f0839"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-final-audit-plan.py",
+      "bytes": 19070,
+      "sha256": "06b326f61f71436db00c20027606df976bd5384aca77666ff9e36709621b10ad"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\doc\\ddconf-final-runtime-audit.md",
+      "bytes": 7697,
+      "sha256": "69c5626020c2a76d3d53b7334e360d94fa04d8b68c16d47576a7a6b949db97c9"
+    }
+  ],
+  "limitations": [
+    "Materialization accepts only actual final small metadata and never revalidates large payloads or accepts future executions.",
+    "SDK001 actual failure remains failed; local_rank=null is not guessed to zero.",
+    "SDK002 source binding is not compute qualification. Its native CLI availability failures do not provide CPU/library/PDE evidence.",
+    "Observation-only retains original numerical acceptance but never yields a timing ratio or pooling permission.",
+    "Early [128] mesh certificate remains separate from final [128,256] solver matrix."
+  ]
+}

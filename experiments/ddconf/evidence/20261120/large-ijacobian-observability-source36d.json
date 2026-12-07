@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_ijacobian_readonly_observability_complexity_study",
+  "observed_utc": "2026-11-20T03:05:43.735763+00:00",
+  "job_id": "2187146",
+  "case": "fine1-red1-cache",
+  "phase": "linear",
+  "ranks": 128,
+  "scope": "Read-only source/observation study; not Jacobian, linear solve, performance or bottleneck acceptance.",
+  "source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+    "bytes": 238205,
+    "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf"
+  },
+  "source_numerical_collection_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+  "source_doc_branch_base": "054baaf5bd55f77ad3fa205a95eb205b076c57e6",
+  "source_lines": {
+    "WkBuildStencils": {
+      "line": 534,
+      "matched_source": "static PetscErrorCode WkBuildStencils(DM dm, AppCtx *user)"
+    },
+    "WkAddOutletJacobian": {
+      "line": 624,
+      "matched_source": "static PetscErrorCode WkAddOutletJacobian(WkOutlet *wk, Mat J)"
+    },
+    "WkUpdateFromLocal": {
+      "line": 721,
+      "matched_source": "static PetscErrorCode WkUpdateFromLocal(DM dm, Vec locX, Vec locX_t, AppCtx *user)"
+    },
+    "StabPrecomputeMetrics": {
+      "line": 1045,
+      "matched_source": "static PetscErrorCode StabPrecomputeMetrics(DM dm)"
+    },
+    "StabLookupMetric": {
+      "line": 1123,
+      "matched_source": "static void StabLookupMetric(PetscInt dim, PetscInt NfAux, const PetscInt aOff[], const PetscScalar a[], PetscReal G[])"
+    },
+    "LoggedIJacobian": {
+      "line": 4408,
+      "matched_source": "static PetscErrorCode LoggedIJacobian(DM dm, PetscReal time, Vec locX, Vec locX_t, PetscReal X_tShift, Mat Jac, Mat JacP, void *ctx)"
+    },
+    "IJacobian_begin": {
+      "line": 4419,
+      "matched_source": "PetscCall(TimingNote(comm, user, 6, \"IJacobian begin\"));"
+    },
+    "IJacobian_volume_FEM": {
+      "line": 4430,
+      "matched_source": "PetscCall(DMPlexTSComputeIJacobianFEM(dm, time, locX, locX_t, X_tShift, Jac, JacP, ctx));"
+    },
+    "IJacobian_WK_primary": {
+      "line": 4432,
+      "matched_source": "PetscCall(WkAddOutletJacobian(&user->wk, JacP));"
+    },
+    "IJacobian_WK_secondary": {
+      "line": 4436,
+      "matched_source": "if (assembled) PetscCall(WkAddOutletJacobian(&user->wk, Jac));"
+    },
+    "KSPMonitorTimed": {
+      "line": 4450,
+      "matched_source": "static PetscErrorCode KSPMonitorTimed(KSP ksp, PetscInt it, PetscReal rnorm, void *ctx)"
+    },
+    "BenchLinearStart": {
+      "line": 4496,
+      "matched_source": "static PetscErrorCode BenchLinearStart(KSP ksp, Vec b, Vec, void *ctx)"
+    },
+    "BenchLinearEnd": {
+      "line": 4537,
+      "matched_source": "static PetscErrorCode BenchLinearEnd(KSP ksp, Vec b, Vec x, void *ctx)"
+    },
+    "postsolve_ASM_report": {
+      "line": 4567,
+      "matched_source": "PetscCall(BenchmarkReportASM(pc));"
+    },
+    "BenchFrozenSystem": {
+      "line": 4578,
+      "matched_source": "static PetscErrorCode BenchFrozenSystem(TS ts, KSP ksp, DM dm, Vec initial, PetscReal dt, AppCtx *user)"
+    },
+    "same_J_J_linear_call": {
+      "line": 4604,
+      "matched_source": "PetscCall(TSComputeIJacobian(ts, time, initial, udot, shift, J, J, PETSC_FALSE));"
+    },
+    "BENCH_system": {
+      "line": 4613,
+      "matched_source": "PetscCall(PetscPrintf(comm, \"BENCH system t=%.17g shift=%.17g rhs_norm=%.17g jacobian_probe_norm=%.17g assembly_s=%.9f\\n\","
+    },
+    "BENCH_solve_start": {
+      "line": 4634,
+      "matched_source": "PetscCall(PetscPrintf(comm, \"BENCH solve_start composition=%s\\n\", composition));"
+    },
+    "four_submatrix_diagnostic": {
+      "line": 3886,
+      "matched_source": "PetscCall(MatCreateSubMatrix(J, fieldIS[0], fieldIS[0], MAT_INITIAL_MATRIX, &Juu));"
+    }
+  },
+  "active_log_prefix": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001/solve.log",
+    "bytes": 53814,
+    "sha256": "334b5777d8654dec1cd1a248584d09ecfe18a17af23d0ba960009e8faf797289",
+    "active_prefix_only": true,
+    "full_completed_log_fingerprint": false,
+    "contains_IJacobian_begin": true,
+    "contains_IJacobian_end": false,
+    "actual_mesh_cells": 37563960,
+    "actual_free_dofs": 23151328,
+    "actual_coarse_cells": 0,
+    "actual_coarse_dofs": 0,
+    "ready_setup_seconds": 748.36431817,
+    "IFunction_reported_seconds": 21.528
+  },
+  "ijacobian_bracket": {
+    "begin_before_entry_barrier": true,
+    "subcalls": [
+      "entry barrier",
+      "WkUpdateFromLocal: 56 outlet flow reductions",
+      "WkUpdateTangents/optional Centerline timestep",
+      "DMPlexTSComputeIJacobianFEM",
+      "WkAddOutletJacobian(JacP)",
+      "conditional WkAddOutletJacobian(Jac!=JacP)",
+      "optional directional check",
+      "exit barrier"
+    ],
+    "per_subcall_progress_or_time_available": false,
+    "current_silence_localizes_FEM_or_RC": false,
+    "linear_BenchFrozenSystem_same_J_J_one_RC_matrix_addition": true
+  },
+  "metric_auxiliary": {
+    "representation": "One 9-component P0 tensor per local cell, installed before ready",
+    "lookup": "Copy and finite-check 9 current auxiliary scalars; no geometry/volume lookup or all-cell search per callback",
+    "owned_tensor_bytes_computed": 2704605120,
+    "ghost_and_DM_overhead_excluded": true,
+    "is_current_RSS_or_bottleneck_measurement": false
+  },
+  "volume_entry_contribution_upper_bound": {
+    "dimension": 3,
+    "tetra_nodes": 4,
+    "P1_velocity_components": 3,
+    "P1_pressure_components": 1,
+    "unconstrained_local_dofs": 16,
+    "local_dense_matrix_slots": 256,
+    "tetrahedra": 37563960,
+    "one_matrix_pass_upper": 9616373760,
+    "definition": "Element matrix positions contributed after local integration, before constraints/shared-position coalescence.",
+    "not_measured_nnz_flops_or_time": true,
+    "quadrature_work_and_boundary_terms_excluded": true
+  },
+  "rc_entry_contribution_upper_bound": {
+    "actual_outlet_id_interval_inclusive": [
+      68,
+      123
+    ],
+    "actual_outlet_count": 56,
+    "triangle_counts_from_passed_canonical": {
+      "68": 416,
+      "69": 440,
+      "70": 364,
+      "71": 364,
+      "72": 324,
+      "73": 312,
+      "74": 316,
+      "75": 312,
+      "76": 300,
+      "77": 300,
+      "78": 308,
+      "79": 324,
+      "80": 328,
+      "81": 296,
+      "82": 304,
+      "83": 268,
+      "84": 288,
+      "85": 288,
+      "86": 284,
+      "87": 312,
+      "88": 252,
+      "89": 240,
+      "90": 236,
+      "91": 244,
+      "92": 248,
+      "93": 264,
+      "94": 272,
+      "95": 248,
+      "96": 260,
+      "97": 272,
+      "98": 232,
+      "99": 220,
+      "100": 224,
+      "101": 228,
+      "102": 236,
+      "103": 248,
+      "104": 224,
+      "105": 232,
+      "106": 236,
+      "107": 208,
+      "108": 244,
+      "109": 224,
+      "110": 204,
+      "111": 204,
+      "112": 228,
+      "113": 216,
+      "114": 208,
+      "115": 200,
+      "116": 220,
+      "117": 200,
+      "118": 196,
+      "119": 212,
+      "120": 188,
+      "121": 176,
+      "122": 156,
+      "123": 164
+    },
+    "triangles_total": 14512,
+    "triangles_min": 156,
+    "triangles_max": 440,
+    "sum_triangle_counts_squared": 3947648,
+    "actual_nonzero_free_stencil_sizes_recorded": false,
+    "stencil_symbol": "m_k=unique nonzero free velocity DOFs after Vec assembly",
+    "complexity": "Global sum(m_k^2); one owned row by all stencil columns. Not a square of global problem DOFs.",
+    "loose_node_bound": "m_k <=3components *3vertices *F_k =9F_k",
+    "one_RC_matrix_addition_upper": 319759488,
+    "is_measured_nnz_or_performance_bottleneck": false,
+    "dynamic_nonzero_allocation_allowed_in_source": true,
+    "allocation_cost_scope": "Possible graph fill/reallocation hypothesis only; no MatInfo.mallocs or separate timing is available."
+  },
+  "geometry_calculation_input": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2186080-terminal\\campaign\\ns-exo\\runs\\ddconf\\stream-proof\\resort-p128-buffered-001\\reader-sorted\\sorted.json",
+    "bytes": 102982,
+    "sha256": "26543df03d70247e2b399e15544ef28a0e276e1a240faac2c9182b79d395bfc3",
+    "scope": "Previously passed P128 canonical geometry/FaceSet counts; no payload re-read."
+  },
+  "future_instrumentation": {
+    "implemented": false,
+    "deployed": false,
+    "decision_after_original_terminal": true,
+    "bounded_substage_candidates": [
+      "WKupdate",
+      "volumeFEM",
+      "RCinsert",
+      "RCmatrixassembly"
+    ],
+    "counters": [
+      "sum/max(m_k)",
+      "sum(m_k^2)",
+      "wholeMatInfo.mallocs",
+      "wholeMatInfo.nz_used",
+      "wholeMatInfo.nz_allocated"
+    ],
+    "avoid_first_probe_four_submatrix_materialization": true,
+    "new_source_and_timing_cohort_required": true
+  },
+  "active_source_changed": false,
+  "active_options_changed": false,
+  "active_time_limits_changed": false,
+  "new_compute_job_launched": false,
+  "raw_local_snapshot_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\assembly-observability-2187146"
+}

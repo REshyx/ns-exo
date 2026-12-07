@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_root_first_large_transient_resource_review",
+  "passed": true,
+  "reviewed_utc": "2026-11-20T04:47:50.842954+00:00",
+  "candidate_run_id": "transient-p256-hand-001",
+  "phase": "transient",
+  "method": "hand",
+  "ranks": 256,
+  "nodes": 2,
+  "required_actual_strict_linear_id": "linear-p256-hand-004",
+  "required_actual_strict_linear_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/root-independent-accepted-linear-001.json",
+    "bytes": 52482,
+    "sha256": "b6e692546a621a8b0adea56f23d6de829094662c9909da86258c86b755276d61"
+  },
+  "original_linear_final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/independent-monitor-2187828/finalize-001.json",
+    "bytes": 32879,
+    "sha256": "f2af00ca339bee9836252b67162264918933dc78c4c49fded2e483ee0a448c58"
+  },
+  "same_P_capacity": {
+    "bytes": 412100,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/independent-observation-001/capacity-final-001.json",
+    "sha256": "16f1e9824c8c8de8b81a032927d4ec6423e87228ed54e2f544c842274d9fb3ed"
+  },
+  "source_cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "final_plan": {
+    "bytes": 51239,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p256004-001/final-audit-plan.json",
+    "sha256": "af138806fcd55ff7df4ba349709452679b13191b0263157a42dc958f95526397"
+  },
+  "resources": {
+    "cores_per_rank": 1,
+    "ranks_per_node": 128,
+    "memory_mib_per_rank": 3072,
+    "exclusive": true,
+    "ucx_tls": "tcp,sm,self"
+  },
+  "deadlines": {
+    "prepare": 1800,
+    "hardware_child": 120,
+    "hardware_postprocess": 90,
+    "hardware_wrapper": 390,
+    "solver_child": 14400,
+    "public_cli": 15600,
+    "postprocess": 120,
+    "native": 16800
+  },
+  "mathematical_options_unchanged": true,
+  "extra_argv": [
+    "-ts_max_steps",
+    "3"
+  ],
+  "expected_acceptance": "Exactly three accepted full steps to .003, zero rejected, normal TS, every original SNES/KSP reason and true-residual target, all original evidence and strict actual runtime gates.",
+  "resource_basis": [
+    "Same-P construction and actual controlled hand linear are fully accepted. The completed linear maximum rank process HWM is 1710084096B, below the unchanged 3072MiB/rank request; this is a lower bound on TS memory, not sufficiency proof.",
+    "Actual cold linear setup1705.864054806s, system assembly1744.954174131s and complete frozen KSPSolve132.891922998s are separate observed windows. No failed RAS time is used as denominator.",
+    "The finite14400s child ceiling allows new nonlinear/time-integration work. It is not an ETA or a fixed Jacobian-count extrapolation. Reused Mat storage or symbolic structures do not imply zero numeric update/factor cost.",
+    "Current static graph and fixed physical profile remain unchanged; BDF2 half-step startup and subsequent real callbacks/counters must be observed, not assumed.",
+    "Native16800s covers hardware390+public15600+post120+60s overhead. Actual timeout/nonconvergence/OOM remains a retained failure; no in-place extension.",
+    "Pre-submit bounded broker must publish verified live READY before the unique submission; frozen SDK004 observer and compute90 remain unchanged."
+  ],
+  "actual_transient_executed": false,
+  "actual_transient_passed": null,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_submissions": 0
+}

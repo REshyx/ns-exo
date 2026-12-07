@@ -1,0 +1,1294 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_registered_generic_failed_audit",
+  "audit_closed": true,
+  "passed": false,
+  "job_id": 2189313,
+  "scope": "P1 full original generic check passes; P2 binary passes but original persistent-factor gate rejects reference same-graph updates; P4 unexecuted. No complete registered generic/PDE/performance admission.",
+  "registered_generic_qualified": false,
+  "pde_or_constraint_qualified": false,
+  "performance_qualified": false,
+  "native": {
+    "terminal_original": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/controls-registered-generic-001/agent-observations-001/native-20261120T065153Z.stdout",
+      "bytes": 8478,
+      "sha256": "a2fe788046919e9c692c0ade1d2963a03aae58b2705450723be8987ad4a08ae3"
+    },
+    "state": "FAILED",
+    "job_exit_code": 1,
+    "system_exit_code": 10001,
+    "actual_node": "cn12072",
+    "native_timeout_seconds": 900,
+    "command_wall_seconds": 34,
+    "host_pre_hook_seconds": 11,
+    "total_utime_native": "4",
+    "total_stime_native": "8",
+    "total_max_mem_native": "0",
+    "accounting_scope": "Native aggregate accounting, not measured per-rank RSS or a complete memory bound",
+    "end_time_station_local": "2026/11/20 14:50:46"
+  },
+  "requested_layouts": [
+    1,
+    2,
+    4
+  ],
+  "executed_layouts": [
+    1,
+    2
+  ],
+  "unexecuted_layouts": [
+    4
+  ],
+  "p4_output_absent": true,
+  "no_retry_or_timeout_extension": true,
+  "controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/controls-registered-generic-001/matrix-result.json",
+    "bytes": 2200,
+    "sha256": "02bca1ee790cda945c61ac5ed04b779a145e8854bcf2536913f968094f1fa848"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/source-index.json",
+    "bytes": 12449,
+    "sha256": "e726a28280726498a10508c0641fdba43e15ffeb5cdb26463483bcf88ba0425c"
+  },
+  "build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/build/rc-registered-001/build.json",
+    "bytes": 86594,
+    "sha256": "54891a646730cfaf05b2baef2886a6b4b8f87993e266419e97cdeacf27e9af4e"
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/build/rc-registered-001/rc_graph_lifecycle",
+    "bytes": 224904,
+    "sha256": "1ce7c9300cb4ddcaedf7e5c5ba70191c8339462dcc3967f45cdc593ec8c184ca"
+  },
+  "source_after": {
+    "commit": "28b5fbaa7ccecee1f92e64adc4f24715083189c7",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate_source_after": {
+    "commit": "47287358216ee3cffdbc5cb3fb6a24409d9525f1",
+    "branch": "codex/ddconf-rc-symmetry-restore",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate_headers": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-symmetry-4728735-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-symmetry-4728735-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+      "bytes": 13247,
+      "sha256": "5a486afa8ea28d22c588e4cd3f46690016297885e00b2f1d411786ec457d2d25"
+    }
+  ],
+  "compiled_header_copies": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/build/rc-registered-001/wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/build/rc-registered-001/fine_pattern_pc.hxx",
+      "bytes": 13247,
+      "sha256": "5a486afa8ea28d22c588e4cd3f46690016297885e00b2f1d411786ec457d2d25"
+    }
+  ],
+  "compiler_header_count": 354,
+  "actual_petsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "platform_profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "owned_processes_helper": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+    "bytes": 5271,
+    "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2",
+    "relative_path": "experiments/ddconf/runtime_probe_processes.py"
+  },
+  "layouts": [
+    {
+      "ranks": 1,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p1-001/result.json",
+        "bytes": 55013,
+        "sha256": "0a145a4b68b12bf6f8a8d3aa6ea2d9fb226d360ff73a24fe534c58072adbb986"
+      },
+      "original_independent_check": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p1-001/independent-check.json",
+        "bytes": 65431,
+        "sha256": "86a3201d0a72f69b22cf82fe17b27d573865a84d721634f57b6852b176c71c70"
+      },
+      "original_passed": true,
+      "original_checker_error": null,
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p1-001/launch/launch-evidence.json",
+        "bytes": 25236,
+        "sha256": "7a19e25aa38b6e9e09e3e65b474d6dea6b138abe830dedc5e26ce5583f303050"
+      },
+      "actual_binding_layout_transport_exit_passed": true,
+      "rank_files": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p1-001/products/rank-000000.json",
+          "bytes": 250740,
+          "sha256": "aff9ed9fed6b673f1942de8e857d1db80d2b1ca93e5334a90d5d28730d6078cc"
+        }
+      ],
+      "lifetime_files": 90,
+      "final_cleanup_files": 3,
+      "all_seven_case_stored_numeric_handler_lifetime_diagnostics": [
+        {
+          "case": "inactive_base",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 4.550560269027492e-15,
+              "original_target": 1.3760400895776982e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 4.550560269027492e-15,
+              "original_target": 1.3760400895776982e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "activate_first",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 3.688882027804963e-15,
+              "original_target": 1.377175126164062e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 3.688882027804963e-15,
+              "original_target": 1.377175126164062e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "same_graph_new_values",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 5.0292000132872715e-15,
+              "original_target": 1.5933501336609915e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 5.0292000132872715e-15,
+              "original_target": 1.5933501336609915e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "activate_overlap",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 7.771904927886728e-12,
+              "original_target": 1.6299113075137948e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 7.771904927886728e-12,
+              "original_target": 1.6299113075137948e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "both_inactive",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 3.794299872214038e-15,
+              "original_target": 1.8164746290892695e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 3.794299872214038e-15,
+              "original_target": 1.8164746290892695e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "reactivate_same_graph",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 5.792285373098577e-13,
+              "original_target": 1.8978400551679796e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 5.792285373098577e-13,
+              "original_target": 1.8978400551679796e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "fresh_matrix",
+          "ranks": 1,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 1.3322676295501878e-15,
+              "original_target": 1.8176677407119817e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 1.3322676295501878e-15,
+              "original_target": 1.8176677407119817e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        }
+      ],
+      "negative_scope": "All eleven original C++ negatives have recorded passed=true; only P1 has completed original full independent checker. No new P2 generic gate is asserted.",
+      "all_final_metadata_refs_equal_creation_baseline": true,
+      "cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 3934665,
+            "ppid": 3934109,
+            "session": 3934665,
+            "start_ticks": 131118023,
+            "state": "R",
+            "depth": 0
+          },
+          {
+            "pid": 3934671,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118031,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3934679,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118041,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3934680,
+            "ppid": 3934679,
+            "session": 3934665,
+            "start_ticks": 131118041,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 3934681,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118048,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934682,
+            "ppid": 3934681,
+            "session": 3934665,
+            "start_ticks": 131118052,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934683,
+            "ppid": 3934681,
+            "session": 3934665,
+            "start_ticks": 131118052,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934684,
+            "ppid": 3934681,
+            "session": 3934665,
+            "start_ticks": 131118052,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934685,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118062,
+            "state": "R",
+            "depth": 3
+          },
+          {
+            "pid": 3934731,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118075,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934736,
+            "ppid": 3934731,
+            "session": 3934665,
+            "start_ticks": 131118093,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934734,
+            "ppid": 3934731,
+            "session": 3934665,
+            "start_ticks": 131118093,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934735,
+            "ppid": 3934731,
+            "session": 3934665,
+            "start_ticks": 131118093,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934759,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118103,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934770,
+            "ppid": 3934759,
+            "session": 3934665,
+            "start_ticks": 131118106,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934771,
+            "ppid": 3934759,
+            "session": 3934665,
+            "start_ticks": 131118106,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934772,
+            "ppid": 3934759,
+            "session": 3934665,
+            "start_ticks": 131118106,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934798,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118116,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934812,
+            "ppid": 3934798,
+            "session": 3934665,
+            "start_ticks": 131118121,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 3934884,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118148,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934908,
+            "ppid": 3934884,
+            "session": 3934665,
+            "start_ticks": 131118153,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934909,
+            "ppid": 3934884,
+            "session": 3934665,
+            "start_ticks": 131118153,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 3934910,
+            "ppid": 3934884,
+            "session": 3934665,
+            "start_ticks": 131118153,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934918,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118164,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934920,
+            "ppid": 3934918,
+            "session": 3934665,
+            "start_ticks": 131118168,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934921,
+            "ppid": 3934918,
+            "session": 3934665,
+            "start_ticks": 131118168,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934919,
+            "ppid": 3934918,
+            "session": 3934665,
+            "start_ticks": 131118168,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934935,
+            "ppid": 3934680,
+            "session": 3934665,
+            "start_ticks": 131118177,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3934967,
+            "ppid": 3934935,
+            "session": 3934665,
+            "start_ticks": 131118195,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3934972,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118210,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3934974,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118219,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3934977,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118234,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3934983,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118263,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3934984,
+            "ppid": 3934983,
+            "session": 3934665,
+            "start_ticks": 131118263,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 3935101,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118302,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3935135,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118311,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3935148,
+            "ppid": 3935135,
+            "session": 3934665,
+            "start_ticks": 131118316,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 3935149,
+            "ppid": 3935148,
+            "session": 3934665,
+            "start_ticks": 131118316,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3935150,
+            "ppid": 3935149,
+            "session": 3934665,
+            "start_ticks": 131118316,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3935176,
+            "ppid": 3934665,
+            "session": 3934665,
+            "start_ticks": 131118344,
+            "state": "S",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "source_all_pins_unchanged": true
+    },
+    {
+      "ranks": 2,
+      "original_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p2-001/result.json",
+        "bytes": 101231,
+        "sha256": "fda8bec30036d18bf49ca38e8e027ea7bbf6234b6bbed0abf25320bd9ab8a73d"
+      },
+      "original_independent_check": null,
+      "original_passed": false,
+      "original_checker_error": "Persistent PC did not execute actual numeric factor refresh",
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p2-001/launch/launch-evidence.json",
+        "bytes": 34218,
+        "sha256": "adda127c00d00774a60cfbaf2aea014f55ece0e98ed6b4c0c6bb7a5a3cdf652f"
+      },
+      "actual_binding_layout_transport_exit_passed": true,
+      "rank_files": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p2-001/products/rank-000000.json",
+          "bytes": 234449,
+          "sha256": "60af3e7bdaa0908ec3f9ec3575742e8f89f53a234d3ff2e2e632db2b21aa030d"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/rc-registered-p2-001/products/rank-000001.json",
+          "bytes": 217695,
+          "sha256": "ff03329a2d8bcebafc57854265b5a0d4c52cb1cc12838cf994ad4abd0576167a"
+        }
+      ],
+      "lifetime_files": 180,
+      "final_cleanup_files": 6,
+      "all_seven_case_stored_numeric_handler_lifetime_diagnostics": [
+        {
+          "case": "inactive_base",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 3.6955587428207345e-15,
+              "original_target": 1.3760400895776982e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 3.6955587428207345e-15,
+              "original_target": 1.3760400895776982e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "activate_first",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 3.263375893225244e-15,
+              "original_target": 1.377175126164062e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 3.2406343207394936e-15,
+              "original_target": 1.377175126164062e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "same_graph_new_values",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 2.6645352591003757e-15,
+              "original_target": 1.5933501336609915e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 2.220446049250313e-15,
+              "original_target": 1.5933501336609915e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "activate_overlap",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 7.774528314574793e-12,
+              "original_target": 1.6299113075137948e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 7.77466619481829e-12,
+              "original_target": 1.6299113075137948e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "both_inactive",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 4.118313910115614e-15,
+              "original_target": 1.8164746290892695e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 3.794299872214038e-15,
+              "original_target": 1.8164746290892695e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "reactivate_same_graph",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 6.089044468994093e-15,
+              "original_target": 1.8978400551679796e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 5.799153871925727e-13,
+              "original_target": 1.8978400551679796e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        },
+        {
+          "case": "fresh_matrix",
+          "ranks": 2,
+          "numerical_only_scope": true,
+          "roles": {
+            "reference": {
+              "independent_closed_true_residual": 2.737549743767154e-15,
+              "original_target": 1.8176677407119817e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            },
+            "candidate": {
+              "independent_closed_true_residual": 2.737549743767154e-15,
+              "original_target": 1.8176677407119817e-10,
+              "full_stored_graph_and_dyadic_values_equal": true,
+              "closed_rhs_equal": true
+            }
+          },
+          "factor_gate_separately_preserved": true
+        }
+      ],
+      "negative_scope": "All eleven original C++ negatives have recorded passed=true; only P1 has completed original full independent checker. No new P2 generic gate is asserted.",
+      "all_final_metadata_refs_equal_creation_baseline": true,
+      "cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 3936193,
+            "ppid": 3934109,
+            "session": 3936193,
+            "start_ticks": 131119602,
+            "state": "R",
+            "depth": 0
+          },
+          {
+            "pid": 3936209,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119610,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3936239,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119620,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3936240,
+            "ppid": 3936239,
+            "session": 3936193,
+            "start_ticks": 131119620,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 3936253,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119627,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936264,
+            "ppid": 3936253,
+            "session": 3936193,
+            "start_ticks": 131119637,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 3936265,
+            "ppid": 3936253,
+            "session": 3936193,
+            "start_ticks": 131119637,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936263,
+            "ppid": 3936253,
+            "session": 3936193,
+            "start_ticks": 131119637,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936270,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119646,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936300,
+            "ppid": 3936270,
+            "session": 3936193,
+            "start_ticks": 131119667,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936301,
+            "ppid": 3936270,
+            "session": 3936193,
+            "start_ticks": 131119667,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936302,
+            "ppid": 3936270,
+            "session": 3936193,
+            "start_ticks": 131119667,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936338,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119679,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936371,
+            "ppid": 3936338,
+            "session": 3936193,
+            "start_ticks": 131119691,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936372,
+            "ppid": 3936338,
+            "session": 3936193,
+            "start_ticks": 131119691,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 3936373,
+            "ppid": 3936338,
+            "session": 3936193,
+            "start_ticks": 131119691,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 3936406,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119702,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936411,
+            "ppid": 3936406,
+            "session": 3936193,
+            "start_ticks": 131119707,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936412,
+            "ppid": 3936406,
+            "session": 3936193,
+            "start_ticks": 131119707,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936413,
+            "ppid": 3936406,
+            "session": 3936193,
+            "start_ticks": 131119707,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936414,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119717,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936441,
+            "ppid": 3936414,
+            "session": 3936193,
+            "start_ticks": 131119725,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936442,
+            "ppid": 3936414,
+            "session": 3936193,
+            "start_ticks": 131119725,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936444,
+            "ppid": 3936414,
+            "session": 3936193,
+            "start_ticks": 131119726,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936451,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119735,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936452,
+            "ppid": 3936451,
+            "session": 3936193,
+            "start_ticks": 131119746,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936453,
+            "ppid": 3936451,
+            "session": 3936193,
+            "start_ticks": 131119746,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 3936454,
+            "ppid": 3936451,
+            "session": 3936193,
+            "start_ticks": 131119746,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936456,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119758,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936458,
+            "ppid": 3936456,
+            "session": 3936193,
+            "start_ticks": 131119762,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936459,
+            "ppid": 3936456,
+            "session": 3936193,
+            "start_ticks": 131119762,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 3936460,
+            "ppid": 3936456,
+            "session": 3936193,
+            "start_ticks": 131119762,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936465,
+            "ppid": 3936240,
+            "session": 3936193,
+            "start_ticks": 131119776,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936480,
+            "ppid": 3936465,
+            "session": 3936193,
+            "start_ticks": 131119780,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 3936478,
+            "ppid": 3936465,
+            "session": 3936193,
+            "start_ticks": 131119780,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936479,
+            "ppid": 3936465,
+            "session": 3936193,
+            "start_ticks": 131119780,
+            "state": "S",
+            "depth": 4
+          },
+          {
+            "pid": 3936495,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119804,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3936496,
+            "ppid": 3936495,
+            "session": 3936193,
+            "start_ticks": 131119804,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 3936514,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119809,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3936543,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119819,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3936644,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119835,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3936759,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119867,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3936760,
+            "ppid": 3936759,
+            "session": 3936193,
+            "start_ticks": 131119867,
+            "state": "R",
+            "depth": 2
+          },
+          {
+            "pid": 3936773,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119873,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3936789,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119910,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 3936795,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119917,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 3936797,
+            "ppid": 3936795,
+            "session": 3936193,
+            "start_ticks": 131119922,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 3936798,
+            "ppid": 3936797,
+            "session": 3936193,
+            "start_ticks": 131119922,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 3936799,
+            "ppid": 3936798,
+            "session": 3936193,
+            "start_ticks": 131119922,
+            "state": "R",
+            "depth": 4
+          },
+          {
+            "pid": 3936823,
+            "ppid": 3936193,
+            "session": 3936193,
+            "start_ticks": 131119948,
+            "state": "S",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "source_all_pins_unchanged": true
+    }
+  ],
+  "factor_event_table": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/controls-registered-generic-001/agent-terminal-001/factor-event-table.json",
+    "bytes": 39164,
+    "sha256": "328485bedc1ecfd9558a5bc7f70771679fad7d0fabd9348fad8057bdb3935a80"
+  },
+  "exact_failure_pattern": {
+    "ranks": 2,
+    "ranks_affected": [
+      0,
+      1
+    ],
+    "role": "reference",
+    "callbacks": [
+      3,
+      5,
+      6
+    ],
+    "factor_deltas": [
+      0,
+      0
+    ],
+    "error": "Persistent PC did not execute actual numeric factor refresh",
+    "candidate_corresponding_deltas": [
+      0,
+      1
+    ]
+  },
+  "cause_scope": "Missing actual reference refresh is observed. Parent matrix states and source can be studied, but child-submatrix/cache states were not directly captured and no causal fix or success is invented.",
+  "root_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/controls-registered-generic-001/root-final-review.json",
+    "bytes": 9861,
+    "sha256": "a4ab34bac73948a2dfb110c1afbff32ea14efe5b9ba8c357879a662241b8c2f5"
+  },
+  "submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/runs/ddconf/submissions/rc-registered-generic-001/submission.json",
+    "bytes": 2890,
+    "sha256": "959951b2efeda6bb9583cb5a9d5ad7ee12f01f0a4c40d4cb8fcf551f390eb09a"
+  },
+  "no_scheduler_query_performed_by_collector": true,
+  "collector_utc": "2026-11-20T06:54:57.486774+00:00",
+  "original_remote_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/controls-registered-generic-001/agent-terminal-001/terminal-audit.json",
+    "bytes": 40067,
+    "sha256": "4bc016e250892c6b438f00314f6581b5a9d0fdbc559ebb843d2927cadb57478f"
+  },
+  "local_originals": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal",
+    "files": 497,
+    "original_bytes": 3337378,
+    "all_original_bytes_sha_reproduced": true,
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\archive-index.json",
+      "bytes": 198302,
+      "sha256": "247840512a0ea6b4b756a1ebdf2ee75ccaa1f7e911f6ccf262f20b8262db5678"
+    },
+    "archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal.zip",
+      "bytes": 829680,
+      "sha256": "4559fe9d529c219bb66f4ce4ff5dbce21829b26b863b0c39d5663ad9705f28dc"
+    },
+    "native_owner_name_id_exit_budget_independently_parsed": true
+  },
+  "independent_archived_code_replay": {
+    "reproduction_passed": true,
+    "scope": "Original checkpoint bytes and exact archived checker; original Python3.9 fresh process gives exact P1 dictionary and same P2 refusal. Local newer-Python full P1 also passes original targets; derived residual norm arithmetic is not claimed bitwise identical.",
+    "comparison": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-replay-001\\local-replay-comparison-001.json",
+      "bytes": 4983,
+      "sha256": "3ee89d5556ac274e25bb8085343e7f2abd65453eba9a1e6aa037a2f907be015d"
+    },
+    "same_runtime_python39_exact_reproduction": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-python39-replay.json",
+      "bytes": 1202,
+      "sha256": "c90481663d3da89d2eb16d85fa67c595596fefd3643f582cc76965f25ca40f7d"
+    },
+    "local_original_factor_failure_reproduced": true,
+    "all_actual_event_table_rows_equal_to_originals": true,
+    "no_new_solver_MPI_query_or_submit": true
+  }
+}

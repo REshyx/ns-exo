@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_agent_rc_v4_loader_review",
+  "passed": true,
+  "scope": "Actual login ELF/files and original SDK metadata plans only. No new hardware probe, native or numerical acceptance.",
+  "producer_source_commit": "97078e8b06fd7e2bccc78f4c0e220d371a1873e3",
+  "producer": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-v4-loader-review-dev-20261120/source-003/review_rc_v4_loader.py",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-v4-loader-review-dev-20261120/source-003/review_rc_v4_loader.py",
+    "bytes": 20064,
+    "sha256": "a74fb2f005f1ec13137c7453dfb5335a3128c8a121df3471aac499cd0aaf4e56"
+  },
+  "loader_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-review.json",
+    "bytes": 8210,
+    "sha256": "ce459175af2188d482bb737bb3fe1eb7d7ca0494b9f9b033b82e4bfcf439c780"
+  },
+  "generation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/generation.json",
+    "bytes": 57962,
+    "sha256": "4868b4c8daf37be932fbf871f50780cdc631062c65e90df355d64183d2f711ef"
+  },
+  "reviewed_app": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary": {
+      "path": "ns_fem",
+      "bytes": 714920,
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 22165,
+      "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "libpetsc": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "exists": true,
+      "source": "ldd"
+    }
+  },
+  "profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "expected_cpu_class": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/cpu-class-d22-001/expected-cpu-class.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/cpu-class-d22-001/expected-cpu-class.json",
+    "bytes": 2035,
+    "sha256": "939f58406a2983d78e78ee9114d5be664bbc8ab54629d23fe617dfd1eb2bcad6"
+  },
+  "source_observations": [
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-source1.json",
+        "bytes": 82480,
+        "sha256": "73c749b4407c784e09efcea80044636728b30a10b0ff8daba13d543c8f949e25"
+      },
+      "passed": true,
+      "mapped_current_files": 49,
+      "raw_spelling_differences": 23,
+      "file_identity_scope": "Current readable files at actual loader and build-recorded paths; not historical build-time SHA observations",
+      "elf_interpreter": [
+        "/lib/ld-linux-aarch64.so.1"
+      ],
+      "needed_count": 40,
+      "rpath_runpath_lines": [
+        " 0x000000000000001d (RUNPATH)            Library runpath: [/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu/12.3.1:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/aarch64-linux-gnu/lib]"
+      ]
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-source2.json",
+        "bytes": 82686,
+        "sha256": "c5d74557cd09871e7deb2094b39bb8fd232d9f9669aa5e0e4b615db935887d5e"
+      },
+      "passed": true,
+      "mapped_current_files": 49,
+      "raw_spelling_differences": 23,
+      "file_identity_scope": "Current readable files at actual loader and build-recorded paths; not historical build-time SHA observations",
+      "elf_interpreter": [
+        "/lib/ld-linux-aarch64.so.1"
+      ],
+      "needed_count": 40,
+      "rpath_runpath_lines": [
+        " 0x000000000000001d (RUNPATH)            Library runpath: [/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu/12.3.1:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/aarch64-linux-gnu/lib]"
+      ]
+    }
+  ],
+  "seven_libraries": {
+    "libkscalapack.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "bytes": 26677224,
+      "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+    },
+    "libkscalapack_full.so": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "bytes": 33371080,
+      "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+    },
+    "libkblas.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "bytes": 11715768,
+      "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+    },
+    "libklapack.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "bytes": 27530616,
+      "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+    },
+    "libklapack_full.so": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "bytes": 38229960,
+      "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+    },
+    "libkservice.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "bytes": 67680,
+      "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+    },
+    "libkm.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "bytes": 791064,
+      "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+    }
+  },
+  "seven_sha_bytes_per_source": 138383392,
+  "actual_original_sdk_plans": [
+    {
+      "sdk": "sdk-002",
+      "ranks": 128,
+      "plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/plan-sdk-002-p128.stdout",
+        "bytes": 12381,
+        "sha256": "fa3e5b2a1e5263fc60f38bbcfda8a979e8e61862427cbdce19b96324847440b4"
+      },
+      "new_probe_output_created": false
+    },
+    {
+      "sdk": "sdk-002",
+      "ranks": 256,
+      "plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/plan-sdk-002-p256.stdout",
+        "bytes": 12381,
+        "sha256": "2b4cdbcac6a2531641e95ae842ce5ff2694ae146f6e1d6b497a522eda212aba4"
+      },
+      "new_probe_output_created": false
+    },
+    {
+      "sdk": "sdk-004",
+      "ranks": 128,
+      "plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/plan-sdk-004-p128.stdout",
+        "bytes": 14799,
+        "sha256": "39b07a5d5559fdd0eda02aa7a4dad31ca0c0aec094e282578ba9789d55cc4a22"
+      },
+      "new_probe_output_created": false
+    },
+    {
+      "sdk": "sdk-004",
+      "ranks": 256,
+      "plan": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/plan-sdk-004-p256.stdout",
+        "bytes": 14799,
+        "sha256": "5451713dff93b19389de61fb3c3b850161e99bf9ba214e861167f1ae463e8edc"
+      },
+      "new_probe_output_created": false
+    }
+  ],
+  "strict_P_shared_source_and_input_maps_equal": true,
+  "actual_crossed_refusals": [
+    {
+      "expected_error": "build receipt differs from profile review",
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/reject-old-sdk-002.stdout.stderr",
+        "bytes": 1203,
+        "sha256": "b66b32b19501ea9e761ce11fcbd09c7cf6bb722097f835ddf6f155f7e0d17b94"
+      },
+      "exit_code": 1,
+      "owned_cleanup_passed": true
+    },
+    {
+      "expected_error": "build receipt differs from profile review",
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/reject-old-sdk-004.stdout.stderr",
+        "bytes": 1203,
+        "sha256": "1c291b1c958c5e0ff083ae546102e89bf8e48712e742c8fe85f32b5ceeeb3143"
+      },
+      "exit_code": 1,
+      "owned_cleanup_passed": true
+    },
+    {
+      "expected_error": "build receipt differs from profile review",
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/reject-new-review-for-old-app.stdout.stderr",
+        "bytes": 1203,
+        "sha256": "b66b32b19501ea9e761ce11fcbd09c7cf6bb722097f835ddf6f155f7e0d17b94"
+      },
+      "exit_code": 1,
+      "owned_cleanup_passed": true
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/derived-cross-sdk004-001/result.json",
+        "bytes": 5426,
+        "sha256": "c6b8bb53c92378310a37c3e6e226be11b1c1b40b94f8d4ba48cc6bd0e56cc7cc"
+      },
+      "expected_error": "build receipt differs from profile review",
+      "exit_code": 1,
+      "owned_cleanup_passed": true
+    }
+  ],
+  "original_sources_unchanged": true,
+  "all_owned_cleanup_passed": true,
+  "wall_seconds": 9.153605367057025,
+  "preserved_failed_metadata_attempts": [
+    {
+      "generation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-001/generation.json",
+        "bytes": 7585,
+        "sha256": "17d429572b0f9da691da0209b5fc1da7a68aea11c6077e9d605e716a359e206a"
+      },
+      "cause": "Raw path equality rejected redundant // from actual app environment; later current file identities were all equal",
+      "promoted": false
+    },
+    {
+      "generation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-002/generation.json",
+        "bytes": 7184,
+        "sha256": "85f74acd0a434f7704fb20c0ef0944abf643e3d2e6f3bff83833277505a9005a"
+      },
+      "cause": "NEEDED check omitted absolute ELF interpreter ldd row; later producer explicitly recorded and fingerprinted this real file",
+      "promoted": false
+    }
+  ],
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-loader-review-001\\raw\\archive-index.json",
+      "bytes": 21467,
+      "sha256": "d400247dd11fea8a607cd755101fa12458d926f598fa53fba6c0228002fcd87a"
+    },
+    "files": 68,
+    "bytes": 868786,
+    "all_sha_rechecked": true
+  },
+  "new_MPI_launches": 0,
+  "new_hardware_probes": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "capacity_success": null,
+  "pde_success": null,
+  "performance_qualified": false,
+  "limitations": [
+    "File hashes at build-recorded paths are current observations, not invented historical build-time fingerprints.",
+    "ELF loader and ordinary dependencies are real files; linux-vdso/ASLR addresses remain diagnostic non-file text.",
+    "Fixed NEON libraries and an expected CPU class are not an actual future allocation observation."
+  ]
+}

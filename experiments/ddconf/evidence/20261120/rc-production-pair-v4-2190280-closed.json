@@ -1,0 +1,985 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_production_pair_terminal_audit",
+  "collected_utc": "2026-11-20T08:02:40.767251+00:00",
+  "passed": true,
+  "scope": "Closed one small production y30 RAS linear off/on pair; generic prerequisite is independent. This audit creates no TS/coarse-PC, large-P, or performance qualification.",
+  "performance_qualified": false,
+  "transient_qualified": false,
+  "large_scale_qualified": false,
+  "native": {
+    "original": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/terminal-json-001/native.stdout",
+      "bytes": 4226,
+      "sha256": "890fb4523514f9fb64468bf554ee46104f7ce849288d890d0019568194102b1c"
+    },
+    "execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/terminal-json-001/execution.json",
+      "bytes": 2192,
+      "sha256": "b0fca6bb5a2db6113e3d70eca873608c5937c481c857fd388f71ad31e07e5718"
+    },
+    "job_id": "2190280",
+    "name": "ddconf-rc-pair-v4-001",
+    "owner": "nsls_chenrl",
+    "state": "SUCCEEDED",
+    "exitCode": 0,
+    "jobExitCode": 0,
+    "actual_hosts": "cn19564",
+    "native_limit_seconds": 1800,
+    "totalResUsage": {
+      "userCpuTimeTotal": 24,
+      "systemCpuTimeTotal": 12,
+      "memswMaxTotal": 3,
+      "memMaxTotal": 3,
+      "wallclockDurationTotal": 42,
+      "sstoppedTimeTotal": 0,
+      "preHookRunTime": 0,
+      "postHookRunTime": 0,
+      "hostPreHookRunTime": 11,
+      "hostPostHookRunTime": 0,
+      "coreHours": 25536
+    },
+    "resGroups": [
+      {
+        "taskGroupName": "rg0",
+        "minReplica": 4,
+        "replica": 4,
+        "nnodes": "1",
+        "ntasksPerNode": 4,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=1]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 2048,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 1,
+          "mem": 2048,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn19564",
+            "resIndex": "0/4",
+            "userCpuTime": 24,
+            "systemCpuTime": 12,
+            "memswMax": 632,
+            "memMax": 632,
+            "memAvg": 58,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 226,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 11,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 42,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 88,
+            "cpuUtilRecent": 88,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-3",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ],
+    "submit_time": "2026-11-20T07:58:01Z",
+    "start_time": "2026-11-20T07:58:04Z",
+    "end_time": "2026-11-20T07:58:58Z"
+  },
+  "original_gate": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/agent-terminal-001/production-pair-gate.json",
+    "bytes": 26546,
+    "sha256": "1dd339aa243ff6db7c20d74a819be31632e7877a6dd1e3dcc9ff6757e691741d"
+  },
+  "original_finalizer_execution": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/agent-terminal-001/finalize-execution.json",
+    "bytes": 3969,
+    "sha256": "5f857d8365443f970f3979ff20a69cc59f9ed34054954c80d892f9043fdb40dd"
+  },
+  "original_engine_execution": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/execution/bootstrap-result.json",
+    "bytes": 53007,
+    "sha256": "cc49a31ae5cf1d84165f9a83ef730ba6fbc5bac0ea7b5634de2f1290b5cc043c"
+  },
+  "original_pair_check": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/execution/pair-result.json",
+    "bytes": 25544,
+    "sha256": "517b89a5fb5083d7e4ffc17a717c5a32c6ae568938e576adbe785d4f8a4c204c"
+  },
+  "preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/preparation.json",
+    "bytes": 37817,
+    "sha256": "922a32e5596e03ed4c5ad9a9eceeb46c63c57ab56bfc6e81a6ae60e6d928faea"
+  },
+  "root_request": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/root-request.json",
+    "bytes": 27476,
+    "sha256": "25e3b10514079796dfac3db3430201292651324c505345d1a5715cf7c8a293ef"
+  },
+  "root_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/root-final-review.json",
+    "bytes": 5425,
+    "sha256": "b4d54ae9aa4a9316b449f3974fa5e57950bea3d82f9de4e07d3821ff2d200736"
+  },
+  "actual_submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/submissions/wk-rc-production-pair-v4-001/submission.json",
+    "bytes": 2991,
+    "sha256": "a2081dae4766d5f4e5fc17fcc510718561bd3c2cd9da082b85f33e51441d6887"
+  },
+  "candidate_cohort": {
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "candidate_source": {
+    "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "branch": "codex/ddconf-rc-integrated-build-v4",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "controller_source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-production-pair-v4-controller-20261120/sdk-001/source-index.json",
+    "bytes": 3372,
+    "sha256": "1a0c2ae7e422637fc682dd870dfb94f63b931395577c503cbf751f8cd399d672"
+  },
+  "controller_publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-production-pair-v4-controller-20261120/sdk-001/controls-publication-001/publication.json",
+    "bytes": 1655,
+    "sha256": "7cfc217802a394164471a409af275b204bc4ae313ebb10674d7b9222a479a728"
+  },
+  "actual_import_preflight": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-production-pair-v4-controller-20261120/sdk-001/controls-publication-001/imports-001.json",
+    "bytes": 2354,
+    "sha256": "7f8bebc571c4551e6148c3a15e04e23d656e279e8d3e4fb0cf16d3b07224896e"
+  },
+  "generic_admission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/root-independent-terminal-002/generic-admission.json",
+    "bytes": 2383,
+    "sha256": "8b73194c175934c7b3f0aeb8cd10186352a0cada4751a297035840da815ffaba"
+  },
+  "pair_runs": {
+    "off": {
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/result.json",
+        "bytes": 80659,
+        "sha256": "c8a5ccf58203eaf7c33bf730695449bef6f1f824273fa9dca1fd3e99b6916fbd"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/launch-evidence.json",
+        "bytes": 53415,
+        "sha256": "8b599bac745aa14394e6647af2311e51a9de6808c037c06c96200f0679854636"
+      },
+      "mesh": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "0",
+          "coarse_dofs": "0",
+          "fine_layout": "bf43b5e2d05bd6df"
+        }
+      ],
+      "linear": [
+        {
+          "composition": "none",
+          "solve": "1",
+          "iterations": "23",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "1.8489991074404651e-05",
+          "true_residual": "1.8489991050683205e-05",
+          "true_relative": "5.4177198967765671e-05",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.014544088"
+        }
+      ],
+      "frozen_exports": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-jacobian.bin",
+          "bytes": 2257784,
+          "sha256": "3d00bf0b97a07a6dbf385d0599e4c12d445f4e199b6dada99c9aaa5b907fcbcb"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-rhs-component.bin",
+          "bytes": 35464,
+          "sha256": "de13bc8b15a78a86e3d27e8d1ddfb1af6e017b763dae12aa14eda7086e6d34f4"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-rhs-solution.bin",
+          "bytes": 35464,
+          "sha256": "48fea928c5c8ad8df3091e16a3349deda87709f4aa29f9e62c7eae5f945f956a"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-rhs-x.bin",
+          "bytes": 35464,
+          "sha256": "487be8134a5995263c32192d742d55d686652f036e3a37321943bcb2d7f45195"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-rhs-y.bin",
+          "bytes": 35464,
+          "sha256": "8661979aee9302ee8b4336b3920dccdc4ed7157f8e0981fb38127471c86794b2"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-rhs-z.bin",
+          "bytes": 35464,
+          "sha256": "f771986f4d937502ae2e669ed68a71481868b30b6d5c580e0dcf238fa89c2b47"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-solution-component.bin",
+          "bytes": 35464,
+          "sha256": "de13bc8b15a78a86e3d27e8d1ddfb1af6e017b763dae12aa14eda7086e6d34f4"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-solution-solution.bin",
+          "bytes": 35464,
+          "sha256": "5ecacddbcc57307dafd9f4481f8fef08aa39acb146ce1d965851318455b57000"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-solution-x.bin",
+          "bytes": 35464,
+          "sha256": "487be8134a5995263c32192d742d55d686652f036e3a37321943bcb2d7f45195"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-solution-y.bin",
+          "bytes": 35464,
+          "sha256": "8661979aee9302ee8b4336b3920dccdc4ed7157f8e0981fb38127471c86794b2"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-off/frozen-solution-z.bin",
+          "bytes": 35464,
+          "sha256": "f771986f4d937502ae2e669ed68a71481868b30b6d5c580e0dcf238fa89c2b47"
+        }
+      ]
+    },
+    "on": {
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/result.json",
+        "bytes": 83013,
+        "sha256": "e194aea1bd4a913943dda839500389719cfaab0d9fc84a5f0ea57303faef4e38"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/launch-evidence.json",
+        "bytes": 53405,
+        "sha256": "dc79ca242c45e554de6f3ca9eb0daeac24e5a9baf96e903e7aeb89a6f80aabcf"
+      },
+      "mesh": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "0",
+          "coarse_dofs": "0",
+          "fine_layout": "bf43b5e2d05bd6df"
+        }
+      ],
+      "linear": [
+        {
+          "composition": "none",
+          "solve": "1",
+          "iterations": "23",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "1.8489991074404651e-05",
+          "true_residual": "1.8489991050683205e-05",
+          "true_relative": "5.4177198967765671e-05",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.020820454"
+        }
+      ],
+      "frozen_exports": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-jacobian.bin",
+          "bytes": 2257784,
+          "sha256": "3d00bf0b97a07a6dbf385d0599e4c12d445f4e199b6dada99c9aaa5b907fcbcb"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-rhs-component.bin",
+          "bytes": 35464,
+          "sha256": "de13bc8b15a78a86e3d27e8d1ddfb1af6e017b763dae12aa14eda7086e6d34f4"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-rhs-solution.bin",
+          "bytes": 35464,
+          "sha256": "48fea928c5c8ad8df3091e16a3349deda87709f4aa29f9e62c7eae5f945f956a"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-rhs-x.bin",
+          "bytes": 35464,
+          "sha256": "487be8134a5995263c32192d742d55d686652f036e3a37321943bcb2d7f45195"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-rhs-y.bin",
+          "bytes": 35464,
+          "sha256": "8661979aee9302ee8b4336b3920dccdc4ed7157f8e0981fb38127471c86794b2"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-rhs-z.bin",
+          "bytes": 35464,
+          "sha256": "f771986f4d937502ae2e669ed68a71481868b30b6d5c580e0dcf238fa89c2b47"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-solution-component.bin",
+          "bytes": 35464,
+          "sha256": "de13bc8b15a78a86e3d27e8d1ddfb1af6e017b763dae12aa14eda7086e6d34f4"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-solution-solution.bin",
+          "bytes": 35464,
+          "sha256": "5ecacddbcc57307dafd9f4481f8fef08aa39acb146ce1d965851318455b57000"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-solution-x.bin",
+          "bytes": 35464,
+          "sha256": "487be8134a5995263c32192d742d55d686652f036e3a37321943bcb2d7f45195"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-solution-y.bin",
+          "bytes": 35464,
+          "sha256": "8661979aee9302ee8b4336b3920dccdc4ed7157f8e0981fb38127471c86794b2"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/wk-rc-production-pair-v4-001/wk-graph-on/frozen-solution-z.bin",
+          "bytes": 35464,
+          "sha256": "f771986f4d937502ae2e669ed68a71481868b30b6d5c580e0dcf238fa89c2b47"
+        }
+      ]
+    }
+  },
+  "stored_graph": {
+    "passed": true,
+    "rows": 4432,
+    "stored_entries": 186670,
+    "explicit_zero_entries_reference": 114,
+    "scope": "All stored physical row/column keys; not merely union-with-missing-as-zero numerical equivalence"
+  },
+  "physical_comparison": {
+    "passed": true,
+    "physical_dofs": 4432,
+    "matrix_max_error": 0.0,
+    "matrix_max_magnitude": 3.902045417405865,
+    "matrix_failing_entries": 0,
+    "rhs_max_error": 0.0,
+    "rhs_passed": true,
+    "step_max_difference_report_only": 0.0,
+    "residuals": {
+      "reference_own": {
+        "true_residual": 1.8489991056101123e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "actual_own": {
+        "true_residual": 1.8489991056101123e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "reference_with_actual_step": {
+        "true_residual": 1.8489991056101123e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "actual_with_reference_step": {
+        "true_residual": 1.8489991056101123e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      }
+    }
+  },
+  "raw_CSR_arrays_equal": true,
+  "diagnostics": {
+    "off": {
+      "passed": true,
+      "mode": "off",
+      "records": [
+        [
+          "ijac_callback",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "event": "begin",
+            "callback_limit": "1",
+            "scope": "new_cohort_with_observer_overhead"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "wk_update",
+            "matrix": "none",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "wk_update",
+            "matrix": "none",
+            "event": "end",
+            "elapsed_min_s": "9.303497000e-03",
+            "elapsed_max_s": "9.390908000e-03",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "fem",
+            "matrix": "Jac_JacP",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "fem",
+            "matrix": "Jac_JacP",
+            "event": "end",
+            "elapsed_min_s": "3.842716110e-01",
+            "elapsed_max_s": "3.850356400e-01",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_matrix",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "after_fem",
+            "matrix": "JacP",
+            "mat_type_rank0": "mpiaij",
+            "assembled_all": "1",
+            "getinfo_supported_all": "1",
+            "info_status": "measured",
+            "scope": "assembled_cumulative",
+            "mallocs_min": "0.000000000e+00",
+            "mallocs_max": "0.000000000e+00",
+            "mallocs_sum": "0.000000000e+00",
+            "nz_used_min": "3.565400000e+04",
+            "nz_used_max": "4.939000000e+04",
+            "nz_used_sum": "1.792000000e+05",
+            "nz_allocated_min": "3.565400000e+04",
+            "nz_allocated_max": "4.939000000e+04",
+            "nz_allocated_sum": "1.792000000e+05"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_insert",
+            "matrix": "JacP",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_insert",
+            "matrix": "JacP",
+            "event": "end",
+            "elapsed_min_s": "2.840000000e-06",
+            "elapsed_max_s": "2.215567500e-02",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_assembly",
+            "matrix": "JacP",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_assembly",
+            "matrix": "JacP",
+            "event": "end",
+            "elapsed_min_s": "1.744420000e-04",
+            "elapsed_max_s": "2.701330000e-04",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_matrix",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "after_rc_assembly",
+            "matrix": "JacP",
+            "mat_type_rank0": "mpiaij",
+            "assembled_all": "1",
+            "getinfo_supported_all": "1",
+            "info_status": "measured",
+            "scope": "assembled_cumulative",
+            "mallocs_min": "0.000000000e+00",
+            "mallocs_max": "3.630000000e+02",
+            "mallocs_sum": "5.670000000e+02",
+            "nz_used_min": "3.831800000e+04",
+            "nz_used_max": "5.010900000e+04",
+            "nz_used_sum": "1.866700000e+05",
+            "nz_allocated_min": "3.871400000e+04",
+            "nz_allocated_max": "5.074800000e+04",
+            "nz_allocated_sum": "1.877050000e+05"
+          }
+        ],
+        [
+          "ijac_callback",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "event": "end",
+            "callback_limit": "1"
+          }
+        ],
+        [
+          "ijac_coverage",
+          {
+            "diagnostic": "1",
+            "traced_callbacks": "1",
+            "event": "limit_reached",
+            "subsequent_callbacks": "original_numeric_path_without_stage_observer"
+          }
+        ]
+      ],
+      "scope": "Named production WK union and explicit cold-frozen notifications; generic warm factorization is a separate prerequisite, not measured by this log"
+    },
+    "on": {
+      "passed": true,
+      "mode": "on",
+      "records": [
+        [
+          "ijac_callback",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "event": "begin",
+            "callback_limit": "1",
+            "scope": "new_cohort_with_observer_overhead"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "wk_update",
+            "matrix": "none",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "wk_update",
+            "matrix": "none",
+            "event": "end",
+            "elapsed_min_s": "2.456838000e-03",
+            "elapsed_max_s": "2.550549000e-03",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "fem",
+            "matrix": "Jac_JacP",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "fem",
+            "matrix": "Jac_JacP",
+            "event": "end",
+            "elapsed_min_s": "3.815024270e-01",
+            "elapsed_max_s": "3.822516650e-01",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_matrix",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "after_fem",
+            "matrix": "JacP",
+            "mat_type_rank0": "mpiaij",
+            "assembled_all": "1",
+            "getinfo_supported_all": "1",
+            "info_status": "measured",
+            "scope": "assembled_cumulative",
+            "mallocs_min": "0.000000000e+00",
+            "mallocs_max": "0.000000000e+00",
+            "mallocs_sum": "0.000000000e+00",
+            "nz_used_min": "3.565400000e+04",
+            "nz_used_max": "4.939000000e+04",
+            "nz_used_sum": "1.792000000e+05",
+            "nz_allocated_min": "3.565400000e+04",
+            "nz_allocated_max": "4.939000000e+04",
+            "nz_allocated_sum": "1.792000000e+05"
+          }
+        ],
+        [
+          "rc_graph_solver_notification",
+          {
+            "callback": "1",
+            "matrix": "JacP",
+            "outer_seen": "1",
+            "outer_matched": "0",
+            "outer_invalidated": "0",
+            "outer_asm_domains": "0",
+            "inner_post_seen": "0",
+            "inner_post_matched": "0",
+            "inner_post_invalidated": "0",
+            "inner_post_asm_domains": "0",
+            "galerkin_product_matched": "0",
+            "galerkin_product_dropped": "0",
+            "galerkin_rebuild_pending": "0",
+            "coarse_ksp_preserved": "0",
+            "coarse_vectors_preserved": "0",
+            "physical_coarse_retained": "0",
+            "scope": "rank_local_known_registry"
+          }
+        ],
+        [
+          "rc_graph_pattern_change",
+          {
+            "callback": "1",
+            "matrix": "JacP",
+            "handler": "ns_exo_outer_inner_post_galerkin_v1",
+            "preflight": "1",
+            "commit": "1",
+            "singleis_setter_called": "1",
+            "state_order_is_not_qualification": "1"
+          }
+        ],
+        [
+          "rc_graph_preallocation",
+          {
+            "enabled": "1",
+            "callback": "1",
+            "matrix": "JacP",
+            "owned_row_visits": "138",
+            "added_unique_entries": "7470",
+            "union_performed": "1",
+            "elapsed_min_s": "6.528976000e-03",
+            "elapsed_max_s": "6.564867000e-03",
+            "policy": "controlled_real_cpu_aij_actual_graph_each_callback",
+            "malloc_counter_scope": "new_storage_after_header_replacement",
+            "hwm_available_all": "1",
+            "min_rank_hwm_bytes": "132677632",
+            "max_rank_hwm_bytes": "137125888",
+            "sum_rank_hwm_bytes": "538390528",
+            "hwm_scope": "since_process_start_at_ensure_end"
+          }
+        ],
+        [
+          "ijac_matrix",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "after_rc_graph_preallocation",
+            "matrix": "JacP",
+            "mat_type_rank0": "mpiaij",
+            "assembled_all": "1",
+            "getinfo_supported_all": "1",
+            "info_status": "measured",
+            "scope": "assembled_cumulative",
+            "mallocs_min": "0.000000000e+00",
+            "mallocs_max": "0.000000000e+00",
+            "mallocs_sum": "0.000000000e+00",
+            "nz_used_min": "3.831800000e+04",
+            "nz_used_max": "5.010900000e+04",
+            "nz_used_sum": "1.866700000e+05",
+            "nz_allocated_min": "3.831800000e+04",
+            "nz_allocated_max": "5.010900000e+04",
+            "nz_allocated_sum": "1.866700000e+05"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_insert",
+            "matrix": "JacP",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_insert",
+            "matrix": "JacP",
+            "event": "end",
+            "elapsed_min_s": "1.010000000e-06",
+            "elapsed_max_s": "5.522260000e-04",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_assembly",
+            "matrix": "JacP",
+            "event": "begin",
+            "clock": "rank_local_no_entry_barrier"
+          }
+        ],
+        [
+          "ijac_stage",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "rc_assembly",
+            "matrix": "JacP",
+            "event": "end",
+            "elapsed_min_s": "6.599580000e-04",
+            "elapsed_max_s": "7.051480000e-04",
+            "scope": "local_work_excludes_end_reductions"
+          }
+        ],
+        [
+          "ijac_matrix",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "stage": "after_rc_assembly",
+            "matrix": "JacP",
+            "mat_type_rank0": "mpiaij",
+            "assembled_all": "1",
+            "getinfo_supported_all": "1",
+            "info_status": "measured",
+            "scope": "assembled_cumulative",
+            "mallocs_min": "0.000000000e+00",
+            "mallocs_max": "0.000000000e+00",
+            "mallocs_sum": "0.000000000e+00",
+            "nz_used_min": "3.831800000e+04",
+            "nz_used_max": "5.010900000e+04",
+            "nz_used_sum": "1.866700000e+05",
+            "nz_allocated_min": "3.831800000e+04",
+            "nz_allocated_max": "5.010900000e+04",
+            "nz_allocated_sum": "1.866700000e+05"
+          }
+        ],
+        [
+          "ijac_callback",
+          {
+            "diagnostic": "1",
+            "callback": "1",
+            "event": "end",
+            "callback_limit": "1"
+          }
+        ],
+        [
+          "ijac_coverage",
+          {
+            "diagnostic": "1",
+            "traced_callbacks": "1",
+            "event": "limit_reached",
+            "subsequent_callbacks": "original_numeric_path_without_stage_observer"
+          }
+        ]
+      ],
+      "scope": "Named production WK union and explicit cold-frozen notifications; generic warm factorization is a separate prerequisite, not measured by this log"
+    }
+  },
+  "original_budgets": {
+    "solver_child_seconds": 300,
+    "public_wrapper_seconds": 420,
+    "comparison_seconds": 180,
+    "controller_seconds": 1200,
+    "native_seconds": 1800,
+    "preparation_seconds": 600
+  },
+  "all_preparation_pins_rechecked": true,
+  "original_engine_all_three_commands_cleanup_passed": true,
+  "original_engine_source_and_all_sixty_pins_preserved": true,
+  "original_engine_source_before": {
+    "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "original_engine_source_after": {
+    "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "fingerprint_only_dependencies": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "bytes": 26677224,
+      "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "bytes": 33371080,
+      "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "bytes": 11715768,
+      "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "bytes": 27530616,
+      "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "bytes": 38229960,
+      "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "bytes": 67680,
+      "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "bytes": 791064,
+      "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde",
+      "reason": "Installed dependency; original whole-file fingerprint rechecked; not copied into this job-output archive"
+    }
+  ],
+  "replay": {
+    "source_script": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-production-pair-v4-controller-20261120/sdk-001/ns-exo/experiments/ddconf/numerics/wk_rc_production_pair.py",
+    "function": "check",
+    "preparation": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/preparation.json",
+    "scope": "Read-only original exact checker can be invoked in a fresh Python3.9 process under the fixed NEON profile; no solver/MPI/native query is required."
+  },
+  "limitations": [
+    "Small first callback is not multistep typed-history/coarse-PC qualification.",
+    "Approximate steps use four true-residual checks; step differences are diagnostic only.",
+    "Native totalResUsage and node resUsage retain original units/semantics; these are not inferred rank RSS.",
+    "This archive retains whole small export payloads; C6 proof JSONs are preserved, and existing huge streaming payloads are not recopied."
+  ],
+  "original_remote_audit": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/agent-terminal-001/terminal-audit.json",
+    "bytes": 37149,
+    "sha256": "5206c8a110f138440fa483f83879ce7fc3fdef4c39b96004cd4a70c3df2c486e"
+  },
+  "local_originals": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-production-pair-v4-2190280-terminal",
+    "original_file_count": 205,
+    "original_bytes": 13307277,
+    "all_original_bytes_and_sha256_verified": true,
+    "proof_resolution_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-production-pair-v4-2190280-terminal\\proof-resolution-index.json",
+      "bytes": 97886,
+      "sha256": "d9f4e2ca788ccdd85c1c83e22cb76a75f437d0c1de164bbf7d4e6c37968ffb93"
+    },
+    "archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-production-pair-v4-2190280-terminal.zip",
+      "bytes": 6601178,
+      "sha256": "e48cf1f1e9df1a33693e080e683f408baf782856ac1f87355ffd797e3c76bbeb"
+    },
+    "scope": "205 complete original small job/control/source/proof payload files; eight installed libraries are separate source-host fingerprint identities, not archived payloads"
+  },
+  "independent_archived_physical_replay": {
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-production-pair-v4-2190280-replay-002\\replay-result.json",
+      "bytes": 2138,
+      "sha256": "7c6172835f75fbfe4729bbafdbfd21c8e9997d4f833138158abf215086a5353d"
+    },
+    "execution": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-production-pair-v4-2190280-replay-002\\execution.json",
+      "bytes": 4075,
+      "sha256": "87d219ee9f58d785870069a3e973deabafacedd37a01c8ad125879f9df8344a9"
+    },
+    "reproducer": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\replay-rc-production-pair-v4-2190280.py",
+      "bytes": 5323,
+      "sha256": "e1f2075a3e58cca140d7fc32156a4c4a968b1f11fa7cb047a09013b3ecb72eeb"
+    },
+    "passed": true,
+    "all_22_original_export_bytes_preserved": true,
+    "stored_graph_and_all_diagnostic_records_reproduced": true,
+    "derived_norms_equal_to_original_in_this_actual_replay": true,
+    "scope": "Fresh local Python with exact archived comparator/parser/driver-check functions and all 22 original export bytes; no solver/MPI/native query/source-host identity replacement",
+    "qualification_is_not_expanded": true
+  }
+}

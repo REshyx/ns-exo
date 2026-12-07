@@ -1,0 +1,1123 @@
+{
+  "kind": "ns_exo_closed_solver_scaling",
+  "schema_version": 1,
+  "cohort": {
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "mesh_format": "petsc_hdf5",
+    "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "manifest_sha256": "b13609e77cbca9cc8f8a30371706dc2fa2e3367297bc9be855e54e176a1bc2d1",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+  },
+  "runtime_contract": {
+    "UCX_TLS": "tcp,sm,self",
+    "expected_cpu_class": {
+      "bytes": 2035,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/cpu-class-d22-001/expected-cpu-class.json",
+      "sha256": "939f58406a2983d78e78ee9114d5be664bbc8ab54629d23fe617dfd1eb2bcad6"
+    },
+    "expected_native_user": "nsls_chenrl",
+    "isolation_policy": "native_exclusive_allocation_v1",
+    "kind": "ns_exo_final_runtime_contract",
+    "loader_review": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-review.json",
+      "bytes": 8210,
+      "sha256": "ce459175af2188d482bb737bb3fe1eb7d7ca0494b9f9b033b82e4bfcf439c780"
+    },
+    "mode": "require_performance",
+    "native_capture_mode": "external_login_observer_v1",
+    "native_wait_seconds": 90,
+    "observer_cli": {
+      "bytes": 5805072,
+      "path": "/opt/batch/cli/bin/djob",
+      "resolved_path": "/opt/batch/cli/bin/djob",
+      "sha256": "0a8a14fdfb418b5917610a57fb1870aa77ff0053c38f00f8f2850dd8daf07af5"
+    },
+    "observer_source": {
+      "bytes": 17188,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+      "sha256": "0967326146f6fef4c16069128a0c9f1b58c32233cf12d2f0d047205778cd113c"
+    },
+    "probe_schema_version": 2,
+    "probe_source_fingerprints": {
+      "app/dawn-env.sh": {
+        "bytes": 1751,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/dawn-env.sh",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/dawn-env.sh",
+        "sha256": "215a2294b3f21d5d7b833b725a782f455242ab085a857626eda2cf80113ac885"
+      },
+      "app/experiments/ddconf/platforms/launch.py": {
+        "bytes": 15457,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.py",
+        "sha256": "f4d8daf025619fa14735cf50fdd499023c003ec5dbe640698931a018074bad4b"
+      },
+      "app/experiments/ddconf/platforms/launch.sh": {
+        "bytes": 1452,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+        "sha256": "5616b2a2b8e88f493746d83d7075f742ece180b599e4280af9e82fdb0d17e491"
+      },
+      "app/experiments/ddconf/platforms/rank_wrapper.py": {
+        "bytes": 5360,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/rank_wrapper.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/rank_wrapper.py",
+        "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+      },
+      "app/experiments/ddconf/platforms/runtime_affinity.py": {
+        "bytes": 1844,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/runtime_affinity.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/runtime_affinity.py",
+        "sha256": "36af46bcc6673060119045de632130dc6cfd580df163efab7953ba5e35303fd4"
+      },
+      "app/experiments/ddconf/platforms/transport_env.py": {
+        "bytes": 3068,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/transport_env.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/transport_env.py",
+        "sha256": "69066c17ac9ccc231d5d4fe03cc76848eab482ab264190bf6f11319d5af08bda"
+      },
+      "runtime_probe.py": {
+        "bytes": 20025,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe.py",
+        "sha256": "7c614be7ede68de71dab5c987120484935623bafdfb4c4ab78b9bb4d1072e108"
+      },
+      "runtime_probe_common.py": {
+        "bytes": 23035,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_common.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_common.py",
+        "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+      },
+      "runtime_probe_observer.py": {
+        "bytes": 17188,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+        "sha256": "0967326146f6fef4c16069128a0c9f1b58c32233cf12d2f0d047205778cd113c"
+      },
+      "runtime_probe_policy.py": {
+        "bytes": 19402,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_policy.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_policy.py",
+        "sha256": "53aa00e668b4c19a2336c72bc6bd33e63642246060c7ad8cc12895c62ed14ea4"
+      },
+      "runtime_probe_processes.py": {
+        "bytes": 5230,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_processes.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_processes.py",
+        "sha256": "c8783666f3f634b9b59bcbeb78e7a5443a912518f4ee1ef994b083ca52bef391"
+      },
+      "runtime_probe_worker.py": {
+        "bytes": 7756,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_worker.py",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_worker.py",
+        "sha256": "8a695945f356284e705bc331f0a63580524d6c8e3f6a29adff12e9eadac44be9"
+      }
+    },
+    "profile": {
+      "bytes": 3602,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    "schema_version": 1,
+    "scope": "Declared future P128/P256 controlled solver policy: each own allocation must independently prove all ranks, libraries, native isolation and main CPU coverage. This file observes no future job.",
+    "threads_per_rank": 1,
+    "witness_protocol": "host-exclusive-election-v1"
+  },
+  "closed_executions": 12,
+  "fully_qualified_rows": 9,
+  "executions": [
+    {
+      "job": "2192667",
+      "id": "linear-p128-centerline-002",
+      "ranks": 128,
+      "method": "centerline",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 59977,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+        "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/preparation.json",
+        "bytes": 60062,
+        "sha256": "b8cc499dbb5dabec2249bbf5b8de1ae9b42a46b2e0d4e673996df7de6c8a0883"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192667/native-20261120T124042990883Z.stdout",
+        "bytes": 4296,
+        "sha256": "75f9be68b401e5e7c0f5417be0f3fbf658bceb702ff1733849c5e5f9716cbcd0"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192667/formal-final.json",
+        "bytes": 32654,
+        "sha256": "4e3397455894e0c344a6f80ae36ff8285cd41472f4bfe59172f29b70e06d4fe4"
+      },
+      "batch": {
+        "bytes": 575087,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192667/formal-final-batch.json",
+        "sha256": "7b0107c388ea367afb466d9b5dd53d487a9a0285652397f322d470aad6b5173a"
+      },
+      "launch": {
+        "bytes": 1266304,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/launch-evidence.json",
+        "sha256": "ed903192e3faf73767622f91c8cfc30164be2f9bde891b4cbc277881c13ea27e"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1075789824,
+            "max_rank_hwm_bytes": 1271980032,
+            "sum_rank_hwm_bytes": 153787035648
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2103095296,
+            "max_rank_hwm_bytes": 2377703424,
+            "sum_rank_hwm_bytes": 287005544448
+          }
+        },
+        "original_result": {
+          "bytes": 1446896,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/result.json",
+          "sha256": "dc00098459434ce84a52bde72f9a204c489bd746ed729f45597cfe6e1620e5fe"
+        },
+        "original_log": {
+          "bytes": 60704,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002/solve.log",
+          "sha256": "080eff6c9c68f74f8590a492a8c26a90b65955d12ff232321c130c4abfd32bbc"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192668",
+      "id": "linear-p128-centerline-003",
+      "ranks": 128,
+      "method": "centerline",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 59977,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+        "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/preparation.json",
+        "bytes": 59459,
+        "sha256": "5ee4f139183ac811680a8217d4294826fc7fb0999b28ef9547668be0200a899f"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192668/native-20261120T130209808390Z.stdout",
+        "bytes": 4295,
+        "sha256": "a6902d8827a532cd912a92f613f8e1dbc2f5ea66d035acded1e7f55bc2351473"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192668/formal-final.json",
+        "bytes": 32654,
+        "sha256": "8667040bb4fe2456829fbe1d90e0514c4dfaec88fc6fda70be9cc1d0aa5a74f5"
+      },
+      "batch": {
+        "bytes": 629105,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-003/independent-observation-2192668/formal-final-batch.json",
+        "sha256": "0e54e85dcaaaafdf5dc1e22e82362600524f5e4a805971dab4bee24666d64f65"
+      },
+      "launch": {
+        "bytes": 1225447,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/launch-evidence.json",
+        "sha256": "76f8a89dafd5bbd037e14e0bf7cead4f8718c746b925373e876ea60bc5260541"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1091198976,
+            "max_rank_hwm_bytes": 1309335552,
+            "sum_rank_hwm_bytes": 156822470656
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2166358016,
+            "max_rank_hwm_bytes": 2466930688,
+            "sum_rank_hwm_bytes": 295755923456
+          }
+        },
+        "original_result": {
+          "bytes": 1393482,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/result.json",
+          "sha256": "9619e69e44a0b32d92ca30a345e5541209c2f86d12492738fd2f45f5e78bedc2"
+        },
+        "original_log": {
+          "bytes": 60704,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003/solve.log",
+          "sha256": "e1e96c3c29ea39416b006385a233e02758a32601d5201b3d9b04a4dbf79a665b"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192106",
+      "id": "linear-p128-centerline-004",
+      "ranks": 128,
+      "method": "centerline",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 52095,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+        "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/preparation.json",
+        "bytes": 59851,
+        "sha256": "163089f17cd9666490712f2bdaa1c88a8a1f2837d5e93f47d400c38d746bc0d4"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-observation-2192106/native-20261120T115218062400Z.stdout",
+        "bytes": 4294,
+        "sha256": "c81dea12df79eccf46e87efd8f9afdc8b8ff11f1b914db691ebdde80f6bca409"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-observation-2192106/formal-final.json",
+        "bytes": 32652,
+        "sha256": "7cb9a539853bee39b1d68ef33bd4cea05a85ab49bb5f30ad354fe8ce4ce458b8"
+      },
+      "batch": {
+        "bytes": 405468,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-observation-2192106/formal-final-batch.json",
+        "sha256": "f72d04e78a6d7adfb90486b31f4bb8743af52c00adfb73c2fccafd1e1d343287"
+      },
+      "launch": {
+        "bytes": 888593,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/launch-evidence.json",
+        "sha256": "2a8c14312899e1221e00de806ee2ef4f2f82e642ce3d4c0d11c05d63cee19635"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1088200704,
+            "max_rank_hwm_bytes": 1312927744,
+            "sum_rank_hwm_bytes": 157262704640
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2169765888,
+            "max_rank_hwm_bytes": 2466967552,
+            "sum_rank_hwm_bytes": 296025108480
+          }
+        },
+        "original_result": {
+          "bytes": 1017040,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/result.json",
+          "sha256": "fdf23adec7f7353f1f5ea6d684be028c42b125e7de0254e14914bed7defccfef"
+        },
+        "original_log": {
+          "bytes": 60704,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004/solve.log",
+          "sha256": "378b389479199ab1187879d0543b369f11d68afde73d50a5c674709d8dd4e378"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192779",
+      "id": "linear-p128-hand-002",
+      "ranks": 128,
+      "method": "hand",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 59977,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+        "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-002/preparation.json",
+        "bytes": 58505,
+        "sha256": "f4788e875645446d744333541cc72dd25b1530ced6ca589ac964bb336291f55a"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-002/independent-observation-2192779/native-20261120T133158429334Z.stdout",
+        "bytes": 4272,
+        "sha256": "a534e3c6ce74fc530c026297e9b4d2add206e383223d8d55062cbaec2126a8ff"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-002/independent-observation-2192779/formal-final.json",
+        "bytes": 33203,
+        "sha256": "6a2f8a317c6065a8abe87256210a31ec6d7bfea8edb8ccfdd7370f6487aa5c85"
+      },
+      "batch": {
+        "bytes": 661540,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-002/independent-observation-2192779/formal-final-batch.json",
+        "sha256": "3a7151bdcb7b767aa9d0959f6384dd3faacc74914963d718ebe236bbe42d2fb4"
+      },
+      "launch": {
+        "bytes": 1233197,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-002/launch-evidence.json",
+        "sha256": "9baf3d5cff8debe59e71d49593f416990985c3c73e5ed0b26d3b492f4697e219"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1088196608,
+            "max_rank_hwm_bytes": 1311350784,
+            "sum_rank_hwm_bytes": 157163507712
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2196729856,
+            "max_rank_hwm_bytes": 2493804544,
+            "sum_rank_hwm_bytes": 299231985664
+          }
+        },
+        "original_result": {
+          "bytes": 1405255,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-002/result.json",
+          "sha256": "5ba1718be4d6b0d9fed4693ab84a316d734b4703aa378ca898bd0a61463198ab"
+        },
+        "original_log": {
+          "bytes": 94860,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-002/solve.log",
+          "sha256": "877556800cfad343501124f3dbfb485d33a79bbe3f6bc87fd20d89e6316ecbed"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192780",
+      "id": "linear-p128-hand-003",
+      "ranks": 128,
+      "method": "hand",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 59977,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+        "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-003/preparation.json",
+        "bytes": 58304,
+        "sha256": "cf660a7837198cd4559c0552dc49b47d6e4d68260c6f6f98623136444da6931f"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-003/independent-observation-2192780/native-20261120T135731077463Z.stdout",
+        "bytes": 4273,
+        "sha256": "cb74c4d46344453a1869b937ec2f8e60e5017e4423502f0c3eb9108c942445e6"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-003/independent-observation-2192780/formal-final.json",
+        "bytes": 33203,
+        "sha256": "fe9515d3952c9d8ab3ef4d9d9ef25e6b7ec02b19e6bc398edc0a287dbf6708a1"
+      },
+      "batch": {
+        "bytes": 693748,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-003/independent-observation-2192780/formal-final-batch.json",
+        "sha256": "8454ac2f4aa989c41e3f4b6af0a1757738c8577b445f9f2f3103be99a21ebdc7"
+      },
+      "launch": {
+        "bytes": 887806,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-003/launch-evidence.json",
+        "sha256": "6cac039aeeb8031a95085af69a28774bfc24d52e8cb546ab8e7f4cc189505d9d"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1091817472,
+            "max_rank_hwm_bytes": 1310547968,
+            "sum_rank_hwm_bytes": 157085540352
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2194558976,
+            "max_rank_hwm_bytes": 2496638976,
+            "sum_rank_hwm_bytes": 299404754944
+          }
+        },
+        "original_result": {
+          "bytes": 1017710,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-003/result.json",
+          "sha256": "b7c51947c9d0ad9f1e8e7715a1d7f91d59fb9c437b4ee1b7b544651d2cee4516"
+        },
+        "original_log": {
+          "bytes": 94867,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-003/solve.log",
+          "sha256": "cd837db1d7323af870872d547fb456915e3299b41cb80e20edeead9910fce8ee"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192107",
+      "id": "linear-p128-hand-004",
+      "ranks": 128,
+      "method": "hand",
+      "phase": "linear",
+      "native_state": "FAILED",
+      "native_exits": [
+        10001,
+        1
+      ],
+      "accepted": false,
+      "classification": "missing_or_mismatched_original_evidence",
+      "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+      "plan": {
+        "bytes": 52095,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+        "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/preparation.json",
+        "bytes": 59097,
+        "sha256": "49c23ec7a936586790f3764165cce97c14069c0756ccf4a80ee8fb40c59efbaf"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/independent-observation-2192107/native-20261120T112851598018Z.stdout",
+        "bytes": 4261,
+        "sha256": "f13ff882363a2786a2aa48ee09885de66c79814b21c3c2f157b8e2ba206e2968"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/independent-observation-2192107/formal-final.json",
+        "bytes": 366,
+        "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+      }
+    },
+    {
+      "job": "2192633",
+      "id": "linear-p128-hand-005",
+      "ranks": 128,
+      "method": "hand",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 59977,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+        "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/preparation.json",
+        "bytes": 58103,
+        "sha256": "4c162a48fada210de98ef49091598385d781d52fb6b6f674e52c46f6c0d72f77"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/independent-observation-2192633/native-20261120T121516335092Z.stdout",
+        "bytes": 4271,
+        "sha256": "3a1fa11fea0cd79aae7635e5743566293ab88c9cf677cd6e6396743c636e4802"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/independent-observation-2192633/formal-final.json",
+        "bytes": 33201,
+        "sha256": "1b9f6a6b5069099240bfe5e99c8f47c000df860454b4013e62db9c8892a07f30"
+      },
+      "batch": {
+        "bytes": 470334,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/independent-observation-2192633/formal-final-batch.json",
+        "sha256": "c11eb86c47a55b308db43882cbce5129083885228eafce6698067f0afc2cfdf6"
+      },
+      "launch": {
+        "bytes": 887560,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-005/launch-evidence.json",
+        "sha256": "0f2c805740832ac9c40d91bf73fcccf87b0e5a151dc53d179241da54da6dfd1f"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1076490240,
+            "max_rank_hwm_bytes": 1276497920,
+            "sum_rank_hwm_bytes": 153835479040
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2132439040,
+            "max_rank_hwm_bytes": 2405330944,
+            "sum_rank_hwm_bytes": 290368684032
+          }
+        },
+        "original_result": {
+          "bytes": 1017381,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-005/result.json",
+          "sha256": "a6795d60167133f8cbe04e350a1a3c59f61ed0a46976918aaeb195d91e336308"
+        },
+        "original_log": {
+          "bytes": 94863,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-005/solve.log",
+          "sha256": "a18387f8215598ccc2bed05453e25da176a9ee02291c64824ed4997f9d5b50f4"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192062",
+      "id": "linear-p128-ras-001",
+      "ranks": 128,
+      "method": "ras",
+      "phase": "linear",
+      "native_state": "FAILED",
+      "native_exits": [
+        10001,
+        1
+      ],
+      "accepted": false,
+      "classification": "missing_or_mismatched_original_evidence",
+      "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+      "plan": {
+        "bytes": 42041,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/final-audit-plan.json",
+        "sha256": "d4e344f0a6c179397f016eab7bbd9312d76e86395050f22be79c128b0ec6d40b"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/reprepare-sdk004/linear-p128-ras-001/preparation.json",
+        "bytes": 58357,
+        "sha256": "f25e977a5a9aea9a2a109d140ad0b830cd1488d87e73f1a4c006cfaf64236364"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/reprepare-sdk004/linear-p128-ras-001/independent-observation-2192062/native-20261120T114140048342Z.stdout",
+        "bytes": 4306,
+        "sha256": "3cfe17dd547bae4c8eb57c9401af3d3b9c2c6458ccd5c002c2d71c384da02f96"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/reprepare-sdk004/linear-p128-ras-001/independent-observation-2192062/formal-final.json",
+        "bytes": 366,
+        "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+      }
+    },
+    {
+      "job": "2192384",
+      "id": "linear-p256-centerline-001",
+      "ranks": 256,
+      "method": "centerline",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 52095,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+        "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/preparation.json",
+        "bytes": 59448,
+        "sha256": "24f6ce8bd4edec26a3a419e3327e7874f02ab1725d6557260e20a925201f7964"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-observation-2192384/native-20261120T121904050938Z.stdout",
+        "bytes": 4782,
+        "sha256": "849a7a0482a35ebe90d5b16b190cabeee5287a7086f9205bb74ade922d8fdd8c"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-observation-2192384/formal-final.json",
+        "bytes": 32717,
+        "sha256": "60a04908b9ff03be8458c93dd092f52b8bf53c0eae95e045d119d7e6f8766a31"
+      },
+      "batch": {
+        "bytes": 441926,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-observation-2192384/formal-final-batch.json",
+        "sha256": "e7ccc8185a47491f14c282649a6fdb454eb3d87b88e54f2bfe52ac26bb486187"
+      },
+      "launch": {
+        "bytes": 2354868,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/launch-evidence.json",
+        "sha256": "1d644662524dd73dd167211dc1f07338c5a8905ee051eb905c4b69fcce21c661"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1018114048,
+            "max_rank_hwm_bytes": 1150586880,
+            "sum_rank_hwm_bytes": 284562108416
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 1450852352,
+            "max_rank_hwm_bytes": 1692430336,
+            "sum_rank_hwm_bytes": 406759673856
+          }
+        },
+        "original_result": {
+          "bytes": 2651028,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/result.json",
+          "sha256": "ed08313f8b034dd9f70f51060ed7b180f031369383908d86b20c9a10e85cc9a7"
+        },
+        "original_log": {
+          "bytes": 89922,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/solve.log",
+          "sha256": "824bf7254383fae63e17878ab3646eb66a6b2237ea5ca2f4e3f10400ad558925"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192385",
+      "id": "linear-p256-hand-001",
+      "ranks": 256,
+      "method": "hand",
+      "phase": "linear",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 52095,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+        "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/preparation.json",
+        "bytes": 59501,
+        "sha256": "714897ac5afa9da140a4adc88cb0e960f473b5233a26c05732c9961ffa0ce34a"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/independent-observation-2192385/native-20261120T123723105758Z.stdout",
+        "bytes": 4762,
+        "sha256": "094a23505b4c2a65aa3303cd78d29b549659d24ea4091775b9aa1f70ea2b0abe"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/independent-observation-2192385/formal-final.json",
+        "bytes": 33272,
+        "sha256": "f5137d4dab1dc8fc01d312b10d3d6d7bfc7eaf56b5d8197bb8a95cae05ed7ffc"
+      },
+      "batch": {
+        "bytes": 475307,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-001/independent-observation-2192385/formal-final-batch.json",
+        "sha256": "3df452074842af859cdde98eda1a88236625f2ab19f4215a4ff81ef5eafd6db4"
+      },
+      "launch": {
+        "bytes": 1724441,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-001/launch-evidence.json",
+        "sha256": "f5b93e8df031ce38e98f476dcd8c7c9f1e38fc87f89118f1972aeb4fd2f4db47"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1028263936,
+            "max_rank_hwm_bytes": 1173880832,
+            "sum_rank_hwm_bytes": 284978810880
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 1487822848,
+            "max_rank_hwm_bytes": 1701605376,
+            "sum_rank_hwm_bytes": 411192963072
+          }
+        },
+        "original_result": {
+          "bytes": 1956995,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-001/result.json",
+          "sha256": "910a9142c07ee39faa8653ffdd631b025032ddda2397980c289833beba790367"
+        },
+        "original_log": {
+          "bytes": 159866,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-001/solve.log",
+          "sha256": "3e0508d86f3a6c6e516f17b68987b0b0615e709720b745bd5d486704cc125c1a"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    },
+    {
+      "job": "2192632",
+      "id": "linear-p256-ras-001",
+      "ranks": 256,
+      "method": "ras",
+      "phase": "linear",
+      "native_state": "FAILED",
+      "native_exits": [
+        10001,
+        1
+      ],
+      "accepted": false,
+      "classification": "missing_or_mismatched_original_evidence",
+      "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+      "plan": {
+        "bytes": 52095,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+        "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/preparation.json",
+        "bytes": 58185,
+        "sha256": "28c63705e02099671740b11878400aeb314bd82324f5f74aa0b112e411a0f0f2"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-observation-2192632/native-20261120T125401398122Z.stdout",
+        "bytes": 4791,
+        "sha256": "a5210769885609b7bdf66b31d8ca53205d97075c08d138e06cd8948a4540bd59"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-observation-2192632/formal-final.json",
+        "bytes": 366,
+        "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+      }
+    },
+    {
+      "job": "2192669",
+      "id": "transient-p128-centerline-001",
+      "ranks": 128,
+      "method": "centerline",
+      "phase": "transient",
+      "native_state": "SUCCEEDED",
+      "native_exits": [
+        0,
+        0
+      ],
+      "accepted": true,
+      "classification": "accepted_requested_scope",
+      "error": null,
+      "plan": {
+        "bytes": 59977,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128-hand005-001/final-audit-plan.json",
+        "sha256": "55cb4a0a10968ecba93d607833d4903280b126abddf743ef23062c0bc36d0c92"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/preparation.json",
+        "bytes": 59524,
+        "sha256": "4d6e4ae4d456ede92f9905c74f005ddc1722a851465c0366c1bb565c4d91a0a5"
+      },
+      "native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/native-20261120T140519680743Z.stdout",
+        "bytes": 4314,
+        "sha256": "1fc00528a002c742972ab05c6bdfcadf4d59bcfadfb4acfc9194bccb0311cb73"
+      },
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/formal-final.json",
+        "bytes": 38034,
+        "sha256": "6e41486ffe3eed0adecd805389a6722afc308ddcb1cd00da062d3ce1f83a8cf2"
+      },
+      "batch": {
+        "bytes": 727669,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/formal-final-batch.json",
+        "sha256": "53c717c303b13a508d120539bb01e0b075bc6381c7b187716ebb79ec66981994"
+      },
+      "launch": {
+        "bytes": 1234666,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001/launch-evidence.json",
+        "sha256": "755a1a82f6ddda48273f990b1e78d435e3bfb64247877902e2a0b5c63f46181d"
+      },
+      "actual_observation_seconds": 2.0,
+      "rank_memory": {
+        "stages": {
+          "ready": {
+            "min_rank_hwm_bytes": 1088274432,
+            "max_rank_hwm_bytes": 1313013760,
+            "sum_rank_hwm_bytes": 157187260416
+          },
+          "complete": {
+            "min_rank_hwm_bytes": 2868498432,
+            "max_rank_hwm_bytes": 3242516480,
+            "sum_rank_hwm_bytes": 391827410944
+          }
+        },
+        "original_result": {
+          "bytes": 1426503,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001/result.json",
+          "sha256": "5477466c28fba34d7db9223519a075bbefca96c4d6cb853e2dc73d93b7092595"
+        },
+        "original_log": {
+          "bytes": 94377,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001/solve.log",
+          "sha256": "44156ad88df0ac2342cda7a5f0c24edb9cde47a4305536f6318bd768a421a0cc"
+        },
+        "scope": "Process-lifetime RSS high-water marks at ready and complete. The sum combines individual maxima."
+      }
+    }
+  ],
+  "groups": [
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled_rc_graph",
+      "method": "centerline",
+      "phase": "linear",
+      "runtime_observation_seconds": 2.0,
+      "complete_phase_distributions": {
+        "128": {
+          "n": 3,
+          "median_seconds": 280.436370222,
+          "min_seconds": 257.247860852,
+          "max_seconds": 388.173848283
+        },
+        "256": {
+          "n": 1,
+          "median_seconds": 142.113041684,
+          "min_seconds": 142.113041684,
+          "max_seconds": 142.113041684
+        }
+      },
+      "pairwise": [
+        {
+          "P128_run": "linear-p128-centerline-002",
+          "P256_run": "linear-p256-centerline-001",
+          "policy_time_ratio": 2.7314442339932206,
+          "same_geometry_and_counts_time_ratio": 2.7314442339932206,
+          "transfer_equality_up_to_renumbering": "unmeasured",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-centerline-003",
+          "P256_run": "linear-p256-centerline-001",
+          "policy_time_ratio": 1.9733331079182252,
+          "same_geometry_and_counts_time_ratio": 1.9733331079182252,
+          "transfer_equality_up_to_renumbering": "unmeasured",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-centerline-004",
+          "P256_run": "linear-p256-centerline-001",
+          "policy_time_ratio": 1.810163640181678,
+          "same_geometry_and_counts_time_ratio": 1.810163640181678,
+          "transfer_equality_up_to_renumbering": "unmeasured",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        }
+      ],
+      "P128_to_P256_time_ratio": 1.9733331079182252,
+      "parallel_efficiency": 0.9866665539591126,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "linear-p128-centerline-002",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-002",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 388.173848283,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-centerline-003",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-003",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 280.436370222,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-centerline-004",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-004",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 257.247860852,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-centerline-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 142.113041684,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled_rc_graph",
+      "method": "centerline",
+      "phase": "transient",
+      "runtime_observation_seconds": 2.0,
+      "complete_phase_distributions": {
+        "128": {
+          "n": 1,
+          "median_seconds": 4283.090000563,
+          "min_seconds": 4283.090000563,
+          "max_seconds": 4283.090000563
+        },
+        "256": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        }
+      },
+      "pairwise": [],
+      "P128_to_P256_time_ratio": null,
+      "parallel_efficiency": null,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "transient-p128-centerline-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 4283.090000563,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled_rc_graph",
+      "method": "hand",
+      "phase": "linear",
+      "runtime_observation_seconds": 2.0,
+      "complete_phase_distributions": {
+        "128": {
+          "n": 3,
+          "median_seconds": 200.158385789,
+          "min_seconds": 194.5124468,
+          "max_seconds": 216.440734468
+        },
+        "256": {
+          "n": 1,
+          "median_seconds": 98.264773368,
+          "min_seconds": 98.264773368,
+          "max_seconds": 98.264773368
+        }
+      },
+      "pairwise": [
+        {
+          "P128_run": "linear-p128-hand-002",
+          "P256_run": "linear-p256-hand-001",
+          "policy_time_ratio": 2.0369291957699844,
+          "same_geometry_and_counts_time_ratio": 2.0369291957699844,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-hand-003",
+          "P256_run": "linear-p256-hand-001",
+          "policy_time_ratio": 2.2026279311451002,
+          "same_geometry_and_counts_time_ratio": 2.2026279311451002,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-hand-005",
+          "P256_run": "linear-p256-hand-001",
+          "policy_time_ratio": 1.9794728073259173,
+          "same_geometry_and_counts_time_ratio": 1.9794728073259173,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        }
+      ],
+      "P128_to_P256_time_ratio": 2.0369291957699844,
+      "parallel_efficiency": 1.0184645978849922,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "linear-p128-hand-002",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-002",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362970,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.21091888430858333
+          },
+          "accepted_phase_seconds": 200.158385789,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-hand-003",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-003",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362970,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.21091888430858333
+          },
+          "accepted_phase_seconds": 216.440734468,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-hand-005",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-005",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362970,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.21091888430858333
+          },
+          "accepted_phase_seconds": 194.5124468,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-hand-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-001",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362964,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.16746102929098955
+          },
+          "accepted_phase_seconds": 98.264773368,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    }
+  ],
+  "scope": "The input lists completed jobs. Each time uses the selected execution from its own final. Window lengths come from original launcher records. Pairing uses the formal scaling design."
+}

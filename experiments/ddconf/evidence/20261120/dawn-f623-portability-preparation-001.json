@@ -1,0 +1,1221 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_dawn_f623_independent_portability_preparation",
+  "status": "fresh_compilation_passed_native_candidates_previewed_only",
+  "actual_MPI_execution": false,
+  "actual_Dawn_PDE_validated": false,
+  "jobs_submitted": [],
+  "scope": "Dawn isolated sparse 4c source/f623 compilation and current login loader identity only; four native Slurm dry-run candidates for later review.",
+  "metadata": {
+    "schema_version": 1,
+    "kind": "ns_exo_dawn_f623_portability_preparation",
+    "compiled_only": true,
+    "actual_MPI_or_PDE_execution": false,
+    "scheduler_jobs_submitted": [],
+    "source": {
+      "commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "branch": "codex/ddconf-stabmetric-dawn-20261120",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "application_binary": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/ns_fem",
+      "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/ns_fem",
+      "bytes": 650776,
+      "sha256": "975d48bb3956bcfaa5cadf18c1821e5e36c34f7c74976743982d3471160e7f98",
+      "matches_receipt": true
+    },
+    "probe_binaries": {
+      "new": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+        "bytes": 671832,
+        "sha256": "45c7fd0e5fd683cd5ba28ed5ec8ed167068f09244b33f2eff23a2a8efa1045bc"
+      },
+      "legacy": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-legacy",
+        "bytes": 668128,
+        "sha256": "b457725facb17824cb2ba9343c7ea2539293f48e062a5b5fdf41d36f9aec8eb4"
+      }
+    },
+    "current_receipt_checks": [
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/ns_fem",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/ns_fem",
+        "bytes": 650776,
+        "sha256": "975d48bb3956bcfaa5cadf18c1821e5e36c34f7c74976743982d3471160e7f98",
+        "matches_receipt": true
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+        "bytes": 671832,
+        "sha256": "45c7fd0e5fd683cd5ba28ed5ec8ed167068f09244b33f2eff23a2a8efa1045bc",
+        "matches_receipt": true
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-legacy",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-legacy",
+        "bytes": 668128,
+        "sha256": "b457725facb17824cb2ba9343c7ea2539293f48e062a5b5fdf41d36f9aec8eb4",
+        "matches_receipt": true
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/petscconf.h",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/petscconf.h",
+        "bytes": 9009,
+        "sha256": "5a42fd2fd928a88cb7cbcb915de021671a5c033f817c8b59e68574034f661f48",
+        "matches_receipt": true
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+        "bytes": 16309,
+        "sha256": "e9a3865c6d80b6ebe102dfdcabe9f089be306ec167bd0361bafd4ffbe6720a97",
+        "matches_receipt": true
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+        "bytes": 38905248,
+        "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+        "matches_receipt": true
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+        "bytes": 38905248,
+        "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+        "matches_receipt": true
+      }
+    ],
+    "current_login_ldd": {
+      "exit": 0,
+      "stdout": "\tlinux-vdso.so.1 =>  (0x00007ffdc438b000)\n\tlibpetsc.so.3.025 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025 (0x00002b7352bed000)\n\tlibHYPRE-3.1.0.so => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libHYPRE-3.1.0.so (0x00002b735502d000)\n\tlibpthread.so.0 => /lib64/libpthread.so.0 (0x00002b73556fc000)\n\tlibscalapack.so.2.2 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscalapack.so.2.2 (0x00002b7355918000)\n\tlibp4est.so.4 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libp4est.so.4 (0x00002b7352a1f000)\n\tlibsc.so.4 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libsc.so.4 (0x00002b7352b09000)\n\tlibparmmg.so.1 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmmg.so.1 (0x00002b7355fe9000)\n\tlibmmg.so.5 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg.so.5 (0x00002b73560bd000)\n\tlibmmg3d.so.5 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg3d.so.5 (0x00002b735627d000)\n\tlibptesmumps.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptesmumps.so.7.0 (0x00002b7352b51000)\n\tlibptscotchparmetisv3.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotchparmetisv3.so.7.0 (0x00002b7352b5a000)\n\tlibptscotch.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotch.so.7.0 (0x00002b7352b61000)\n\tlibptscotcherr.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotcherr.so.7.0 (0x00002b7352bb7000)\n\tlibesmumps.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libesmumps.so.7.0 (0x00002b7352bbc000)\n\tlibscotch.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotch.so.7.0 (0x00002b7356399000)\n\tlibscotcherr.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherr.so.7.0 (0x00002b7352bc6000)\n\tlibexodus.so.2 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libexodus.so.2 (0x00002b735643a000)\n\tlibnetcdf.so.19 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libnetcdf.so.19 (0x00002b73564ac000)\n\tlibhdf5_hl.so.310 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5_hl.so.310 (0x00002b73567f9000)\n\tlibhdf5.so.310 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5.so.310 (0x00002b735681e000)\n\tlibparmetis.so => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmetis.so (0x00002b7356d84000)\n\tlibmetis.so => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmetis.so (0x00002b7356dce000)\n\tlibz.so.1 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libz.so.1 (0x00002b7356e3b000)\n\tlibX11.so.6 => /lib64/libX11.so.6 (0x00002b7356e59000)\n\tlibdl.so.2 => /lib64/libdl.so.2 (0x00002b7357197000)\n\tlibmpifort.so.12 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpifort.so.12 (0x00002b735739b000)\n\tlibmpi.so.12 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12 (0x00002b735746e000)\n\tlibgfortran.so.5 => /lib64/libgfortran.so.5 (0x00002b7357a6f000)\n\tlibm.so.6 => /lib64/libm.so.6 (0x00002b7357d1d000)\n\tlibgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x00002b735801f000)\n\tlibquadmath.so.0 => /lib64/libquadmath.so.0 (0x00002b7358235000)\n\tlibstdc++.so.6 => /lib64/libstdc++.so.6 (0x00002b7358471000)\n\tlibjansson.so.4 => /lib64/libjansson.so.4 (0x00002b7358779000)\n\tlibmpicxx.so.12 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpicxx.so.12 (0x00002b7358986000)\n\tlibc.so.6 => /lib64/libc.so.6 (0x00002b73589a9000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00002b73529c9000)\n\tlibudev.so.1 => /lib64/libudev.so.1 (0x00002b7358d76000)\n\tlibrt.so.1 => /lib64/librt.so.1 (0x00002b7358f8c000)\n\tlibscotcherrexit.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherrexit.so.7.0 (0x00002b7352bd3000)\n\tlibbz2.so.1 => /lib64/libbz2.so.1 (0x00002b7359194000)\n\tliblzma.so.5 => /lib64/liblzma.so.5 (0x00002b73593a4000)\n\tlibcurl.so.4 => /lib64/libcurl.so.4 (0x00002b73595ca000)\n\tlibxcb.so.1 => /lib64/libxcb.so.1 (0x00002b7359834000)\n\tlibcap.so.2 => /lib64/libcap.so.2 (0x00002b7359a5c000)\n\tlibdw.so.1 => /lib64/libdw.so.1 (0x00002b7359c61000)\n\tlibidn.so.11 => /lib64/libidn.so.11 (0x00002b7359ea8000)\n\tlibssh2.so.1 => /lib64/libssh2.so.1 (0x00002b735a0db000)\n\tlibssl3.so => /lib64/libssl3.so (0x00002b735a308000)\n\tlibsmime3.so => /lib64/libsmime3.so (0x00002b735a55a000)\n\tlibnss3.so => /lib64/libnss3.so (0x00002b735a781000)\n\tlibnssutil3.so => /lib64/libnssutil3.so (0x00002b735aaae000)\n\tlibplds4.so => /lib64/libplds4.so (0x00002b735acdd000)\n\tlibplc4.so => /lib64/libplc4.so (0x00002b735aee1000)\n\tlibnspr4.so => /lib64/libnspr4.so (0x00002b735b0e6000)\n\tlibgssapi_krb5.so.2 => /lib64/libgssapi_krb5.so.2 (0x00002b735b324000)\n\tlibkrb5.so.3 => /lib64/libkrb5.so.3 (0x00002b735b571000)\n\tlibk5crypto.so.3 => /lib64/libk5crypto.so.3 (0x00002b735b85a000)\n\tlibcom_err.so.2 => /lib64/libcom_err.so.2 (0x00002b735ba8d000)\n\tliblber-2.4.so.2 => /lib64/liblber-2.4.so.2 (0x00002b735bc91000)\n\tlibldap-2.4.so.2 => /lib64/libldap-2.4.so.2 (0x00002b735bea0000)\n\tlibXau.so.6 => /lib64/libXau.so.6 (0x00002b735c0f5000)\n\tlibattr.so.1 => /lib64/libattr.so.1 (0x00002b735c2f9000)\n\tlibelf.so.1 => /lib64/libelf.so.1 (0x00002b735c4fe000)\n\tlibssl.so.10 => /lib64/libssl.so.10 (0x00002b735c716000)\n\tlibcrypto.so.10 => /lib64/libcrypto.so.10 (0x00002b735c988000)\n\tlibkrb5support.so.0 => /lib64/libkrb5support.so.0 (0x00002b735cdeb000)\n\tlibkeyutils.so.1 => /lib64/libkeyutils.so.1 (0x00002b735cffb000)\n\tlibresolv.so.2 => /lib64/libresolv.so.2 (0x00002b735d1ff000)\n\tlibsasl2.so.3 => /lib64/libsasl2.so.3 (0x00002b735d418000)\n\tlibselinux.so.1 => /lib64/libselinux.so.1 (0x00002b735d635000)\n\tlibcrypt.so.1 => /lib64/libcrypt.so.1 (0x00002b735d85c000)\n\tlibpcre.so.1 => /lib64/libpcre.so.1 (0x00002b735da93000)\n\tlibfreebl3.so => /lib64/libfreebl3.so (0x00002b735dcf5000)\n",
+      "stderr": "",
+      "libraries": [
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+          "bytes": 38905248,
+          "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libHYPRE-3.1.0.so",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libHYPRE-3.1.0.so",
+          "bytes": 7438328,
+          "sha256": "4ce467c7eda6ccf86c2f1efd0730c5ea1921988a8f25c2240561d484ff215b2c"
+        },
+        {
+          "path": "/lib64/libpthread.so.0",
+          "resolved_path": "/usr/lib64/libpthread-2.17.so",
+          "bytes": 141968,
+          "sha256": "8ceb70f25eafc6c145af7698a194c51c00cb1cc55f96711be0b2af07b154b7bc"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscalapack.so.2.2",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscalapack.so.2.2.3",
+          "bytes": 7002936,
+          "sha256": "d1ab983e448dea6cd39104b429b7f3161bf0b2a1e33dc3ecf945f3afced5c58e"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libp4est.so.4",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libp4est.so.4.0.0",
+          "bytes": 1018432,
+          "sha256": "7c3fb06f27fa6d03f2b24620682aa6ec401747aeb1a42d1dbc447a2ccae057bb"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libsc.so.4",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libsc.so.4.0.0",
+          "bytes": 313048,
+          "sha256": "0e1b0b43b15aaa1115ef7f48b54932170aa31cda732eaf3f1dfa932bea79e14d"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmmg.so.1",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmmg.so.1.5.0",
+          "bytes": 929096,
+          "sha256": "6909969aa7228cf22dfeb41d4fe5631f1f9e759d874d13166fb158005d23aa54"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg.so.5",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg.so.5.8.0",
+          "bytes": 1973776,
+          "sha256": "848685bcf9dc9264730ffecaa2045eedc032251b2f797c0a9c108d085e164a34"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg3d.so.5",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg3d.so.5.8.0",
+          "bytes": 1235024,
+          "sha256": "34d91bcdc3d9f6c3e06f07c435316191e0bed26d9cc8a353921b66ec7258f271"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptesmumps.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptesmumps.so.7.0.12",
+          "bytes": 34936,
+          "sha256": "fa8f510953f9e8d03558c195e6c2ae1be3b11cad7a18d91b6332ec0a1f7df938"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotchparmetisv3.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotchparmetisv3.so.7.0.12",
+          "bytes": 27856,
+          "sha256": "d16ec780a5f66a31c1e1eabd43868ce1aef75cfd3c5d55d77a3e72db7206bbb3"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotch.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotch.so.7.0.12",
+          "bytes": 378280,
+          "sha256": "b797427eff5c410a809ee6fc8f4e974ab2e00c3bcddbbf8f1bd62ef150f40c2e"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotcherr.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotcherr.so.7.0.12",
+          "bytes": 15864,
+          "sha256": "c9a3572d250e8d586332f7da8c6ec1fabd3d8b48445e732214da7a313320796f"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libesmumps.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libesmumps.so.7.0.12",
+          "bytes": 34936,
+          "sha256": "8fc766a9df90ffa46b7013bc164dddbb84651f8771e0ac528416a90d41e314ce"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotch.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotch.so.7.0.12",
+          "bytes": 736704,
+          "sha256": "e2ed7c3bd5ceac34088b1149249a28ee74f0f89585109108a84bba12cb7e7280"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherr.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherr.so.7.0.12",
+          "bytes": 15864,
+          "sha256": "f34c5e18d73d2909fad48837e9b3fef84e78edcba51ed98e15b225ce2a1ef52f"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libexodus.so.2",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libexodus.so.2.0",
+          "bytes": 505712,
+          "sha256": "1f01234b01cc7a0660296592256543b6e0afdf787d3b5d79eb65fda6575c539a"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libnetcdf.so.19",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libnetcdf.so.19.2.2",
+          "bytes": 3040080,
+          "sha256": "51cb5316edafd8b9d480c3ae42beabbb8973ac02867bb45b2d7fa1bd1c218803"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5_hl.so.310",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5_hl.so.310.0.6",
+          "bytes": 161040,
+          "sha256": "ef7d68eb77793028433d61d422c62c18341531dae33dc7f2beef99d70c015569"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5.so.310",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5.so.310.5.1",
+          "bytes": 6297024,
+          "sha256": "ca3aaf3506a17ca3214c1fd8a1d1fd169ad76024ffec0d28f698a59ed055a9e3"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmetis.so",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmetis.so",
+          "bytes": 318672,
+          "sha256": "ba84c040c69abd03156ebbbce10c0928a9f2a24fb9fe1437afe090e0eb700d99"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmetis.so",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmetis.so",
+          "bytes": 482688,
+          "sha256": "0d66f8b92b0f980d569f001e106c4131a40873b0c42bd8695b1280ee1dabb224"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libz.so.1",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libz.so.1.3.2",
+          "bytes": 125616,
+          "sha256": "40aed0e064bd01a888ee3209798c155d60ceddb9c99e274ba2fe06866fbe79fe"
+        },
+        {
+          "path": "/lib64/libX11.so.6",
+          "resolved_path": "/usr/lib64/libX11.so.6.3.0",
+          "bytes": 1318800,
+          "sha256": "ebffe8b53272f0e95d6b0faee2ffc1bdd2655a5263a750f7aaf3bb54d271eacc"
+        },
+        {
+          "path": "/lib64/libdl.so.2",
+          "resolved_path": "/usr/lib64/libdl-2.17.so",
+          "bytes": 19288,
+          "sha256": "7615c73d81a114b8090b5c1b5d977a347ac27c8cbfecab12a5ed6d63add292d2"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpifort.so.12",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpifort.so.12.6.1",
+          "bytes": 1135704,
+          "sha256": "eea46b966df7541434bc92affe563782ab7629f96cf80ab1fb5e28c1e998c244"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12.6.1",
+          "bytes": 6386304,
+          "sha256": "f7b3016938562b61a8d73fcb489dfa82369786053273e5cd00aeed28bf7956ed"
+        },
+        {
+          "path": "/lib64/libgfortran.so.5",
+          "resolved_path": "/usr/lib64/libgfortran.so.5",
+          "bytes": 9106320,
+          "sha256": "f0bb91a27da6049095bfb8c371365bf755809b24d1892ee8ef18c5e35750d30b"
+        },
+        {
+          "path": "/lib64/libm.so.6",
+          "resolved_path": "/usr/lib64/libm-2.17.so",
+          "bytes": 1137016,
+          "sha256": "c145cd5bbdb587de8fc8c10fee1708a4e0a9d71fde4231ffb205ee63e54b0be9"
+        },
+        {
+          "path": "/lib64/libgcc_s.so.1",
+          "resolved_path": "/usr/lib64/libgcc_s-4.8.5-20150702.so.1",
+          "bytes": 88720,
+          "sha256": "8f148d8b7ed050f93064fafca6df434706844cf8346d5feed8ecce8c67f39c68"
+        },
+        {
+          "path": "/lib64/libquadmath.so.0",
+          "resolved_path": "/usr/lib64/libquadmath.so.0.0.0",
+          "bytes": 244904,
+          "sha256": "96973f995bad4e4b80eaa188b7bac60bd0df44b22ee67bd046b3aa4ecb9e34fd"
+        },
+        {
+          "path": "/lib64/libstdc++.so.6",
+          "resolved_path": "/usr/lib64/libstdc++.so.6.0.19",
+          "bytes": 995840,
+          "sha256": "96a194736910635516c40193128d2df2d7b3c3753456cde40d8b9d4d12684752"
+        },
+        {
+          "path": "/lib64/libjansson.so.4",
+          "resolved_path": "/usr/lib64/libjansson.so.4.10.0",
+          "bytes": 53944,
+          "sha256": "e481c85d8b5ed451a1c37ad1a8ff6de22f29ca7cb798095dd63db148a077bb36"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpicxx.so.12",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpicxx.so.12.6.1",
+          "bytes": 185232,
+          "sha256": "178fc569e7869011656ad404ef055991447d18e0c279b39bfad43aca2ea595af"
+        },
+        {
+          "path": "/lib64/libc.so.6",
+          "resolved_path": "/usr/lib64/libc-2.17.so",
+          "bytes": 2151672,
+          "sha256": "4435bc11c2c803c8296ad1756960bea2d05f7d1a2d6dd53b67c287f22165e2e4"
+        },
+        {
+          "path": "/lib64/libudev.so.1",
+          "resolved_path": "/usr/lib64/libudev.so.1.6.2",
+          "bytes": 91256,
+          "sha256": "67af80cc9e939d4d4919c79d20d482b66bdcd97ea688b3fbd83898c087fbcb3f"
+        },
+        {
+          "path": "/lib64/librt.so.1",
+          "resolved_path": "/usr/lib64/librt-2.17.so",
+          "bytes": 43776,
+          "sha256": "78a3de2821384c30d93800b984e3e07a7731ce271f6c8460210fc66c30965624"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherrexit.so.7.0",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherrexit.so.7.0.12",
+          "bytes": 15912,
+          "sha256": "8d0a06d5ced1dcf8d655f8bad422949b722de8e6e98cecb629ef0097b69f79e5"
+        },
+        {
+          "path": "/lib64/libbz2.so.1",
+          "resolved_path": "/usr/lib64/libbz2.so.1.0.6",
+          "bytes": 68192,
+          "sha256": "a273e5044bbdaedf9c361c080e5d0005bba17465036f4418546abb30e93cb444"
+        },
+        {
+          "path": "/lib64/liblzma.so.5",
+          "resolved_path": "/usr/lib64/liblzma.so.5.2.2",
+          "bytes": 157424,
+          "sha256": "07b5b5c829d1fb5bbad691feb288fd6e21ca19ade31c275f9d47546331e475c9"
+        },
+        {
+          "path": "/lib64/libcurl.so.4",
+          "resolved_path": "/usr/lib64/libcurl.so.4.3.0",
+          "bytes": 439280,
+          "sha256": "602541fbec93d5c9c46a61db978acf2ecbd9257bbfd3761b4c0527707ed4342a"
+        },
+        {
+          "path": "/lib64/libxcb.so.1",
+          "resolved_path": "/usr/lib64/libxcb.so.1.1.0",
+          "bytes": 165976,
+          "sha256": "65da195c19ff068356590e906f59ec4f98c6f4254080dd0a365b362397dd121a"
+        },
+        {
+          "path": "/lib64/libcap.so.2",
+          "resolved_path": "/usr/lib64/libcap.so.2.22",
+          "bytes": 20032,
+          "sha256": "3701eb02a4cfd53e6db82337bed173e01c479ff17fc6ed68572b6a5d7d9abd94"
+        },
+        {
+          "path": "/lib64/libdw.so.1",
+          "resolved_path": "/usr/lib64/libdw-0.170.so",
+          "bytes": 297360,
+          "sha256": "6f27287d68befd5914676fe16d42166f487df2ce5772b5f52e3c8a351ac21e1e"
+        },
+        {
+          "path": "/lib64/libidn.so.11",
+          "resolved_path": "/usr/lib64/libidn.so.11.6.11",
+          "bytes": 208920,
+          "sha256": "97d26f255985fabb0b6fc2413db755881ef8197ae6131b02b774bccde5def819"
+        },
+        {
+          "path": "/lib64/libssh2.so.1",
+          "resolved_path": "/usr/lib64/libssh2.so.1.0.1",
+          "bytes": 186704,
+          "sha256": "1408df5af4fc4e23c3bd88b4840be8bdc6668b02ea63c5178bea42addeec1b09"
+        },
+        {
+          "path": "/lib64/libssl3.so",
+          "resolved_path": "/usr/lib64/libssl3.so",
+          "bytes": 340976,
+          "sha256": "018b1104188a02d6b7d2c5395bc4b7a4188c6d1595f7c743f672b20922acee59"
+        },
+        {
+          "path": "/lib64/libsmime3.so",
+          "resolved_path": "/usr/lib64/libsmime3.so",
+          "bytes": 164288,
+          "sha256": "873ee0d73f360014f8ce721a95a8c33b33eec3cbc47acadedb2c67dfcab074d3"
+        },
+        {
+          "path": "/lib64/libnss3.so",
+          "resolved_path": "/usr/lib64/libnss3.so",
+          "bytes": 1249536,
+          "sha256": "4a59c9194bb522bf6aecb3fb4c45d9952faa73cb272c6d722ece948e45e8825a"
+        },
+        {
+          "path": "/lib64/libnssutil3.so",
+          "resolved_path": "/usr/lib64/libnssutil3.so",
+          "bytes": 194944,
+          "sha256": "8e77ce5ae85212caa141459d8694905c065862dd4b25d5910cb887c40a105121"
+        },
+        {
+          "path": "/lib64/libplds4.so",
+          "resolved_path": "/usr/lib64/libplds4.so",
+          "bytes": 15800,
+          "sha256": "af701b7c9ffd12bb20bea04fde6d121156beb5f68ff9909017d93d1dca2cd3c6"
+        },
+        {
+          "path": "/lib64/libplc4.so",
+          "resolved_path": "/usr/lib64/libplc4.so",
+          "bytes": 20096,
+          "sha256": "ebe8c18263661b202e136f084f2481fa412e8817daac9ab6cd46b20b4c0c100e"
+        },
+        {
+          "path": "/lib64/libnspr4.so",
+          "resolved_path": "/usr/lib64/libnspr4.so",
+          "bytes": 251832,
+          "sha256": "7e67eda42f26ece36e911bc3fae70534dc6565ac5d6bd8cc9380f523dc652beb"
+        },
+        {
+          "path": "/lib64/libgssapi_krb5.so.2",
+          "resolved_path": "/usr/lib64/libgssapi_krb5.so.2.2",
+          "bytes": 320720,
+          "sha256": "497db0c6049bd447c873af5e262950d544adf23b1812c85457d836225f147582"
+        },
+        {
+          "path": "/lib64/libkrb5.so.3",
+          "resolved_path": "/usr/lib64/libkrb5.so.3.3",
+          "bytes": 967776,
+          "sha256": "fcafa2202eb41916a526c8f4b07df4f389c2ca2d55f1684f77006fad56433742"
+        },
+        {
+          "path": "/lib64/libk5crypto.so.3",
+          "resolved_path": "/usr/lib64/libk5crypto.so.3.1",
+          "bytes": 210784,
+          "sha256": "b1f99d5c69d39204a197d12b6e647068b38373982ee39f77be19aec82ee65787"
+        },
+        {
+          "path": "/lib64/libcom_err.so.2",
+          "resolved_path": "/usr/lib64/libcom_err.so.2.1",
+          "bytes": 15920,
+          "sha256": "1a08462f5486e4b01a4f187319911f91575c68788cf38355a18c5fc57f62138a"
+        },
+        {
+          "path": "/lib64/liblber-2.4.so.2",
+          "resolved_path": "/usr/lib64/liblber-2.4.so.2.10.7",
+          "bytes": 61952,
+          "sha256": "4a8c50ba85e469d1ca02e6cae29e2f172c4f5377d69ece6bd1cf2f336a227480"
+        },
+        {
+          "path": "/lib64/libldap-2.4.so.2",
+          "resolved_path": "/usr/lib64/libldap-2.4.so.2.10.7",
+          "bytes": 352624,
+          "sha256": "b13721590532cbe31d2a77b4dda9fbea22b4fb92af2d4a1f48e417de3fb2c75e"
+        },
+        {
+          "path": "/lib64/libXau.so.6",
+          "resolved_path": "/usr/lib64/libXau.so.6.0.0",
+          "bytes": 15512,
+          "sha256": "00ec42febc4b63c541af0aed0e16b4f9624fc50fc590964c5c9897e3870f91fd"
+        },
+        {
+          "path": "/lib64/libattr.so.1",
+          "resolved_path": "/usr/lib64/libattr.so.1.1.0",
+          "bytes": 19896,
+          "sha256": "4f2a9577c629caa375cb17fd9d3d871267be2da5d633a5e969e05e7134199310"
+        },
+        {
+          "path": "/lib64/libelf.so.1",
+          "resolved_path": "/usr/lib64/libelf-0.170.so",
+          "bytes": 99944,
+          "sha256": "100ddb4fd3760555aee0cde53fc64d1898a9c8657fbfbf30eb14d039b72a95c7"
+        },
+        {
+          "path": "/lib64/libssl.so.10",
+          "resolved_path": "/usr/lib64/libssl.so.1.0.2k",
+          "bytes": 470328,
+          "sha256": "cd1d62209c3e14cd9809d76cc446fdf54c2a272f4e9cba24278a38e72254931b"
+        },
+        {
+          "path": "/lib64/libcrypto.so.10",
+          "resolved_path": "/usr/lib64/libcrypto.so.1.0.2k",
+          "bytes": 2521224,
+          "sha256": "d35709949512911dc2ca995154e7e05f4c37cbe722655cbb2bc0106475dd404f"
+        },
+        {
+          "path": "/lib64/libkrb5support.so.0",
+          "resolved_path": "/usr/lib64/libkrb5support.so.0.1",
+          "bytes": 67104,
+          "sha256": "d0bcff84b227e7cc1eefcee71e1dc5aaabf5cf5802c0595458b6c1b5867eac73"
+        },
+        {
+          "path": "/lib64/libkeyutils.so.1",
+          "resolved_path": "/usr/lib64/libkeyutils.so.1.5",
+          "bytes": 15688,
+          "sha256": "dfe70bd63f57aa3fc805f88ffb04b9440794faacbf7cffd080fc68984d25f3fb"
+        },
+        {
+          "path": "/lib64/libresolv.so.2",
+          "resolved_path": "/usr/lib64/libresolv-2.17.so",
+          "bytes": 105824,
+          "sha256": "2697ed9963c92a577007dca60e4591f01c39014d5b9890c47754bdec9136a25f"
+        },
+        {
+          "path": "/lib64/libsasl2.so.3",
+          "resolved_path": "/usr/lib64/libsasl2.so.3.0.0",
+          "bytes": 121320,
+          "sha256": "05adbfb20116d4722067f235b12812a3f9db60191f2822f5ea5476c19a4b8a3a"
+        },
+        {
+          "path": "/lib64/libselinux.so.1",
+          "resolved_path": "/usr/lib64/libselinux.so.1",
+          "bytes": 155784,
+          "sha256": "8db37e25fa2bbddd1be359d29b760537390194c1d18ba9bad6ff0f1383626dfe"
+        },
+        {
+          "path": "/lib64/libcrypt.so.1",
+          "resolved_path": "/usr/lib64/libcrypt-2.17.so",
+          "bytes": 40664,
+          "sha256": "fa29afa9050e9384e7e9e2aa36e069a6fb7aebab4e74abd0e4e2211666d39951"
+        },
+        {
+          "path": "/lib64/libpcre.so.1",
+          "resolved_path": "/usr/lib64/libpcre.so.1.2.0",
+          "bytes": 402384,
+          "sha256": "9513aab50d64bb4655550e1ba0c62fbcf6e7cbe0d64cba0814224d2631a85027"
+        },
+        {
+          "path": "/lib64/libfreebl3.so",
+          "resolved_path": "/usr/lib64/libfreebl3.so",
+          "bytes": 11448,
+          "sha256": "246093305d16d6e4de676c33f7e1cc4fd0402c94408cb7ea8502827eda332bfb"
+        }
+      ]
+    },
+    "PETSC_DIR": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc",
+    "PETSC_ARCH": "arch-linux-c-release-plex",
+    "python": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python",
+      "version": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]"
+    },
+    "mpi_metadata_only": [
+      {
+        "argv": [
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/bin/mpicxx",
+          "-show"
+        ],
+        "exit": 0,
+        "stdout": "g++ -Wno-psabi -Wno-lto-type-mismatch -O3 -std=gnu++20 -fPIC -I/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include -L/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib -lmpicxx -Wl,-rpath -Wl,/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib -Wl,--enable-new-dtags -lmpi\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/bin/mpiexec",
+          "--version"
+        ],
+        "exit": 0,
+        "stdout": "HYDRA build details:\n    Version:                                 5.0.1\n    Release Date:                            Fri Apr 10 09:45:31 AM CDT 2026\n    CC:                              gcc   -fPIC -Wno-lto-type-mismatch -Wno-stringop-overflow -O3     \n    Configure options:                       '--disable-option-checking' '--prefix=/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex' 'MAKE=/public/software/compiler/devtoolset-11/root/usr/bin/make' '--libdir=/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/lib' 'CC=gcc' 'CFLAGS=-fPIC -Wno-lto-type-mismatch -Wno-stringop-overflow -O3 ' 'AR=/public/software/compiler/devtoolset-11/root/usr/bin/ar' 'ARFLAGS=cr' 'CXX=g++' 'CXXFLAGS=-Wno-psabi -Wno-lto-type-mismatch -O3 -std=gnu++20 -fPIC ' 'FFLAGS=-fPIC -ffree-line-length-none -ffree-line-length-0 -Wno-lto-type-mismatch -O3 -fallow-argument-mismatch ' 'FC=gfortran' 'F77=gfortran' 'FCFLAGS=-fPIC -ffree-line-length-none -ffree-line-length-0 -Wno-lto-type-mismatch -O3 -fallow-argument-mismatch ' '--enable-shared' '--with-pm=hydra' '--disable-java' '--with-hwloc=embedded' '--enable-fast=' '--with-device=ch3:nemesis' '--without-cuda' '--without-hip' '--without-ze' 'PYTHON=/work1/siat_crl_2/SHYX/SoftWare/miniconda3/envs/Default/bin/python3' '--disable-maintainer-mode' '--disable-dependency-tracking' '--cache-file=/dev/null' '--srcdir=.' 'LDFLAGS= ' 'LIBS= ' 'CPPFLAGS= -I/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/externalpackages/mpich-5.0.1/src/mpl/include -I/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/externalpackages/mpich-5.0.1/modules/json-c -I/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/externalpackages/mpich-5.0.1/modules/hwloc/include -D_REENTRANT -I/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/externalpackages/mpich-5.0.1/src/mpi/romio/include -I/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/externalpackages/mpich-5.0.1/src/pmi/include'\n    Process Manager:                         pmi\n    Launchers available:                     ssh rsh fork slurm ll lsf sge manual persist\n    Topology libraries available:            hwloc\n    Resource management kernels available:   user slurm ll lsf sge pbs cobalt\n    Demux engines available:                 poll select\n",
+        "stderr": ""
+      }
+    ],
+    "git_version": "git version 1.8.3.1",
+    "canonical_after": {
+      "head": "a913c2a89d3e18aaf521ad358b4587c86534b18d",
+      "status_porcelain": ""
+    },
+    "sparse_patterns": [
+      "/Makefile",
+      "/dawn-env.sh",
+      "/.gitignore",
+      "/.gitattributes",
+      "/README.md",
+      "/LICENSE",
+      "/src/",
+      "/config/",
+      "/experiments/",
+      "/verify/",
+      "/doc/",
+      "/cases/",
+      "/geometry/y30/",
+      "/geometry/generators/",
+      "/tools/"
+    ],
+    "materialized_tracked_files": 297,
+    "materialized_tracked_bytes": 4071275,
+    "largest_materialized_tracked": {
+      "path": "experiments/ddconf/evidence/20261119/szcs-e3-v6-synthetic-np4-r3-sm-audit.json",
+      "bytes": 367668,
+      "symlink": false
+    },
+    "patient_materialized": false,
+    "initial_probe_import_failure": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/probe-build-001.log",
+      "cause": "Initial sparse checkout omitted tools/exodus_netcdf.py imported by input_audit. Small tools source was materialized; code/source/FEM unchanged.",
+      "preserved": true
+    },
+    "candidate_batch": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/batch-plan.json",
+      "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/batch-plan.json",
+      "bytes": 14724,
+      "sha256": "d03b5e0dd0cd42566faf38fee0ed158d9f1b9b8a51d192e644bda741c92015da"
+    },
+    "scope": "Source compilation and login loader fingerprint evidence; four native --dry-run candidates only, no actual rank bindings or compute-node results."
+  },
+  "application_build": {
+    "kind": "ns_fem_build",
+    "passed": true,
+    "build_id": "20261119T214645.965324Z-44826",
+    "source": {
+      "commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "branch": "codex/ddconf-stabmetric-dawn-20261120",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "source_files": {
+      "sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "files": [
+        {
+          "path": "Makefile",
+          "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7",
+          "bytes": 1539
+        },
+        {
+          "path": "config/petsc/commit.txt",
+          "sha256": "6e64632a8f52e57f340e9c178e04603849e5e7f97b738be3af8aa0d855b66eaa",
+          "bytes": 41
+        },
+        {
+          "path": "config/petsc/configure-options.txt",
+          "sha256": "304b0bfbfc1244763d953af795fe90d79df52024ecab25315ebbb029d2473322",
+          "bytes": 2371
+        },
+        {
+          "path": "config/petsc/source-status.txt",
+          "sha256": "5ce3449f5310191724cdd885c755c601103d16a676da502f9ac22b19f5acc55e",
+          "bytes": 271
+        },
+        {
+          "path": "config/petsc/source.patch",
+          "sha256": "ad61acff521a539aea9f84cf0d46b8761c04602c74e1caa0ce003ad8a92dcea5",
+          "bytes": 34178
+        },
+        {
+          "path": "src/common/bc_config.cxx",
+          "sha256": "8a7a1b7b033f5d9651cf585d7c710a0fbe7a70f2f2a844fd8a1f7bcffd980fb3",
+          "bytes": 13379
+        },
+        {
+          "path": "src/common/bc_config.hxx",
+          "sha256": "7fb90dc0902b6bbe195c7b89cecb40ca37e7f227f5ddb009b90e42ca31c78ea2",
+          "bytes": 1039
+        },
+        {
+          "path": "src/common/bc_data.cxx",
+          "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348",
+          "bytes": 30508
+        },
+        {
+          "path": "src/common/bc_data.hxx",
+          "sha256": "704b6c801b639c0e1da1530d8ea9b72814de2d3666fac1baa6cff7b45b1bb654",
+          "bytes": 2840
+        },
+        {
+          "path": "src/common/mesh_serial.cxx",
+          "sha256": "4201f0855b057b91a27520a30f9ac20423cb2840b0236a3298132201089382bf",
+          "bytes": 5408
+        },
+        {
+          "path": "src/common/mesh_serial.hxx",
+          "sha256": "34f217c4757f4687fdc370b5c61da0f372a9c47abc663a5530433222b068a4a3",
+          "bytes": 89
+        },
+        {
+          "path": "src/common/solver_options.cxx",
+          "sha256": "03c680c522f39dfc46136baf1135ba3198f21180f122c5f9b0fa4a8eae6c52bf",
+          "bytes": 5108
+        },
+        {
+          "path": "src/common/solver_options.hxx",
+          "sha256": "cc0f4cdb06d995651fb89b78cbf83a06b5f05f97c482645824170042508b584d",
+          "bytes": 138
+        },
+        {
+          "path": "src/fem/centerline_pc.cxx",
+          "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c",
+          "bytes": 59730
+        },
+        {
+          "path": "src/fem/centerline_pc.hxx",
+          "sha256": "53a97e8fd2c9ea8d0c05ab4bf4dbdee9df0c297617561d625bf1c576cfa2d61a",
+          "bytes": 1509
+        },
+        {
+          "path": "src/fem/mesh_transfer.cxx",
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8",
+          "bytes": 18319
+        },
+        {
+          "path": "src/fem/mesh_transfer.hxx",
+          "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea",
+          "bytes": 356
+        },
+        {
+          "path": "src/fem/mesh_transfer_remote.cxx",
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16",
+          "bytes": 14330
+        },
+        {
+          "path": "src/fem/mesh_transfer_remote.hxx",
+          "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480",
+          "bytes": 1103
+        },
+        {
+          "path": "src/fem/ns_exo_overlap_test.cxx",
+          "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+          "bytes": 238205
+        },
+        {
+          "path": "src/fvm/ns_exo.cxx",
+          "sha256": "78680b0e3c3ea1ba778ce4bfa04b80f285bc7b3b182a7fded27247af86f46158",
+          "bytes": 74140
+        }
+      ]
+    },
+    "dependencies": {
+      "ldd": {
+        "argv": [
+          "ldd",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/ns_fem"
+        ],
+        "returncode": 0,
+        "output": "\tlinux-vdso.so.1 =>  (0x00007ffc57f20000)\n\tlibpetsc.so.3.025 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025 (0x00002b8aef053000)\n\tlibHYPRE-3.1.0.so => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libHYPRE-3.1.0.so (0x00002b8af1493000)\n\tlibpthread.so.0 => /lib64/libpthread.so.0 (0x00002b8af1b62000)\n\tlibscalapack.so.2.2 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscalapack.so.2.2 (0x00002b8af1d7e000)\n\tlibp4est.so.4 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libp4est.so.4 (0x00002b8aeee85000)\n\tlibsc.so.4 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libsc.so.4 (0x00002b8aeef6f000)\n\tlibparmmg.so.1 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmmg.so.1 (0x00002b8af244f000)\n\tlibmmg.so.5 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg.so.5 (0x00002b8af2523000)\n\tlibmmg3d.so.5 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmmg3d.so.5 (0x00002b8af26e3000)\n\tlibptesmumps.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptesmumps.so.7.0 (0x00002b8aeefb7000)\n\tlibptscotchparmetisv3.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotchparmetisv3.so.7.0 (0x00002b8aeefc0000)\n\tlibptscotch.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotch.so.7.0 (0x00002b8aeefc7000)\n\tlibptscotcherr.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libptscotcherr.so.7.0 (0x00002b8aef01d000)\n\tlibesmumps.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libesmumps.so.7.0 (0x00002b8aef022000)\n\tlibscotch.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotch.so.7.0 (0x00002b8af27ff000)\n\tlibscotcherr.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherr.so.7.0 (0x00002b8aef02c000)\n\tlibexodus.so.2 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libexodus.so.2 (0x00002b8af28a0000)\n\tlibnetcdf.so.19 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libnetcdf.so.19 (0x00002b8af2912000)\n\tlibhdf5_hl.so.310 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5_hl.so.310 (0x00002b8af2c5f000)\n\tlibhdf5.so.310 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libhdf5.so.310 (0x00002b8af2c84000)\n\tlibparmetis.so => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libparmetis.so (0x00002b8af31ea000)\n\tlibmetis.so => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmetis.so (0x00002b8af3234000)\n\tlibz.so.1 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libz.so.1 (0x00002b8af32a1000)\n\tlibX11.so.6 => /lib64/libX11.so.6 (0x00002b8af32bf000)\n\tlibdl.so.2 => /lib64/libdl.so.2 (0x00002b8af35fd000)\n\tlibmpifort.so.12 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpifort.so.12 (0x00002b8af3801000)\n\tlibmpi.so.12 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12 (0x00002b8af38d4000)\n\tlibgfortran.so.5 => /lib64/libgfortran.so.5 (0x00002b8af3ed5000)\n\tlibm.so.6 => /lib64/libm.so.6 (0x00002b8af4183000)\n\tlibgcc_s.so.1 => /lib64/libgcc_s.so.1 (0x00002b8af4485000)\n\tlibquadmath.so.0 => /lib64/libquadmath.so.0 (0x00002b8af469b000)\n\tlibstdc++.so.6 => /lib64/libstdc++.so.6 (0x00002b8af48d7000)\n\tlibjansson.so.4 => /lib64/libjansson.so.4 (0x00002b8af4bdf000)\n\tlibmpicxx.so.12 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpicxx.so.12 (0x00002b8af4dec000)\n\tlibc.so.6 => /lib64/libc.so.6 (0x00002b8af4e0f000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00002b8aeee2f000)\n\tlibudev.so.1 => /lib64/libudev.so.1 (0x00002b8af51dc000)\n\tlibrt.so.1 => /lib64/librt.so.1 (0x00002b8af53f2000)\n\tlibscotcherrexit.so.7.0 => /work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libscotcherrexit.so.7.0 (0x00002b8aef039000)\n\tlibbz2.so.1 => /lib64/libbz2.so.1 (0x00002b8af55fa000)\n\tliblzma.so.5 => /lib64/liblzma.so.5 (0x00002b8af580a000)\n\tlibcurl.so.4 => /lib64/libcurl.so.4 (0x00002b8af5a30000)\n\tlibxcb.so.1 => /lib64/libxcb.so.1 (0x00002b8af5c9a000)\n\tlibcap.so.2 => /lib64/libcap.so.2 (0x00002b8af5ec2000)\n\tlibdw.so.1 => /lib64/libdw.so.1 (0x00002b8af60c7000)\n\tlibidn.so.11 => /lib64/libidn.so.11 (0x00002b8af630e000)\n\tlibssh2.so.1 => /lib64/libssh2.so.1 (0x00002b8af6541000)\n\tlibssl3.so => /lib64/libssl3.so (0x00002b8af676e000)\n\tlibsmime3.so => /lib64/libsmime3.so (0x00002b8af69c0000)\n\tlibnss3.so => /lib64/libnss3.so (0x00002b8af6be7000)\n\tlibnssutil3.so => /lib64/libnssutil3.so (0x00002b8af6f14000)\n\tlibplds4.so => /lib64/libplds4.so (0x00002b8af7143000)\n\tlibplc4.so => /lib64/libplc4.so (0x00002b8af7347000)\n\tlibnspr4.so => /lib64/libnspr4.so (0x00002b8af754c000)\n\tlibgssapi_krb5.so.2 => /lib64/libgssapi_krb5.so.2 (0x00002b8af778a000)\n\tlibkrb5.so.3 => /lib64/libkrb5.so.3 (0x00002b8af79d7000)\n\tlibk5crypto.so.3 => /lib64/libk5crypto.so.3 (0x00002b8af7cc0000)\n\tlibcom_err.so.2 => /lib64/libcom_err.so.2 (0x00002b8af7ef3000)\n\tliblber-2.4.so.2 => /lib64/liblber-2.4.so.2 (0x00002b8af80f7000)\n\tlibldap-2.4.so.2 => /lib64/libldap-2.4.so.2 (0x00002b8af8306000)\n\tlibXau.so.6 => /lib64/libXau.so.6 (0x00002b8af855b000)\n\tlibattr.so.1 => /lib64/libattr.so.1 (0x00002b8af875f000)\n\tlibelf.so.1 => /lib64/libelf.so.1 (0x00002b8af8964000)\n\tlibssl.so.10 => /lib64/libssl.so.10 (0x00002b8af8b7c000)\n\tlibcrypto.so.10 => /lib64/libcrypto.so.10 (0x00002b8af8dee000)\n\tlibkrb5support.so.0 => /lib64/libkrb5support.so.0 (0x00002b8af9251000)\n\tlibkeyutils.so.1 => /lib64/libkeyutils.so.1 (0x00002b8af9461000)\n\tlibresolv.so.2 => /lib64/libresolv.so.2 (0x00002b8af9665000)\n\tlibsasl2.so.3 => /lib64/libsasl2.so.3 (0x00002b8af987e000)\n\tlibselinux.so.1 => /lib64/libselinux.so.1 (0x00002b8af9a9b000)\n\tlibcrypt.so.1 => /lib64/libcrypt.so.1 (0x00002b8af9cc2000)\n\tlibpcre.so.1 => /lib64/libpcre.so.1 (0x00002b8af9ef9000)\n\tlibfreebl3.so => /lib64/libfreebl3.so (0x00002b8afa15b000)\n"
+      },
+      "files": [
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/petscconf.h",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/petscconf.h",
+          "exists": true,
+          "sha256": "5a42fd2fd928a88cb7cbcb915de021671a5c033f817c8b59e68574034f661f48",
+          "bytes": 9009,
+          "source": "PETSC_DIR"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+          "exists": true,
+          "sha256": "e9a3865c6d80b6ebe102dfdcabe9f089be306ec167bd0361bafd4ffbe6720a97",
+          "bytes": 16309,
+          "source": "PETSC_DIR"
+        },
+        {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so",
+          "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+          "exists": true,
+          "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+          "bytes": 38905248,
+          "source": "PETSC_DIR"
+        }
+      ],
+      "environment": {
+        "PETSC_DIR": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc",
+        "PETSC_ARCH": "arch-linux-c-release-plex",
+        "NS_EXO_PETSC_DIR": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc",
+        "NS_EXO_PETSC_ARCH": "arch-linux-c-release-plex",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "petscconf": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/petscconf.h",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/petscconf.h",
+        "exists": true,
+        "sha256": "5a42fd2fd928a88cb7cbcb915de021671a5c033f817c8b59e68574034f661f48",
+        "bytes": 9009,
+        "source": "PETSC_DIR"
+      },
+      "petscvariables": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+        "exists": true,
+        "sha256": "e9a3865c6d80b6ebe102dfdcabe9f089be306ec167bd0361bafd4ffbe6720a97",
+        "bytes": 16309,
+        "source": "PETSC_DIR"
+      },
+      "libpetsc": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+        "bytes": 38905248,
+        "source": "PETSC_DIR"
+      },
+      "actual_libpetsc": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+        "bytes": 38905248,
+        "source": "ldd"
+      }
+    },
+    "executable": {
+      "path": "ns_fem",
+      "sha256": "975d48bb3956bcfaa5cadf18c1821e5e36c34f7c74976743982d3471160e7f98",
+      "bytes": 650776
+    }
+  },
+  "probe_build": {
+    "kind": "ns_exo_stabilization_probe_build",
+    "passed": true,
+    "scope": "clean compilation and loader identity only; no actual callback or PDE success",
+    "binaries": {
+      "new": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+        "bytes": 671832,
+        "sha256": "45c7fd0e5fd683cd5ba28ed5ec8ed167068f09244b33f2eff23a2a8efa1045bc"
+      },
+      "legacy": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-legacy",
+        "bytes": 668128,
+        "sha256": "b457725facb17824cb2ba9343c7ea2539293f48e062a5b5fdf41d36f9aec8eb4"
+      }
+    },
+    "sources": [
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+        "bytes": 238205,
+        "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/verify/stab-metric-probe.cxx",
+        "bytes": 15426,
+        "sha256": "98ce0ca824cf1fe4b59bee6c4c9b6094351a14b349dd3f5d877de00bc4b00d21"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/verify/stab-metric-probe.mk",
+        "bytes": 637,
+        "sha256": "1ce6cd00722a8f3a5c109cf702f436c320d69a9ffca5c88ea1bd19ab514ba9a3"
+      }
+    ],
+    "legacy_source": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/legacy-551559f.cxx",
+      "bytes": 234106,
+      "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8"
+    }
+  },
+  "candidate_batch": {
+    "schema_version": 1,
+    "kind": "ns_exo_dawn_metric_probe_candidate_batch",
+    "prepared_only": true,
+    "source": {
+      "commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "branch": "codex/ddconf-stabmetric-dawn-20261120",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "application_binary": {
+      "path": "ns_fem",
+      "sha256": "975d48bb3956bcfaa5cadf18c1821e5e36c34f7c74976743982d3471160e7f98",
+      "bytes": 650776
+    },
+    "actual_build_libpetsc": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+      "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+      "bytes": 38905248,
+      "source": "ldd"
+    },
+    "probe_build": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/build.json",
+    "rows": [
+      {
+        "id": "p1",
+        "ranks": 1,
+        "nodes": 1,
+        "memory_mb_per_rank": 1024,
+        "native_timeout_seconds": 180,
+        "exclusive": false,
+        "expected": "positive",
+        "binary": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+          "bytes": 671832,
+          "sha256": "45c7fd0e5fd683cd5ba28ed5ec8ed167068f09244b33f2eff23a2a8efa1045bc"
+        },
+        "output": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf-dawn-metric-probe/dawn-p1-001",
+        "payload": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p1.sh",
+          "bytes": 1221,
+          "sha256": "84265bfd5e76bc1370a682c7f09735fbed014e30d46c857e7de67abea5dbec5d"
+        },
+        "preview_command": [
+          "/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/experiments/ddconf/platforms/submit.py",
+          "--platform",
+          "dawn",
+          "--ranks",
+          "1",
+          "--nodes",
+          "1",
+          "--ranks-per-node",
+          "1",
+          "--queue",
+          "debug,normal",
+          "--account",
+          "siat_crl_2",
+          "--qos",
+          "user_siat_crl_2",
+          "--memory-mb-per-rank",
+          "1024",
+          "--timeout-seconds",
+          "180",
+          "--name",
+          "ddconf-metric-p1",
+          "--project",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--submission-dir",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p1-001",
+          "--dry-run",
+          "--",
+          "bash",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p1.sh"
+        ],
+        "native_command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=ddconf-metric-p1",
+          "--partition=debug,normal",
+          "--nodes=1",
+          "--ntasks=1",
+          "--ntasks-per-node=1",
+          "--cpus-per-task=1",
+          "--mem-per-cpu=1024",
+          "--time=3",
+          "--chdir=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--output=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p1-001/scheduler.log",
+          "--account=siat_crl_2",
+          "--qos=user_siat_crl_2",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p1-001/job.sh"
+        ],
+        "preview": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p1-preview.json",
+          "sha256": "e848302d782bc745ee33a9e2021f1deb051e79a68ec6897c293455b1742ee2c1"
+        },
+        "submitted": false
+      },
+      {
+        "id": "p2",
+        "ranks": 2,
+        "nodes": 1,
+        "memory_mb_per_rank": 1024,
+        "native_timeout_seconds": 180,
+        "exclusive": false,
+        "expected": "positive",
+        "binary": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+          "bytes": 671832,
+          "sha256": "45c7fd0e5fd683cd5ba28ed5ec8ed167068f09244b33f2eff23a2a8efa1045bc"
+        },
+        "output": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf-dawn-metric-probe/dawn-p2-001",
+        "payload": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p2.sh",
+          "bytes": 1221,
+          "sha256": "605c1f8e0b53d90221f698e2014db291bab0aa922065eed721af222f48ae5805"
+        },
+        "preview_command": [
+          "/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/experiments/ddconf/platforms/submit.py",
+          "--platform",
+          "dawn",
+          "--ranks",
+          "2",
+          "--nodes",
+          "1",
+          "--ranks-per-node",
+          "2",
+          "--queue",
+          "debug,normal",
+          "--account",
+          "siat_crl_2",
+          "--qos",
+          "user_siat_crl_2",
+          "--memory-mb-per-rank",
+          "1024",
+          "--timeout-seconds",
+          "180",
+          "--name",
+          "ddconf-metric-p2",
+          "--project",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--submission-dir",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p2-001",
+          "--dry-run",
+          "--",
+          "bash",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p2.sh"
+        ],
+        "native_command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=ddconf-metric-p2",
+          "--partition=debug,normal",
+          "--nodes=1",
+          "--ntasks=2",
+          "--ntasks-per-node=2",
+          "--cpus-per-task=1",
+          "--mem-per-cpu=1024",
+          "--time=3",
+          "--chdir=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--output=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p2-001/scheduler.log",
+          "--account=siat_crl_2",
+          "--qos=user_siat_crl_2",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p2-001/job.sh"
+        ],
+        "preview": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p2-preview.json",
+          "sha256": "ab22ac2a7aa3d10b52f357595f8beda9fdcf3b70283e03bba2751b10b77c5fd8"
+        },
+        "submitted": false
+      },
+      {
+        "id": "p4",
+        "ranks": 4,
+        "nodes": 1,
+        "memory_mb_per_rank": 1024,
+        "native_timeout_seconds": 180,
+        "exclusive": false,
+        "expected": "positive",
+        "binary": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-new",
+          "bytes": 671832,
+          "sha256": "45c7fd0e5fd683cd5ba28ed5ec8ed167068f09244b33f2eff23a2a8efa1045bc"
+        },
+        "output": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf-dawn-metric-probe/dawn-p4-001",
+        "payload": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p4.sh",
+          "bytes": 1221,
+          "sha256": "4adde616ab10ffdc0a80c0ee5008bba4ed96912551f966ed984486e2d4b5513a"
+        },
+        "preview_command": [
+          "/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/experiments/ddconf/platforms/submit.py",
+          "--platform",
+          "dawn",
+          "--ranks",
+          "4",
+          "--nodes",
+          "1",
+          "--ranks-per-node",
+          "4",
+          "--queue",
+          "debug,normal",
+          "--account",
+          "siat_crl_2",
+          "--qos",
+          "user_siat_crl_2",
+          "--memory-mb-per-rank",
+          "1024",
+          "--timeout-seconds",
+          "180",
+          "--name",
+          "ddconf-metric-p4",
+          "--project",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--submission-dir",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p4-001",
+          "--dry-run",
+          "--",
+          "bash",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p4.sh"
+        ],
+        "native_command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=ddconf-metric-p4",
+          "--partition=debug,normal",
+          "--nodes=1",
+          "--ntasks=4",
+          "--ntasks-per-node=4",
+          "--cpus-per-task=1",
+          "--mem-per-cpu=1024",
+          "--time=3",
+          "--chdir=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--output=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p4-001/scheduler.log",
+          "--account=siat_crl_2",
+          "--qos=user_siat_crl_2",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-p4-001/job.sh"
+        ],
+        "preview": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/p4-preview.json",
+          "sha256": "c154fabcb0ce931b0ba3fc2663777a8da587aa34f27d36242d8145c3680fc761"
+        },
+        "submitted": false
+      },
+      {
+        "id": "legacy",
+        "ranks": 1,
+        "nodes": 1,
+        "memory_mb_per_rank": 1024,
+        "native_timeout_seconds": 180,
+        "exclusive": false,
+        "expected": "exact_equal_volume_counterexample",
+        "binary": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/build/metric-probes-dawn-002/metric-probe-legacy",
+          "bytes": 668128,
+          "sha256": "b457725facb17824cb2ba9343c7ea2539293f48e062a5b5fdf41d36f9aec8eb4"
+        },
+        "output": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf-dawn-metric-probe/dawn-legacy-001",
+        "payload": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/legacy.sh",
+          "bytes": 1228,
+          "sha256": "d5fea3e6204d81dc11373c84da91994e2b1a41abe0fec13fdb5edc22253ba549"
+        },
+        "preview_command": [
+          "/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/experiments/ddconf/platforms/submit.py",
+          "--platform",
+          "dawn",
+          "--ranks",
+          "1",
+          "--nodes",
+          "1",
+          "--ranks-per-node",
+          "1",
+          "--queue",
+          "debug,normal",
+          "--account",
+          "siat_crl_2",
+          "--qos",
+          "user_siat_crl_2",
+          "--memory-mb-per-rank",
+          "1024",
+          "--timeout-seconds",
+          "180",
+          "--name",
+          "ddconf-metric-legacy",
+          "--project",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--submission-dir",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-legacy-001",
+          "--dry-run",
+          "--",
+          "bash",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/legacy.sh"
+        ],
+        "native_command": [
+          "sbatch",
+          "--parsable",
+          "--job-name=ddconf-metric-legacy",
+          "--partition=debug,normal",
+          "--nodes=1",
+          "--ntasks=1",
+          "--ntasks-per-node=1",
+          "--cpus-per-task=1",
+          "--mem-per-cpu=1024",
+          "--time=3",
+          "--chdir=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo",
+          "--output=/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-legacy-001/scheduler.log",
+          "--account=siat_crl_2",
+          "--qos=user_siat_crl_2",
+          "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/ns-exo/runs/ddconf/submissions/dawn-metric-legacy-001/job.sh"
+        ],
+        "preview": {
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/controls/metric-preview-001/legacy-preview.json",
+          "sha256": "01e73f829287d75682535db4e96b63b9f008c0ba73335f48ab496ff1ffb5e23d"
+        },
+        "submitted": false
+      }
+    ],
+    "job_ids": [],
+    "current_scheduler_metadata": [
+      {
+        "argv": [
+          "sacctmgr",
+          "-nP",
+          "show",
+          "assoc",
+          "where",
+          "user=siat_crl_2",
+          "format=User,Account,Partition,QOS,DefaultQOS"
+        ],
+        "exit": 0,
+        "stdout": "siat_crl_2|siat_crl_2||user_siat_crl_2|\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "sinfo",
+          "-h",
+          "-p",
+          "debug,normal",
+          "-o",
+          "%P|%a|%l|%D|%c|%m"
+        ],
+        "exit": 0,
+        "stdout": "debug*|up|12:00:00|387|32|126500\nnormal|up|1-00:00:00|1870|32|126500\n",
+        "stderr": ""
+      }
+    ],
+    "created_utc": "2026-11-19T21:58:28.352437+00:00",
+    "scope": "Four isolated native Slurm candidates for review only. No MPI or sbatch executed. Source compatibility/loader evidence only.",
+    "runtime_acceptance_required": [
+      "Actual native state, source/binary/library identity and real rank count/placement/binding must match each prepared candidate.",
+      "Positive P1/P2/P4 must emit all six phases, all shapes, owned2/6, primary24DOF and max_error<=1e-12, normal completion.",
+      "P4 pair must observe at least two empty ranks; P2/P4 cube actual ghost cells must be positive.",
+      "Legacy nonzero only counts with complete six phases, expected failed metric output and independent max_error>1e-6, not arbitrary MPI startup error.",
+      "Record actual transport environment; do not transfer SZ TCP profile assumptions to MPICH/Dawn.",
+      "Not a Dawn production weak-form/Jacobian/BC/TS gate or performance measurement."
+    ]
+  },
+  "raw_archive": {
+    "local_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\dawn-f623-portability-001\\dawn-portability-evidence-001.tar.gz",
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-stabmetric-20261120/dawn-portability-evidence-001.tar.gz",
+    "bytes": 22228,
+    "sha256": "f970712a1e3ac1066526711e1581e647d57d4efe9f2af607229fe942a0a17e45",
+    "verified_small_files": 28
+  },
+  "limits": [
+    "No P1/P2/P4 or legacy probe has executed on a Dawn compute node in this attempt.",
+    "Login ldd and current-file fingerprints do not substitute for future per-rank/runtime capture.",
+    "Original canonical a913 was not updated; the independent clone shares Git objects with that repository.",
+    "Sparse source covers small code/y30 inputs only; patient and 37M data were not copied.",
+    "Initial missing tools-module import failure is retained; no numerical source modification was needed.",
+    "submit.py submits by default; every recorded preview explicitly used --dry-run and created no scheduler job."
+  ]
+}

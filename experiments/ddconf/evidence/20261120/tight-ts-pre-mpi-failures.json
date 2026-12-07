@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_tight_ts_preserved_pre_mpi_failures",
+  "passed": false,
+  "scope": "startup and CLI failures retained; no numerical solve attempted in these jobs",
+  "failures": [
+    {
+      "job_id": "2183737",
+      "scheduler_state": "FAILED",
+      "passed": false,
+      "classification": "controller_startup_dependency_missing",
+      "mpi_solver_started": false,
+      "scope": "pre-MPI failure, not tight-tolerance PDE nonconvergence",
+      "archive": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183737",
+        "files": 14,
+        "bytes": 188837,
+        "hash_index": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183737\\hash-index.json",
+          "bytes": 5739,
+          "sha256": "6675c1f469772d6975c976c06a656b1e46e1fe11fcd5df2580d44b1b771f8b90"
+        }
+      },
+      "sdk": {
+        "commit": "633e230be5ddcdcb156218c7c67bea4353125f0b",
+        "porcelain": "",
+        "tools_exodus_netcdf_present": false,
+        "sparse_patterns": "/*\n!/*/\n/geometry/\n!/geometry/*/\n/cases/\n/config/\n/doc/\n/experiments/\n/geometry/y30/\n/src/\n/verify/\n"
+      }
+    },
+    {
+      "job_id": "2183739",
+      "scheduler_state": "FAILED",
+      "passed": false,
+      "classification": "public_cli_argument_rejected",
+      "mpi_solver_started": false,
+      "scope": "pre-MPI failure, not tight-tolerance PDE nonconvergence",
+      "archive": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183739",
+        "files": 19,
+        "bytes": 196411,
+        "hash_index": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183739\\hash-index.json",
+          "bytes": 7850,
+          "sha256": "77eb38a732daa21ffe8beed6293ab1a7828943b5681fba9fe31c4c599f86b73d"
+        }
+      },
+      "sdk": {
+        "commit": "633e230be5ddcdcb156218c7c67bea4353125f0b",
+        "porcelain": "",
+        "tools_exodus_netcdf_present": true,
+        "sparse_patterns": "/*\n!/*/\n/geometry/\n!/geometry/*/\n/cases/\n/config/\n/doc/\n/experiments/\n/geometry/y30/\n/src/\n/tools/\n/verify/\n"
+      }
+    }
+  ]
+}

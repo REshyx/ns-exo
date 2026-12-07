@@ -1,0 +1,487 @@
+{
+  "kind": "ns_exo_matched_preallocation_patient_trajectories",
+  "schema_version": 1,
+  "runs": [
+    {
+      "job": "2189132",
+      "method": "centerline",
+      "ranks": 256,
+      "cohort": {
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "mesh_format": "petsc_hdf5",
+        "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+        "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+      },
+      "public_run": {
+        "bytes": 51021,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001/run.json",
+        "sha256": "a79877569821b9a58cdebb6eb44e1c9020e74dc2a1e39f84c5cac93fddf57159"
+      },
+      "log": {
+        "bytes": 116411,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001/solve.log",
+        "sha256": "247afc190ec186f0945431485101749fcb929c7268a1879fbdd95b9660cb7e61"
+      },
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-centerline-001/independent-observation-002/transient-final-001.json",
+        "bytes": 37750,
+        "sha256": "7447e26fae7af028b6abfe8a57dd73ea4ce862e71c02e2cd849c37f7498a9ce4"
+      },
+      "TSSolve": {
+        "accepted": "3",
+        "linear_iterations": "387",
+        "newton_iterations": "14",
+        "reason": "CONVERGED_ITS",
+        "rejected": "0",
+        "solution_norm": "42101105.903547458",
+        "time": "0.0030000000000000001",
+        "wall_s": "4062.121685062"
+      }
+    },
+    {
+      "job": "2192798",
+      "method": "centerline",
+      "ranks": 256,
+      "cohort": {
+        "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+        "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+        "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+        "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "mesh_format": "petsc_hdf5",
+        "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+        "manifest_sha256": "b13609e77cbca9cc8f8a30371706dc2fa2e3367297bc9be855e54e176a1bc2d1",
+        "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+      },
+      "public_run": {
+        "bytes": 52648,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-centerline-001/run.json",
+        "sha256": "ea482ed0b5f0a88f12e9d39f12a5dce36ebd7410b570b68ee8cfc003d9b28ebf"
+      },
+      "log": {
+        "bytes": 123537,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-centerline-001/solve.log",
+        "sha256": "532455d553600aa7ac771068c683098f6afce7b69a61205f0e8a4cb8e244caac"
+      },
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p256-centerline-001/independent-observation-2192798/formal-final.json",
+        "bytes": 38107,
+        "sha256": "f848274f70903606d2acaca612fab09040c57a5ddc353000fcd2547a72c4565c"
+      },
+      "TSSolve": {
+        "accepted": "3",
+        "linear_iterations": "387",
+        "newton_iterations": "14",
+        "reason": "CONVERGED_ITS",
+        "rejected": "0",
+        "solution_norm": "42101105.903549269",
+        "time": "0.0030000000000000001",
+        "wall_s": "1618.245374682"
+      }
+    }
+  ],
+  "controls": {
+    "case": "fine1-red1-cache",
+    "phase": "transient",
+    "method": "centerline",
+    "layout": {
+      "platform": "szcs",
+      "ranks": 256,
+      "threads_per_rank": 1
+    },
+    "composition": "multiplicative",
+    "coarse_weight": 1.0,
+    "physical_inputs": {
+      "cases/boundary/cl-paper/boundary.json": [
+        834,
+        "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+      ],
+      "cases/boundary/cl-paper/inlet_1.dat": [
+        3613,
+        "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+      ],
+      "cases/boundary/cl-paper/inlet_2.dat": [
+        3613,
+        "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+      ],
+      "cases/boundary/cl-paper/inlet_3.dat": [
+        2069,
+        "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+      ],
+      "cases/boundary/cl-paper/inlet_4.dat": [
+        2069,
+        "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+      ],
+      "cases/boundary/outlets.csv": [
+        3694,
+        "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+      ],
+      "geometry/patient/cm/centerline_graph.txt": [
+        203482,
+        "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+      ],
+      "geometry/patient/cm/clipAndRemeshFine1_red1_cm.e": [
+        975748264,
+        "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+      ]
+    },
+    "cache": [
+      5650099066,
+      "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+    ],
+    "argv": [
+      "-skip_petscrc",
+      "-physics",
+      "ns",
+      "-nu",
+      "0.03",
+      "-dt",
+      "0.001",
+      "-outlet_bc",
+      "rc",
+      "-outlet_wk_consistent_jacobian",
+      "-outlet_wk_pv",
+      "0",
+      "-petscpartitioner_type",
+      "parmetis",
+      "-dm_plex_hash_location",
+      "-mesh_fine_overlap",
+      "1",
+      "-mesh_coarse_overlap",
+      "1",
+      "-vel_petscspace_degree",
+      "1",
+      "-pres_petscspace_degree",
+      "1",
+      "-stabilization",
+      "-ts_type",
+      "bdf",
+      "-ts_bdf_order",
+      "2",
+      "-ts_adapt_type",
+      "none",
+      "-ts_max_steps",
+      "1",
+      "-ts_max_snes_failures",
+      "1",
+      "-ts_max_step_rejections",
+      "0",
+      "-ts_monitor",
+      "-ts_converged_reason",
+      "-snes_type",
+      "newtonls",
+      "-snes_rtol",
+      "1e-4",
+      "-snes_atol",
+      "1e-6",
+      "-snes_stol",
+      "0",
+      "-snes_max_it",
+      "20",
+      "-snes_monitor_short",
+      "-snes_converged_reason",
+      "-ksp_type",
+      "gmres",
+      "-ksp_pc_side",
+      "right",
+      "-ksp_gmres_restart",
+      "30",
+      "-ksp_rtol",
+      "1e-4",
+      "-ksp_atol",
+      "1e-6",
+      "-ksp_max_it",
+      "600",
+      "-ksp_converged_reason",
+      "-pc_type",
+      "asm",
+      "-pc_asm_type",
+      "restrict",
+      "-pc_asm_dm_subdomains",
+      "-sub_ksp_type",
+      "preonly",
+      "-sub_pc_type",
+      "ilu",
+      "-sub_pc_factor_levels",
+      "1",
+      "-sub_pc_factor_shift_type",
+      "nonzero",
+      "-mesh",
+      [
+        5650099066,
+        "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+      ],
+      "-bc_config",
+      [
+        834,
+        "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+      ],
+      "-bench_phase",
+      "transient",
+      "-bench_composition",
+      "multiplicative",
+      "-bc_source_mesh",
+      [
+        975748264,
+        "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+      ],
+      "-dm_plex_name",
+      "ns_exo_topology",
+      "-ts_max_steps",
+      "3",
+      "-centerline",
+      [
+        203482,
+        "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+      ],
+      "-centerline_full_pressure",
+      "-bench_coarse_weight",
+      "1.0",
+      "-options_view_file",
+      "options.txt",
+      "-log_view",
+      "petsc.log"
+    ],
+    "runtime_fingerprint": "630f685425f101fc3d02c962503f20fc04e436cfeb29b7351e4c7c1aa6f00fb8",
+    "libpetsc": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "mesh": {
+      "coarse_cells": "0",
+      "coarse_dofs": "0",
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "fine_layout": "807af72d70e48512"
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "time": 0.001,
+      "baseline_total_Q": 2.493445701,
+      "preallocated_total_Q": 2.493445701,
+      "Q_difference": {
+        "max_absolute": 0.0,
+        "max_absolute_face_set": 68,
+        "relative_euclidean": 0.0,
+        "print_interval_relative_euclidean": [
+          0.0,
+          5.989524424251803e-06
+        ]
+      },
+      "P_difference": {
+        "max_absolute": 0.0,
+        "max_absolute_face_set": 68,
+        "relative_euclidean": 0.0,
+        "print_interval_relative_euclidean": [
+          0.0,
+          4.2771544578716636e-06
+        ]
+      },
+      "baseline_max_RC_defect_over_print_bound": 0.8011239598927535,
+      "preallocated_max_RC_defect_over_print_bound": 0.8011239598927535
+    },
+    {
+      "step": 2,
+      "time": 0.002,
+      "baseline_total_Q": 2.9977503850000002,
+      "preallocated_total_Q": 2.9977503850000002,
+      "Q_difference": {
+        "max_absolute": 0.0,
+        "max_absolute_face_set": 68,
+        "relative_euclidean": 0.0,
+        "print_interval_relative_euclidean": [
+          0.0,
+          6.184663653361664e-06
+        ]
+      },
+      "P_difference": {
+        "max_absolute": 0.0,
+        "max_absolute_face_set": 68,
+        "relative_euclidean": 0.0,
+        "print_interval_relative_euclidean": [
+          0.0,
+          4.943797562850675e-06
+        ]
+      },
+      "baseline_max_RC_defect_over_print_bound": 0.9308036836300437,
+      "preallocated_max_RC_defect_over_print_bound": 0.9308036836300437
+    },
+    {
+      "step": 3,
+      "time": 0.003,
+      "baseline_total_Q": 3.502053883,
+      "preallocated_total_Q": 3.502053883,
+      "Q_difference": {
+        "max_absolute": 0.0,
+        "max_absolute_face_set": 68,
+        "relative_euclidean": 0.0,
+        "print_interval_relative_euclidean": [
+          0.0,
+          6.1589390349787436e-06
+        ]
+      },
+      "P_difference": {
+        "max_absolute": 0.0,
+        "max_absolute_face_set": 68,
+        "relative_euclidean": 0.0,
+        "print_interval_relative_euclidean": [
+          0.0,
+          5.59192844251151e-06
+        ]
+      },
+      "baseline_max_RC_defect_over_print_bound": 0.8672289640397451,
+      "preallocated_max_RC_defect_over_print_bound": 0.8672289640397451
+    }
+  ],
+  "preallocated_graph": {
+    "job": "2192798",
+    "method": "centerline",
+    "ranks": 256,
+    "actual_callbacks": 14,
+    "graph_growth_notifications": 1,
+    "no_growth_roles": 13,
+    "callbacks": [
+      {
+        "callback": 1,
+        "matrix": "JacP",
+        "added_unique_entries": 5929110,
+        "owned_row_visits": 18228,
+        "performed_union": true,
+        "max_rank_seconds": 1.119579529
+      },
+      {
+        "callback": 2,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.014668044
+      },
+      {
+        "callback": 3,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.014979102
+      },
+      {
+        "callback": 4,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.049171103
+      },
+      {
+        "callback": 5,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.013893977
+      },
+      {
+        "callback": 6,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.015447934
+      },
+      {
+        "callback": 7,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.017142171
+      },
+      {
+        "callback": 8,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.013701277
+      },
+      {
+        "callback": 9,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.015377437
+      },
+      {
+        "callback": 10,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.019617754
+      },
+      {
+        "callback": 11,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.014193482
+      },
+      {
+        "callback": 12,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.01541813
+      },
+      {
+        "callback": 13,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.016433077
+      },
+      {
+        "callback": 14,
+        "matrix": "JacP",
+        "added_unique_entries": 0,
+        "owned_row_visits": 18228,
+        "performed_union": false,
+        "max_rank_seconds": 0.01378485
+      }
+    ],
+    "public_result": {
+      "bytes": 2795611,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-centerline-001/result.json",
+      "sha256": "b4eca8c4967e5b8077a3e230c6007428309df5dca1d617675ad6c5f95eb2b394"
+    },
+    "original_log": {
+      "bytes": 123537,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-centerline-001/solve.log",
+      "sha256": "532455d553600aa7ac771068c683098f6afce7b69a61205f0e8a4cb8e244caac"
+    },
+    "original_final": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p256-centerline-001/independent-observation-2192798/formal-final.json",
+      "bytes": 38107,
+      "sha256": "f848274f70903606d2acaca612fab09040c57a5ddc353000fcd2547a72c4565c"
+    },
+    "cohort": {
+      "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+      "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "mesh_format": "petsc_hdf5",
+      "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+      "manifest_sha256": "b13609e77cbca9cc8f8a30371706dc2fa2e3367297bc9be855e54e176a1bc2d1",
+      "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "scope": "Preallocation graph per actual Jacobian callback. Times are the slowest rank in each graph check."
+  },
+  "scope": "Same method and MPI layout, three accepted BDF2 endpoints. Relative outlet errors use the baseline as reference. Intervals include per-outlet print rounding. Wall times describe these two runs."
+}

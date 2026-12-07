@@ -1,0 +1,14 @@
+# Zero-flow start: 8-step linear ramp 0 -> 100 % of the 5 L/min peak over 2.0 s.
+# Matches dt=0.25 (8 ramp steps) and dt=0.5 (4 ramp steps); constant afterwards.
+# u = exo_profile * inlet_scale * scale(t)
+
+0.00	0.0
+0.25	-1.409753
+0.50	-2.819506
+0.75	-4.229259
+1.00	-5.639012
+1.25	-7.048765
+1.50	-8.458518
+1.75	-9.868271
+2.00	-11.278024
+30.00	-11.278024

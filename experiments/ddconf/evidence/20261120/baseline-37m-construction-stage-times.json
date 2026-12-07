@@ -1,0 +1,236 @@
+{
+  "kind": "ns_exo_observed_mesh_construction_stages",
+  "schema_version": 1,
+  "scope": "Observed time and process high-water marks during mesh-only construction. Nested overlap stages are included in the parent window. Each row retains its run and source identity.",
+  "runs": [
+    {
+      "job": "2186480",
+      "ranks": 128,
+      "hosts": {
+        "cn12108": 128
+      },
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "fine_tetrahedra": 37563960,
+      "free_dofs": 23151328,
+      "ready_seconds": 821.586870749,
+      "max_rank_hwm_bytes_at_completion": 1310859264,
+      "stages": [
+        {
+          "stage": "bc_exodus_read_broadcast_index_combined",
+          "scope": "root_read_allocation_broadcast_local_index",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 5.755133076,
+          "max_rank_seconds": 5.956029802,
+          "fraction_of_ready_time": 0.007249421837243069,
+          "max_rank_hwm_bytes": 791097344
+        },
+        {
+          "stage": "bc_time_tables_combined",
+          "scope": "load_broadcast_tables",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 0.081124579,
+          "max_rank_seconds": 0.08121804,
+          "fraction_of_ready_time": 9.885508506965008e-05,
+          "max_rank_hwm_bytes": 791097344
+        },
+        {
+          "stage": "fine_load_build_partition_combined",
+          "scope": "petsc_options_load_build_partition",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 774.711113846,
+          "max_rank_seconds": 774.712945206,
+          "fraction_of_ready_time": 0.942947085436909,
+          "max_rank_hwm_bytes": 1310859264
+        },
+        {
+          "stage": "coarse_generate_load_combined",
+          "scope": "optional_generate_or_load",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 2.3e-07,
+          "max_rank_seconds": 5.48e-06,
+          "fraction_of_ready_time": 6.670018953691599e-09,
+          "max_rank_hwm_bytes": 1310859264
+        },
+        {
+          "stage": "fine_overlap_request",
+          "scope": "overlap_call_dm_replacement",
+          "level": 0,
+          "parent": "hierarchy_partition_overlap_combined",
+          "min_rank_seconds": 23.160339889,
+          "max_rank_seconds": 23.196264496,
+          "fraction_of_ready_time": 0.0282334897524021,
+          "max_rank_hwm_bytes": 1310859264
+        },
+        {
+          "stage": "hierarchy_partition_overlap_combined",
+          "scope": "partition_wrap_overlap_nested",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 23.19664461,
+          "max_rank_seconds": 23.222425218,
+          "fraction_of_ready_time": 0.028265331451595942,
+          "max_rank_hwm_bytes": 1310859264
+        },
+        {
+          "stage": "mesh_diagnostics_bc_verify_combined",
+          "scope": "quality_labels_views_bc_verify",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 4.422155634,
+          "max_rank_seconds": 4.45611472,
+          "fraction_of_ready_time": 0.005423790080697835,
+          "max_rank_hwm_bytes": 1310859264
+        },
+        {
+          "stage": "discretization_boundaries_combined",
+          "scope": "fe_ds_boundary_setup",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 9.985549096,
+          "max_rank_seconds": 12.194678786,
+          "fraction_of_ready_time": 0.014842835517664391,
+          "max_rank_hwm_bytes": 1310859264
+        }
+      ],
+      "final": {
+        "bytes": 210927,
+        "sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4"
+      },
+      "execution": {
+        "bytes": 145572,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/execution/capacity-execution.json",
+        "sha256": "892f28b9c15991edb0724a1fca7bba7ecdf5196d4d8cbb656742787c1ef78f62"
+      },
+      "preparation": {
+        "bytes": 43170,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/preparation.json",
+        "sha256": "4798181c6bb2ef4257aa579a54e71112ea3d83f1ec0874ae8179c25dc03f3cc0"
+      },
+      "log": {
+        "bytes": 55697,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p128-002/ras-mesh/solve.log",
+        "sha256": "5ff9254eda2e3df44cb78f7e8b5d68663ccd010b0e0fbf6389821e191515e25a"
+      }
+    },
+    {
+      "job": "2187120",
+      "ranks": 256,
+      "hosts": {
+        "cn12115": 128,
+        "cn12132": 128
+      },
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "fine_tetrahedra": 37563960,
+      "free_dofs": 23151328,
+      "ready_seconds": 1287.127375387,
+      "max_rank_hwm_bytes_at_completion": 1151287296,
+      "stages": [
+        {
+          "stage": "bc_exodus_read_broadcast_index_combined",
+          "scope": "root_read_allocation_broadcast_local_index",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 5.590530666,
+          "max_rank_seconds": 6.016641403,
+          "fraction_of_ready_time": 0.004674472408910563,
+          "max_rank_hwm_bytes": 786436096
+        },
+        {
+          "stage": "bc_time_tables_combined",
+          "scope": "load_broadcast_tables",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 0.002660753,
+          "max_rank_seconds": 0.003298502,
+          "fraction_of_ready_time": 2.5626849860203157e-06,
+          "max_rank_hwm_bytes": 786436096
+        },
+        {
+          "stage": "fine_load_build_partition_combined",
+          "scope": "petsc_options_load_build_partition",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 1256.813716589,
+          "max_rank_seconds": 1256.821711291,
+          "fraction_of_ready_time": 0.9764548057359994,
+          "max_rank_hwm_bytes": 1151287296
+        },
+        {
+          "stage": "coarse_generate_load_combined",
+          "scope": "optional_generate_or_load",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 1.8e-07,
+          "max_rank_seconds": 4.77e-06,
+          "fraction_of_ready_time": 3.705926927834789e-09,
+          "max_rank_hwm_bytes": 1151287296
+        },
+        {
+          "stage": "fine_overlap_request",
+          "scope": "overlap_call_dm_replacement",
+          "level": 0,
+          "parent": "hierarchy_partition_overlap_combined",
+          "min_rank_seconds": 15.108904271,
+          "max_rank_seconds": 15.130891147,
+          "fraction_of_ready_time": 0.011755550721971554,
+          "max_rank_hwm_bytes": 1151287296
+        },
+        {
+          "stage": "hierarchy_partition_overlap_combined",
+          "scope": "partition_wrap_overlap_nested",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 15.137314796,
+          "max_rank_seconds": 15.178365217,
+          "fraction_of_ready_time": 0.011792434460836734,
+          "max_rank_hwm_bytes": 1151287296
+        },
+        {
+          "stage": "mesh_diagnostics_bc_verify_combined",
+          "scope": "quality_labels_views_bc_verify",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 1.755905446,
+          "max_rank_seconds": 1.813963693,
+          "fraction_of_ready_time": 0.0014093117182396935,
+          "max_rank_hwm_bytes": 1151287296
+        },
+        {
+          "stage": "discretization_boundaries_combined",
+          "scope": "fe_ds_boundary_setup",
+          "level": -1,
+          "parent": "none",
+          "min_rank_seconds": 5.986626072,
+          "max_rank_seconds": 6.766626862,
+          "fraction_of_ready_time": 0.005257154024841932,
+          "max_rank_hwm_bytes": 1151287296
+        }
+      ],
+      "final": {
+        "bytes": 412100,
+        "sha256": "16f1e9824c8c8de8b81a032927d4ec6423e87228ed54e2f544c842274d9fb3ed"
+      },
+      "execution": {
+        "bytes": 230219,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/execution/capacity-execution.json",
+        "sha256": "987e8420b3a3432fe91e8ffa0210d96e82491c041128bced4fa1eaacc6c82f45"
+      },
+      "preparation": {
+        "bytes": 48319,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/preparation.json",
+        "sha256": "616a20a6e2bf7ab5aa7591039bee0cdb5ab34724050acbdc57961341d0a9133b"
+      },
+      "log": {
+        "bytes": 84914,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p256-001/ras-mesh/solve.log",
+        "sha256": "fe96bd62a536288a902ea2edb1af8cd9fe8ccca709963893c4127e456666dafa"
+      }
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": 1,
+  "kind": "independent-formal-E2-derived-audit",
+  "passed": true,
+  "parents": [
+    {
+      "run_id": "e2-transfer-np1",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "run_metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/run.json",
+        "sha256": "274ca2a3a18f75ce6de43825158cbb976442b4b544cea6f9bdd3da773593ffb5",
+        "bytes": 34273
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/result.json",
+        "sha256": "55c0739f13b9be6ce844dc879a9cdb2c3e7f26b927dc6157f54752e148b4fd7e",
+        "bytes": 71432
+      }
+    },
+    {
+      "run_id": "e2-transfer-np2",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "run_metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/run.json",
+        "sha256": "6e9832e47b47ca99bdb26da2a796bacaa00540f584f43d5499a9c034e5575d62",
+        "bytes": 34273
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/result.json",
+        "sha256": "dd02aa1ae5008aa2f3a58f8877e7511244959d96b0025f375aedf4d339053f2d",
+        "bytes": 90752
+      }
+    },
+    {
+      "run_id": "e2-transfer-np4",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "run_metadata": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/run.json",
+        "sha256": "ccc3a2f1b505a0f96dd83d929eee19143e7fed0e109bf899afa5af9fc83492b0",
+        "bytes": 34273
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/result.json",
+        "sha256": "c9fd865c9445372191720ed4f1149d3a6b6a24f40ae3ac6cc5fd2cfc31d1b734",
+        "bytes": 128498
+      }
+    }
+  ],
+  "numerical_source_collection_sha256": "8556fbb369670f55e8cc2e02b5261d9ce728aeae058129c8b7e44eb2db1d928d",
+  "build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/build/ddconf-build.json",
+    "sha256": "8339f2126683221d9c0fec4dbc28b90c8a76b4cf46e739bb22530836ee71e804",
+    "bytes": 20976
+  },
+  "analysis_program": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/analysis.py",
+    "sha256": "71ece3ee3e368d2e720f1e58a7a17746dd35c8cdfc6bb04f7ebf9aa5a6c82c52",
+    "bytes": 9238
+  },
+  "comparisons": [
+    {
+      "variant": "constrained",
+      "sample": "coarse-sample",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/experiments/ddconf/numerics/compare_dofs.py",
+        "--experiment-id",
+        "E2",
+        "--prefixes",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/products/constrained-transfer-coarse-sample",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/products/constrained-transfer-coarse-sample",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-sample",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-coarse-sample-compare.json"
+      ],
+      "exit": 0,
+      "stdout": "{\"result\": \"/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-coarse-sample-compare.json\", \"passed\": true}\n",
+      "stderr": "",
+      "passed": true,
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-coarse-sample-compare.json",
+        "sha256": "b28f43b7381cbeedb3f06836b52c4e251699c2303c3080d05d46af613b337262",
+        "bytes": 8403
+      }
+    },
+    {
+      "variant": "constrained",
+      "sample": "nonaffine",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/experiments/ddconf/numerics/compare_dofs.py",
+        "--experiment-id",
+        "E2",
+        "--prefixes",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/products/constrained-transfer-nonaffine",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/products/constrained-transfer-nonaffine",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-nonaffine",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-nonaffine-compare.json"
+      ],
+      "exit": 0,
+      "stdout": "{\"result\": \"/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-nonaffine-compare.json\", \"passed\": true}\n",
+      "stderr": "",
+      "passed": true,
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/constrained-nonaffine-compare.json",
+        "sha256": "7988f228b896d447e74db1527eb4f623431c566b5cc7c5f931dfcd91d3a33ca4",
+        "bytes": 8325
+      }
+    },
+    {
+      "variant": "coarse-unconstrained-diagnostic",
+      "sample": "coarse-sample",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/experiments/ddconf/numerics/compare_dofs.py",
+        "--experiment-id",
+        "E2",
+        "--prefixes",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/products/coarse-unconstrained-diagnostic-transfer-coarse-sample",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/products/coarse-unconstrained-diagnostic-transfer-coarse-sample",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-sample",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-coarse-sample-compare.json"
+      ],
+      "exit": 0,
+      "stdout": "{\"result\": \"/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-coarse-sample-compare.json\", \"passed\": true}\n",
+      "stderr": "",
+      "passed": true,
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-coarse-sample-compare.json",
+        "sha256": "1e8f11d3594e127d55ae61d03dc143dfd9b8916946c33f85a21cc3d1fb168970",
+        "bytes": 8843
+      }
+    },
+    {
+      "variant": "coarse-unconstrained-diagnostic",
+      "sample": "nonaffine",
+      "command": [
+        "/usr/bin/python3",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/experiments/ddconf/numerics/compare_dofs.py",
+        "--experiment-id",
+        "E2",
+        "--prefixes",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np1/products/coarse-unconstrained-diagnostic-transfer-nonaffine",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np2/products/coarse-unconstrained-diagnostic-transfer-nonaffine",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-nonaffine",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-nonaffine-compare.json"
+      ],
+      "exit": 0,
+      "stdout": "{\"result\": \"/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-nonaffine-compare.json\", \"passed\": true}\n",
+      "stderr": "",
+      "passed": true,
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-derived-evidence/coarse-unconstrained-diagnostic-nonaffine-compare.json",
+        "sha256": "6d89305b71eea0eaa2d7b3d96c08bb94e05b9af60d83f5665756214079f5fd1c",
+        "bytes": 8765
+      }
+    }
+  ],
+  "matrix_audits": [
+    {
+      "variant": "constrained",
+      "passed": true,
+      "metrics": {
+        "rows": 1268,
+        "columns": 100,
+        "stored_entries": 3467,
+        "pressure_rows": 512,
+        "pressure_partition_of_unity_max_error": 1.1102230246251565e-16,
+        "pressure_physical_barycenter_max_error": 2.220446049250313e-16,
+        "pressure_affine_max_error": 1.1102230246251565e-15,
+        "all_rows_partition_of_unity_max_error": 1.0,
+        "all_rows_physical_barycenter_max_error": 1.0,
+        "cross_component_max_weight": 0,
+        "raw_CSR_product_vs_export_max_error": 2.220446049250313e-16,
+        "coarse_nodal_sample_formula_max_error": 5.551115123125783e-17,
+        "minimum_weight": -2.220446049250313e-16,
+        "maximum_weight": 1.0,
+        "exact_zero_rows_by_component": [
+          23,
+          23,
+          23,
+          0
+        ],
+        "nearzero_rows_by_component": [
+          23,
+          23,
+          23,
+          0
+        ]
+      },
+      "required_bounded_metrics": [
+        "pressure_partition_of_unity_max_error",
+        "pressure_physical_barycenter_max_error",
+        "pressure_affine_max_error",
+        "cross_component_max_weight",
+        "raw_CSR_product_vs_export_max_error",
+        "coarse_nodal_sample_formula_max_error"
+      ],
+      "zero_velocity_row_interpretation": "Constrained coarse homogeneous boundary columns may have no support; pressure rows must retain a unit partition and physical coordinates.",
+      "inputs": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-P.bin",
+          "sha256": "83640c6dc2dcd0bf78144a9b186916d9e1169f11aba713abad2cdcc69f20b9fd",
+          "bytes": 46692
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-nonaffine-solution.bin",
+          "sha256": "b139b194e2f51a47aec0d50249c6af94d9d462b521e1ccecab25b67e7fb985bd",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-nonaffine-x.bin",
+          "sha256": "7311831e8eea39220a73b6efc0df1cf543a53577b7a5b897ee792f0c885af0cf",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-nonaffine-y.bin",
+          "sha256": "8c61b4583672ea975655f2046c6b0c4c0178604d85ac6976fe8b2872cd76e1a4",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-nonaffine-z.bin",
+          "sha256": "b73a756857d8f0a7fb10fc50fd909250fec75d6a1501566f81dd5319dfb39335",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-nonaffine-component.bin",
+          "sha256": "c2acd2289bc069fa09cd3986f4610525e4cb387ea99b9de6bf9f73094ed9205e",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-sample-solution.bin",
+          "sha256": "4da74b47e9ff5355e99cb53f30895ecb8c7052223b3637dcdb68dd96718b4fbb",
+          "bytes": 808
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-sample-x.bin",
+          "sha256": "3acd9193325a3d83a0beb939dbb1f3b194965e05792d5f4d1a23bce85c6e74e7",
+          "bytes": 808
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-sample-y.bin",
+          "sha256": "3aef486410c75cda4df10be330428963c88c4985677f156801a1e06504bdf7fd",
+          "bytes": 808
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-sample-z.bin",
+          "sha256": "9d0e7d976d84177389eaffcf4f6508fb0fefa2e1701dbd550bfbf7e2db8e1bdd",
+          "bytes": 808
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-sample-component.bin",
+          "sha256": "6d9e9b44f643d9c57c4005b0c98f7fa6a6a0fd9848885b5f9dc74b919c07269a",
+          "bytes": 808
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-fine-field0.bin",
+          "sha256": "853bdad9090328d9a85595a216f4a0441b7bac14e9be745ac486324dcc345e13",
+          "bytes": 3032
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-fine-field1.bin",
+          "sha256": "fcf1281bd8e7dd21f146d48e2c8cb4ae91cc6e682d524f8e6d395bb08fc0edd8",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-field0.bin",
+          "sha256": "0d08011964d1c036db79afd870c9ddc311d7fe1e9b9055f1323c893107ff9cd7",
+          "bytes": 152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/constrained-transfer-coarse-field1.bin",
+          "sha256": "9b023deb6eda100dea6d0c3e2c0bb561cef64e667b87ae940f0d284d50b5602e",
+          "bytes": 264
+        }
+      ]
+    },
+    {
+      "variant": "coarse-unconstrained-diagnostic",
+      "passed": true,
+      "metrics": {
+        "rows": 1268,
+        "columns": 256,
+        "stored_entries": 5072,
+        "pressure_rows": 512,
+        "pressure_partition_of_unity_max_error": 1.1102230246251565e-16,
+        "pressure_physical_barycenter_max_error": 2.220446049250313e-16,
+        "pressure_affine_max_error": 1.1102230246251565e-15,
+        "all_rows_partition_of_unity_max_error": 1.1102230246251565e-16,
+        "all_rows_physical_barycenter_max_error": 2.220446049250313e-16,
+        "cross_component_max_weight": 0,
+        "raw_CSR_product_vs_export_max_error": 2.220446049250313e-16,
+        "coarse_nodal_sample_formula_max_error": 5.551115123125783e-17,
+        "minimum_weight": -2.220446049250313e-16,
+        "maximum_weight": 1.0,
+        "exact_zero_rows_by_component": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "nearzero_rows_by_component": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "required_bounded_metrics": [
+        "pressure_partition_of_unity_max_error",
+        "pressure_physical_barycenter_max_error",
+        "pressure_affine_max_error",
+        "cross_component_max_weight",
+        "raw_CSR_product_vs_export_max_error",
+        "coarse_nodal_sample_formula_max_error",
+        "all_rows_partition_of_unity_max_error",
+        "all_rows_physical_barycenter_max_error"
+      ],
+      "zero_velocity_row_interpretation": "Constrained coarse homogeneous boundary columns may have no support; pressure rows must retain a unit partition and physical coordinates.",
+      "inputs": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-P.bin",
+          "sha256": "ce5ff5f29a660a8f6340c1e7d1152ba3c031cc1e845a8feb707fdb38a2d5a590",
+          "bytes": 65952
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-nonaffine-solution.bin",
+          "sha256": "73c17ab5edf9fecf9d228ea94ddada04778ff6c06bd28f42dca10a937b891206",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-nonaffine-x.bin",
+          "sha256": "7311831e8eea39220a73b6efc0df1cf543a53577b7a5b897ee792f0c885af0cf",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-nonaffine-y.bin",
+          "sha256": "8c61b4583672ea975655f2046c6b0c4c0178604d85ac6976fe8b2872cd76e1a4",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-nonaffine-z.bin",
+          "sha256": "b73a756857d8f0a7fb10fc50fd909250fec75d6a1501566f81dd5319dfb39335",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-nonaffine-component.bin",
+          "sha256": "c2acd2289bc069fa09cd3986f4610525e4cb387ea99b9de6bf9f73094ed9205e",
+          "bytes": 10152
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-sample-solution.bin",
+          "sha256": "2a5ed62038d924c6afa56459f954d97a2a41317e708bb37e63ca098a633863ba",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-sample-x.bin",
+          "sha256": "04ea37a478ebbca337ce434f91a93e8b7c690fbe19032fa2167f0a3399ca96f3",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-sample-y.bin",
+          "sha256": "4404d6a855bcf3031ecd16344ec09a653333e2703d88d13dac04713c66ae4b96",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-sample-z.bin",
+          "sha256": "41709153e09fd40d0e7ca8cbbada93c38a50d6e575c5ee7796ee6712c5277af7",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-sample-component.bin",
+          "sha256": "81316ff6ecdfd11601cade542590f76a0e059e8db99d62279886d742667a81ec",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-fine-field0.bin",
+          "sha256": "853bdad9090328d9a85595a216f4a0441b7bac14e9be745ac486324dcc345e13",
+          "bytes": 3032
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-fine-field1.bin",
+          "sha256": "fcf1281bd8e7dd21f146d48e2c8cb4ae91cc6e682d524f8e6d395bb08fc0edd8",
+          "bytes": 2056
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-field0.bin",
+          "sha256": "5875c14f7fb1421560b01328db8becfcc18cb717e71628c4ed0afe2c080eaff3",
+          "bytes": 776
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e2-transfer-np4/products/coarse-unconstrained-diagnostic-transfer-coarse-field1.bin",
+          "sha256": "79388c8574e8b57b777d7c7fafa6b26d8230b9d19f71be4a3b60ee8cf45abf60",
+          "bytes": 264
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Nonaffine fine values are compared as the same coarse nodal FE function across MPI layouts, not against an exact fine nonlinear analytic field."
+  ]
+}

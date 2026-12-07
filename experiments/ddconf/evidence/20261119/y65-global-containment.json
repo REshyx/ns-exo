@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "numpy": "2.4.4",
+  "netCDF4": "1.7.4",
+  "results": [
+    {
+      "fine_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\geometry\\y65\\fine.e",
+      "coarse_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\geometry\\y65\\coarse-off.e",
+      "fine_sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf",
+      "coarse_sha256": "481b22effdef947edb925f37dfc92bffeabf945df252937428422723b51fd6b7",
+      "fine_vertices": 2705,
+      "coarse_vertices": 728,
+      "coarse_cells": 2324,
+      "method": "Independent NumPy inverse of physical TET4 edge matrices; every fine vertex tested against every coarse cell; no PETSc, hash, MPI or NEAREST.",
+      "containment": [
+        {
+          "barycentric_tolerance": 1e-10,
+          "inside": 1163,
+          "outside": 1542
+        },
+        {
+          "barycentric_tolerance": 1e-08,
+          "inside": 1168,
+          "outside": 1537
+        },
+        {
+          "barycentric_tolerance": 1e-06,
+          "inside": 1168,
+          "outside": 1537
+        }
+      ],
+      "worst_best_min_barycentric": -0.17321724591866677,
+      "outside_examples": [
+        {
+          "node_id_one_based": 52,
+          "xyz": [
+            0.33,
+            0.22756897980544027,
+            -0.35300475836780315
+          ],
+          "best_min_barycentric": -0.06748234982748486
+        },
+        {
+          "node_id_one_based": 53,
+          "xyz": [
+            0.33,
+            0.11861281862750493,
+            -0.4029032132624889
+          ],
+          "best_min_barycentric": -0.0816599116049297
+        },
+        {
+          "node_id_one_based": 54,
+          "xyz": [
+            0.23676207514738093,
+            0.2875107313569475,
+            -0.3061660068009244
+          ],
+          "best_min_barycentric": -0.02247416884376152
+        },
+        {
+          "node_id_one_based": 56,
+          "xyz": [
+            0.03531244257796656,
+            0.2862031277780414,
+            -0.3073886228944356
+          ],
+          "best_min_barycentric": -0.015080736020633756
+        },
+        {
+          "node_id_one_based": 58,
+          "xyz": [
+            -0.12179920333099234,
+            0.3856599776634224,
+            -0.16633215108903815
+          ],
+          "best_min_barycentric": -0.06795330655277104
+        },
+        {
+          "node_id_one_based": 59,
+          "xyz": [
+            -0.1532254926193901,
+            0.4159410705035727,
+            -0.058249726431863276
+          ],
+          "best_min_barycentric": -0.038788320162812376
+        },
+        {
+          "node_id_one_based": 60,
+          "xyz": [
+            -0.15322548755930898,
+            0.41594107129488894,
+            0.058249725761773584
+          ],
+          "best_min_barycentric": -0.03878832138114587
+        },
+        {
+          "node_id_one_based": 61,
+          "xyz": [
+            -0.12179920279893916,
+            0.3856599819214141,
+            0.1663321505112637
+          ],
+          "best_min_barycentric": -0.0715721992780815
+        },
+        {
+          "node_id_one_based": 63,
+          "xyz": [
+            0.03531243057281004,
+            0.2862031318505515,
+            0.3073886238677189
+          ],
+          "best_min_barycentric": -0.016444840428500924
+        },
+        {
+          "node_id_one_based": 65,
+          "xyz": [
+            0.23676207374019254,
+            0.28751072976423464,
+            0.30616600510871667
+          ],
+          "best_min_barycentric": -0.024194661719555977
+        }
+      ],
+      "scope": "Geometry diagnostic, not a PDE solve or performance measurement."
+    },
+    {
+      "fine_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\geometry\\y65\\fine.e",
+      "coarse_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\geometry\\y65\\coarse-on.e",
+      "fine_sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf",
+      "coarse_sha256": "4214268af7c48c8b1b1fdc1cb86eee3c00729d6140a3917b971dca8c9b6b125d",
+      "fine_vertices": 2705,
+      "coarse_vertices": 664,
+      "coarse_cells": 1910,
+      "method": "Independent NumPy inverse of physical TET4 edge matrices; every fine vertex tested against every coarse cell; no PETSc, hash, MPI or NEAREST.",
+      "containment": [
+        {
+          "barycentric_tolerance": 1e-10,
+          "inside": 1163,
+          "outside": 1542
+        },
+        {
+          "barycentric_tolerance": 1e-08,
+          "inside": 1168,
+          "outside": 1537
+        },
+        {
+          "barycentric_tolerance": 1e-06,
+          "inside": 1168,
+          "outside": 1537
+        }
+      ],
+      "worst_best_min_barycentric": -0.17321724591866677,
+      "outside_examples": [
+        {
+          "node_id_one_based": 52,
+          "xyz": [
+            0.33,
+            0.22756897980544027,
+            -0.35300475836780315
+          ],
+          "best_min_barycentric": -0.06748234982748474
+        },
+        {
+          "node_id_one_based": 53,
+          "xyz": [
+            0.33,
+            0.11861281862750493,
+            -0.4029032132624889
+          ],
+          "best_min_barycentric": -0.08165991160492969
+        },
+        {
+          "node_id_one_based": 54,
+          "xyz": [
+            0.23676207514738093,
+            0.2875107313569475,
+            -0.3061660068009244
+          ],
+          "best_min_barycentric": -0.022474168843761515
+        },
+        {
+          "node_id_one_based": 56,
+          "xyz": [
+            0.03531244257796656,
+            0.2862031277780414,
+            -0.3073886228944356
+          ],
+          "best_min_barycentric": -0.0067588956899944375
+        },
+        {
+          "node_id_one_based": 58,
+          "xyz": [
+            -0.12179920333099234,
+            0.3856599776634224,
+            -0.16633215108903815
+          ],
+          "best_min_barycentric": -0.03741635410121569
+        },
+        {
+          "node_id_one_based": 59,
+          "xyz": [
+            -0.1532254926193901,
+            0.4159410705035727,
+            -0.058249726431863276
+          ],
+          "best_min_barycentric": -0.0253796759882671
+        },
+        {
+          "node_id_one_based": 60,
+          "xyz": [
+            -0.15322548755930898,
+            0.41594107129488894,
+            0.058249725761773584
+          ],
+          "best_min_barycentric": -0.025379676785437726
+        },
+        {
+          "node_id_one_based": 61,
+          "xyz": [
+            -0.12179920279893916,
+            0.3856599819214141,
+            0.1663321505112637
+          ],
+          "best_min_barycentric": -0.03863367448450222
+        },
+        {
+          "node_id_one_based": 63,
+          "xyz": [
+            0.03531243057281004,
+            0.2862031318505515,
+            0.3073886238677189
+          ],
+          "best_min_barycentric": -0.011750568505507028
+        },
+        {
+          "node_id_one_based": 65,
+          "xyz": [
+            0.23676207374019254,
+            0.28751072976423464,
+            0.30616600510871667
+          ],
+          "best_min_barycentric": -0.024194661719556032
+        }
+      ],
+      "scope": "Geometry diagnostic, not a PDE solve or performance measurement."
+    }
+  ]
+}

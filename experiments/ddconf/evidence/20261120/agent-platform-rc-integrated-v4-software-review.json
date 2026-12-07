@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_integrated_v4_software_archive_review",
+  "scope": "independent closed original-byte metadata audit of one fresh isolated v4 software compilation; no numerical qualification",
+  "passed": true,
+  "created_utc": "2026-11-20T07:42:46.613350+00:00",
+  "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+  "dev_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+  "build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+    "bytes": 22165,
+    "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+  },
+  "compile_command": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/compile-command.json",
+    "bytes": 1355,
+    "sha256": "296f0afa00750e6395e23552fac7316e73085eb801a01c82c6f4834651da8371"
+  },
+  "compile_execution": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/compile-execution.json",
+    "bytes": 24186,
+    "sha256": "f5ba61a308388d52f1d6cc05c5dbf02f581573f5f82b76ec21ec4eb6431e11b6"
+  },
+  "compile_summary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/compile-summary.json",
+    "bytes": 29700,
+    "sha256": "71009e6d2b8b15ca6a255da35a1f30a068100ec086169034bd0da0e1579fe678"
+  },
+  "compile_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/compile.log",
+    "bytes": 148,
+    "sha256": "2257e724b4b167bf478b0f3261fda3f12c5e2650a62b013690fa1ea3d53d23d7"
+  },
+  "compiler_jobs": 2,
+  "execution_exit_code": 0,
+  "execution_wall_seconds": 26.08138071699068,
+  "execution_deadline_seconds": 650,
+  "owned_cleanup_passed": true,
+  "remaining_running": [],
+  "build_source_before": {
+    "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "branch": "codex/ddconf-rc-integrated-build-v4",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "build_source_after": {
+    "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "branch": "codex/ddconf-rc-integrated-build-v4",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+  "executable_identity_from_build_receipt": {
+    "path": "ns_fem",
+    "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "bytes": 714920
+  },
+  "actual_libpetsc_from_build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "owned_processes_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+    "bytes": 5271,
+    "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+  },
+  "actual_common_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_common.py",
+    "bytes": 23035,
+    "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+  },
+  "platform_profile_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "bounded_controls_at_v4": [
+    {
+      "name": "owned-process-race-check",
+      "scope": "Deterministic procfs exception/PID-reuse fixtures plus Linux cleanup of our own bounded synthetic processes; no MPI/native/observer.",
+      "checks_executed_at_v4": 24,
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/owned-process-race-check.json",
+        "bytes": 4147,
+        "sha256": "68ae8002f841090063b66a0a7036ddb2979512fa092b15ee1b8b8449e9462f5b"
+      },
+      "actual_local_owned_cleanup": [
+        {
+          "source": "experiments/ddconf/runtime_probe_processes.py",
+          "known_processes": 2,
+          "passed": true,
+          "remote_exit_verified": false
+        },
+        {
+          "source": "experiments/ddconf/mesh_stream_campaign.py",
+          "known_processes": 2,
+          "passed": true,
+          "remote_exit_verified": false
+        }
+      ],
+      "scope_is_nonMPI_software_or_source_controls": true
+    },
+    {
+      "name": "rc-small-ts-controls",
+      "scope": "Synthetic only: callback/native/closed admission refusal and public profile boundary; no actual MPI, PDE, scheduler or performance evidence",
+      "checks_executed_at_v4": 47,
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/rc-small-ts-controls.json",
+        "bytes": 4122,
+        "sha256": "cd5d279b97191a8bd98da36a2f6359007bdeb55527c41685699af1671026ae4e"
+      },
+      "actual_local_owned_cleanup": [],
+      "scope_is_nonMPI_software_or_source_controls": true
+    },
+    {
+      "name": "coarse-cache-controls",
+      "scope": "synthetic protocol and dense-oracle counterexamples only; not native/cache/PDE qualification",
+      "checks_executed_at_v4": 53,
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/coarse-cache-controls.json",
+        "bytes": 4433,
+        "sha256": "d24eb4ed6f0edc42621f60d3e5cc2840a4cf98831c88bcbbf0e09a8b9121d72a"
+      },
+      "actual_local_owned_cleanup": [],
+      "scope_is_nonMPI_software_or_source_controls": true
+    },
+    {
+      "name": "centerline-source-controls",
+      "scope": "old_function_text_preservation_only",
+      "checks_executed_at_v4": 28,
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/centerline-source-controls.json",
+        "bytes": 3592,
+        "sha256": "f292dc13cd0d1f82b4f3391311b6038c4b3ca67e6cbcb65154f54ebd51aa7936"
+      },
+      "actual_local_owned_cleanup": [],
+      "scope_is_nonMPI_software_or_source_controls": true
+    }
+  ],
+  "later_7abe_controller_50_checks_not_in_this_build": true,
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-integrated-v4-software-audit-001\\archive-index.json",
+      "bytes": 23281,
+      "sha256": "d51631dda7f538f9791761ba82a5e3358d519c91e9b55f405538eedaa57338ef"
+    },
+    "raw_closed_tar": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-integrated-v4-software-audit-001\\raw-closed.tar.gz",
+      "bytes": 15253,
+      "sha256": "630ca3ffaa0b3d418e9f5c1a90fa2f56126e344a1f05564c86628a35ff0c0482"
+    },
+    "files": 41,
+    "bytes": 106164,
+    "all_SHA_verified": true,
+    "remote_capture": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-integrated-v4-software-audit-001\\remote-capture.json",
+      "bytes": 12387,
+      "sha256": "f92a08d08792fc0f3c93d53ca4f7b3f0aa65773230e990d252f0cef27a912096"
+    },
+    "missing_remote": [],
+    "collector_source": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\collect_rc_integrated_v4_001.py",
+      "bytes": 5164,
+      "sha256": "fb486859747e3084024f4a379ae6213bca4d79ca1f2a25d516ec0b529eea1b06"
+    },
+    "origin_scope": "Exact bytes of already-existing remote files and separately labelled root-local wrapper copies; no new compiler or test execution."
+  },
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "new_compiler_invocations": 0,
+  "binary_or_library_payloads_read": false,
+  "large_mesh_inputs_read": false,
+  "registered_RC_generic_gate_granted": false,
+  "actual_coarse_cache_gate_granted": false,
+  "actual_six_TS_gate_granted": false,
+  "actual_production_pair_gate_granted": false,
+  "PDE_qualified": false,
+  "performance_qualified": false,
+  "all_old_attempts_preserved": true,
+  "limitations": [
+    "v4 is software-only for source9d1/NUM1839/bin2149/build231a. It is not any actual generic/coarse-cache/production-pair/six-TS result.",
+    "The v4 small-TS controls count is the actual 47 in its archived report; later pure-controller 7abe/50 controls do not retroactively qualify this snapshot.",
+    "The two ARM owned-cleanup executions are bounded local non-MPI utilities, not compute allocation or remote numerical-exit proof.",
+    "Executable and library identities are those in the closed build receipt; their payloads were not copied or rehashed for this archive.",
+    "No old source, receipt, failure or frozen directory was modified."
+  ]
+}

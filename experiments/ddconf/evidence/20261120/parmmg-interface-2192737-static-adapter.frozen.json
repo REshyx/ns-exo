@@ -1,0 +1,78 @@
+{
+  "kind": "ns_exo_parmmg_installed_adapter_static_evidence",
+  "schema_version": 1,
+  "command": [
+    "/usr/bin/objdump",
+    "-d",
+    "--disassemble=DMAdaptMetric_ParMmg_Plex",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3"
+  ],
+  "exit_code": 0,
+  "library": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "bytes": 33054712,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "library_unchanged": true,
+  "current_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/adaptors/parmmg/parmmgadapt.c",
+    "bytes": 23333,
+    "sha256": "59de5a90a806bcbea7690e573c59973ec8703bad00a24d7940bfdea271cefd21"
+  },
+  "stdout": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/postprocess-2192737-001/adapter-disassembly.stdout",
+    "bytes": 324205,
+    "sha256": "a46bcbc546ff8bfc3935b8b11a9cfd6d5eae6ece82545389a2b12299ab3be071"
+  },
+  "stderr": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/postprocess-2192737-001/adapter-disassembly.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "has_stratum_contexts": [
+    {
+      "disassembly_line": 2295,
+      "lines": [
+        "  aeca5c:\td503201f \tnop",
+        "  aeca60:\t7100079f \tcmp\tw28, #0x1",
+        "  aeca64:\t54000fa1 \tb.ne\taecc58 <DMAdaptMetric_ParMmg_Plex+0x2588>  // b.any",
+        "  aeca68:\tf9415fe1 \tldr\tx1, [sp, #696]",
+        "  aeca6c:\tf94023e2 \tldr\tx2, [sp, #64]",
+        "  aeca70:\td37ef6bb \tlsl\tx27, x21, #2",
+        "  aeca74:\tf9407fe0 \tldr\tx0, [sp, #248]",
+        "  aeca78:\tb8757821 \tldr\tw1, [x1, x21, lsl #2]",
+        "  aeca7c:\t97db9fe1 \tbl\t1d4a00 <DMLabelHasStratum@plt>",
+        "  aeca80:\t350088c0 \tcbnz\tw0, aedb98 <DMAdaptMetric_ParMmg_Plex+0x34c8>",
+        "  aeca84:\t39443fe0 \tldrb\tw0, [sp, #271]",
+        "  aeca88:\t36000100 \ttbz\tw0, #0, aecaa8 <DMAdaptMetric_ParMmg_Plex+0x23d8>",
+        "  aeca8c:\tf9415fe2 \tldr\tx2, [sp, #696]",
+        "  aeca90:\tf94183e1 \tldr\tx1, [sp, #768]",
+        "  aeca94:\tf940c3e0 \tldr\tx0, [sp, #384]",
+        "  aeca98:\tb87b6842 \tldr\tw2, [x2, x27]",
+        "  aeca9c:\tb873d821 \tldr\tw1, [x1, w19, sxtw #2]",
+        "  aecaa0:\t97db9478 \tbl\t1d1c80 <DMLabelSetValue@plt>",
+        "  aecaa4:\t3501af40 \tcbnz\tw0, af008c <DMAdaptMetric_ParMmg_Plex+0x59bc>",
+        "  aecaa8:\tf9400280 \tldr\tx0, [x20]",
+        "  aecaac:\tf9401fe4 \tldr\tx4, [sp, #56]",
+        "  aecab0:\taa1903e3 \tmov\tx3, x25",
+        "  aecab4:\taa1803e2 \tmov\tx2, x24",
+        "  aecab8:\tb9412be1 \tldr\tw1, [sp, #296]",
+        "  aecabc:\t97db55f1 \tbl\t1c2280 <DMPlexRestoreJoin@plt>",
+        "  aecac0:\t3501b0c0 \tcbnz\tw0, af00d8 <DMAdaptMetric_ParMmg_Plex+0x5a08>",
+        "  aecac4:\tb9415be0 \tldr\tw0, [sp, #344]",
+        "  aecac8:\t910006b5 \tadd\tx21, x21, #0x1",
+        "  aecacc:\t6b15001f \tcmp\tw0, w21",
+        "  aecad0:\t54ffebcc \tb.gt\taec848 <DMAdaptMetric_ParMmg_Plex+0x2178>",
+        "  aecad4:\tf9402bf4 \tldr\tx20, [sp, #80]",
+        "  aecad8:\tf9403ffa \tldr\tx26, [sp, #120]",
+        "  aecadc:\t91030293 \tadd\tx19, x20, #0xc0",
+        "  aecae0:\t910922d5 \tadd\tx21, x22, #0x248",
+        "  aecae4:\tf94033e5 \tldr\tx5, [sp, #96]",
+        "  aecae8:\tf9406be7 \tldr\tx7, [sp, #208]"
+      ]
+    }
+  ],
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "scope": "Actual runtime library static code corroboration;current source inventory is not an immutable compilation inventory"
+}

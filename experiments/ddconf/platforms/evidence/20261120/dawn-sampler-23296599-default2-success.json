@@ -1,0 +1,371 @@
+{
+  "kind": "ns_exo_dawn_sampler_23296599_closed_compact",
+  "passed": true,
+  "native_job_id": "23296599",
+  "native_state": "COMPLETED",
+  "native_exit_code": "0:0",
+  "source_commit": "13db116b7210a08109aa2a079bcd7f75fa1665b6",
+  "Git_source_blobs": 19,
+  "original_files_verified": 106,
+  "original_bytes_verified": 897002,
+  "host": "i02r2n05",
+  "runtime_seconds_requested": 2,
+  "actual_MPI_collective": [
+    {
+      "rank": 0,
+      "size": 4,
+      "host": "i02r2n05",
+      "cpus": [
+        6
+      ],
+      "allreduce_sum": 6
+    },
+    {
+      "rank": 1,
+      "size": 4,
+      "host": "i02r2n05",
+      "cpus": [
+        14
+      ],
+      "allreduce_sum": 6
+    },
+    {
+      "rank": 2,
+      "size": 4,
+      "host": "i02r2n05",
+      "cpus": [
+        22
+      ],
+      "allreduce_sum": 6
+    },
+    {
+      "rank": 3,
+      "size": 4,
+      "host": "i02r2n05",
+      "cpus": [
+        30
+      ],
+      "allreduce_sum": 6
+    }
+  ],
+  "binding": {
+    "passed": true,
+    "errors": [],
+    "observed_hosts": [
+      "i02r2n05"
+    ],
+    "physical_cores_unique": true,
+    "runtime_observed_ranks": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "rank_lifetimes": [
+    {
+      "rank": 1,
+      "pid": 13093,
+      "process_start_ticks": 316281110,
+      "samples": 2,
+      "first_sample_ns": 1795187349420725548,
+      "last_sample_ns": 1795187349635043338,
+      "identity_end_observation": {
+        "first_not_same_identity_ns": 1795187349848935899,
+        "reason": "process_not_present_at_observation"
+      },
+      "exact_per_rank_wait_exit_time": "not_observed; proc observations only"
+    },
+    {
+      "rank": 3,
+      "pid": 13095,
+      "process_start_ticks": 316281110,
+      "samples": 2,
+      "first_sample_ns": 1795187349422156638,
+      "last_sample_ns": 1795187349636454336,
+      "identity_end_observation": {
+        "first_not_same_identity_ns": 1795187349849308503,
+        "reason": "process_not_present_at_observation"
+      },
+      "exact_per_rank_wait_exit_time": "not_observed; proc observations only"
+    },
+    {
+      "rank": 2,
+      "pid": 13094,
+      "process_start_ticks": 316281110,
+      "samples": 2,
+      "first_sample_ns": 1795187349423553044,
+      "last_sample_ns": 1795187349637824540,
+      "identity_end_observation": {
+        "first_not_same_identity_ns": 1795187349849614691,
+        "reason": "process_not_present_at_observation"
+      },
+      "exact_per_rank_wait_exit_time": "not_observed; proc observations only"
+    },
+    {
+      "rank": 0,
+      "pid": 13092,
+      "process_start_ticks": 316281110,
+      "samples": 2,
+      "first_sample_ns": 1795187349424932009,
+      "last_sample_ns": 1795187349639314035,
+      "identity_end_observation": {
+        "first_not_same_identity_ns": 1795187349849918808,
+        "reason": "process_not_present_at_observation"
+      },
+      "exact_per_rank_wait_exit_time": "not_observed; proc observations only"
+    }
+  ],
+  "sampler_envelopes": [
+    {
+      "file": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\runs\\regression-001\\launch\\runtime-affinity-i02r2n05-897593674.json",
+        "bytes": 9392,
+        "sha256": "fc37596a2f556e8305af90feb1229c20eff431f5f2184bf46316b930d5896bda"
+      },
+      "producer": {
+        "mode": "dawn-launcher-local-v1",
+        "pid": 13096,
+        "ppid": 13046,
+        "process_context": {
+          "cgroup": "11:cpuacct,cpu:/\n10:perf_event:/\n9:pids:/system.slice/slurmd.service\n8:memory:/slurm/uid_3264/job_23296599/step_batch/task_0\n7:devices:/slurm/uid_3264/job_23296599/step_batch/task_0\n6:net_prio,net_cls:/\n5:cpuset:/slurm/uid_3264/job_23296599/step_batch\n4:hugetlb:/\n3:blkio:/\n2:freezer:/slurm/uid_3264/job_23296599/step_batch\n1:name=systemd:/system.slice/slurmd.service\n",
+          "cgroup_mounts": [
+            {
+              "mount": "/sys/fs/cgroup/cpuset",
+              "root": "/",
+              "type": "cgroup"
+            }
+          ],
+          "cpuset_files": {
+            "/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.cpus": "6,14,22,30",
+            "/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.effective_cpus": "6,14,22,30",
+            "/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.effective_mems": "0-3",
+            "/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.mems": "0-3"
+          },
+          "cpuset_read_errors": {
+            "/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.cpus.effective": "[Errno 2] No such file or directory: '/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.cpus.effective'",
+            "/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.mems.effective": "[Errno 2] No such file or directory: '/sys/fs/cgroup/cpuset/slurm/uid_3264/job_23296599/step_batch/cpuset.mems.effective'"
+          },
+          "status_masks": {
+            "Cpus_allowed_list": "6,14,22,30",
+            "Mems_allowed_list": "0-3"
+          }
+        },
+        "process_start_ticks": 316281123,
+        "started_ns": 1795187349416986530
+      },
+      "final_publication_completed": true,
+      "finished_ns": 1795187349857142012,
+      "completion_reason": "observed_executable_lifetimes_ended"
+    }
+  ],
+  "sampler_processes": [
+    {
+      "argv": [
+        "/work1/siat_crl_2/SHYX/SoftWare/miniconda3/bin/python",
+        "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/experiments/ddconf/platforms/runtime_affinity.py",
+        "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/runs/regression-001/launch",
+        "i02r2n05",
+        "2.0",
+        "897593674"
+      ],
+      "cleanup": {
+        "before": [],
+        "known": [
+          {
+            "depth": 0,
+            "pid": 13096,
+            "ppid": 13046,
+            "session": 13046,
+            "start_ticks": 316281123,
+            "state": "R"
+          }
+        ],
+        "passed": true,
+        "remaining_running": [],
+        "remote_process_exit_independently_verified": false,
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "signals": [],
+        "tracking_errors": []
+      },
+      "pid": 13096,
+      "reaped_ns": 1795187349893831741,
+      "returncode": 0,
+      "started_ns": 1795187349329239601,
+      "stderr": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/runs/regression-001/launch/runtime-sampler-i02r2n05-897593674.stderr",
+      "stdout": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/runs/regression-001/launch/runtime-sampler-i02r2n05-897593674.stdout",
+      "window": "897593674"
+    }
+  ],
+  "MPI_started_ns": 1795187348694957376,
+  "MPI_wait_finished_ns": 1795187349892325195,
+  "MPI_window_seconds": 1.197367819,
+  "sampler_closure_seconds_after_MPI": 0.0015005352906882763,
+  "controller_seconds": 1.863559571094811,
+  "PDE_qualified": false,
+  "performance_qualified": false,
+  "new_MPI": 0,
+  "new_scheduler_queries": 0,
+  "limitations": [
+    "Same-host single-node Dawn only; multi-node/SZ paths remain unchanged.",
+    "MPI probe has its pre-existing half-second test observation region; no numerical solver delay was added.",
+    "Rank process exit is bounded by actual proc observations, not an invented exact wait time.",
+    "The historical sampler failure signal was not observed; oldFalse is not retrospectively repaired."
+  ],
+  "schema_version": 1,
+  "proofs": {
+    "independent_review": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\independent-closed-review-001.json",
+      "bytes": 15113,
+      "sha256": "ff47afe675b0d95051233852548a1272b23c1bfed69b6f1c31893d95e44bac20"
+    },
+    "replay_program": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\replay_closed.py",
+      "bytes": 8164,
+      "sha256": "30675929ff2c68641e44d5292714d7acc8736f18ee94ac881452fdedd965fda3"
+    },
+    "original_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\index.json",
+      "bytes": 36417,
+      "sha256": "60d6f66ab658cd2c9cbdb7272bdadb0ddbf96d5f15fd7ff45094466588bb34bc"
+    },
+    "proof_resolution_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\proof-resolution-index-windows.json",
+      "bytes": 54399,
+      "sha256": "c672f7da45bf45f93b49edb96b50449f6f962e70d3ead71502a936c953262075"
+    },
+    "native_terminal": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\monitor-001\\native-001.stdout",
+      "bytes": 1507,
+      "sha256": "0b22b5aa97ed644663c9c6d6632b7bbf9c9d79d37a50b010ea38f5b558ace562"
+    },
+    "controller_result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\runs\\regression-001\\result.json",
+      "bytes": 37525,
+      "sha256": "41fe910229ce8164210fb41a1cabc2aadce7558bca26bfe3ea028b7818e1708f"
+    },
+    "launch_evidence": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\runs\\regression-001\\launch\\launch-evidence.json",
+      "bytes": 38436,
+      "sha256": "6e145afcb098bf18dc75107300ac02f3d716c9b622b1c6bb06b3f47a88af21c5"
+    },
+    "source_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\source-index.json",
+      "bytes": 3833,
+      "sha256": "4576cbb80f07e708df2aab0077283ddf93a3bd2543e4a0ac96fe3a31e61db2b3"
+    },
+    "publication": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\publication.json",
+      "bytes": 3504,
+      "sha256": "fec5e4ad0fced78b671c5f2aa8f919940b14c4f96bd40054403ec483d27834dd"
+    },
+    "build": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\build\\probe-002\\build.json",
+      "bytes": 3280,
+      "sha256": "e42ec57392ef272e7862887bbd385ad387bdbb4bea91889462b95aaba23ac4f2"
+    },
+    "owner_result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\closed-originals-001\\sdk-002\\runs\\regression-001\\launch\\runtime-sampler-owner.json",
+      "bytes": 5973,
+      "sha256": "1e700d2b83d1faac4cb270f918a25f638cee8875ceb7f3252e7245b5405c700b"
+    }
+  },
+  "resource_request": {
+    "ranks": 4,
+    "nodes": 1,
+    "cores_per_task": 1,
+    "memory_MB": 8192,
+    "shared": true,
+    "native_seconds": 900,
+    "controller_seconds": 600,
+    "child_seconds": 180
+  },
+  "legacy_incomplete_windows_still_rejected": 9,
+  "legacy_failed_job_id": "23296292",
+  "legacy_failure_unchanged": true,
+  "old_failure_diagnosis": "experiments/ddconf/platforms/evidence/20261120/dawn-23296292-sampler-final-incomplete.json",
+  "software_controls": {
+    "WSL_new_process_and_policy": 12,
+    "Dawn_new_process_and_policy": 12,
+    "Dawn_existing_platform": 23,
+    "Dawn_existing_publication": 29
+  },
+  "prior_rejected_build": "SDK001/probe001: ambient HPCX/OpenMPI compiler produced both libmpi40 and12; no MPI launched",
+  "actual_MPICH_build": {
+    "kind": "ns_exo_sampler_MPI_probe_build",
+    "passed": true,
+    "argv": [
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/bin/mpicc",
+      "-O2",
+      "-std=c99",
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/experiments/ddconf/platforms/mpi_probe.c",
+      "-o",
+      "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/build/probe-002/mpi_probe"
+    ],
+    "compiler": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/bin/mpicc",
+      "bytes": 11957,
+      "sha256": "3bc4bcb6acb348173b0fa6025cf4f1201ba37be4b209a8d91415298fcce89a94"
+    },
+    "source": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/experiments/ddconf/platforms/mpi_probe.c",
+      "bytes": 1210,
+      "sha256": "72e9d2b96b017c3c3ac2b0658a243f250d8addf14bbd4b6efa00ea5c68a4774b"
+    },
+    "binary": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/build/probe-002/mpi_probe",
+      "bytes": 16400,
+      "sha256": "9c5778d059c2b6252340a482e8c875544614043c5e959b6b685209111fb6df8a"
+    },
+    "actual_libmpi": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libmpi.so.12.6.1",
+      "bytes": 6386304,
+      "sha256": "f7b3016938562b61a8d73fcb489dfa82369786053273e5cd00aeed28bf7956ed",
+      "source": "ldd"
+    },
+    "launcher": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/bin/mpiexec.hydra",
+      "bytes": 1799144,
+      "sha256": "44baf0db3d14334c11160a482b26fea2d1ec0a8d37e25924102d6f77032c8767"
+    },
+    "mpi_header": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/arch-linux-c-release-plex/include/mpi.h",
+      "bytes": 45986,
+      "sha256": "46907d32cf7d0879cb96001b342442d5320ed9dcded10578ba9ad838756a7049"
+    },
+    "baseline_mpi_header": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/include/mpi.h",
+      "bytes": 45986,
+      "sha256": "46907d32cf7d0879cb96001b342442d5320ed9dcded10578ba9ad838756a7049"
+    },
+    "petscvariables": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/petsc/conf/petscvariables",
+      "bytes": 16309,
+      "sha256": "e9a3865c6d80b6ebe102dfdcabe9f089be306ec167bd0361bafd4ffbe6720a97"
+    },
+    "compiler_show": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/build/probe-002/mpicc-show.stdout",
+      "bytes": 316,
+      "sha256": "95cf72f6d3329e8b5bbcc113d76963f29ec697ccd7306c7c5fdba85c6fc32c87"
+    },
+    "ldd": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/build/probe-002/ldd.stdout",
+      "bytes": 1100,
+      "sha256": "8e0e719a0ed26d8c416ddccabe30994db81b67d367257747f0addbc828e86cfd"
+    },
+    "nsfem_ldd": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-dawn-sampler-20261120/attempt-001/sdk-002/build/probe-002/nsfem-ldd.stdout",
+      "bytes": 6700,
+      "sha256": "d7fe6b7cfadb5a0d22e142b5c80b58d56e2abeaa5b3b4cd50fc5a9e28634f285"
+    },
+    "wall_seconds": 1.5989542161114514,
+    "new_MPI": 0
+  },
+  "replay_argv": [
+    "C:/ProgramData/miniconda3/python.exe",
+    "-B",
+    "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\replay_closed.py",
+    "--output",
+    "NEW_ABSOLUTE_JSON"
+  ]
+}

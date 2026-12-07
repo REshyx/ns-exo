@@ -1,0 +1,571 @@
+{
+  "kind": "ns_exo_e5_P512_reader_metadata_and_native_dry_run",
+  "schema_version": 1,
+  "passed": true,
+  "scope": "Only closed-metadata cost/argv planning, frozen campaign parse+command_plan, and native submit --dry-run. No allocation, full campaign preflight, MPI, record readback, new admission, main capacity or PDE.",
+  "source_commit": "1a4108ff6d972afd34dc3718b3fb3588f1da3999",
+  "source_files": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\numerics\\e5_reader_scale_preflight.py",
+      "bytes": 15774,
+      "sha256": "bb3737f580b3611f55bc29662227ffa655e01f78370fe14d504c9c9f4cd68776"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\verify\\check-e5-reader-scale-preflight.py",
+      "bytes": 8823,
+      "sha256": "02e7dd33c29b167dc9eabdcadc9a9ee3b9f448898a5d072af9ffa803604a0975"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-e5-p512-reader-preflight.md",
+      "bytes": 7483,
+      "sha256": "699c00e31e3edd98821826ab5e2e4872a608886ba2dfbbf1ef46dca2a97ac5da"
+    }
+  ],
+  "independent_cold_replay": {
+    "passed": true,
+    "all_archived_files_verified": 28,
+    "cases": 2,
+    "command_plan_identical": true
+  },
+  "evidence_archive": {
+    "root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002",
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\index.json",
+      "bytes": 13460,
+      "sha256": "caec0592e1608a4864a137a449eb6c0e9c93718d2cd16955484f89c638a56546"
+    },
+    "receipt": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\receipt.json",
+      "bytes": 5976,
+      "sha256": "8f48bd8ba2c04bba4bff2ae4fe3592126953ea9939b919cc2389d7e469cccaa2"
+    },
+    "files": 28,
+    "bytes": 829070
+  },
+  "actual_remote_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002",
+  "tests": {
+    "Windows": 41,
+    "WSL": 41,
+    "ARM_Python39": 41,
+    "raw_reports": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\p512-reader-scale-controls-win-002.json",
+        "bytes": 1495,
+        "sha256": "1c37026dbb601ae04f521053584b6e2d504d91f8795dd5e432cd2186e7a47ec6"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\p512-reader-scale-controls-wsl-001.json",
+        "bytes": 1495,
+        "sha256": "1c37026dbb601ae04f521053584b6e2d504d91f8795dd5e432cd2186e7a47ec6"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\arm-controls\\arm39-controls.json",
+        "bytes": 1495,
+        "sha256": "1c37026dbb601ae04f521053584b6e2d504d91f8795dd5e432cd2186e7a47ec6"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case": "tiny",
+      "request": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\tiny\\request.json",
+        "bytes": 4967,
+        "sha256": "cc522e56e44ca5faca962122fd2bbef5b15a874d618158a282f187efd1e1abeb"
+      },
+      "metadata_plan": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\tiny\\metadata-plan.json",
+        "bytes": 10695,
+        "sha256": "563f9973f953fec5348c6650ca70330f75af991c27636db4ad9baf0cc189254b"
+      },
+      "cold_replay": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\independent-cold-replay-001\\tiny-replayed-plan.json",
+        "bytes": 11768,
+        "sha256": "36c5e1a0f06b2b376ca38d24c20d88222d8e9742d20780000e07c556d0dddd0e"
+      },
+      "normalized_cold_replay_matches_original": true,
+      "actual_frozen_command_plan": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\tiny\\actual-frozen-command-plan.json",
+        "bytes": 5124,
+        "sha256": "0a1747caa575f4a8a09782758c3b9e4c4076166642fb41e9b98130f480edfe73"
+      },
+      "native_preview": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\tiny\\native-preview.stdout",
+        "bytes": 2577,
+        "sha256": "355d689f37d1a6bb04b052daefeb9c5a9db58e743e52494b3652166c0f0e6de6"
+      },
+      "tracked_native_preview": {
+        "repository_path": "experiments/ddconf/evidence/20261120/p512-tiny-native-dry-run.json",
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\evidence\\20261120\\p512-tiny-native-dry-run.json",
+        "bytes": 2577,
+        "sha256": "355d689f37d1a6bb04b052daefeb9c5a9db58e743e52494b3652166c0f0e6de6"
+      },
+      "dry_run_execution": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\tiny\\native-dry-run-execution.json",
+        "bytes": 2931,
+        "sha256": "b704b3c50ab41ce893d78a62a58c14e9257c60b4a92f069dd898a8742752b609"
+      },
+      "future_bootstrap": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\tiny\\future-job.sh",
+        "bytes": 2386,
+        "sha256": "02fe65884971c5b9062df430776821ef2bcc91bd87e2ca3ca7e322a16d567a1b"
+      },
+      "resources": {
+        "ranks": 512,
+        "nodes": 4,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 1024,
+        "memory_mib_per_node": 131072,
+        "total_reserved_memory_mib": 524288,
+        "exclusive": true,
+        "UCX_TLS": "tcp,sm,self",
+        "sort_workers": 1
+      },
+      "bounds": {
+        "reader_seconds": 600,
+        "sort_seconds": 300,
+        "comparison_seconds": 180,
+        "admission_seconds": 120,
+        "controller_seconds": 1500,
+        "native_seconds": 1800,
+        "disk_limit_bytes": 8589934592,
+        "buffer_mib": 256,
+        "producer_buffer_mib": 8
+      },
+      "cost_model": {
+        "canonical_bytes_R": 20233184,
+        "record_widths": {
+          "E": 104,
+          "I": 128,
+          "L": 120
+        },
+        "records": {
+          "E": 41195,
+          "I": 33908,
+          "L": 96739
+        },
+        "counts": {
+          "vertices": 2176,
+          "edges": 12120,
+          "faces": 18422,
+          "tetrahedra": 8477,
+          "boundary_faces": 2936
+        },
+        "reader_new_raw_write_bytes": 20233184,
+        "successful_equivalent_bucket_model": {
+          "basis": "Only if new physical records equal the archived canonical set",
+          "max_initial_runs_per_bucket": {
+            "E": 1,
+            "I": 1,
+            "L": 1
+          },
+          "additional_retained_merge_bytes": 0,
+          "sorter_peak_generated_bytes": 60699552,
+          "incremental_raw_plus_sort_peak_bytes": 80932736,
+          "aggregate_peak_from_historical_retention": 80932736,
+          "historical_cap_headroom_bytes": 8509001856,
+          "sort_logical_read_bytes": 80932736,
+          "sort_logical_write_bytes": 60699552
+        },
+        "unconditional_count_bound": {
+          "basis": "All records of each kind may route to one bucket before equality is proven",
+          "additional_retained_merge_bytes": 0,
+          "sorter_peak_generated_bytes": 60699552,
+          "incremental_raw_plus_sort_peak_bytes": 80932736,
+          "aggregate_peak_from_historical_retention": 80932736,
+          "historical_cap_headroom_bytes": 8509001856
+        },
+        "exhaustive_compare_pairs": 4,
+        "bytes_compared_counter": 80932736,
+        "compare_actual_two_sided_read_bytes": 161865472,
+        "known_full_input_hash_reads_bytes": 6481504,
+        "known_core_logical_IO_bytes": 330212448,
+        "retained_after_success_bytes": 40466368,
+        "exclusions": [
+          "Collective HDF5 data/metadata reads are not inferred from the file extent.",
+          "Extra source/build/library hashes, metadata/stat traffic, page-cache effects and failure files are not included.",
+          "Historical retained bytes are not a current live inventory or a filesystem quota.",
+          "No disk file is deleted by this preview. Only a future successful sorter may clean its own private runs."
+        ],
+        "new_raw_files": 1536
+      },
+      "future_campaign_argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/experiments/ddconf/mesh_stream_campaign.py",
+        "reader",
+        "--prepared",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/controls/prepared-y30-c5.json",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002/tiny-reader-p512-001",
+        "--oracle-script",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/experiments/ddconf/mesh_stream.py",
+        "--oracle-driver",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool",
+        "--cache-script",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/experiments/ddconf/mesh_cache.py",
+        "--cache-driver",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/mesh_cache",
+        "--scratch-root",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002",
+        "--disk-limit-bytes",
+        "8589934592",
+        "--reader-rank-max-bytes",
+        "8589934592",
+        "--producer-buffer-mib",
+        "8",
+        "--buffer-mib",
+        "256",
+        "--bucket-bits",
+        "6",
+        "--ranks",
+        "512",
+        "--requested-memory-mib",
+        "131072",
+        "--total-seconds",
+        "1500",
+        "--reader-seconds",
+        "600",
+        "--sort-seconds",
+        "300",
+        "--comparison-seconds",
+        "180",
+        "--progress-seconds",
+        "30",
+        "--previous-reader",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p128-001/reader-sorted/sorted.json",
+        "--previous-reader",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p256-001/reader-sorted/sorted.json",
+        "--allocation-receipt",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002/submissions/tiny-p512-001/submission.json",
+        "--run"
+      ],
+      "future_submit_argv_not_executed": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/submit.py",
+        "--platform",
+        "szcs",
+        "--ranks",
+        "512",
+        "--nodes",
+        "4",
+        "--ranks-per-node",
+        "128",
+        "--cores-per-rank",
+        "1",
+        "--memory-mb-per-rank",
+        "1024",
+        "--timeout-seconds",
+        "1800",
+        "--name",
+        "stream-p512-tiny-draft",
+        "--project",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+        "--submission-dir",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002/submissions/tiny-p512-001",
+        "--platform-env",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "--exclusive",
+        "--node-list",
+        "!cn12062",
+        "--",
+        "bash",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002/tiny/future-job.sh"
+      ]
+    },
+    {
+      "case": "patient-37m",
+      "request": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\patient-37m\\request.json",
+        "bytes": 5035,
+        "sha256": "adb7d9602808f78dc4a7e511dd0faebcaded864415206afc973cfc87a64074ac"
+      },
+      "metadata_plan": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\patient-37m\\metadata-plan.json",
+        "bytes": 10983,
+        "sha256": "527ccca4ba710902a74a382f0de9e3c28e654766657b926e1487351119699b85"
+      },
+      "cold_replay": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\independent-cold-replay-001\\patient-37m-replayed-plan.json",
+        "bytes": 12049,
+        "sha256": "e203bdf6296f423933e7a0e93d60071cf2da862134c3c0edcceb745e1c35cf90"
+      },
+      "normalized_cold_replay_matches_original": true,
+      "actual_frozen_command_plan": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\patient-37m\\actual-frozen-command-plan.json",
+        "bytes": 5364,
+        "sha256": "da4ab7d482dd642b37212058baae0605cb256d9ab6e0328a3f3d6f1f995a6cb0"
+      },
+      "native_preview": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\patient-37m\\native-preview.stdout",
+        "bytes": 2703,
+        "sha256": "5c1066a5684f2f4cb6f7e5470a66d8c194071335f9af9c3c4ebf22eda30b5c79"
+      },
+      "tracked_native_preview": {
+        "repository_path": "experiments/ddconf/evidence/20261120/p512-patient-37m-native-dry-run.json",
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\evidence\\20261120\\p512-patient-37m-native-dry-run.json",
+        "bytes": 2703,
+        "sha256": "5c1066a5684f2f4cb6f7e5470a66d8c194071335f9af9c3c4ebf22eda30b5c79"
+      },
+      "dry_run_execution": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\patient-37m\\native-dry-run-execution.json",
+        "bytes": 3065,
+        "sha256": "5e7bccec6d485261f3e3da1a44d61434e99096a5ab8ffb3cb077a5bc686812d0"
+      },
+      "future_bootstrap": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-002\\remote-controls\\patient-37m\\future-job.sh",
+        "bytes": 2506,
+        "sha256": "0bff5747cc35aaa63b6d43063fe1eb4af4dbe9fb6ce07425f29b3a938a48bf01"
+      },
+      "resources": {
+        "ranks": 512,
+        "nodes": 4,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "memory_mib_per_node": 393216,
+        "total_reserved_memory_mib": 1572864,
+        "exclusive": true,
+        "UCX_TLS": "tcp,sm,self",
+        "sort_workers": 1
+      },
+      "bounds": {
+        "reader_seconds": 3600,
+        "sort_seconds": 5400,
+        "comparison_seconds": 2400,
+        "admission_seconds": 120,
+        "controller_seconds": 12600,
+        "native_seconds": 13200,
+        "disk_limit_bytes": 1099511627776,
+        "buffer_mib": 256,
+        "producer_buffer_mib": 8
+      },
+      "cost_model": {
+        "canonical_bytes_R": 82552396960,
+        "record_widths": {
+          "E": 104,
+          "I": 128,
+          "L": 120
+        },
+        "records": {
+          "E": 168359060,
+          "I": 150255840,
+          "L": 381752560
+        },
+        "counts": {
+          "vertices": 7183990,
+          "edges": 46615570,
+          "faces": 76995540,
+          "tetrahedra": 37563960,
+          "boundary_faces": 3735240
+        },
+        "reader_new_raw_write_bytes": 82552396960,
+        "successful_equivalent_bucket_model": {
+          "basis": "Only if new physical records equal the archived canonical set",
+          "max_initial_runs_per_bucket": {
+            "E": 2,
+            "I": 2,
+            "L": 3
+          },
+          "additional_retained_merge_bytes": 0,
+          "sorter_peak_generated_bytes": 247657190880,
+          "incremental_raw_plus_sort_peak_bytes": 330209587840,
+          "aggregate_peak_from_historical_retention": 1001262647529,
+          "historical_cap_headroom_bytes": 98248980247,
+          "sort_logical_read_bytes": 330209587840,
+          "sort_logical_write_bytes": 247657190880
+        },
+        "unconditional_count_bound": {
+          "basis": "All records of each kind may route to one bucket before equality is proven",
+          "additional_retained_merge_bytes": 82552396960,
+          "sorter_peak_generated_bytes": 330209587840,
+          "incremental_raw_plus_sort_peak_bytes": 412761984800,
+          "aggregate_peak_from_historical_retention": 1083815044489,
+          "historical_cap_headroom_bytes": 15696583287
+        },
+        "exhaustive_compare_pairs": 4,
+        "bytes_compared_counter": 330209587840,
+        "compare_actual_two_sided_read_bytes": 660419175680,
+        "known_full_input_hash_reads_bytes": 24551892792,
+        "known_core_logical_IO_bytes": 1345390244152,
+        "retained_after_success_bytes": 165104793920,
+        "exclusions": [
+          "Collective HDF5 data/metadata reads are not inferred from the file extent.",
+          "Extra source/build/library hashes, metadata/stat traffic, page-cache effects and failure files are not included.",
+          "Historical retained bytes are not a current live inventory or a filesystem quota.",
+          "No disk file is deleted by this preview. Only a future successful sorter may clean its own private runs."
+        ],
+        "new_raw_files": 1536
+      },
+      "future_campaign_argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/experiments/ddconf/mesh_stream_campaign.py",
+        "reader",
+        "--prepared",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prepared.json",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p512-tcp-001",
+        "--oracle-script",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/experiments/ddconf/mesh_stream.py",
+        "--oracle-driver",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool",
+        "--cache-script",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/experiments/ddconf/mesh_cache.py",
+        "--cache-driver",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/mesh_cache",
+        "--scratch-root",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120",
+        "--disk-limit-bytes",
+        "1099511627776",
+        "--reader-rank-max-bytes",
+        "8589934592",
+        "--producer-buffer-mib",
+        "8",
+        "--buffer-mib",
+        "256",
+        "--bucket-bits",
+        "6",
+        "--ranks",
+        "512",
+        "--requested-memory-mib",
+        "393216",
+        "--total-seconds",
+        "12600",
+        "--reader-seconds",
+        "3600",
+        "--sort-seconds",
+        "5400",
+        "--comparison-seconds",
+        "2400",
+        "--progress-seconds",
+        "30",
+        "--previous-reader",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/reader-sorted/sorted.json",
+        "--previous-reader",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p256-tcp-002/reader-sorted/sorted.json",
+        "--allocation-receipt",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p512-tcp-001/submission.json",
+        "--run"
+      ],
+      "future_submit_argv_not_executed": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/submit.py",
+        "--platform",
+        "szcs",
+        "--ranks",
+        "512",
+        "--nodes",
+        "4",
+        "--ranks-per-node",
+        "128",
+        "--cores-per-rank",
+        "1",
+        "--memory-mb-per-rank",
+        "3072",
+        "--timeout-seconds",
+        "13200",
+        "--name",
+        "stream-p512-patient-37m-draft",
+        "--project",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+        "--submission-dir",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p512-tcp-001",
+        "--platform-env",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "--exclusive",
+        "--node-list",
+        "!cn12062",
+        "--",
+        "bash",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-002/patient-37m/future-job.sh"
+      ]
+    }
+  ],
+  "first_attempt": {
+    "remote_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-p512-reader-preflight-20261120/attempt-001",
+    "passed": false,
+    "local_root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-001",
+    "stderr": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p512-reader-preflight-001\\remote.stderr",
+      "bytes": 392,
+      "sha256": "f11e800cea398561ec1323318dee73575c8037dd98a2546604d22e20149d82a2"
+    },
+    "error": "Operator mistakenly requested nonexistent rank_exec.sh; stopped during small metadata source fingerprints before command-plan/native dry-run.",
+    "new_MPI_launches": 0,
+    "new_scheduler_queries": 0,
+    "new_scheduler_submissions": 0,
+    "preserved": true
+  },
+  "current_filesystem_observation": {
+    "available_bytes": 313390752145408,
+    "scope": "Filesystem statvfs only, not personal quota or current campaign footprint",
+    "personal_quota": "unknown",
+    "current_campaign_aggregate_bytes": null
+  },
+  "original_source_cache_observations": [
+    {
+      "case": "tiny",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/geometry/y30/fine.e",
+      "bytes": 265480,
+      "mtime_ns": 1795110599307786000,
+      "content_rehashed": false
+    },
+    {
+      "case": "tiny",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/generated/topology.h5",
+      "bytes": 1487636,
+      "mtime_ns": 1795110772176663000,
+      "content_rehashed": false
+    },
+    {
+      "case": "patient-37m",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "bytes": 975748264,
+      "mtime_ns": 1795111169363428000,
+      "content_rehashed": false
+    },
+    {
+      "case": "patient-37m",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+      "bytes": 5650099066,
+      "mtime_ns": 1795119076723543910,
+      "content_rehashed": false
+    }
+  ],
+  "old_cache_launcher_source_subset": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+      "bytes": 1452,
+      "sha256": "5616b2a2b8e88f493746d83d7075f742ece180b599e4280af9e82fdb0d17e491"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.py",
+      "bytes": 15457,
+      "sha256": "f4d8daf025619fa14735cf50fdd499023c003ec5dbe640698931a018074bad4b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/experiments/ddconf/platforms/rank_wrapper.py",
+      "bytes": 5360,
+      "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+    }
+  ],
+  "remaining_prerequisites": [
+    "Root review and queue/account headroom before any 4-node request; start with the tiny cache.",
+    "Future full campaign preflight rehashes actual source/H5 and rechecks tools/live space. This metadata-only plan deliberately did not do it.",
+    "Actual 512-rank reader, four hosts, binding/transport, exact canonical E/I/L and original native terminal remain unobserved.",
+    "Current 1TiB-cap historical count bound has only14.62GiB headroom; current live retention/quota remain unknown.",
+    "Formal plan/capacity/solver rank sets remain128/256. NewP512 geometry admission is separate from fresh main capacity/runtime/numerical qualification."
+  ],
+  "ready_to_execute": false,
+  "actual_four_node_proof": false,
+  "new_reader_rank_admitted": false,
+  "formal_PDE_plan_supports_512": false,
+  "new_MPI_launches": 0,
+  "new_scheduler_queries": 0,
+  "new_scheduler_submissions": 0,
+  "original_inputs_modified": false
+}

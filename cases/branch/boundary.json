@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "mesh_length_unit": "cm",
+  "fields": {
+    "normal": [
+      "BoundaryRadialValueNormal_x",
+      "BoundaryRadialValueNormal_y",
+      "BoundaryRadialValueNormal_z"
+    ]
+  },
+  "inlet_scale": 1.0,
+  "inlets": [
+    {
+      "side_set": "inlet",
+      "id": 9,
+      "number": 1,
+      "scale_file": "inlet_1.dat"
+    }
+  ],
+  "walls": [
+    {
+      "side_set": "wall",
+      "id": 8
+    }
+  ],
+  "outlet": {
+    "model": "rc",
+    "parameters": "outlets.csv",
+    "pv": 0.0
+  },
+  "outlets_note": "names follow the solver's centreline convention side(5+k)"
+}

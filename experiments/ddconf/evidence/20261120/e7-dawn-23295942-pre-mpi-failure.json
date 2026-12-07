@@ -1,0 +1,67 @@
+{
+  "kind": "ns_exo_e7_Dawn_dependency_preflight_failure",
+  "job_id": "23295942",
+  "native_status": "FAILED",
+  "native_exit_code": "1:0",
+  "actual_host": "g09r3n07",
+  "actual_public_solver_invocations": 0,
+  "actual_MPI_solver_launches": 0,
+  "actual_numerical_results": 0,
+  "not_executed": [
+    "ras",
+    "hand-add",
+    "hand-mul",
+    "cl-add",
+    "cl-mul"
+  ],
+  "first_failure": "ValueError: Actual Dawn dependency path/content differs",
+  "controller_wall_seconds": 2.505253448151052,
+  "engineering_scope": "Original Dawn8256 controlled / RC graph preallocation absent-off; never pooled with SZ9d1 RC-on timing",
+  "cause_scope": "V1 required all dynamically resolved libraries to equal the login-node table. Raw ldd names and paths match, but v1 did not serialize computed per-library fingerprints before rejecting, so the exact differing identity is unknown. PETSc hash gate preceded this full-table comparison; no old missing fingerprints are reconstructed.",
+  "native": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-001/monitor-001/native-001.stdout",
+    "bytes": 1433,
+    "sha256": "a249a6d26ef3365acfb52a2149a337882a1a4113d42f4538d5cef8f163fab754"
+  },
+  "controller": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-001/ns-exo/runs/ddconf/e7-dawn-y30-p4-math-001/execution/result.json",
+    "bytes": 11387,
+    "sha256": "fe1dd6ae884805f3c7b445a083fad3c4ece9a27b9b92d456a4b25b22a1042d36"
+  },
+  "actual_ldd": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-001/ns-exo/runs/ddconf/e7-dawn-y30-p4-math-001/execution/before-ldd.stdout",
+    "bytes": 6700,
+    "sha256": "bd44bd9323ea22eb96b726ac348f9545acb9fe090dee41a37817c9b9dfcde3d4"
+  },
+  "preparation": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-001/ns-exo/runs/ddconf/controls/e7-dawn-y30-p4-math-001/preparation.json",
+    "bytes": 41723,
+    "sha256": "066b49bfb26ce2cc750944ed9e0933a59e8ef912b84ff6dc17fa373273b22058"
+  },
+  "source_index": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-001/sdk/source-index.json",
+    "bytes": 1668,
+    "sha256": "e38b312c9c0f822544e3f41fc69b01812b4668c8891513523a8992dd38271a8d"
+  },
+  "build": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e7-math-20261120/attempt-001/ns-exo/build/ddconf-build.json",
+    "bytes": 22450,
+    "sha256": "32a045df4c4b1cbc6f010a9ab0aec559b0c139bd29c3238b0950728b21993e02"
+  },
+  "archive": {
+    "local_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-e7-math-001\\closed-failed-originals-001",
+    "resolution_index": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-e7-math-001\\closed-failed-originals-001\\proof-resolution-index-windows.json",
+    "files_verified": 81,
+    "total_bytes_verified": 1981535,
+    "all_original_SHA256_verified": true
+  },
+  "monitor_count_correction": "The old snapshot completed_public_results=1 counted outer execution/result.json; commands=[] and all five solver IDs not_executed prove zero public solver results. Original snapshot is unchanged.",
+  "recovery_source": "ff63b67bbd0382cd1dd9a530a1a822a1895119df",
+  "original_failure_unchanged": true,
+  "qualification": {
+    "mathematical": false,
+    "PDE": false,
+    "performance": false
+  },
+  "new_native_queries_during_archive": 0
+}

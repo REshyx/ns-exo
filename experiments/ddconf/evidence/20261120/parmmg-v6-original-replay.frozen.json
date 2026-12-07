@@ -1,0 +1,459 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_parmmg_v6_original_interface_evidence_audit",
+  "passed": true,
+  "scope": "Read original small-v6 counts/policy/provenance and state interface evidence gaps",
+  "parent_audit": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\evidence\\20261119\\szcs-e3-v6-synthetic-np4-r3-sm-audit.json",
+    "bytes": 367668,
+    "sha256": "3fa3d7df6cc2b257d74a1f133928f98a43a177510a0afb7b826aa04f03dcaf66"
+  },
+  "original_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\parmmg-interface-originals-001\\raw\\index.json",
+    "bytes": 18479,
+    "sha256": "ced3bb054448da34e312d89a9d9212e5249176860b7c5991e4ed18cb29492fcc"
+  },
+  "original_paths_verified": 48,
+  "original_bytes_verified": 1626574,
+  "job_id": "2181690",
+  "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+  "rows": [
+    {
+      "run_id": "e3-synthetic-y30-parmmg-controlled-linear-np4-rep1",
+      "case": "y30",
+      "repeat": 1,
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 3437,
+      "coarse_dofs": 1976,
+      "raw_counts_and_policy_reparsed": true,
+      "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "historical_other_library_ldd_paths": [
+        "libparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+        "libmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5"
+      ],
+      "historical_parmmg_and_mmg_library_sha256": "not_captured_in_original_dependency_files",
+      "actual_niter": 1,
+      "actual_nobalancing": true,
+      "actual_no_surf": false,
+      "old_formal_numerical_acceptance": true,
+      "current_PDE_qualification": false,
+      "generated_coarse_geometry_fingerprint": null,
+      "interface_entity_counts": null,
+      "required_entity_counts": null,
+      "originals": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/run.json",
+          "sha256": "a130e87d9dc03243cea60d43497a00cb521a703cc0ab5221ce09b7bce9f70ee2",
+          "bytes": 46182
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/result.json",
+          "sha256": "027a187287683e4564c9b21a29de88bd9fba2ddbd9404590b4d49a21169aa54c",
+          "bytes": 68523
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/solve.log",
+          "sha256": "f8d97b88bad1d0f2f124d809d71008bb53560af6380e056eb4a406f3a44f68e1",
+          "bytes": 11782
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/options.txt",
+          "sha256": "3bc723eb000877c3894925741accf455a1ef73a5a8f7d5105383f77d552db4fb",
+          "bytes": 3413
+        },
+        "command.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/command.json",
+          "sha256": "da799e339acd2da18ba0a72d5a680928fa190520c2332d05b2cff797f072b9f8",
+          "bytes": 2587
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/launch-evidence.json",
+          "sha256": "e515366d031155a1850c6e19df295ac147c57de97ff4b19ed3f733513f140a81",
+          "bytes": 52402
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep1/petsc.log",
+          "sha256": "d2a80541b8b8edca9167aa3cd513c32033cafd349d3b4c296d2703e692b5fbef",
+          "bytes": 26041
+        }
+      }
+    },
+    {
+      "run_id": "e3-synthetic-y30-parmmg-controlled-linear-np4-rep2",
+      "case": "y30",
+      "repeat": 2,
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 3437,
+      "coarse_dofs": 1976,
+      "raw_counts_and_policy_reparsed": true,
+      "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "historical_other_library_ldd_paths": [
+        "libparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+        "libmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5"
+      ],
+      "historical_parmmg_and_mmg_library_sha256": "not_captured_in_original_dependency_files",
+      "actual_niter": 1,
+      "actual_nobalancing": true,
+      "actual_no_surf": false,
+      "old_formal_numerical_acceptance": true,
+      "current_PDE_qualification": false,
+      "generated_coarse_geometry_fingerprint": null,
+      "interface_entity_counts": null,
+      "required_entity_counts": null,
+      "originals": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/run.json",
+          "sha256": "8fd4a07a217d973067bb0ba99655cdcfa232ee3161796ab35176b5e52efad768",
+          "bytes": 46182
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/result.json",
+          "sha256": "909903b9ed09dd742e6410527e2db07122eb73537296ff6b2bf3cba3aaaa5fef",
+          "bytes": 68524
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/solve.log",
+          "sha256": "4064a0836bbbfac6cf125369646bf77cfda4b4047eb0b0160f7eba36ee4708d7",
+          "bytes": 11782
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/options.txt",
+          "sha256": "067b484f5a02f932f106843039a4d4c0ed6890c16fd56c3897ca7ffef4cf61fc",
+          "bytes": 3413
+        },
+        "command.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/command.json",
+          "sha256": "dc091d189ea6702ea528b93080665c15c821fad5a14f80db693cedca2bead7e2",
+          "bytes": 2587
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/launch-evidence.json",
+          "sha256": "bc207565a236526467c52f4d8a15ab55b2ac8a23b78f0146ba5c3c8d0f2cd65f",
+          "bytes": 52402
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep2/petsc.log",
+          "sha256": "b7e05f254a422a0da4a5a07fce2246d5c8997946d71e63802556bc26ad1ecea8",
+          "bytes": 26042
+        }
+      }
+    },
+    {
+      "run_id": "e3-synthetic-y30-parmmg-controlled-linear-np4-rep3",
+      "case": "y30",
+      "repeat": 3,
+      "ranks": 4,
+      "fine_cells": 8477,
+      "fine_dofs": 4432,
+      "coarse_cells": 3437,
+      "coarse_dofs": 1976,
+      "raw_counts_and_policy_reparsed": true,
+      "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "historical_other_library_ldd_paths": [
+        "libparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+        "libmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5"
+      ],
+      "historical_parmmg_and_mmg_library_sha256": "not_captured_in_original_dependency_files",
+      "actual_niter": 1,
+      "actual_nobalancing": true,
+      "actual_no_surf": false,
+      "old_formal_numerical_acceptance": true,
+      "current_PDE_qualification": false,
+      "generated_coarse_geometry_fingerprint": null,
+      "interface_entity_counts": null,
+      "required_entity_counts": null,
+      "originals": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/run.json",
+          "sha256": "c03461e6985fa5533ec68ae864f6146518047a3ccac444db376856b64f386775",
+          "bytes": 46182
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/result.json",
+          "sha256": "b2d3821419b4f43d96b6492f870e76e42602c29a9c31ca69c5f2828abf899412",
+          "bytes": 69838
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/solve.log",
+          "sha256": "74cec7534ecc308fcf416e3eed2afb1522cd94b71ac9c3c0e6279b3c0a08fcb3",
+          "bytes": 11781
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/options.txt",
+          "sha256": "0a2a049e2fbef7c9bf028331e6602f0a428373cc65ec99638b01d457935f4d75",
+          "bytes": 3413
+        },
+        "command.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/command.json",
+          "sha256": "3cbe9dd5a08c03e177c61379a6c36c440913132e80d00598eb0cc3e46f9ab3c1",
+          "bytes": 2587
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/launch-evidence.json",
+          "sha256": "9793df9ac468b149f709e44c1242c80269037f89b1e6e3d71543bb48ec75c6e3",
+          "bytes": 53405
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y30-parmmg-controlled-linear-np4-rep3/petsc.log",
+          "sha256": "629f01ec0d54b3c2cda3742e6025dd2b79f6e83219e627e5b26d5d7af3605188",
+          "bytes": 26038
+        }
+      }
+    },
+    {
+      "run_id": "e3-synthetic-y65-parmmg-controlled-linear-np4-rep1",
+      "case": "y65",
+      "repeat": 1,
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 3915,
+      "coarse_dofs": 2261,
+      "raw_counts_and_policy_reparsed": true,
+      "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "historical_other_library_ldd_paths": [
+        "libparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+        "libmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5"
+      ],
+      "historical_parmmg_and_mmg_library_sha256": "not_captured_in_original_dependency_files",
+      "actual_niter": 1,
+      "actual_nobalancing": true,
+      "actual_no_surf": false,
+      "old_formal_numerical_acceptance": true,
+      "current_PDE_qualification": false,
+      "generated_coarse_geometry_fingerprint": null,
+      "interface_entity_counts": null,
+      "required_entity_counts": null,
+      "originals": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/run.json",
+          "sha256": "9bfb963abb02636eeb5d28df9bed1ead085c194b23493bea86b8a216332d0eb0",
+          "bytes": 46182
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/result.json",
+          "sha256": "bba318bbaee7391e468db67e7744a8037dcdf9d651093c845dfafeb08080d4cf",
+          "bytes": 69841
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/solve.log",
+          "sha256": "7e40180cb6e43763059e93b4068a80f79dae9251f7f8140d759155e133dc9fdc",
+          "bytes": 11813
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/options.txt",
+          "sha256": "bdd90264c28834f410e755d3baaaa0d5d39bd64357123d6333ac96b994b477a5",
+          "bytes": 3413
+        },
+        "command.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/command.json",
+          "sha256": "b84dc5101570d309b97cdc8e04a3a977b8b377acd7382b3557f88653035d7b51",
+          "bytes": 2587
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/launch-evidence.json",
+          "sha256": "8ad1feabe93c65e0dcdb44fb08a5d358dc677bcbe52c0694feca2065347756b4",
+          "bytes": 53405
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/petsc.log",
+          "sha256": "9e3b93f082fcb0d0276a27d10ce5ecd56cc779eb67395166ad7fa2f4d5eb08c0",
+          "bytes": 26044
+        }
+      }
+    },
+    {
+      "run_id": "e3-synthetic-y65-parmmg-controlled-linear-np4-rep2",
+      "case": "y65",
+      "repeat": 2,
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 3915,
+      "coarse_dofs": 2261,
+      "raw_counts_and_policy_reparsed": true,
+      "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "historical_other_library_ldd_paths": [
+        "libparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+        "libmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5"
+      ],
+      "historical_parmmg_and_mmg_library_sha256": "not_captured_in_original_dependency_files",
+      "actual_niter": 1,
+      "actual_nobalancing": true,
+      "actual_no_surf": false,
+      "old_formal_numerical_acceptance": true,
+      "current_PDE_qualification": false,
+      "generated_coarse_geometry_fingerprint": null,
+      "interface_entity_counts": null,
+      "required_entity_counts": null,
+      "originals": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/run.json",
+          "sha256": "a98c532072a1b764f6d7a4196420f20bdf3f6a609c5fa1960492da30fe9e3302",
+          "bytes": 46182
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/result.json",
+          "sha256": "1203c07755812d317c4c2a3b97bf0fd543f77df20ad9c135e8783d6e81522975",
+          "bytes": 68535
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/solve.log",
+          "sha256": "89c0a5782c81a4100c3bf25fff1a6b1628e9804be3829aaf0af3091beaadd904",
+          "bytes": 11814
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/options.txt",
+          "sha256": "e250c1064b499fc6a61d995950c33018a7e70e766a090805d4229e42fa6aa5a2",
+          "bytes": 3413
+        },
+        "command.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/command.json",
+          "sha256": "3019abe0eec092415f10f4483d6cb2f26a5d9f366f483a7b7ef67e2dc17f4316",
+          "bytes": 2587
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/launch-evidence.json",
+          "sha256": "8e7ac4c50967c106b92418699295647f08c5fb30dd7616cf5c94969d8258bef1",
+          "bytes": 52410
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep2/petsc.log",
+          "sha256": "868c0ef108ea21f02afd78b86cd6809c0cc8ef644321fe05c3503ab8d2312476",
+          "bytes": 26040
+        }
+      }
+    },
+    {
+      "run_id": "e3-synthetic-y65-parmmg-controlled-linear-np4-rep3",
+      "case": "y65",
+      "repeat": 3,
+      "ranks": 4,
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 3915,
+      "coarse_dofs": 2261,
+      "raw_counts_and_policy_reparsed": true,
+      "source_commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "historical_other_library_ldd_paths": [
+        "libparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+        "libmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5"
+      ],
+      "historical_parmmg_and_mmg_library_sha256": "not_captured_in_original_dependency_files",
+      "actual_niter": 1,
+      "actual_nobalancing": true,
+      "actual_no_surf": false,
+      "old_formal_numerical_acceptance": true,
+      "current_PDE_qualification": false,
+      "generated_coarse_geometry_fingerprint": null,
+      "interface_entity_counts": null,
+      "required_entity_counts": null,
+      "originals": {
+        "run.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/run.json",
+          "sha256": "25c0bc71ade9c846667c4fa0caa76aa714901c7be611a3705fa30c2aaa5a530c",
+          "bytes": 46182
+        },
+        "result.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/result.json",
+          "sha256": "7110e0be9ab268995dfe748b771676f40fc85e8bfe7c82bafee8c9d61b910738",
+          "bytes": 69843
+        },
+        "solve.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/solve.log",
+          "sha256": "a66260628a2fd86c7cd9f1363510591e01441b80d812c79492c84c5c896e7663",
+          "bytes": 11814
+        },
+        "options.txt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/options.txt",
+          "sha256": "f82b599bef1d819b340f9fc70c75a0cbd4e0e27082ab89477d3d1790192b4c5b",
+          "bytes": 3413
+        },
+        "command.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/command.json",
+          "sha256": "bb381ba48090ceed2c6d8b428563bd6dee747e171b0b97e1ef059e5336bab7a8",
+          "bytes": 2587
+        },
+        "launch-evidence.json": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/launch-evidence.json",
+          "sha256": "97f74af23384226d7394c1a278f6c04646b54b1d5db4898ece05677225932cda",
+          "bytes": 53406
+        },
+        "petsc.log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-szcs-e3-synthetic-np4-r3-sm/e3-synthetic-y65-parmmg-controlled-linear-np4-rep3/petsc.log",
+          "sha256": "f3a0bd54abfca1f9999a5952e53ebdf1e4b8be20e42837a6030929027fb7e41f",
+          "bytes": 26043
+        }
+      }
+    }
+  ],
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "limitations": [
+    "All six runs have P4;there is no same-source cross-P coarse-work curve.",
+    "No original before/after coarse mesh or required/partition marker snapshot is available.",
+    "Original old stabilization implementation is historical;this audit does not admit it as the current numerical cohort.",
+    "Current source/library fingerprints cannot be backdated into missing historical ParMMG library hashes.",
+    "No patient ParMMG result is supplied by the current37M RAS/hand/1D cohort."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_runtime_probe_queue_broker_published_software",
+  "sdk": "SDK003",
+  "passed": true,
+  "source_commit": "3c4f7b23db277696efacd728e2fe65d38f825d29",
+  "scope": "Source and bounded synthetic qualification only. No actual arm/observer/native-query/submit/APP/CPP/SDK004 change.",
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/publication.json",
+    "bytes": 5848,
+    "sha256": "19cba4815afc169fe9e82226046d19073e2d71d3dccea5761d1a3b65756c3155"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/source-index.json",
+    "bytes": 2512,
+    "sha256": "b479070a5a9a433c488ba4117a54c5c7c70bd78b2b4efac11b0e70545d661b7f"
+  },
+  "broker": {
+    "bytes": 32108,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/experiments/ddconf/runtime_probe_queue_broker.py",
+    "sha256": "d8c38653e094d291d158539eed173e7bab42d7472dff4aa35b3f34ab37893915"
+  },
+  "cleanup_helper": {
+    "bytes": 5230,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/experiments/ddconf/runtime_probe_processes.py",
+    "sha256": "c8783666f3f634b9b59bcbeb78e7a5443a912518f4ee1ef994b083ca52bef391"
+  },
+  "base_sdk_index": {
+    "bytes": 2249,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-002/source-index.json",
+    "sha256": "035915fe0e4ab201c510da337c4eadbecdfb9e7903739446c0333f7fc14630e9"
+  },
+  "source_audit": {
+    "bytes": 1398,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/controls-publication-001/base-source-audit.json",
+    "sha256": "6f283a404ba2623c695b21283f2a3128d0686c63da7860f15489b26a640ff648"
+  },
+  "linux_tests": {
+    "bytes": 1186,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/controls-publication-001/linux-test-execution.json",
+    "sha256": "2855dee19078ccdbabcc8b86dedb699aae1be5c76fdbd0709a342675c7b27fe7"
+  },
+  "actual_ARM_assertions": 77,
+  "linux_test_stdout": {
+    "bytes": 75,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/controls-publication-001/linux-tests.stdout",
+    "sha256": "5b858952760234cadb04c3b6c57675f8871f637d84261cdb716e672d20533bd1"
+  },
+  "queue_wait_policy": {
+    "default_seconds": 3600,
+    "maximum_seconds": 86400,
+    "scope": "login file events only; old active contracts unchanged"
+  },
+  "base_sdk_files_unchanged": true,
+  "source_files_unchanged": true,
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\broker-sdk003-archive-001\\proof-resolution-index.json",
+    "bytes": 10626,
+    "sha256": "567b07cfa13a683c3b4be4ff7275347a37ee5ad265a9e63758670e563dc6a701"
+  },
+  "archive_files": 20,
+  "archive_bytes": 113112,
+  "archive_all_hashes_verified": true,
+  "PDE_qualification": false,
+  "performance_qualification": false,
+  "production_event_failure_reproduced": false,
+  "actual_observer_calls": 0,
+  "actual_native_queries": 0,
+  "scheduler_submissions": 0,
+  "shared_fs": {
+    "execution": {
+      "bytes": 1296,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/controls-publication-001/shared-fs-execution.json",
+      "sha256": "bf08e30ee38f8170159138beea70a48e6104bd8ed857ee8b49b088b66d0afe8a"
+    },
+    "result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-queue-broker-sdk-20261120/sdk-003/controls-publication-001/shared-fs-challenge-001/result.json",
+      "bytes": 3143,
+      "sha256": "8fd6374e7b1e8cd8e36915c89980b3c0bcf2301fd5b3c6fc884b2a0aa3679bdd"
+    },
+    "passed": true,
+    "scope": "One ordinary Python producer and direct-open consumer on this observed host/shared filesystem, not cn12115-to-login05 historical reproduction",
+    "producer_host": "login05",
+    "consumer_host": "login05",
+    "producer_created_ns": 1795175113611493578,
+    "consumer_first_open_ns": 1795175113632412632,
+    "consumer_read_completed_ns": 1795175113633060238,
+    "observed_age_seconds": 0.020919054,
+    "direct_open_attempts": 8,
+    "cleanup_passed": true,
+    "reproduced_original_failure": false
+  }
+}

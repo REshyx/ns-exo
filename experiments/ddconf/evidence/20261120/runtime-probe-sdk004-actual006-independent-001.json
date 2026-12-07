@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_sdk004_actual_small_resource_independent_evidence",
+  "passed": true,
+  "scope": "closed same-job small CPU/library/native-observer resource qualification; no main-solver CPU coverage, PDE or scaling acceptance",
+  "reviewed_utility_source_commit": "5d706cbc15df05fe580b1b0a441e4a0bbcf7440d",
+  "actual_independent_replay": {
+    "schema_version": 1,
+    "kind": "ns_exo_external_probe_independent_small_resource_audit",
+    "passed": true,
+    "scope": "closed same-job small CPU/library/native-observer resource qualification; no main-solver CPU coverage, PDE or scaling acceptance",
+    "actual_job_id": "2186385",
+    "native_terminal_state": "SUCCEEDED",
+    "actual_ranks": 4,
+    "actual_hosts": [
+      "cn12058"
+    ],
+    "small_probe_hardware_qualification_passed": true,
+    "kernel_cpuset_status": "unknown_unreadable",
+    "isolation_policy": "native_exclusive_allocation_v1",
+    "observed_cpu_classes": {
+      "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3": {
+        "implementer": "0x48",
+        "part": "0xd22",
+        "variant": "0x0",
+        "architecture": "8",
+        "revision": "0",
+        "features": [
+          "aes",
+          "afp",
+          "asimd",
+          "asimddp",
+          "asimdfhm",
+          "asimdhp",
+          "asimdrdm",
+          "atomics",
+          "bf16",
+          "cpuid",
+          "crc32",
+          "dcpodp",
+          "dcpop",
+          "dgh",
+          "dit",
+          "ecv",
+          "evtstrm",
+          "fcma",
+          "flagm",
+          "flagm2",
+          "fp",
+          "fphp",
+          "frint",
+          "i8mm",
+          "ilrcpc",
+          "jscvt",
+          "lrcpc",
+          "paca",
+          "pacg",
+          "pmull",
+          "rpres",
+          "sb",
+          "sha1",
+          "sha2",
+          "sha3",
+          "sha512",
+          "sm3",
+          "sm4",
+          "sme",
+          "smeb16f32",
+          "smef16f32",
+          "smef32f32",
+          "smef64f64",
+          "smefa64",
+          "smei8i32",
+          "ssbs",
+          "sve",
+          "sve2",
+          "sveaes",
+          "svebf16",
+          "svebitperm",
+          "svei8mm",
+          "svepmull",
+          "svesha3",
+          "svesm4",
+          "uscat",
+          "wfxt"
+        ]
+      }
+    },
+    "reviewed_probe_implementation": "sdk004-5d706cbc",
+    "native_core_request_evidence_source": "running_native_affinity_request_and_actual_allocation",
+    "terminal_core_request_scope": {
+      "redundant_affResource_absent": true,
+      "evidence_source": "same_job_verified_RUNNING_and_terminal_actual_core_allocation",
+      "verified_running_observation": {
+        "bytes": 5687,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/observation.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/observation.json",
+        "sha256": "a4f294a5a6253948b864d98c1cfda247758b48b1fad50e41fe194cadfe613d13"
+      },
+      "verified_running_raw": {
+        "bytes": 4015,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/native.stdout",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/native.stdout",
+        "sha256": "25e3d192594abc8adf4119a440a04f4155422b1908ad67e7150711d048bacc64"
+      },
+      "affResource_invented": false
+    },
+    "external_handshake": {
+      "capture_mode": "external_login_observer_v1",
+      "request": {
+        "bytes": 13675,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/request.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/request.json",
+        "sha256": "576fd055713d862d27e6165f8a9d92606237ea13a40b59d1e78be10880e3acfd"
+      },
+      "source_intent_sha256": "59f30a4af0b5099754307bf0744c73670461a5dcdcd44055207d3efa3997dc87",
+      "request_nonce": "3ceec789641e4f309df3c92b710ee3d8",
+      "request_created_ns": 1795132550867502750,
+      "observer": {
+        "cli": {
+          "bytes": 5805072,
+          "path": "/opt/batch/cli/bin/djob",
+          "resolved_path": "/opt/batch/cli/bin/djob",
+          "sha256": "0a8a14fdfb418b5917610a57fb1870aa77ff0053c38f00f8f2850dd8daf07af5"
+        },
+        "host": "login05",
+        "pid": 656954,
+        "source": {
+          "bytes": 17188,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+          "sha256": "0967326146f6fef4c16069128a0c9f1b58c32233cf12d2f0d047205778cd113c"
+        },
+        "uid": 29408,
+        "user": "nsls_chenrl"
+      },
+      "own_running_job_rechecked": true,
+      "login_host_event_order_rechecked": true,
+      "cross_host_clock_order_assumed": false,
+      "compute_local_interpreter_rehashed_on_login": false
+    },
+    "same_job_main_cpu_coverage_observed": false,
+    "main_PDE_executions": 0,
+    "performance_scaling_qualified": false,
+    "new_native_queries": 0,
+    "new_MPI_or_PDE_executions": 0,
+    "starts_child_processes": false,
+    "original_small_evidence_unchanged": true,
+    "small_files_read": 33,
+    "small_bytes_read": 395481,
+    "proofs": {
+      "config": {
+        "bytes": 14392,
+        "sha256": "37249df77f300717c8e07d431275a05af5a89aa8cec33198d7045896cfd07fb4",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/config.json"
+      },
+      "result": {
+        "bytes": 43832,
+        "sha256": "01739cb988611283704b3efbd5a2851ae424ef38337e67ebae177a52bf79e773",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/result.json"
+      },
+      "launch": {
+        "bytes": 44400,
+        "sha256": "2aed95b8ae5c7664b67ba151d8b8ca6e2069f89a8c2dae1ac24fdf58a6480009",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/launch/launch-evidence.json"
+      },
+      "native_terminal": {
+        "bytes": 4198,
+        "sha256": "f68bcd2cc7dea255e5f67b2529da56505faa73b2af3343b3c00fcbbdbfcb4c6f",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-006/root-observation-001/native.stdout"
+      },
+      "native_observation": {
+        "bytes": 5687,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/observation.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-strict-006/native-allocation/observation.json",
+        "sha256": "a4f294a5a6253948b864d98c1cfda247758b48b1fad50e41fe194cadfe613d13"
+      },
+      "declaration": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\plans\\large-stabmetric-v1-first-pass.json",
+        "bytes": 26783,
+        "sha256": "ef27298e325c9a68857d62f7a24b43325d08c00e45dc26759fd7fad5eaa7dd9b"
+      }
+    },
+    "archive_indices": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk004-actual-p4-strict-audit006\\hash-index.json",
+        "bytes": 28304,
+        "sha256": "5d9af21c2c5c419317c78a7ae13ad03fc4c221b714ca2f25a370a89ec3a20187"
+      }
+    ],
+    "auditor_sources": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\replay_external_native_probe.py",
+        "bytes": 9113,
+        "sha256": "9248e657deb302acd42bc2b71eeba797ca3ffd077ff378090d165cb94768d0d2"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_runtime_audit.py",
+        "bytes": 47524,
+        "sha256": "f0e88f83441b6627300fe74cbf6ba58a8cc3630cea118c93414459ee4aaa41a6"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_external_native_audit.py",
+        "bytes": 10488,
+        "sha256": "795f8ea171946423912f578ac132757dced5a2fec9c3e94a875eb35dd09269b9"
+      }
+    ]
+  },
+  "raw_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk004-actual-p4-strict-audit006\\independent-recheck-002.json",
+    "bytes": 8671,
+    "sha256": "472e82ddb65b9b5976f8af01260278091af52ecb0575af96fcd97f80540e22e5"
+  },
+  "downloaded_closed_files": 50,
+  "downloaded_closed_uncompressed_bytes": 464065,
+  "archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk004-actual-p4-strict-audit006\\raw.tar.gz",
+    "bytes": 73877,
+    "sha256": "b70d3655fe2d57db0ba2bc496933c1ddc25f55af6480431fb05d53752724d935"
+  },
+  "hash_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk004-actual-p4-strict-audit006\\hash-index.json",
+    "bytes": 28304,
+    "sha256": "5d9af21c2c5c419317c78a7ae13ad03fc4c221b714ca2f25a370a89ec3a20187"
+  },
+  "remote_archive": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-audit-evidence-20261120/sdk004-observe-006-001/raw.tar.gz",
+  "first_local_diagnostic_preserved": {
+    "schema_version": 1,
+    "kind": "ns_exo_independent_audit_diagnostic",
+    "passed": false,
+    "scope": "derived faithful diagnostic of the first executed local post-audit exception; not an original contemporaneous stderr capture and not an HPC experiment failure",
+    "actual_job_id": "2186385",
+    "error": "ValueError: This source contract requires explicit native affResource/core1",
+    "rejected_stage": "additional offline SUCCEEDED terminal resource check",
+    "probe_raw_CPU_library_external_handshake_already_checked": true,
+    "original_probe_passed": true,
+    "original_native_state": "SUCCEEDED",
+    "original_data_overwritten": false,
+    "auditor_source_snapshot": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk004-actual-p4-strict-audit006\\first-terminal-rejection-auditor-source.py.txt",
+      "bytes": 45639,
+      "sha256": "c461a138bdff18b368c6419b2a5088062823c352f0485d265b96419587997b67"
+    },
+    "resolution_pending_at_first_diagnostic": "SDK004 same-job verified RUNNING proof plus complete terminal facts; do not invent affResource"
+  },
+  "first_local_diagnostic": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk004-actual-p4-strict-audit006\\first-terminal-rejection-derived-001.json",
+    "bytes": 1122,
+    "sha256": "4ab0e1ca13a9d4a9c83fd141affcb58d386aeb2858c1c6acfe3d4cd26b8cfe27"
+  },
+  "tests": {
+    "legacy": {
+      "passed": true,
+      "controls": 46,
+      "raw_report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\runtime-sdk004-legacy-final-001.json",
+        "bytes": 18079,
+        "sha256": "00ea96689bc20e3e3a6dd143379ec195162d9257a6e2d359d13a8e15f64e6649"
+      }
+    },
+    "external_handshake": {
+      "passed": true,
+      "controls": 35,
+      "raw_report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\sdk004-handshake-final-001.json",
+        "bytes": 7489,
+        "sha256": "cfaf6a86eb3b27d6c00ab64d49b6fc873986ecc045b1dffb355019383b5be512"
+      }
+    },
+    "SDK003_preservation": {
+      "passed": true,
+      "controls": 23,
+      "raw_report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\sdk004-old-source-final-001.json",
+        "bytes": 7321,
+        "sha256": "f3fe844c9d8849d9126eadfacd9ae0602c3101432b7f9f83bc67f3bcb669742f"
+      }
+    },
+    "SDK004_native_and_main": {
+      "passed": true,
+      "controls": 22,
+      "raw_report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\sdk004-native-source-final-001.json",
+        "bytes": 4163,
+        "sha256": "a8cf9c3ebb073b7329e309f0b446c46de159f829162058b3fae28f67bb4ad55b"
+      }
+    },
+    "final_plan": {
+      "passed": true,
+      "controls": 30,
+      "raw_report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\sdk004-final-plan-final-001.json",
+        "bytes": 3939,
+        "sha256": "d01207106a89da212682ffe19bf926a3510e402809543a9c310588fd73749901"
+      }
+    }
+  },
+  "auditor_sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_runtime_audit.py",
+      "bytes": 47524,
+      "sha256": "f0e88f83441b6627300fe74cbf6ba58a8cc3630cea118c93414459ee4aaa41a6"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_external_native_audit.py",
+      "bytes": 10488,
+      "sha256": "795f8ea171946423912f578ac132757dced5a2fec9c3e94a875eb35dd09269b9"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\replay_external_native_probe.py",
+      "bytes": 9113,
+      "sha256": "9248e657deb302acd42bc2b71eeba797ca3ffd077ff378090d165cb94768d0d2"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\large_batch_audit.py",
+      "bytes": 12184,
+      "sha256": "405c4729b7a875c4c8b657b08e03217347aed739ddd67f3865dd696603f8f436"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-sdk004-runtime-audit.py",
+      "bytes": 7909,
+      "sha256": "d1d2437b61008f2b38abe6821678b874c2df1afb04832f7b3464ff1a3bdf5b9a"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-runtime-audit.py",
+      "bytes": 40311,
+      "sha256": "f223cb1a0a8d4a468619e79cb3c5e7672e1c30ac80fb8e618cc9c7014fdb8215"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-large-final-audit-plan.py",
+      "bytes": 19673,
+      "sha256": "964288f365c21d3c258c3f60acbc5bd6b78821ccbc36fb93d420e613a37f87b3"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\doc\\ddconf-final-runtime-audit.md",
+      "bytes": 11580,
+      "sha256": "8af5ac7cc5b12d10c0d0a168185eee032bee3723810c867a85d396a382d4f424"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\.gitattributes",
+      "bytes": 308,
+      "sha256": "efd707d1e4229065d63ab08d3044372bd5a2586b274cdd7d8d3dd4fc5092e76e"
+    }
+  ],
+  "SDK2_SDK3_omitted_core_acceptance_changed": false,
+  "original005_qualification_changed": false,
+  "new_native_queries": 0,
+  "new_MPI_or_PDE_executions": 0,
+  "actual_main_runs_qualified": 0,
+  "performance_scaling_qualified": false,
+  "limitations": [
+    "Only the actual small P4 external CPU/library/native resource probe is qualified; kernel mask remains unknown.",
+    "Main CPU coverage, actual main source/input/runtime closure and original numerical gates remain mandatory in every future solver allocation.",
+    "No P128/P256 success, main PDE, scaling result or new scheduler query is inferred.",
+    "SDK3/005 remains failed. New SDK4 source explicitly selects the real omitted redundant metadata representation and rechecks all other actual facts.",
+    "The first independent local terminal constraint rejection is retained as a derived diagnostic with its original auditor byte snapshot; no original HPC data is changed."
+  ]
+}

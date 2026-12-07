@@ -1,0 +1,1272 @@
+{
+  "kind": "ns_exo_p4_coarse_correction_modes",
+  "job": "2193608",
+  "native_state": "SUCCEEDED",
+  "source": "52d6c18fc2923153a404bfe1c66807968d1c8d4a",
+  "executable": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-modal-coarse-correction-20261120/attempt-001/ns-exo/ns_fem",
+    "bytes": 714920,
+    "sha256": "14440824fcd976c132c06604f7e29197ba30a1e2477e19d2a4774de1873c68a7"
+  },
+  "libpetsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "original_files": 333,
+  "archive": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-modal-coarse-correction-20261120/attempt-001/closed-raw.tar.gz",
+    "bytes": 9406347,
+    "sha256": "826dbc7176a02b137639a6b48fd84afa7f44e00b69fda6c4f3f9330c44823c93"
+  },
+  "public_receipt": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\result.json",
+    "bytes": 109702,
+    "sha256": "4e003a95b238ed07093eedce2a7304e45dd6b593215d31d1c3c605251de4dd13"
+  },
+  "launches": [
+    {
+      "launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\products\\y30\\capture\\launch\\solver\\launch-evidence.json",
+        "bytes": 54360,
+        "sha256": "847f9f8584430323898b5dfeccb42dbda09633f137534c502f0442587a726c4f"
+      },
+      "hosts": [
+        "cn12038"
+      ],
+      "actual_ranks": 4
+    },
+    {
+      "launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\products\\y30\\centerline\\launch\\solver\\launch-evidence.json",
+        "bytes": 54964,
+        "sha256": "27833ba83f71ef82df2150d77e80fedcb2cdf95f493426321d0338b03e999200"
+      },
+      "hosts": [
+        "cn12038"
+      ],
+      "actual_ranks": 4
+    },
+    {
+      "launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\products\\y30\\hand\\launch\\solver\\launch-evidence.json",
+        "bytes": 57017,
+        "sha256": "e50d264c6efa286ea0772b5c26c3890beeeff249ccc925693589656f8740df83"
+      },
+      "hosts": [
+        "cn12038"
+      ],
+      "actual_ranks": 4
+    },
+    {
+      "launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\products\\y65\\capture\\launch\\solver\\launch-evidence.json",
+        "bytes": 54360,
+        "sha256": "ae913e57aff91f2bb4c7ca65d28e4460d2b22fcfb27acf404c05598f732aa8c3"
+      },
+      "hosts": [
+        "cn12038"
+      ],
+      "actual_ranks": 4
+    },
+    {
+      "launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\products\\y65\\centerline\\launch\\solver\\launch-evidence.json",
+        "bytes": 54575,
+        "sha256": "2f434249bbd9e7b83d4cbf5bc7fce6529fc5c4de1e06bbacb8bc7024f3e4fdb8"
+      },
+      "hosts": [
+        "cn12038"
+      ],
+      "actual_ranks": 4
+    },
+    {
+      "launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\ns-exo\\runs\\ddconf\\modal-coarse-error-001\\p4-y30-y65\\products\\y65\\hand\\launch\\solver\\launch-evidence.json",
+        "bytes": 54882,
+        "sha256": "d396fb56ac4a3339ad3615e141c228f09bcbe330ebee9c2d86292fe287775fd3"
+      },
+      "hosts": [
+        "cn12038"
+      ],
+      "actual_ranks": 4
+    }
+  ],
+  "rows": [
+    {
+      "case": "y30",
+      "step": 0,
+      "method": "centerline",
+      "state": {
+        "step": 0,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "geometry": {
+        "vertices": 2176,
+        "tetrahedra": 8477,
+        "volume": 2.661301299105712,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2176,
+        "constrained_velocity_vertices": 1424,
+        "segments": 75,
+        "near_ties": [],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.4656516857250263,
+          "after": 0.21075511650784576,
+          "ratio": 0.45260249875332687
+        },
+        "transverse": {
+          "before": 0.05944949220754446,
+          "after": 0.05944949220754446,
+          "ratio": 1.0
+        },
+        "pressure_segment_mean": {
+          "before": 2651.2923808173155,
+          "after": 1340.1441991886134,
+          "ratio": 0.5054682798792212
+        },
+        "pressure_within_segment": {
+          "before": 28.793660521595843,
+          "after": 18.83670521331729,
+          "ratio": 0.6541962665423999
+        },
+        "pressure_total": {
+          "before": 2651.4487291792357,
+          "after": 1340.276574473412,
+          "ratio": 0.5054883995016184
+        },
+        "true_residual": {
+          "before": 1.1602531101895386,
+          "after": 46.52203874221306,
+          "ratio": 40.09645682795303
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 0.34128732018213737,
+        "true_residual": 1.346237962938501e-12,
+        "relative_true_residual": 3.944588278931793e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 3.060397884443276e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 3.95178529513e-12,
+          "recomputed": 3.944588278931793e-12,
+          "absolute_difference": 7.197016198207087e-15,
+          "tolerance": 8.967318245348577e-10
+        },
+        {
+          "metric": "residual_before",
+          "printed": 1.16025311019,
+          "recomputed": 1.1602531101895386,
+          "absolute_difference": 4.614086890342151e-13,
+          "tolerance": 1.332284810056404e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 46.5220387422,
+          "recomputed": 46.52203874221306,
+          "absolute_difference": 1.3059775483270641e-11,
+          "tolerance": 5.256369522598266e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.465651685725,
+          "recomputed": 0.4656516857250263,
+          "absolute_difference": 2.631228568361621e-14,
+          "tolerance": 3.735213485800211e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0594494922075,
+          "recomputed": 0.059449492207544495,
+          "absolute_difference": 4.449218771185315e-14,
+          "tolerance": 4.85595937660356e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 2651.29238082,
+          "recomputed": 2651.2923808173155,
+          "absolute_difference": 2.6843736122827977e-09,
+          "tolerance": 2.121034904656e-08
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.210755116508,
+          "recomputed": 0.21075511650784576,
+          "absolute_difference": 1.5423773369604987e-13,
+          "tolerance": 1.6960409320639999e-12
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0594494922075,
+          "recomputed": 0.05944949220754446,
+          "absolute_difference": 4.445749324233361e-14,
+          "tolerance": 4.855959376603557e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 1340.14419919,
+          "recomputed": 1340.1441991886134,
+          "absolute_difference": 1.3867520465282723e-09,
+          "tolerance": 1.072116359352e-08
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-0\\readback.json",
+        "bytes": 98415,
+        "sha256": "02bba8805f4db9a23bcfb91a6cb22f9d8020a253670152a84643e64af49f076b"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-0\\physical-rows.csv",
+        "bytes": 2328592,
+        "sha256": "ba0625ed5b4db6cc0dc4daee9a98e8c96d36899422dd079c6c96428fa80fc089"
+      }
+    },
+    {
+      "case": "y30",
+      "step": 0,
+      "method": "hand",
+      "state": {
+        "step": 0,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "geometry": {
+        "vertices": 2176,
+        "tetrahedra": 8477,
+        "volume": 2.661301299105712,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2176,
+        "constrained_velocity_vertices": 1424,
+        "segments": 75,
+        "near_ties": [],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.4656516857250263,
+          "after": 0.2291603115515553,
+          "ratio": 0.4921281691373015
+        },
+        "transverse": {
+          "before": 0.05944949220754446,
+          "after": 0.03254428880255642,
+          "ratio": 0.547427532079515
+        },
+        "pressure_segment_mean": {
+          "before": 2651.2923808173155,
+          "after": 8.094576213697176,
+          "ratio": 0.003053068108316992
+        },
+        "pressure_within_segment": {
+          "before": 28.793660521595843,
+          "after": 3.6303724450689687,
+          "ratio": 0.12608235213255065
+        },
+        "pressure_total": {
+          "before": 2651.4487291792357,
+          "after": 8.871401702621077,
+          "ratio": 0.003345869601396082
+        },
+        "true_residual": {
+          "before": 1.1602531101895386,
+          "after": 19.81258236056643,
+          "ratio": 17.076086404396584
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 0.34128732018213737,
+        "true_residual": 1.346237962938501e-12,
+        "relative_true_residual": 3.944588278931793e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 3.060397884443276e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 3.95178529513e-12,
+          "recomputed": 3.944588278931793e-12,
+          "absolute_difference": 7.197016198207087e-15,
+          "tolerance": 8.967318245348577e-10
+        },
+        {
+          "metric": "residual_before",
+          "printed": 1.16025311019,
+          "recomputed": 1.1602531101895386,
+          "absolute_difference": 4.614086890342151e-13,
+          "tolerance": 1.332284810056404e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 19.8125823606,
+          "recomputed": 19.81258236056643,
+          "absolute_difference": 3.3569591550985933e-11,
+          "tolerance": 4.630993383830157e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.465651685725,
+          "recomputed": 0.4656516857250263,
+          "absolute_difference": 2.631228568361621e-14,
+          "tolerance": 3.735213485800211e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0594494922075,
+          "recomputed": 0.059449492207544495,
+          "absolute_difference": 4.449218771185315e-14,
+          "tolerance": 4.85595937660356e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 2651.29238082,
+          "recomputed": 2651.2923808173155,
+          "absolute_difference": 2.6843736122827977e-09,
+          "tolerance": 2.121034904656e-08
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.229160311552,
+          "recomputed": 0.2291603115515553,
+          "absolute_difference": 4.4469983251360645e-13,
+          "tolerance": 1.8432824924160002e-12
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0325442888026,
+          "recomputed": 0.03254428880255643,
+          "absolute_difference": 4.356931482263349e-14,
+          "tolerance": 2.7035431042079996e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 8.0945762137,
+          "recomputed": 8.094576213697176,
+          "absolute_difference": 2.8244073746463982e-12,
+          "tolerance": 6.476660970959999e-11
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-0\\readback.json",
+        "bytes": 98415,
+        "sha256": "02bba8805f4db9a23bcfb91a6cb22f9d8020a253670152a84643e64af49f076b"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-0\\physical-rows.csv",
+        "bytes": 2328592,
+        "sha256": "ba0625ed5b4db6cc0dc4daee9a98e8c96d36899422dd079c6c96428fa80fc089"
+      }
+    },
+    {
+      "case": "y30",
+      "step": 2,
+      "method": "centerline",
+      "state": {
+        "step": 2,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "geometry": {
+        "vertices": 2176,
+        "tetrahedra": 8477,
+        "volume": 2.661301299105712,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2176,
+        "constrained_velocity_vertices": 1424,
+        "segments": 75,
+        "near_ties": [],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.2836421449759045,
+          "after": 0.11615464513538232,
+          "ratio": 0.4095112351701109
+        },
+        "transverse": {
+          "before": 0.03646194663619415,
+          "after": 0.03646194663619415,
+          "ratio": 1.0
+        },
+        "pressure_segment_mean": {
+          "before": 1242.3962225976547,
+          "after": 463.42051571704457,
+          "ratio": 0.37300541267592174
+        },
+        "pressure_within_segment": {
+          "before": 12.907732074875046,
+          "after": 7.500858808121439,
+          "ratio": 0.5811136119506146
+        },
+        "pressure_total": {
+          "before": 1242.4632724842365,
+          "after": 463.48121566068994,
+          "ratio": 0.3730341378493908
+        },
+        "true_residual": {
+          "before": 1.092587149477626,
+          "after": 16.007349968728455,
+          "ratio": 14.650867874825076
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 27.62581407297361,
+        "true_residual": 4.465837847138569e-11,
+        "relative_true_residual": 1.616545248347091e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.4730669186627936e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 1.61659749648e-12,
+          "recomputed": 1.616545248347091e-12,
+          "absolute_difference": 5.2248132908834217e-17,
+          "tolerance": 5.3422118029726076e-12
+        },
+        {
+          "metric": "residual_before",
+          "printed": 1.09258714948,
+          "recomputed": 1.092587149477626,
+          "absolute_difference": 2.3738788712535097e-12,
+          "tolerance": 1.606056198080486e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 16.0073499687,
+          "recomputed": 16.007349968728455,
+          "absolute_difference": 2.8453683853513212e-11,
+          "tolerance": 2.1873238118203443e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.283642144976,
+          "recomputed": 0.2836421449759045,
+          "absolute_difference": 9.547918011776346e-14,
+          "tolerance": 2.279137159808e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0364619466362,
+          "recomputed": 0.03646194663619417,
+          "absolute_difference": 5.828670879282072e-15,
+          "tolerance": 3.0169557308959996e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 1242.3962226,
+          "recomputed": 1242.3962225976547,
+          "absolute_difference": 2.3453594621969387e-09,
+          "tolerance": 9.9391797808e-09
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.116154645135,
+          "recomputed": 0.11615464513538232,
+          "absolute_difference": 3.8231917631748047e-13,
+          "tolerance": 9.392371610830585e-13
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0364619466362,
+          "recomputed": 0.03646194663619414,
+          "absolute_difference": 5.856426454897701e-15,
+          "tolerance": 3.0169557308959996e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 463.420515717,
+          "recomputed": 463.42051571704457,
+          "absolute_difference": 4.4565240386873484e-11,
+          "tolerance": 3.7073741257363565e-09
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-2\\readback.json",
+        "bytes": 98349,
+        "sha256": "30f08b301427570c1efd6ca225ddb8827b25c78ab92984002d40f58921179f32"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-2\\physical-rows.csv",
+        "bytes": 2550499,
+        "sha256": "835ff0bb7a6d33fa59f7a3f46715ec2da8d78fcb13b9a5efc9963065743e5360"
+      }
+    },
+    {
+      "case": "y30",
+      "step": 2,
+      "method": "hand",
+      "state": {
+        "step": 2,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "geometry": {
+        "vertices": 2176,
+        "tetrahedra": 8477,
+        "volume": 2.661301299105712,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2176,
+        "constrained_velocity_vertices": 1424,
+        "segments": 75,
+        "near_ties": [],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.2836421449759045,
+          "after": 0.13901482241221738,
+          "ratio": 0.49010637126590173
+        },
+        "transverse": {
+          "before": 0.03646194663619415,
+          "after": 0.021154816556167647,
+          "ratio": 0.5801888957614842
+        },
+        "pressure_segment_mean": {
+          "before": 1242.3962225976547,
+          "after": 37.005115491871656,
+          "ratio": 0.029785276885742448
+        },
+        "pressure_within_segment": {
+          "before": 12.907732074875046,
+          "after": 1.7372587285687582,
+          "ratio": 0.1345905476261271
+        },
+        "pressure_total": {
+          "before": 1242.4632724842365,
+          "after": 37.045872110894464,
+          "ratio": 0.02981647259224274
+        },
+        "true_residual": {
+          "before": 1.092587149477626,
+          "after": 8.957697996425413,
+          "ratio": 8.198611891699581
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 27.62581407297361,
+        "true_residual": 4.465837847138569e-11,
+        "relative_true_residual": 1.616545248347091e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.4730669186627936e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 1.61659749648e-12,
+          "recomputed": 1.616545248347091e-12,
+          "absolute_difference": 5.2248132908834217e-17,
+          "tolerance": 5.3422118029726076e-12
+        },
+        {
+          "metric": "residual_before",
+          "printed": 1.09258714948,
+          "recomputed": 1.092587149477626,
+          "absolute_difference": 2.3738788712535097e-12,
+          "tolerance": 1.606056198080486e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 8.95769799643,
+          "recomputed": 8.957697996425413,
+          "absolute_difference": 4.586553359331447e-12,
+          "tolerance": 2.1890279170894365e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.283642144976,
+          "recomputed": 0.2836421449759045,
+          "absolute_difference": 9.547918011776346e-14,
+          "tolerance": 2.279137159808e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0364619466362,
+          "recomputed": 0.03646194663619417,
+          "absolute_difference": 5.828670879282072e-15,
+          "tolerance": 3.0169557308959996e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 1242.3962226,
+          "recomputed": 1242.3962225976547,
+          "absolute_difference": 2.3453594621969387e-09,
+          "tolerance": 9.9391797808e-09
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.139014822412,
+          "recomputed": 0.13901482241221738,
+          "absolute_difference": 2.1738166822160565e-13,
+          "tolerance": 1.122118579297739e-12
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0211548165562,
+          "recomputed": 0.02115481655616766,
+          "absolute_difference": 3.233871503915964e-14,
+          "tolerance": 1.792385324496e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 37.0051154919,
+          "recomputed": 37.005115491871656,
+          "absolute_difference": 2.8343549729470396e-11,
+          "tolerance": 2.960509239352e-10
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-2\\readback.json",
+        "bytes": 98349,
+        "sha256": "30f08b301427570c1efd6ca225ddb8827b25c78ab92984002d40f58921179f32"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y30-step-2\\physical-rows.csv",
+        "bytes": 2550499,
+        "sha256": "835ff0bb7a6d33fa59f7a3f46715ec2da8d78fcb13b9a5efc9963065743e5360"
+      }
+    },
+    {
+      "case": "y65",
+      "step": 0,
+      "method": "centerline",
+      "state": {
+        "step": 0,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "geometry": {
+        "vertices": 2705,
+        "tetrahedra": 10825,
+        "volume": 2.6638230783601213,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2705,
+        "constrained_velocity_vertices": 1705,
+        "segments": 75,
+        "near_ties": [
+          {
+            "node": 29,
+            "segments": [
+              25,
+              50
+            ],
+            "minimum_squared_distance": 0.18368359548197483,
+            "squared_distance_spread": 0.0
+          }
+        ],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.45385864694802686,
+          "after": 0.2193684510777324,
+          "ratio": 0.4833409092299461
+        },
+        "transverse": {
+          "before": 0.06748333830015694,
+          "after": 0.06748333830015694,
+          "ratio": 1.0
+        },
+        "pressure_segment_mean": {
+          "before": 2531.8395008503835,
+          "after": 1223.7321944524651,
+          "ratio": 0.4833371918091345
+        },
+        "pressure_within_segment": {
+          "before": 31.211127435035014,
+          "after": 22.97543309473346,
+          "ratio": 0.7361295468276853
+        },
+        "pressure_total": {
+          "before": 2532.0318703646067,
+          "after": 1223.9478560238326,
+          "ratio": 0.48338564389696526
+        },
+        "true_residual": {
+          "before": 1.1214661952818363,
+          "after": 43.42921994383876,
+          "ratio": 38.72539370919204
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 0.32059810391059307,
+        "true_residual": 2.1078600335356504e-12,
+        "relative_true_residual": 6.5747738611812896e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 2.9207751719189605e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 6.58607902842e-12,
+          "recomputed": 6.5747738611812896e-12,
+          "absolute_difference": 1.1305167238710443e-14,
+          "tolerance": 9.110494404371343e-10
+        },
+        {
+          "metric": "residual_before",
+          "printed": 1.12146619528,
+          "recomputed": 1.1214661952818366,
+          "absolute_difference": 1.836530927334934e-12,
+          "tolerance": 1.3160116734473502e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 43.4292199438,
+          "recomputed": 43.42921994383876,
+          "absolute_difference": 3.8760106235713465e-11,
+          "tolerance": 5.002414095849803e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.453858646948,
+          "recomputed": 0.45385864694802686,
+          "absolute_difference": 2.6867397195928788e-14,
+          "tolerance": 3.640869175584215e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0674833383002,
+          "recomputed": 0.06748333830015693,
+          "absolute_difference": 4.306277556764826e-14,
+          "tolerance": 5.498667064015999e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 2531.83950085,
+          "recomputed": 2531.8395008503835,
+          "absolute_difference": 3.8335201679728925e-10,
+          "tolerance": 2.0254726006803068e-08
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.219368451078,
+          "recomputed": 0.2193684510777324,
+          "absolute_difference": 2.6759150451027836e-13,
+          "tolerance": 1.7649476086239998e-12
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0674833383002,
+          "recomputed": 0.06748333830015694,
+          "absolute_difference": 4.3048897779840445e-14,
+          "tolerance": 5.498667064015999e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 1223.73219445,
+          "recomputed": 1223.7321944524651,
+          "absolute_difference": 2.465185389155522e-09,
+          "tolerance": 9.789867555619721e-09
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-0\\readback.json",
+        "bytes": 98643,
+        "sha256": "40cb2be7ff1f9c017f94d827a284830440589328ce84a04ab6549dc1f11b744c"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-0\\physical-rows.csv",
+        "bytes": 2997001,
+        "sha256": "c35fb859800d2b14af4e46db589c8a83908d5609d6593ca7ab3dbc4900d44aeb"
+      }
+    },
+    {
+      "case": "y65",
+      "step": 0,
+      "method": "hand",
+      "state": {
+        "step": 0,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "geometry": {
+        "vertices": 2705,
+        "tetrahedra": 10825,
+        "volume": 2.6638230783601213,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2705,
+        "constrained_velocity_vertices": 1705,
+        "segments": 75,
+        "near_ties": [
+          {
+            "node": 29,
+            "segments": [
+              25,
+              50
+            ],
+            "minimum_squared_distance": 0.18368359548197483,
+            "squared_distance_spread": 0.0
+          }
+        ],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.45385864694802686,
+          "after": 0.22038112109854957,
+          "ratio": 0.4855721546355958
+        },
+        "transverse": {
+          "before": 0.06748333830015694,
+          "after": 0.03655812216417477,
+          "ratio": 0.5417355318370453
+        },
+        "pressure_segment_mean": {
+          "before": 2531.8395008503835,
+          "after": 8.524215746397013,
+          "ratio": 0.003366807312838723
+        },
+        "pressure_within_segment": {
+          "before": 31.211127435035014,
+          "after": 4.064619194522299,
+          "ratio": 0.13022980996065192
+        },
+        "pressure_total": {
+          "before": 2532.0318703646067,
+          "after": 9.4436954253937,
+          "ratio": 0.0037296905840422264
+        },
+        "true_residual": {
+          "before": 1.1214661952818363,
+          "after": 17.649969933175885,
+          "ratio": 15.738298673140354
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 0.32059810391059307,
+        "true_residual": 2.1078600335356504e-12,
+        "relative_true_residual": 6.5747738611812896e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 2.9207751719189605e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 6.58607902842e-12,
+          "recomputed": 6.5747738611812896e-12,
+          "absolute_difference": 1.1305167238710443e-14,
+          "tolerance": 9.110494404371343e-10
+        },
+        {
+          "metric": "residual_before",
+          "printed": 1.12146619528,
+          "recomputed": 1.1214661952818366,
+          "absolute_difference": 1.836530927334934e-12,
+          "tolerance": 1.3160116734473502e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 17.6499699332,
+          "recomputed": 17.649969933175885,
+          "absolute_difference": 2.41158204516978e-11,
+          "tolerance": 4.314230825314414e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.453858646948,
+          "recomputed": 0.45385864694802686,
+          "absolute_difference": 2.6867397195928788e-14,
+          "tolerance": 3.640869175584215e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0674833383002,
+          "recomputed": 0.06748333830015693,
+          "absolute_difference": 4.306277556764826e-14,
+          "tolerance": 5.498667064015999e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 2531.83950085,
+          "recomputed": 2531.8395008503835,
+          "absolute_difference": 3.8335201679728925e-10,
+          "tolerance": 2.0254726006803068e-08
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.220381121099,
+          "recomputed": 0.22038112109854957,
+          "absolute_difference": 4.50417481090426e-13,
+          "tolerance": 1.7730489687919998e-12
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0365581221642,
+          "recomputed": 0.036558122164174776,
+          "absolute_difference": 2.5222879340702775e-14,
+          "tolerance": 3.024649773136e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 8.5242157464,
+          "recomputed": 8.524215746397013,
+          "absolute_difference": 2.986055847031821e-12,
+          "tolerance": 6.820372597119999e-11
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-0\\readback.json",
+        "bytes": 98643,
+        "sha256": "40cb2be7ff1f9c017f94d827a284830440589328ce84a04ab6549dc1f11b744c"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-0\\physical-rows.csv",
+        "bytes": 2997001,
+        "sha256": "c35fb859800d2b14af4e46db589c8a83908d5609d6593ca7ab3dbc4900d44aeb"
+      }
+    },
+    {
+      "case": "y65",
+      "step": 2,
+      "method": "centerline",
+      "state": {
+        "step": 2,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "geometry": {
+        "vertices": 2705,
+        "tetrahedra": 10825,
+        "volume": 2.6638230783601213,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2705,
+        "constrained_velocity_vertices": 1705,
+        "segments": 75,
+        "near_ties": [
+          {
+            "node": 29,
+            "segments": [
+              25,
+              50
+            ],
+            "minimum_squared_distance": 0.18368359548197483,
+            "squared_distance_spread": 0.0
+          }
+        ],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.26083835561428387,
+          "after": 0.1112274212273996,
+          "ratio": 0.4264227972356863
+        },
+        "transverse": {
+          "before": 0.030199690577900954,
+          "after": 0.030199690577900958,
+          "ratio": 1.0000000000000002
+        },
+        "pressure_segment_mean": {
+          "before": 1110.6738444274179,
+          "after": 391.7243292376053,
+          "ratio": 0.3526906942150507
+        },
+        "pressure_within_segment": {
+          "before": 11.522604970270613,
+          "after": 6.834057104202449,
+          "ratio": 0.5931000083605181
+        },
+        "pressure_total": {
+          "before": 1110.7336130326123,
+          "after": 391.78393848287766,
+          "ratio": 0.35272538247329915
+        },
+        "true_residual": {
+          "before": 0.9705573709790632,
+          "after": 14.325759660177065,
+          "ratio": 14.760342962235972
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 26.76997300989035,
+        "true_residual": 9.90622671202226e-11,
+        "relative_true_residual": 3.700499327497393e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.312708421616363e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 3.70042922612e-12,
+          "recomputed": 3.700499327497393e-12,
+          "absolute_difference": 7.010137739312142e-17,
+          "tolerance": 4.913659862261717e-12
+        },
+        {
+          "metric": "residual_before",
+          "printed": 0.970557370979,
+          "recomputed": 0.9705573709790632,
+          "absolute_difference": 6.328271240363392e-14,
+          "tolerance": 1.4890436605619316e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 14.3257596602,
+          "recomputed": 14.325759660177065,
+          "absolute_difference": 2.2934543153496634e-11,
+          "tolerance": 1.9777747218751686e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.260838355614,
+          "recomputed": 0.26083835561428387,
+          "absolute_difference": 2.8388402739665253e-13,
+          "tolerance": 2.096706844914271e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0301996905779,
+          "recomputed": 0.030199690577900944,
+          "absolute_difference": 9.43689570931383e-16,
+          "tolerance": 2.5159752462320756e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 1110.67384443,
+          "recomputed": 1110.6738444274179,
+          "absolute_difference": 2.5820554583333433e-09,
+          "tolerance": 8.885400755439999e-09
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.111227421227,
+          "recomputed": 0.1112274212273996,
+          "absolute_difference": 3.996108999260173e-13,
+          "tolerance": 8.998193698191968e-13
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0301996905779,
+          "recomputed": 0.030199690577900954,
+          "absolute_difference": 9.54097911787244e-16,
+          "tolerance": 2.515975246232076e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 391.724329238,
+          "recomputed": 391.7243292376053,
+          "absolute_difference": 3.9472070056945086e-10,
+          "tolerance": 3.133804633904e-09
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-2\\readback.json",
+        "bytes": 98550,
+        "sha256": "603f7817aca972a716697c5aac4de7c4d524cd9aea684f1841aff38592bcd60b"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-2\\physical-rows.csv",
+        "bytes": 3289552,
+        "sha256": "41ff925ba4c5c960207a63176ccdc66715398f2a1056405ef0e058a420af1ced"
+      }
+    },
+    {
+      "case": "y65",
+      "step": 2,
+      "method": "hand",
+      "state": {
+        "step": 2,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "geometry": {
+        "vertices": 2705,
+        "tetrahedra": 10825,
+        "volume": 2.6638230783601213,
+        "reversed_raw_tetrahedra": 0,
+        "quadrature": "TET4 geometric volume/4 at each vertex",
+        "pressure_vertices": 2705,
+        "constrained_velocity_vertices": 1705,
+        "segments": 75,
+        "near_ties": [
+          {
+            "node": 29,
+            "segments": [
+              25,
+              50
+            ],
+            "minimum_squared_distance": 0.18368359548197483,
+            "squared_distance_spread": 0.0
+          }
+        ],
+        "segment_assignment": "Exhaustive Euclidean segment projection, clipped endpoints, global minimum with 1e-18 squared-distance tie envelope then smaller source segment index"
+      },
+      "modes": {
+        "axial": {
+          "before": 0.26083835561428387,
+          "after": 0.1294151923384818,
+          "ratio": 0.4961509285461653
+        },
+        "transverse": {
+          "before": 0.030199690577900954,
+          "after": 0.021369755266328165,
+          "ratio": 0.7076150403330881
+        },
+        "pressure_segment_mean": {
+          "before": 1110.6738444274179,
+          "after": 33.40357904379449,
+          "ratio": 0.03007505687775958
+        },
+        "pressure_within_segment": {
+          "before": 11.522604970270613,
+          "after": 1.7472434071609881,
+          "ratio": 0.15163614579073376
+        },
+        "pressure_total": {
+          "before": 1110.7336130326123,
+          "after": 33.44924442284001,
+          "ratio": 0.03011455134729762
+        },
+        "true_residual": {
+          "before": 0.9705573709790632,
+          "after": 7.883106473486229,
+          "ratio": 8.122246772011051
+        }
+      },
+      "tight_reference": {
+        "rhs_norm": 26.76997300989035,
+        "true_residual": 9.90622671202226e-11,
+        "relative_true_residual": 3.700499327497393e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.312708421616363e-10
+      },
+      "native_comparisons": [
+        {
+          "metric": "reference_rel",
+          "printed": 3.70042922612e-12,
+          "recomputed": 3.700499327497393e-12,
+          "absolute_difference": 7.010137739312142e-17,
+          "tolerance": 4.913659862261717e-12
+        },
+        {
+          "metric": "residual_before",
+          "printed": 0.970557370979,
+          "recomputed": 0.9705573709790632,
+          "absolute_difference": 6.328271240363392e-14,
+          "tolerance": 1.4890436605619316e-11
+        },
+        {
+          "metric": "residual_after",
+          "printed": 7.88310647349,
+          "recomputed": 7.883106473486229,
+          "absolute_difference": 3.771205570046732e-12,
+          "tolerance": 1.939647310388967e-10
+        },
+        {
+          "metric": "axial_before",
+          "printed": 0.260838355614,
+          "recomputed": 0.26083835561428387,
+          "absolute_difference": 2.8388402739665253e-13,
+          "tolerance": 2.096706844914271e-12
+        },
+        {
+          "metric": "transverse_before",
+          "printed": 0.0301996905779,
+          "recomputed": 0.030199690577900944,
+          "absolute_difference": 9.43689570931383e-16,
+          "tolerance": 2.5159752462320756e-13
+        },
+        {
+          "metric": "pressure_before",
+          "printed": 1110.67384443,
+          "recomputed": 1110.6738444274179,
+          "absolute_difference": 2.5820554583333433e-09,
+          "tolerance": 8.885400755439999e-09
+        },
+        {
+          "metric": "axial_after",
+          "printed": 0.129415192338,
+          "recomputed": 0.1294151923384818,
+          "absolute_difference": 4.818090371117023e-13,
+          "tolerance": 1.0453215387078545e-12
+        },
+        {
+          "metric": "transverse_after",
+          "printed": 0.0213697552663,
+          "recomputed": 0.021369755266328165,
+          "absolute_difference": 2.816497035595944e-14,
+          "tolerance": 1.8095804213062532e-13
+        },
+        {
+          "metric": "pressure_after",
+          "printed": 33.4035790438,
+          "recomputed": 33.40357904379449,
+          "absolute_difference": 5.5138116294983774e-12,
+          "tolerance": 2.672386323504e-10
+        }
+      ],
+      "readback": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-2\\readback.json",
+        "bytes": 98550,
+        "sha256": "603f7817aca972a716697c5aac4de7c4d524cd9aea684f1841aff38592bcd60b"
+      },
+      "map": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed-readback-001\\y65-step-2\\physical-rows.csv",
+        "bytes": 3289552,
+        "sha256": "41ff925ba4c5c960207a63176ccdc66715398f2a1056405ef0e058a420af1ced"
+      }
+    }
+  ],
+  "scope": "One 1D or one 3D coarse update of the same post-RAS algebraic error on two linear snapshots per geometry. Values may increase or decrease. No continuum truth or scaling inference.",
+  "portable_replay": [
+    {
+      "config": "experiments/ddconf/evidence/20261120/coarse-correction-2193608/y30-step-0.json",
+      "config_sha256": "4084ca29fa4bd57928df9dd8adab2efb0495fc5160eb299b87ba0f0ac359adda",
+      "map_bytes": 2328592,
+      "map_sha256": "ba0625ed5b4db6cc0dc4daee9a98e8c96d36899422dd079c6c96428fa80fc089"
+    },
+    {
+      "config": "experiments/ddconf/evidence/20261120/coarse-correction-2193608/y30-step-2.json",
+      "config_sha256": "b5f59966be7d3030d1f280aa591a73e0e4f7384651c82be03f0bb6b83e7de1c6",
+      "map_bytes": 2550499,
+      "map_sha256": "835ff0bb7a6d33fa59f7a3f46715ec2da8d78fcb13b9a5efc9963065743e5360"
+    },
+    {
+      "config": "experiments/ddconf/evidence/20261120/coarse-correction-2193608/y65-step-0.json",
+      "config_sha256": "473b61aa0ab2681aac031af6ca9b9f32d484fe718190be8a87108837fe19175c",
+      "map_bytes": 2997001,
+      "map_sha256": "c35fb859800d2b14af4e46db589c8a83908d5609d6593ca7ab3dbc4900d44aeb"
+    },
+    {
+      "config": "experiments/ddconf/evidence/20261120/coarse-correction-2193608/y65-step-2.json",
+      "config_sha256": "8f5adabf0ed9542485df2c3b3242e93921e55228f4836df046236b9d8a1ec05f",
+      "map_bytes": 3289552,
+      "map_sha256": "41ff925ba4c5c960207a63176ccdc66715398f2a1056405ef0e058a420af1ced"
+    }
+  ],
+  "documentation": "doc/ddconf-coarse-correction-readback.md"
+}

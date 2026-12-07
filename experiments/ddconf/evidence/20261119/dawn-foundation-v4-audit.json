@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "kind": "formal-foundation-derived-audit",
+  "platform": "dawn",
+  "observed_utc": "2026-11-19T14:26:43.550585+00:00",
+  "passed": true,
+  "core_formal_run_count": 4,
+  "core_passed_count": 4,
+  "numerical_source_collection_sha256": "8556fbb369670f55e8cc2e02b5261d9ce728aeae058129c8b7e44eb2db1d928d",
+  "build_receipt": {
+    "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/ddconf-build.json",
+    "sha256": "72df735c351206a16158cd342b641fdd02d8201029a55dc8e4da238180dfca7d",
+    "bytes": 21567
+  },
+  "build_passed": true,
+  "numerical_build_source_commit": "a6a73fc4126f30a6cd961aa674e707013c406530",
+  "binary_sha256": "29616ca4dabc7fa068da907a1b7e917788d6d201767cd8c8e656bc10eab0424b",
+  "actual_libpetsc": {
+    "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+    "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+    "bytes": 38905248,
+    "source": "ldd"
+  },
+  "rows": [
+    {
+      "run_id": "e0-mms-np4",
+      "job_id": "23277751",
+      "role": "formal",
+      "source": {
+        "commit": "a6a73fc4126f30a6cd961aa674e707013c406530",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "29616ca4dabc7fa068da907a1b7e917788d6d201767cd8c8e656bc10eab0424b",
+      "scope": "manufactured-solution-pilot",
+      "passed": true,
+      "errors": [],
+      "run": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-mms-np4/run.json",
+        "sha256": "2798d2e12f8c17c80c6192358bf4964857efcbc51ad74ad922d2a46e3008afbb",
+        "bytes": 36235
+      },
+      "result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-mms-np4/result.json",
+        "sha256": "2bb3ffbb70084a80e8ad22b16522e545bec7a48a9a11ceb300a25ccf3e104052",
+        "bytes": 122614
+      },
+      "numerical_receipt": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-mms-np4/products/result.json",
+        "sha256": "c66d2ffa48b13181d63720f8254db73c31e7497f1f351cf6b4c664540f75a8e0",
+        "bytes": 109935
+      },
+      "scheduler": {
+        "raw": "23277751|COMPLETED|0:0|00:00:51|2026-11-19T22:18:17|2026-11-19T22:19:08|f12r2n09",
+        "fields": [
+          "JobID",
+          "State",
+          "ExitCode",
+          "Elapsed",
+          "Start",
+          "End",
+          "NodeList"
+        ]
+      },
+      "runtime_children": [
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-mms-np4/products/launch/mms-n3/launch-evidence.json",
+            "sha256": "e2d448fed05a2f2c76f5ddc6f39302c9093cea846ac4aa45d04155ed8d2ba906",
+            "bytes": 40847
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f12r2n09"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        },
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-mms-np4/products/launch/mms-n5/launch-evidence.json",
+            "sha256": "be1a99cae481a75f5ea07b2277e6202dedd62872ca8f94806f6b23c29f8f4b5d",
+            "bytes": 40847
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f12r2n09"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        }
+      ],
+      "resolutions": [
+        {
+          "n": 3,
+          "checks": [
+            {
+              "passed": 1,
+              "snes_reason": 2,
+              "snes_iterations": 3,
+              "velocity_l2": 0.0005614332975501002,
+              "velocity_relative": 0.016842998926503004,
+              "pressure_l2": 0.0003633580692404629,
+              "inlet_flux": -0.027692043895747608,
+              "outlet_flux": 0.02769204389574759,
+              "wall_flux": 0,
+              "exact_flux": 0.027777777777777776,
+              "flux_balance_relative": 6.264338892815316e-16,
+              "jacobian_relative": 5.29783315616295e-08,
+              "pressure_drop": 1,
+              "outlet_flux_relative_error": 0.003086419753086697,
+              "pressure_scaled_error": 0.05813729107847406
+            }
+          ],
+          "passed": true
+        },
+        {
+          "n": 5,
+          "checks": [
+            {
+              "passed": 1,
+              "snes_reason": 2,
+              "snes_iterations": 3,
+              "velocity_l2": 0.00012587851098112317,
+              "velocity_relative": 0.003776355329433695,
+              "pressure_l2": 5.874004303872594e-05,
+              "inlet_flux": -0.027766666666666676,
+              "outlet_flux": 0.027766666666666655,
+              "wall_flux": 0,
+              "exact_flux": 0.027777777777777776,
+              "flux_balance_relative": 7.497004217906967e-16,
+              "jacobian_relative": 2.1339972699016063e-08,
+              "pressure_drop": 1,
+              "outlet_flux_relative_error": 0.0004000000000003723,
+              "pressure_scaled_error": 0.00939840688619615
+            }
+          ],
+          "passed": true
+        }
+      ],
+      "refinement": [
+        {
+          "coarse_n": 3,
+          "fine_n": 5,
+          "velocity_l2_order": 2.9269787203062383,
+          "pressure_l2_decreases": true,
+          "outlet_flux_error_decreases": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "run_id": "e2-transfer-np4",
+      "job_id": "23277752",
+      "role": "formal",
+      "source": {
+        "commit": "a6a73fc4126f30a6cd961aa674e707013c406530",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "29616ca4dabc7fa068da907a1b7e917788d6d201767cd8c8e656bc10eab0424b",
+      "scope": "nonnested-affine-transfer-pilot",
+      "passed": true,
+      "errors": [],
+      "run": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e2-transfer-np4/run.json",
+        "sha256": "80cb76f22c50a7186b168ec02aa6aab431eddd57737080d9e2ac936960230571",
+        "bytes": 36220
+      },
+      "result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e2-transfer-np4/result.json",
+        "sha256": "04591c7749edc3c5aa6c3c7f6063386e40bc1fbeef55dbf95140bc44b475cfed",
+        "bytes": 94244
+      },
+      "numerical_receipt": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e2-transfer-np4/products/result.json",
+        "sha256": "b17168ea4ef8097f65b31be24f7d628b353d8c58ea3ed73b361ef32844c59401",
+        "bytes": 84999
+      },
+      "scheduler": {
+        "raw": "23277752|COMPLETED|0:0|00:00:14|2026-11-19T22:18:17|2026-11-19T22:18:31|f14r2n06",
+        "fields": [
+          "JobID",
+          "State",
+          "ExitCode",
+          "Elapsed",
+          "Start",
+          "End",
+          "NodeList"
+        ]
+      },
+      "runtime_children": [
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e2-transfer-np4/products/launch/coarse-unconstrained-diagnostic/launch-evidence.json",
+            "sha256": "9e3741f4a70f8410c75b9a530db0cc7eac48df9b2c85372d4d48dc930634d70d",
+            "bytes": 32875
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f14r2n06"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        },
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e2-transfer-np4/products/launch/constrained/launch-evidence.json",
+            "sha256": "d1310bfb0981a280e4f4bc8b6a2137b89bf08a7ea49c2625c954d52a2fe14879",
+            "bytes": 32826
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f14r2n06"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        }
+      ],
+      "checks": [
+        [
+          {
+            "check": "pressure_constant",
+            "passed": 1,
+            "fine_dofs": 1268,
+            "coarse_dofs": 100,
+            "zero_rows": 69,
+            "max_error": 2.220446049250313e-16,
+            "reference_max": 1,
+            "coarse_skip_bc": 0
+          },
+          {
+            "check": "pressure_affine",
+            "passed": 1,
+            "fine_dofs": 1268,
+            "coarse_dofs": 100,
+            "zero_rows": 69,
+            "max_error": 8.881784197001252e-16,
+            "reference_max": 4,
+            "coarse_skip_bc": 0
+          }
+        ],
+        [
+          {
+            "check": "pressure_constant",
+            "passed": 1,
+            "fine_dofs": 1268,
+            "coarse_dofs": 256,
+            "zero_rows": 0,
+            "max_error": 2.220446049250313e-16,
+            "reference_max": 1,
+            "coarse_skip_bc": 1
+          },
+          {
+            "check": "pressure_affine",
+            "passed": 1,
+            "fine_dofs": 1268,
+            "coarse_dofs": 256,
+            "zero_rows": 0,
+            "max_error": 8.881784197001252e-16,
+            "reference_max": 4,
+            "coarse_skip_bc": 1
+          },
+          {
+            "check": "velocity_affine_coarse_unconstrained",
+            "passed": 1,
+            "fine_dofs": 1268,
+            "coarse_dofs": 256,
+            "zero_rows": 0,
+            "max_error": 8.881784197001252e-16,
+            "reference_max": 3.857142857142857,
+            "coarse_skip_bc": 1
+          }
+        ]
+      ]
+    },
+    {
+      "run_id": "e0-nullspace-np4",
+      "job_id": "23277755",
+      "role": "formal",
+      "source": {
+        "commit": "a6a73fc4126f30a6cd961aa674e707013c406530",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "29616ca4dabc7fa068da907a1b7e917788d6d201767cd8c8e656bc10eab0424b",
+      "scope": "pressure-nullspace-diagnostic-pilot",
+      "passed": true,
+      "errors": [],
+      "run": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-nullspace-np4/run.json",
+        "sha256": "da66c75a40b25f10a8599ba722326cd66448198a0e178aa85dedffde34826adc",
+        "bytes": 36237
+      },
+      "result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-nullspace-np4/result.json",
+        "sha256": "d33942834b9cc8502f252fc9f93a448ae81c49ac4200e54824d9edb31663f4c8",
+        "bytes": 132376
+      },
+      "numerical_receipt": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-nullspace-np4/products/result.json",
+        "sha256": "abc5c26bebf32e754b746a51bde3387c00fa7d24328fb2d84a4c95443df75d56",
+        "bytes": 119599
+      },
+      "scheduler": {
+        "raw": "23277755|COMPLETED|0:0|00:00:19|2026-11-19T22:18:17|2026-11-19T22:18:36|f15r2n07",
+        "fields": [
+          "JobID",
+          "State",
+          "ExitCode",
+          "Elapsed",
+          "Start",
+          "End",
+          "NodeList"
+        ]
+      },
+      "runtime_children": [
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-nullspace-np4/products/launch/dirichlet/launch-evidence.json",
+            "sha256": "eefa8c71f4c882cc2946cfd10ed3d74050de1103935512d6bba4f4b5bc46dfb3",
+            "bytes": 31731
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f15r2n07"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        },
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-nullspace-np4/products/launch/rc/launch-evidence.json",
+            "sha256": "9ca8f7af9bbbae61db5f4e20bd42bd86cd4b580e173af72cccf8ad8d6b01721a",
+            "bytes": 31717
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f15r2n07"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        },
+        {
+          "evidence": {
+            "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e0-nullspace-np4/products/launch/traction/launch-evidence.json",
+            "sha256": "cce76239dce224cb2c51f431c006b322a91472d70d35c694e7e2e3153fb60ba4",
+            "bytes": 31729
+          },
+          "passed": true,
+          "actual_ranks": 4,
+          "hosts": [
+            "f15r2n07"
+          ],
+          "binding_passed": true,
+          "actual_libpetsc_sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31"
+        }
+      ],
+      "models": [
+        {
+          "model": "traction",
+          "passed": true,
+          "checks": [
+            {
+              "field_hint": 0,
+              "global_hint": 0,
+              "global_hint_valid": 0,
+              "constant_J_norm": 0.22222222222222224,
+              "constant_relative": 0.004117624387401701,
+              "pressure_block_is_null": 1,
+              "schur_is_null": 0
+            }
+          ],
+          "linear_checks": [
+            {
+              "composition": "none",
+              "solve": 1,
+              "iterations": 11,
+              "reason": "CONVERGED_ATOL",
+              "rhs_norm": 0.020687369298521118,
+              "estimated_residual": 2.4872678701035793e-14,
+              "true_residual": 2.4977537602586776e-14,
+              "true_relative": 1.2073810469643595e-12,
+              "target": 2.068736929852112e-12,
+              "passed": 1,
+              "wall_s": 0.002091736
+            }
+          ]
+        },
+        {
+          "model": "dirichlet",
+          "passed": true,
+          "checks": [
+            {
+              "field_hint": 0,
+              "global_hint": 0,
+              "global_hint_valid": 0,
+              "constant_J_norm": 0.15718967918219248,
+              "constant_relative": 0.003381766012882926,
+              "pressure_block_is_null": 0,
+              "schur_is_null": 0
+            }
+          ],
+          "linear_checks": [
+            {
+              "composition": "none",
+              "solve": 1,
+              "iterations": 10,
+              "reason": "CONVERGED_RTOL",
+              "rhs_norm": 0.020687369298521118,
+              "estimated_residual": 1.395257871662466e-12,
+              "true_residual": 1.395299254565176e-12,
+              "true_relative": 6.744691576927193e-11,
+              "target": 2.068736929852112e-12,
+              "passed": 1,
+              "wall_s": 0.002200976
+            }
+          ]
+        },
+        {
+          "model": "rc",
+          "passed": true,
+          "checks": [
+            {
+              "field_hint": 0,
+              "global_hint": 0,
+              "global_hint_valid": 0,
+              "constant_J_norm": 0.22222222222222224,
+              "constant_relative": 0.004117624387401701,
+              "pressure_block_is_null": 1,
+              "schur_is_null": 0
+            }
+          ],
+          "linear_checks": [
+            {
+              "composition": "none",
+              "solve": 1,
+              "iterations": 11,
+              "reason": "CONVERGED_ATOL",
+              "rhs_norm": 0.020687369298521118,
+              "estimated_residual": 2.4872678701035793e-14,
+              "true_residual": 2.4977537602586776e-14,
+              "true_relative": 1.2073810469643595e-12,
+              "target": 2.068736929852112e-12,
+              "passed": 1,
+              "wall_s": 0.002221727
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": "e1-construct-np1",
+      "job_id": "23277756",
+      "role": "formal",
+      "source": {
+        "commit": "a6a73fc4126f30a6cd961aa674e707013c406530",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": null,
+      "scope": "prescribed-point-edge-construction-pilot",
+      "passed": true,
+      "errors": [],
+      "run": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/run.json",
+        "sha256": "42b1339fb0ece35577164a48d8bb34efc854d22909758a95e382d7604b8b2d11",
+        "bytes": 2099
+      },
+      "result": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/result.json",
+        "sha256": "56e0f6bb18cb483ae0dd8b2951a7f7b05d9a3bd66dc614a2b3309415d3ba4210",
+        "bytes": 17003
+      },
+      "numerical_receipt": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/result.json",
+        "sha256": "89381e9e4f642348dc883f24910f28878e222f6807471a29567d66d7a88cba01",
+        "bytes": 15171
+      },
+      "scheduler": {
+        "raw": "23277756|COMPLETED|0:0|00:00:06|2026-11-19T22:18:17|2026-11-19T22:18:23|f06r1n12",
+        "fields": [
+          "JobID",
+          "State",
+          "ExitCode",
+          "Elapsed",
+          "Start",
+          "End",
+          "NodeList"
+        ]
+      },
+      "runtime_children": [],
+      "same_point_set": true,
+      "variants": [
+        {
+          "variant": "coarse-off",
+          "launch": {
+            "argv": [
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/tetgen-driver-formal-v4",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-off.input.txt",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-off.mesh.json"
+            ],
+            "exit": 0,
+            "seconds": 0.023026352006127127,
+            "launch_directory": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/coarse-off",
+            "launch_evidence_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/coarse-off/launch-evidence.json",
+            "launch_evidence": null
+          },
+          "metrics": {
+            "nodes": 64,
+            "tetrahedra": 176,
+            "volume": 1.0000000000000007,
+            "minimum_volume": 0.0001460631302359175,
+            "minimum_mean_ratio": 0.07842076644847217,
+            "mean_mean_ratio": 0.7193406733648059,
+            "p1_unconstrained_dofs": 100,
+            "boundary_faces": {
+              "inlet1": 18,
+              "wall": 72,
+              "outlet1": 18
+            },
+            "required_edges": 0,
+            "retained_edges": 0,
+            "point_sha256": "671581f75c7d0d7c59eec7f603b21e98b182b64c8d833960862d2b5b0ab2fa37"
+          },
+          "surface": {
+            "input_facets": 108,
+            "output_facets": 108,
+            "retained_facets_and_markers": 108,
+            "output_markers": [
+              11,
+              21,
+              101
+            ],
+            "passed": true
+          },
+          "input_sha256": "207dcbbef3ce2f2cd4dc2e447570eec5d427db0dc5f5db4cf7a96c3f352e7a45",
+          "mesher_output_sha256": "fe6c4e12db58ba25920da54d68afedce7501b317f21462a38751d9d0f6ad9ff1",
+          "same_prescribed_point_set": true,
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-off.e",
+          "sha256": "31227ec4a66fe52f09a59d5f3789e937167f1c14eb815e49719eb61878558c20",
+          "passed": true
+        },
+        {
+          "variant": "coarse-points",
+          "launch": {
+            "argv": [
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/tetgen-driver-formal-v4",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-points.input.txt",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-points.mesh.json"
+            ],
+            "exit": 0,
+            "seconds": 0.020713096993858926,
+            "launch_directory": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/coarse-points",
+            "launch_evidence_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/coarse-points/launch-evidence.json",
+            "launch_evidence": null
+          },
+          "metrics": {
+            "nodes": 69,
+            "tetrahedra": 205,
+            "volume": 1.0000000000000007,
+            "minimum_volume": 0.0001460631302359175,
+            "minimum_mean_ratio": 0.07842076644847217,
+            "mean_mean_ratio": 0.7109470629068153,
+            "p1_unconstrained_dofs": 120,
+            "boundary_faces": {
+              "inlet1": 18,
+              "wall": 72,
+              "outlet1": 18
+            },
+            "required_edges": 0,
+            "retained_edges": 0,
+            "point_sha256": "155063d3c7a34ac6bba6fa08721fa5c220ba72e5ed69b4cba800c82a2c95e735"
+          },
+          "surface": {
+            "input_facets": 108,
+            "output_facets": 108,
+            "retained_facets_and_markers": 108,
+            "output_markers": [
+              11,
+              21,
+              101
+            ],
+            "passed": true
+          },
+          "input_sha256": "3cf3905e54e86934c6061fbdc88082e674158db2ff1852df6c648bf3ad6b1e25",
+          "mesher_output_sha256": "e38688f47057039ccfa71c08bffa487273e00b1212533c3814f3d448281541ce",
+          "same_prescribed_point_set": true,
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-points.e",
+          "sha256": "347846550806f3cb9a225a5b23b51d5715200c231aacb2a374bd2a4c4546ddd8",
+          "passed": true
+        },
+        {
+          "variant": "coarse-on",
+          "launch": {
+            "argv": [
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/tetgen-driver-formal-v4",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-on.input.txt",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-on.mesh.json"
+            ],
+            "exit": 0,
+            "seconds": 0.022078337991843,
+            "launch_directory": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/coarse-on",
+            "launch_evidence_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/coarse-on/launch-evidence.json",
+            "launch_evidence": null
+          },
+          "metrics": {
+            "nodes": 69,
+            "tetrahedra": 205,
+            "volume": 1.0000000000000007,
+            "minimum_volume": 0.0001460631302359175,
+            "minimum_mean_ratio": 0.07842076644847217,
+            "mean_mean_ratio": 0.7109470629068153,
+            "p1_unconstrained_dofs": 120,
+            "boundary_faces": {
+              "inlet1": 18,
+              "wall": 72,
+              "outlet1": 18
+            },
+            "required_edges": 4,
+            "retained_edges": 4,
+            "point_sha256": "155063d3c7a34ac6bba6fa08721fa5c220ba72e5ed69b4cba800c82a2c95e735"
+          },
+          "surface": {
+            "input_facets": 108,
+            "output_facets": 108,
+            "retained_facets_and_markers": 108,
+            "output_markers": [
+              11,
+              21,
+              101
+            ],
+            "passed": true
+          },
+          "input_sha256": "581aafdd26ffa2a92679b650837fb3284accd126ec9787c7fe381169ce3c146c",
+          "mesher_output_sha256": "e38688f47057039ccfa71c08bffa487273e00b1212533c3814f3d448281541ce",
+          "same_prescribed_point_set": true,
+          "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/coarse-on.e",
+          "sha256": "347846550806f3cb9a225a5b23b51d5715200c231aacb2a374bd2a4c4546ddd8",
+          "passed": true
+        }
+      ],
+      "non_delaunay_edge_recovery": [
+        {
+          "variant": "edge-recovery-off",
+          "launch": {
+            "argv": [
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/tetgen-driver-formal-v4",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/edge-recovery-off.input.txt",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/edge-recovery-off.mesh.json"
+            ],
+            "exit": 0,
+            "seconds": 0.015134792003664188,
+            "launch_directory": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/edge-recovery-off",
+            "launch_evidence_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/edge-recovery-off/launch-evidence.json",
+            "launch_evidence": null
+          },
+          "passed": true,
+          "metrics": {
+            "nodes": 13,
+            "tetrahedra": 31,
+            "volume": 1.0000000000000002,
+            "minimum_volume": 0.0008660254037844379,
+            "minimum_mean_ratio": 0.2595691773622237,
+            "mean_mean_ratio": 0.5516747152037491,
+            "p1_unconstrained_dofs": 28,
+            "boundary_faces": {
+              "inlet1": 2,
+              "wall": 8,
+              "outlet1": 2
+            },
+            "required_edges": 1,
+            "retained_edges": 0,
+            "point_sha256": "fca770a775f00d9a4f314b7cf64785ebd9a744e0d4c406c6b5cd1376eec7ed66"
+          },
+          "surface": {
+            "input_facets": 12,
+            "output_facets": 12,
+            "retained_facets_and_markers": 12,
+            "output_markers": [
+              11,
+              21,
+              101
+            ],
+            "passed": true
+          },
+          "same_prescribed_point_set": true,
+          "input_sha256": "41ae9e297faf98f0b296f602bfb3898e103cf76abf39b4b65764c1fe4bd72f5b",
+          "mesher_output_sha256": "7951d803f84b99e72a5b4fc95e30fecb14228d569b50aa76bdb73eb8b6c0611e",
+          "expected_retained_edges": 0
+        },
+        {
+          "variant": "edge-recovery-on",
+          "launch": {
+            "argv": [
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/tetgen-driver-formal-v4",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/edge-recovery-on.input.txt",
+              "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/edge-recovery-on.mesh.json"
+            ],
+            "exit": 0,
+            "seconds": 0.015058195000165142,
+            "launch_directory": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/edge-recovery-on",
+            "launch_evidence_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/e1-construct-np1/products/launch/edge-recovery-on/launch-evidence.json",
+            "launch_evidence": null
+          },
+          "passed": true,
+          "metrics": {
+            "nodes": 13,
+            "tetrahedra": 32,
+            "volume": 1.0,
+            "minimum_volume": 0.0005773502691896254,
+            "minimum_mean_ratio": 0.2595691773622237,
+            "mean_mean_ratio": 0.5169794341294466,
+            "p1_unconstrained_dofs": 28,
+            "boundary_faces": {
+              "inlet1": 2,
+              "wall": 8,
+              "outlet1": 2
+            },
+            "required_edges": 1,
+            "retained_edges": 1,
+            "point_sha256": "fca770a775f00d9a4f314b7cf64785ebd9a744e0d4c406c6b5cd1376eec7ed66"
+          },
+          "surface": {
+            "input_facets": 12,
+            "output_facets": 12,
+            "retained_facets_and_markers": 12,
+            "output_markers": [
+              11,
+              21,
+              101
+            ],
+            "passed": true
+          },
+          "same_prescribed_point_set": true,
+          "input_sha256": "e6b9a8e7e332c6330ca8b0c92e8730c64e4cc5361e4e76533259cf5fba79a4b8",
+          "mesher_output_sha256": "94501690c8ea84134e29ca7dd59fd10e44ac40afbd50c0c7a310ed11a3d9c69e",
+          "expected_retained_edges": 1
+        }
+      ]
+    }
+  ],
+  "independent_csr_audits": [
+    {
+      "variant": "constrained",
+      "passed": true,
+      "evidence": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/foundation-derived-evidence/constrained-independent-csr.json",
+        "sha256": "54378cba9531e13b2faca295ee7d123dfe0630376c9c1f000351607860eac0cf",
+        "bytes": 5204
+      },
+      "pressure_rows": 512,
+      "row_sums": [
+        {
+          "sum": 1.0,
+          "rows": 512
+        }
+      ],
+      "mode_errors": [
+        2.220446049250313e-16,
+        8.881784197001252e-16
+      ]
+    },
+    {
+      "variant": "coarse-unconstrained-diagnostic",
+      "passed": true,
+      "evidence": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/runs/ddconf/foundation-formal-v4/foundation-derived-evidence/coarse-unconstrained-diagnostic-independent-csr.json",
+        "sha256": "1e136a1e16113168aea20c08c6bdea557434fec78d3655a4a1c53f3734d6b709",
+        "bytes": 5249
+      },
+      "pressure_rows": 512,
+      "row_sums": [
+        {
+          "sum": 1.0,
+          "rows": 512
+        }
+      ],
+      "mode_errors": [
+        2.220446049250313e-16,
+        8.881784197001252e-16
+      ]
+    }
+  ],
+  "collector": {
+    "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-campaigns/ddconf-foundation-v4-20261119/ns-exo/build/collect_dawn_foundation.py",
+    "sha256": "d8509fc6686a64fa9e8ddd18a29e01c3b156c68a25625a441ef48ed7186b5785",
+    "bytes": 7692
+  },
+  "limitations": [
+    "Fresh core correctness pilots only; not full time integration or RC/RCR ODE accuracy.",
+    "Actual per-rank transport environment was not captured in this v4 cohort; performance identity remains unknown."
+  ]
+}

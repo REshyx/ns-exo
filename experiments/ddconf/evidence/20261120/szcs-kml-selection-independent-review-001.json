@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_szcs_kml_selection_source_review",
+  "passed": true,
+  "scope": "Independent read-only installed-source, current shared-library-file, ELF and login-child ldd review. This is not compute-node compatibility, MPI, PDE, performance or a changed campaign runtime.",
+  "review_base_commit": "dda321fc82429df1d7863ff2e356b7d3974199d2",
+  "created_utc": "2026-11-19T22:13:31.924394+00:00",
+  "historical_observation": {
+    "job_id": "2185701",
+    "host": "cn12091",
+    "original_status": "failed strict library runtime identity",
+    "all_seven_mpi_children_exit_zero": true,
+    "record_source": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/native-consumer-002/runtime-kml-resolution-difference.json",
+        "bytes": 2303,
+        "sha256": "671b8985d21416d0ed65dc47fc788fa48c24a90f4259b0c3b03e7e387f75c7d5"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/native-consumer-002/current-kml-path-content-check.json",
+        "bytes": 6393,
+        "sha256": "4f8ee6128078792555741c2f72e2fb21ca05426d05729451e0df9147fa487fe3"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/node-preflight-003.json",
+        "bytes": 1522,
+        "sha256": "9e570e9101cca9e1eeaac003ec7312f33b3f5c467e7586bc351f207a34f62935"
+      }
+    ],
+    "paths": {
+      "libkblas.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi/libkblas.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi/libkblas.so.25.2.1"
+      },
+      "libkscalapack_full.so": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack_full.so",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack_full.so"
+      },
+      "libklapack.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack.so.25.2.1"
+      },
+      "libklapack_full.so": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack_full.so",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack_full.so"
+      },
+      "libkscalapack.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack.so.25.2.1"
+      },
+      "libkservice.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkservice.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkservice.so.25.2.1"
+      }
+    },
+    "prelaunch_runtime_paths_equal": true,
+    "libpetsc_content_unchanged": true,
+    "rank_kml_content_sha256_captured": false,
+    "hardware_cpu_implementer_part_captured": false
+  },
+  "installed_sources": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/jobs/szcs-env.sh",
+      "bytes": 955,
+      "sha256": "dd817d0b65246291da98bbef8480729ab81063fc73fa0653a6cf9faa0c1d5df4"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/modulefiles/gcc/kml25.2.1/kml",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kml",
+      "bytes": 2576,
+      "sha256": "0efed8ec892c9f0e4daabb96f834e730e52fa33c5ca3e0e8bab83c3f628eb2f0",
+      "local_name": "module-001.txt"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/modulefiles/gcc/hmpi25.2.1/release",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/modulefiles/release",
+      "bytes": 1825,
+      "sha256": "40c4be68206f0509515860a85a683539379e7432693b89e8950e700b57a59523",
+      "local_name": "module-002.txt"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/modulefiles/gcc/compiler12.3.1/gccmodule",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/modulefiles/gccmodule",
+      "bytes": 1509,
+      "sha256": "fbe1db9ffa114ffedb0301f028ce02ddd0134d8b32a92b82d9e4f67d1b633dcc",
+      "local_name": "module-003.txt"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kblas/multi",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kblas/multi",
+      "bytes": 2749,
+      "sha256": "91adfd4b7439a3cf84c23390c02a29d0e142b0d2e1ac49f0ee83779154b6a45f",
+      "local_name": "kml-child-001.txt"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kspblas/multi",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kspblas/multi",
+      "bytes": 2389,
+      "sha256": "8e9d031efbf2927bfbc0628b86b22cb800e14a98bf0f108b2998976df73bb2ce",
+      "local_name": "kml-child-002.txt"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kvml/serial",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/modulefiles/kvml/serial",
+      "bytes": 1702,
+      "sha256": "7e97877a2effebbd9c3caa011c9897b05174cceebce317604b674e357d34db78",
+      "local_name": "kml-child-003.txt"
+    },
+    {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/env/setvars.sh",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/env/setvars.sh",
+      "bytes": 4444,
+      "sha256": "fcda8b4c6f487ae5d436e1cf1d475ceefe99c905f5b361dde4d328e6d941082b",
+      "local_name": "kml-env-001.txt"
+    }
+  ],
+  "selection_contract": {
+    "main_module": {
+      "lines": [
+        30,
+        60
+      ],
+      "input": "first CPU implementer and CPU part in /proc/cpuinfo",
+      "mapping": {
+        "0x48-0xd01": "neon",
+        "0x48-0xd02": "sve",
+        "0x48-0xd03": "sve",
+        "0x48-0xd06": "sve",
+        "0x48-0xd22": "sve512",
+        "other": "neon"
+      }
+    },
+    "kblas_multi_module": {
+      "lines": [
+        45,
+        70
+      ],
+      "mapping": {
+        "0x48-0xd01": "neon",
+        "0x48-0xd02": "sve",
+        "0x48-0xd03": "sve",
+        "0x48-0xd06": "sve",
+        "0x48-0xd22": "sme",
+        "other": "neon"
+      },
+      "d01_library_path_extra": "sme/kblas/multi added only to compile-time LIBRARY_PATH, not LD_LIBRARY_PATH"
+    },
+    "setvars_cli": [
+      "--kblas=locking|nolocking|multi",
+      "--kspblas=single|multi",
+      "--kvml=single|multi"
+    ],
+    "architecture_override_found_in_reviewed_entrypoints": false,
+    "historical_hardware_inference": "Observed sve512/sme paths are compatible with the d22 selection branch, but do not independently establish the historical CPU identity or exactly when the module was evaluated."
+  },
+  "current_file_comparison": {
+    "schema_version": 1,
+    "kind": "ns_exo_current_kml_library_path_check",
+    "historical_rank_content_hashes_captured": false,
+    "scope": "auxiliary current shared-path file hashes; does not replace missing runtime all-library content fingerprints",
+    "rows": [
+      {
+        "soname": "libkblas.so.25.2.1",
+        "build_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+          "bytes": 11715768,
+          "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "runtime_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi/libkblas.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi/libkblas.so.25.2.1",
+          "bytes": 22391272,
+          "sha256": "302b2d7eef817e45668065309f01df3871a4a3455edab846c594ea5768e505d2",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "current_content_equal": false
+      },
+      {
+        "soname": "libklapack.so.25.2.1",
+        "build_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+          "bytes": 27530616,
+          "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "runtime_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack.so.25.2.1",
+          "bytes": 80353512,
+          "sha256": "4f3673234b78be1a2f551d8d5b50f4e743af4d75bafe6308cd77ce7e2196fa12",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "current_content_equal": false
+      },
+      {
+        "soname": "libklapack_full.so",
+        "build_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+          "bytes": 38229960,
+          "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "runtime_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack_full.so",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack_full.so",
+          "bytes": 92519360,
+          "sha256": "0e05103eb5b21ca477ce2c977795670249f230f2a1d780d5386a648f6d06ffa2",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "current_content_equal": false
+      },
+      {
+        "soname": "libkscalapack.so.25.2.1",
+        "build_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+          "bytes": 26677224,
+          "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "runtime_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack.so.25.2.1",
+          "bytes": 79631272,
+          "sha256": "4450fc5e16eb82cf4cf0dd2f4c18782b3c5669028bd2aae066209232740dc329",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "current_content_equal": false
+      },
+      {
+        "soname": "libkscalapack_full.so",
+        "build_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+          "bytes": 33371080,
+          "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "runtime_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack_full.so",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack_full.so",
+          "bytes": 87785016,
+          "sha256": "ac6b01dded59840ba61ed3033f2d4c292bef45ba556df2d12d30310d52d62ccf",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "current_content_equal": false
+      },
+      {
+        "soname": "libkservice.so.25.2.1",
+        "build_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+          "bytes": 67680,
+          "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "runtime_path_current_file": {
+          "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkservice.so.25.2.1",
+          "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkservice.so.25.2.1",
+          "bytes": 67680,
+          "sha256": "e7a85cc561158ce0c66a07846ea3f5577d7ea70710979ec34cde0ef0ea03f408",
+          "scope": "current login-node readable library file; not a historical dladdr/SHA observation inside rank"
+        },
+        "current_content_equal": false
+      }
+    ]
+  },
+  "independent_current_neon_library_fingerprints": {
+    "libkscalapack.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "bytes": 26677224,
+      "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+    },
+    "libkscalapack_full.so": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "bytes": 33371080,
+      "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+    },
+    "libkblas.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "bytes": 11715768,
+      "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+    },
+    "libklapack.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "bytes": 27530616,
+      "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+    },
+    "libklapack_full.so": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "bytes": 38229960,
+      "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+    },
+    "libkservice.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "bytes": 67680,
+      "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+    },
+    "libkm.so.25.2.1": {
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "bytes": 791064,
+      "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+    }
+  },
+  "current_login_loader_check": {
+    "raw": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\current-login-neon-loader-check.json",
+      "bytes": 28441,
+      "sha256": "cf987bc626c9c14251f763d1ec49a61e17ba39d5b102347edff94eddb7c9ecde"
+    },
+    "cpu": {
+      "CPU implementer": "0x48",
+      "CPU part": "0xd01",
+      "Features": "fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma dcpop asimddp asimdfhm"
+    },
+    "loadedmodules": "gcc/compiler12.3.1/gccmodule:gcc/hmpi25.2.1/release:/work_ssd/software/HPCKit/25.2.1/modulefiles/gcc/kml25.2.1/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/modulefiles/gcc/kml25.2.1/kvml/serial:/work_ssd/software/HPCKit/25.2.1/modulefiles/gcc/kml25.2.1/kblas/multi:gcc/kml25.2.1/kml",
+    "default_ld_library_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hucx/lib:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/xucg/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64_public:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64",
+    "candidate_prefix": [
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib"
+    ],
+    "candidate_ldd": {
+      "argv": [
+        "ldd",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/ns_fem"
+      ],
+      "exit_code": 0,
+      "stdout": "\tlinux-vdso.so.1 (0x000040000f0e1000)\n\tlibpetsc.so.3.025 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025 (0x000040000f100000)\n\tlibHYPRE-3.1.0.so => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libHYPRE-3.1.0.so (0x0000400011040000)\n\tlibkscalapack.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1 (0x0000400011730000)\n\tlibkscalapack_full.so => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so (0x00004000130d0000)\n\tlibp4est.so.4 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libp4est.so.4 (0x0000400014ec0000)\n\tlibsc.so.4 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libsc.so.4 (0x0000400014fc0000)\n\tlibkblas.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1 (0x0000400015030000)\n\tlibklapack.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1 (0x000040001a740000)\n\tlibklapack_full.so => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so (0x000040001c1c0000)\n\tlibkservice.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1 (0x000040001e380000)\n\tlibkm.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1 (0x000040001e3b0000)\n\tlibparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1 (0x000040001e490000)\n\tlibmmg.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg.so.5 (0x000040001e580000)\n\tlibmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5 (0x000040001e740000)\n\tlibptesmumps.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptesmumps.so.7.0 (0x000040001e860000)\n\tlibptscotchparmetisv3.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotchparmetisv3.so.7.0 (0x000040001e890000)\n\tlibptscotch.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotch.so.7.0 (0x000040001e8c0000)\n\tlibptscotcherr.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotcherr.so.7.0 (0x000040001e930000)\n\tlibesmumps.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libesmumps.so.7.0 (0x000040001e960000)\n\tlibscotch.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotch.so.7.0 (0x000040001e990000)\n\tlibscotcherr.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherr.so.7.0 (0x000040001ea60000)\n\tlibexodus.so.2 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libexodus.so.2 (0x000040001ea90000)\n\tlibnetcdf.so.19 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19 (0x000040001eb20000)\n\tlibhdf5_hl.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310 (0x000040001ed30000)\n\tlibhdf5.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310 (0x000040001ed70000)\n\tlibparmetis.so => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmetis.so (0x000040001f320000)\n\tlibmetis.so => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmetis.so (0x000040001f390000)\n\tlibpnetcdf.so.7 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7 (0x000040001f420000)\n\tlibz.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1 (0x000040001fbe0000)\n\tlibmpi_usempif08.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40 (0x000040001fc30000)\n\tlibmpi_usempi_ignore_tkr.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40 (0x000040001fc90000)\n\tlibmpi_mpifh.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40 (0x000040001fcc0000)\n\tlibmpi.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40 (0x000040001fd40000)\n\tlibgfortran.so.5 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5 (0x000040001fe90000)\n\tlibm.so.6 => /usr/lib64/libm.so.6 (0x0000400020020000)\n\tlibgcc_s.so.1 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1 (0x00004000200d0000)\n\tlibstdc++.so.6 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6 (0x0000400020110000)\n\tlibjansson.so.4 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib/libjansson.so.4 (0x0000400020340000)\n\tlibc.so.6 => /usr/lib64/libc.so.6 (0x0000400020370000)\n\t/lib/ld-linux-aarch64.so.1 (0x000040000f0b7000)\n\tlibgomp.so.1 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgomp.so.1 (0x0000400020530000)\n\tlibscotcherrexit.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherrexit.so.7.0 (0x00004000205a0000)\n\tlibbz2.so.1 => /usr/lib64/libbz2.so.1 (0x00004000205e0000)\n\tliblzma.so.5 => /usr/lib64/liblzma.so.5 (0x0000400020610000)\n\tlibzstd.so.1 => /usr/lib64/libzstd.so.1 (0x0000400020660000)\n\tlibopen-rte.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40 (0x0000400020770000)\n\tlibopen-pal.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40 (0x0000400020840000)\n\tlibdl.so.2 => /usr/lib64/libdl.so.2 (0x0000400020970000)\n\tlibpthread.so.0 => /usr/lib64/libpthread.so.0 (0x00004000209a0000)\n",
+      "stderr": ""
+    },
+    "readelf": {
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/ns_fem": {
+        "argv": [
+          "readelf",
+          "-d",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/ns_fem"
+        ],
+        "exit_code": 0,
+        "stdout": " 0x0000000000000001 (NEEDED)             Shared library: [libpetsc.so.3.025]\n 0x0000000000000001 (NEEDED)             Shared library: [libHYPRE-3.1.0.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libkscalapack.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libkscalapack_full.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libp4est.so.4]\n 0x0000000000000001 (NEEDED)             Shared library: [libsc.so.4]\n 0x0000000000000001 (NEEDED)             Shared library: [libkblas.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libklapack.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libklapack_full.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libkservice.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libkm.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libparmmg.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libmmg.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libmmg3d.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libptesmumps.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libptscotchparmetisv3.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libptscotch.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libptscotcherr.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libesmumps.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libscotch.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libscotcherr.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libexodus.so.2]\n 0x0000000000000001 (NEEDED)             Shared library: [libnetcdf.so.19]\n 0x0000000000000001 (NEEDED)             Shared library: [libhdf5_hl.so.310]\n 0x0000000000000001 (NEEDED)             Shared library: [libhdf5.so.310]\n 0x0000000000000001 (NEEDED)             Shared library: [libparmetis.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libmetis.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libpnetcdf.so.7]\n 0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_usempif08.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_usempi_ignore_tkr.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_mpifh.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libgfortran.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libjansson.so.4]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]\n 0x000000000000001d (RUNPATH)            Library runpath: [/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu/12.3.1:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/aarch64-linux-gnu/lib]",
+        "stderr": ""
+      },
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so": {
+        "argv": [
+          "readelf",
+          "-d",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so"
+        ],
+        "exit_code": 0,
+        "stdout": " 0x0000000000000001 (NEEDED)             Shared library: [libHYPRE-3.1.0.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libkscalapack.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libkscalapack_full.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libp4est.so.4]\n 0x0000000000000001 (NEEDED)             Shared library: [libsc.so.4]\n 0x0000000000000001 (NEEDED)             Shared library: [libkblas.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libklapack.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libklapack_full.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libkservice.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libkm.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libparmmg.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libmmg.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libmmg3d.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libptesmumps.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libptscotchparmetisv3.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libptscotch.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libptscotcherr.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libesmumps.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libscotch.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libscotcherr.so.7.0]\n 0x0000000000000001 (NEEDED)             Shared library: [libexodus.so.2]\n 0x0000000000000001 (NEEDED)             Shared library: [libnetcdf.so.19]\n 0x0000000000000001 (NEEDED)             Shared library: [libhdf5_hl.so.310]\n 0x0000000000000001 (NEEDED)             Shared library: [libhdf5.so.310]\n 0x0000000000000001 (NEEDED)             Shared library: [libparmetis.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libmetis.so]\n 0x0000000000000001 (NEEDED)             Shared library: [libpnetcdf.so.7]\n 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_usempif08.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_usempi_ignore_tkr.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_mpifh.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libgfortran.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgomp.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]\n 0x000000000000000e (SONAME)             Library soname: [libpetsc.so.3.025]\n 0x000000000000001d (RUNPATH)            Library runpath: [/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu/12.3.1:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc/aarch64-linux-gnu:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/gcc:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single:/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/aarch64-linux-gnu/lib]",
+        "stderr": ""
+      },
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so": {
+        "argv": [
+          "readelf",
+          "-d",
+          "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so"
+        ],
+        "exit_code": 0,
+        "stdout": " 0x0000000000000001 (NEEDED)             Shared library: [libkm.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_usempif08.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_usempi_ignore_tkr.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi_mpifh.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libmpi.so.40]\n 0x0000000000000001 (NEEDED)             Shared library: [libgfortran.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]\n 0x000000000000001d (RUNPATH)            Library runpath: [/usr1/mpi_packages/Hyper-MPI_25.2.1_aarch64_KylinV10-HPC_GCC12.3.1_MLNX-OFED5.8-release/hmpi//lib]",
+        "stderr": ""
+      },
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so": {
+        "argv": [
+          "readelf",
+          "-d",
+          "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so"
+        ],
+        "exit_code": 0,
+        "stdout": " 0x0000000000000001 (NEEDED)             Shared library: [libkm.so.25.2.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgfortran.so.5]\n 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]",
+        "stderr": ""
+      },
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1": {
+        "argv": [
+          "readelf",
+          "-d",
+          "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1"
+        ],
+        "exit_code": 0,
+        "stdout": " 0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [libgomp.so.1]\n 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]\n 0x0000000000000001 (NEEDED)             Shared library: [ld-linux-aarch64.so.1]\n 0x000000000000000e (SONAME)             Library soname: [libkblas.so.25.2.1]",
+        "stderr": ""
+      }
+    },
+    "all_six_match_separately_captured_current_neon_paths_bytes_sha256": true,
+    "scope": "A d01 login process ldd/ELF mapping observation, not execution on cn12091 or any MPI compute rank."
+  },
+  "launch_source_contract": {
+    "sources": [
+      {
+        "path": "experiments/ddconf/platforms/launch.sh",
+        "bytes": 1452,
+        "sha256": "5616b2a2b8e88f493746d83d7075f742ece180b599e4280af9e82fdb0d17e491"
+      },
+      {
+        "path": "experiments/ddconf/platforms/launch.py",
+        "bytes": 15457,
+        "sha256": "f4d8daf025619fa14735cf50fdd499023c003ec5dbe640698931a018074bad4b"
+      },
+      {
+        "path": "experiments/ddconf/platforms/rank_wrapper.py",
+        "bytes": 5360,
+        "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+      },
+      {
+        "path": "dawn-env.sh",
+        "bytes": 1751,
+        "sha256": "215a2294b3f21d5d7b833b725a782f455242ab085a857626eda2cf80113ac885"
+      }
+    ],
+    "platform_env_is_sourced_before_dawn_env": true,
+    "final_ld_library_path_is_explicitly_forwarded_to_drun_env": true,
+    "rank_wrapper_sources_kml_again": false,
+    "notes": "Public run.py preflight executes before launch.sh, so a new reviewed fixed environment must also be sourced in the parent wrapper before run.py, not solely inside the launcher."
+  },
+  "native_selection": {
+    "help": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\dsub-help.txt",
+      "bytes": 5701,
+      "sha256": "aaa73551438aad1a25923dbfcdc2c6a9113e1bcdf87a2e9664b0e6d705c76f59"
+    },
+    "supported_options": {
+      "--node-list": "literal known nodes, resource pools or topology",
+      "--label": "site node labels",
+      "--any-arch": "allow any architecture; not an ISA pin"
+    },
+    "observed_cn12162_labels": [
+      "aarch64",
+      "queue_q_hpcapp"
+    ],
+    "observed_cn12162_model_name": "72F5;72F5;",
+    "neon_or_cpu_part_label_observed": false,
+    "verified_second_neon_compute_host_for_two_node_curve": null,
+    "scope": "The node preflight is a current scheduler report, not historical /proc CPU evidence for cn12091.",
+    "dnode_help": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\dnode-help.txt",
+      "bytes": 1399,
+      "sha256": "f8048db4d12661ef1baf8bb78d207366f487c482b1bd35a48f5fa59b140e016d"
+    },
+    "current_model_snapshot": {
+      "scope": "One current native scheduler metadata query. Model labels are not /proc CPU implementer/part or an ISA qualification. Availability is a snapshot, not a reservation or a guaranteed launch.",
+      "query": [
+        "dnode",
+        "--all",
+        "-l",
+        "-J"
+      ],
+      "utc": "2026-11-19T22:19:00.453687+00:00",
+      "native_exit_code": 0,
+      "native_stdout_bytes": 29680350,
+      "native_stdout_sha256": "df82c0cd7363e652407e124371ea0677aa54f1c4df0b0be905b494f67345542a",
+      "message": "Detailed node information got successfully.",
+      "code": "success",
+      "native_model_counts": {
+        "unknown": 7032,
+        "72F5;72F5;": 16520
+      },
+      "q_hpcapp_model_counts": {
+        "unknown": 2,
+        "72F5;72F5;": 524
+      },
+      "q_hpcapp_status_counts": {
+        "UNAVAILABLE": 4,
+        "CLOSE_ADMIN": 19,
+        "CLOSE_FULL": 150,
+        "OK": 353
+      },
+      "q_hpcapp_node_count": 526,
+      "known_nodes": [
+        {
+          "node": "cn12060",
+          "status": "CLOSE_FULL",
+          "model": "72F5;72F5;",
+          "architecture": "aarch64",
+          "labels": [
+            "aarch64",
+            "queue_q_hpcapp"
+          ],
+          "queue": "q_hpcapp",
+          "running_jobs": 1,
+          "native_available": {
+            "cpu": 592,
+            "mem": 453120
+          },
+          "snapshot_free": {
+            "cpuFree": 0,
+            "gpuFree": 0,
+            "npuFree": 0,
+            "memFree": 217822,
+            "hugePagesFree": 64000,
+            "memSched": 59904,
+            "idleTime": 18026.322,
+            "ioRate": 0.0,
+            "pageRate": 0.0,
+            "q1m": 0.31307566,
+            "swapTotal": 0,
+            "swpFree": 0,
+            "tmpTotal": 289280,
+            "tmpFree": 281679,
+            "util": 0.16639328
+          }
+        },
+        {
+          "node": "cn12078",
+          "status": "CLOSE_FULL",
+          "model": "72F5;72F5;",
+          "architecture": "aarch64",
+          "labels": [
+            "aarch64",
+            "queue_q_hpcapp"
+          ],
+          "queue": "q_hpcapp",
+          "running_jobs": 1,
+          "native_available": {
+            "cpu": 592,
+            "mem": 451840
+          },
+          "snapshot_free": {
+            "cpuFree": 0,
+            "gpuFree": 0,
+            "npuFree": 0,
+            "memFree": 460803,
+            "hugePagesFree": 65280,
+            "memSched": 156928,
+            "idleTime": 6652.0713,
+            "ioRate": 0.0,
+            "pageRate": 0.0,
+            "q1m": 0.041019738,
+            "swapTotal": 0,
+            "swpFree": 0,
+            "tmpTotal": 289280,
+            "tmpFree": 289132,
+            "util": 0.13896981
+          }
+        },
+        {
+          "node": "cn12091",
+          "status": "OK",
+          "model": "72F5;72F5;",
+          "architecture": "aarch64",
+          "labels": [
+            "aarch64",
+            "queue_q_hpcapp"
+          ],
+          "queue": "q_hpcapp",
+          "running_jobs": 0,
+          "native_available": {
+            "cpu": 592,
+            "mem": 517120
+          },
+          "snapshot_free": {
+            "cpuFree": 592,
+            "gpuFree": 0,
+            "npuFree": 0,
+            "memFree": 511267,
+            "hugePagesFree": 0,
+            "memSched": 517120,
+            "idleTime": 17921.139,
+            "ioRate": 0.0,
+            "pageRate": 0.0,
+            "q1m": 0.41449013,
+            "swapTotal": 0,
+            "swpFree": 0,
+            "tmpTotal": 289280,
+            "tmpFree": 287851,
+            "util": 0.16778873
+          }
+        },
+        {
+          "node": "cn12162",
+          "status": "OK",
+          "model": "72F5;72F5;",
+          "architecture": "aarch64",
+          "labels": [
+            "aarch64",
+            "queue_q_hpcapp"
+          ],
+          "queue": "q_hpcapp",
+          "running_jobs": 0,
+          "native_available": {
+            "cpu": 592,
+            "mem": 517120
+          },
+          "snapshot_free": {
+            "cpuFree": 592,
+            "gpuFree": 0,
+            "npuFree": 0,
+            "memFree": 310539,
+            "hugePagesFree": 0,
+            "memSched": 517120,
+            "idleTime": 18096.383,
+            "ioRate": 0.0,
+            "pageRate": 0.0,
+            "q1m": 0.27656248,
+            "swapTotal": 0,
+            "swpFree": 0,
+            "tmpTotal": 289280,
+            "tmpFree": 282860,
+            "util": 0.14688532
+          }
+        }
+      ],
+      "source_derived_report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\native-model-pools-snapshot.json",
+        "bytes": 11638579,
+        "sha256": "e3c3c10392bf927faa57a38c902328a2f2a43ec905341d61542c1ac5e69dd686"
+      }
+    },
+    "model_name_discriminates_observed_kml_choice": false,
+    "model_scope": "Current cn12091 and cn12162 both report 72F5. This does not establish their historical or actual CPU implementer/part/ISA."
+  },
+  "proposal_not_implemented": {
+    "preferred_short_gate": "Root owns review/submission of a fresh fixed-profile consumer gate; no pending job was altered by this review.",
+    "fixed_runtime_option": "An isolated candidate profile has now been prepared without MPI or active campaign changes. Actual compute qualification remains pending. Use the same profile before public run.py and as NS_EXO_PLATFORM_ENV.",
+    "prefix": [
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kspblas/multi",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/kvml/single",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch",
+      "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib"
+    ],
+    "requirements": [
+      "No silent module/default-architecture fallback in an accepted run.",
+      "Every relevant resolved library path and current bytes/SHA must match the reviewed build cohort.",
+      "Record actual CPU implementer/part and selected KML per allocated host before pooling a performance curve.",
+      "Two-node P256 additionally needs two eligible, observed compatible hosts and its own exact-layout runtime gate."
+    ],
+    "current_qualification": "No new fixed NEON compute gate has been run by this review."
+  },
+  "raw_local_fingerprints": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\current-kml-path-content-check.json",
+      "bytes": 6393,
+      "sha256": "4f8ee6128078792555741c2f72e2fb21ca05426d05729451e0df9147fa487fe3"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\current-login-neon-loader-check.json",
+      "bytes": 28441,
+      "sha256": "cf987bc626c9c14251f763d1ec49a61e17ba39d5b102347edff94eddb7c9ecde"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\dnode-help.txt",
+      "bytes": 1399,
+      "sha256": "f8048db4d12661ef1baf8bb78d207366f487c482b1bd35a48f5fa59b140e016d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\dsub-help.txt",
+      "bytes": 5701,
+      "sha256": "aaa73551438aad1a25923dbfcdc2c6a9113e1bcdf87a2e9664b0e6d705c76f59"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\index-001.json",
+      "bytes": 1194,
+      "sha256": "d926a175b30d964c020fb47a44f2104b93e4129510de0cec3b6e8ccec75d59a6"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\kml-child-001.txt",
+      "bytes": 2749,
+      "sha256": "91adfd4b7439a3cf84c23390c02a29d0e142b0d2e1ac49f0ee83779154b6a45f"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\kml-child-002.txt",
+      "bytes": 2389,
+      "sha256": "8e9d031efbf2927bfbc0628b86b22cb800e14a98bf0f108b2998976df73bb2ce"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\kml-child-003.txt",
+      "bytes": 1702,
+      "sha256": "7e97877a2effebbd9c3caa011c9897b05174cceebce317604b674e357d34db78"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\kml-child-index-001.json",
+      "bytes": 1228,
+      "sha256": "c19d6fd83e16f6e3a06d4855d1cb814bb670ce4c1045df9485f215e199c5833b"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\kml-env-001.txt",
+      "bytes": 4444,
+      "sha256": "fcda8b4c6f487ae5d436e1cf1d475ceefe99c905f5b361dde4d328e6d941082b"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\kml-env-index-001.json",
+      "bytes": 309,
+      "sha256": "f23b03d3aa3202a86d23d4ec2f7a4acc4b6c3a42ce49c73dae385eb1ef1b1fe9"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\module-001.txt",
+      "bytes": 2576,
+      "sha256": "0efed8ec892c9f0e4daabb96f834e730e52fa33c5ca3e0e8bab83c3f628eb2f0"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\module-002.txt",
+      "bytes": 1825,
+      "sha256": "40c4be68206f0509515860a85a683539379e7432693b89e8950e700b57a59523"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\module-003.txt",
+      "bytes": 1509,
+      "sha256": "fbe1db9ffa114ffedb0301f028ce02ddd0134d8b32a92b82d9e4f67d1b633dcc"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\module-index-001.json",
+      "bytes": 970,
+      "sha256": "c24022955fdea299e22de229740892a39f6d40343acbc202c04e90d8818ca7f2"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\native-model-pools-snapshot.json",
+      "bytes": 11638579,
+      "sha256": "e3c3c10392bf927faa57a38c902328a2f2a43ec905341d61542c1ac5e69dd686"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\native-model-selection-compact.json",
+      "bytes": 4329,
+      "sha256": "99bd03defcb89308efce40014f6a7b709b6aa8b4c28d0397c156f8f67a0026e6"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\node-preflight-003.json",
+      "bytes": 1522,
+      "sha256": "9e570e9101cca9e1eeaac003ec7312f33b3f5c467e7586bc351f207a34f62935"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\ddconf-build.json",
+      "bytes": 20815,
+      "sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\index.json",
+      "bytes": 977,
+      "sha256": "3f34cd15dacb3fbebd920d1003f377e31ed202a7c718499a5943e76b493a1e77"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\loader-review-fingerprint.json",
+      "bytes": 230,
+      "sha256": "e474eb79f2e72304f021f174cb5970d5adad3e8ceb14c9c3620a8e515f043fb3"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\loader-review.json",
+      "bytes": 8414,
+      "sha256": "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\loader-source1.json",
+      "bytes": 9875,
+      "sha256": "762aa1ed5dc6d3242a4bb20a10816e1c23ce068ef572bf6b778f2879a5880040"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\loader-source2.json",
+      "bytes": 10134,
+      "sha256": "1d6e8216fbc48e0da1ff11585e546afaa1838e6d49059d0e7bdeb196feb5d08c"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-001\\szcs-neon.sh",
+      "bytes": 3602,
+      "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-preparation-002.stderr",
+      "bytes": 276,
+      "sha256": "22be0038e2dcf9798f0e40235b475202655455f8db7657359dd25a6abf831e0e"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-preparation-002.stdout",
+      "bytes": 406,
+      "sha256": "192505172a217db99c956e4a8c4f6e527fb318e3c5e8fe84e6539b121f533484"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-preparation-attempts.json",
+      "bytes": 911,
+      "sha256": "aa45b47fb524722eecc8d24a5d1dc4759830dd1c33ef71fe69fa468f02ab5d0b"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\runtime-kml-resolution-difference.json",
+      "bytes": 2303,
+      "sha256": "671b8985d21416d0ed65dc47fc788fa48c24a90f4259b0c3b03e7e387f75c7d5"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\szcs-env.sh",
+      "bytes": 955,
+      "sha256": "dd817d0b65246291da98bbef8480729ab81063fc73fa0653a6cf9faa0c1d5df4"
+    }
+  ],
+  "checks": {
+    "installed_sources_sha_verified": true,
+    "candidate_ldd_exit_zero_no_missing_library": true,
+    "six_neon_current_content_checks_independently_match": true,
+    "all_six_neon_vs_sve_or_sme_current_sha_differ": true,
+    "historical_missing_content_not_filled_in": true,
+    "no_active_campaign_modified": true,
+    "no_mpi_or_scheduler_submission": true,
+    "new_profile_only_prepared": true,
+    "new_profile_bash_n_and_login_two_source_ldd_passed": true
+  },
+  "fixed_profile_preparation": {
+    "schema_version": 1,
+    "kind": "ns_exo_szcs_fixed_neon_profile_review",
+    "passed": true,
+    "status": "prepared_not_compute_qualified",
+    "compute_qualified": false,
+    "scope": "New isolated runtime profile. Current login child bash syntax, source/re-source, ELF ldd mappings and readable-file SHA checks only; no MPI or compute compatibility/PDE/performance qualification.",
+    "created_utc": "2026-11-19T22:18:18.350723+00:00",
+    "profile": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "bytes": 3602,
+      "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    "site_source": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/jobs/szcs-env.sh",
+      "bytes": 955,
+      "sha256": "dd817d0b65246291da98bbef8480729ab81063fc73fa0653a6cf9faa0c1d5df4"
+    },
+    "reviewed_app": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "binary": {
+        "path": "ns_fem",
+        "sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "bytes": 577856
+      },
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/build/ddconf-build.json",
+        "bytes": 20815,
+        "sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+      },
+      "libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      }
+    },
+    "bash_n": {
+      "argv": [
+        "bash",
+        "-n",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh"
+      ],
+      "exit_code": 0
+    },
+    "source_checks": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-source1.json",
+        "bytes": 9875,
+        "sha256": "762aa1ed5dc6d3242a4bb20a10816e1c23ce068ef572bf6b778f2879a5880040"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-source2.json",
+        "bytes": 10134,
+        "sha256": "1d6e8216fbc48e0da1ff11585e546afaa1838e6d49059d0e7bdeb196feb5d08c"
+      }
+    ],
+    "seven_libraries": {
+      "libkscalapack.so.25.2.1": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "bytes": 26677224,
+        "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+      },
+      "libkscalapack_full.so": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "bytes": 33371080,
+        "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+      },
+      "libkblas.so.25.2.1": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "bytes": 11715768,
+        "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+      },
+      "libklapack.so.25.2.1": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "bytes": 27530616,
+        "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+      },
+      "libklapack_full.so": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "bytes": 38229960,
+        "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+      },
+      "libkservice.so.25.2.1": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "bytes": 67680,
+        "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+      },
+      "libkm.so.25.2.1": {
+        "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+        "resolved_path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+        "bytes": 791064,
+        "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+      }
+    },
+    "seven_library_sha_bytes_per_source": 138383392,
+    "build_ldd_kml_paths": {
+      "libkscalapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "libkscalapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "libkblas.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "libklapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "libklapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "libkservice.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "libkm.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1"
+    },
+    "checks": {
+      "site_source_sha_pinned_before_source": true,
+      "seven_current_library_sha_pinned_on_each_source": true,
+      "inherited_sve512_sme_paths_removed": true,
+      "source_then_app_env_ldd_complete": true,
+      "second_source_then_app_env_ldd_complete": true,
+      "all_seven_source1_source2_path_bytes_sha_equal": true,
+      "all_seven_paths_match_build_ldd": true,
+      "no_legacy_or_active_campaign_modified": true,
+      "no_mpi_or_scheduler_submission": true
+    },
+    "limitations": [
+      "The source process library file SHA checks do not substitute for historical per-rank dladdr/content capture.",
+      "Only seven KML libraries currently linked by the reviewed ns_fem are pinned; other critical libraries still require the existing strict runtime auditor.",
+      "A fixed NEON library set does not prove equal CPU hardware. An actual small compute gate and host hardware observation are required before formal performance use.",
+      "The first preparation recorder failed with Python SyntaxError after successful profile source. The unchanged profile was then validated by a fresh recorder; neither attempt executed MPI."
+    ],
+    "preparation_attempts": {
+      "scope": "Preparation script recorder failures are distinct from runtime qualification",
+      "attempts": [
+        {
+          "attempt": 1,
+          "exit_code": 1,
+          "failed_stage": "Python ldd metadata recorder SyntaxError from an overbroad PROFILE marker replacement",
+          "profile_written": true,
+          "profile_bash_n_passed": true,
+          "site_and_seven_library_hash_guard_source_passed": true,
+          "mpi_executed": false
+        },
+        {
+          "attempt": 2,
+          "exit_code": 0,
+          "profile_modified": false,
+          "stdout": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-preparation-002.stdout",
+          "stderr": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\kml-selection-review-001\\profile-preparation-002.stderr",
+          "mpi_executed": false
+        }
+      ]
+    },
+    "invocation_contract": {
+      "export_NS_EXO_PLATFORM_ENV": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "bootstrap": "source \"$NS_EXO_PLATFORM_ENV\" before public run.py; existing launch.sh sources the same profile and then its existing dawn-env.sh.",
+      "single_threads_and_BENCH_PYTHON": "Retain the explicitly reviewed campaign values.",
+      "formal_use": "Await Root review and fresh small compute qualification; do not modify consumer002 or consumer003."
+    }
+  },
+  "fixed_profile_preparation_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+    "bytes": 8414,
+    "sha256": "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d"
+  }
+}

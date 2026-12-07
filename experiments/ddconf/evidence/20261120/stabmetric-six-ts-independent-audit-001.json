@@ -1,0 +1,2702 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabmetric_six_transient_independent_audit",
+  "attempt": "001",
+  "six_tiny_transient_execution_gate_passed": true,
+  "production_matrix_derivative_gate_established": false,
+  "large_PDE_admitted": false,
+  "performance_claim": false,
+  "scope": "Independent raw-log/immutable input/binary/dependency/runtime/native reconciliation for six y30 validation-role runs; no verifier import or new job.",
+  "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+  "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+  "application_binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+  "actual_FEM_and_centerline_sources": {
+    "ns_exo_overlap_test.cxx": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 238205,
+      "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+      "source_only": true
+    },
+    "centerline_pc.cxx": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/src/fem/centerline_pc.cxx",
+      "bytes": 59730,
+      "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c",
+      "source_only": true
+    }
+  },
+  "all_current_source_input_solver_dependency_fingerprints_match": true,
+  "closed_runs": [
+    {
+      "run_id": "exodus-ras-steps3",
+      "storage": "exodus",
+      "method": "ras",
+      "role": "validation",
+      "independent_validation_passed": true,
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "solver_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.057459139032289386
+      },
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 4,
+        "hosts": [
+          "cn12162"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            3
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "job_cgroup_id": "2185581"
+      },
+      "shared_configuration_sha256": "1d42d43484aba926859fe65ce29e01da8b2bb924e881b6b8703ffbf8edc4d878",
+      "mesh_inputs": {
+        "mesh_format": "exodus",
+        "mesh": "geometry/y30/fine.e",
+        "bc_source_mesh": "geometry/y30/fine.e",
+        "bc_source_default": true,
+        "mesh_name": null
+      },
+      "mesh_signature": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "0",
+          "coarse_dofs": "0",
+          "fine_layout": "211bf4a4a3dbf023"
+        }
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "168",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5703.7791208784001",
+        "wall_s": "5.294818974"
+      },
+      "TS_monitor_steps": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.001
+        ],
+        [
+          2,
+          0.002
+        ],
+        [
+          3,
+          0.003
+        ]
+      ],
+      "SNES_invocations": [
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "0.341287"
+            ],
+            [
+              1,
+              "0.0106434"
+            ],
+            [
+              2,
+              "9.101e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "0.3412865",
+            "0.3412875"
+          ],
+          "final_printed_norm_interval": [
+            "9.1005E-7",
+            "9.1015E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "63.4142"
+            ],
+            [
+              1,
+              "0.0250265"
+            ],
+            [
+              2,
+              "5.97339e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "63.41415",
+            "63.41425"
+          ],
+          "final_printed_norm_interval": [
+            "5.973385E-7",
+            "5.973395E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "449.745"
+            ],
+            [
+              1,
+              "0.507422"
+            ],
+            [
+              2,
+              "3.62673e-05"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "449.7445",
+            "449.7455"
+          ],
+          "final_printed_norm_interval": [
+            "0.00003626725",
+            "0.00003626735"
+          ],
+          "original_reason_target_conservative": "0.04497445",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "27.6269"
+            ],
+            [
+              1,
+              "0.0298768"
+            ],
+            [
+              2,
+              "1.85445e-06"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "27.62685",
+            "27.62695"
+          ],
+          "final_printed_norm_interval": [
+            "0.000001854445",
+            "0.000001854455"
+          ],
+          "original_reason_target_conservative": "0.002762685",
+          "strict_original_threshold_proved": true
+        }
+      ],
+      "linear_solves": [
+        {
+          "composition": "none",
+          "solve": "1",
+          "iterations": "23",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "2.7333526739952983e-05",
+          "true_residual": "2.7333526736305273e-05",
+          "true_relative": "8.0089488005935831e-05",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.022756004"
+        },
+        {
+          "composition": "none",
+          "solve": "2",
+          "iterations": "21",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.010643355556285183",
+          "estimated_residual": "9.0999799454397737e-07",
+          "true_residual": "9.0999799454724533e-07",
+          "true_relative": "8.5499163279372677e-05",
+          "target": "1.0643355556285184e-06",
+          "passed": "1",
+          "wall_s": "0.017878880"
+        },
+        {
+          "composition": "none",
+          "solve": "3",
+          "iterations": "22",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "63.414218265633608",
+          "estimated_residual": "0.0032509457631642608",
+          "true_residual": "0.0032509457631213724",
+          "true_relative": "5.1265250160517617e-05",
+          "target": "0.006341421826563361",
+          "passed": "1",
+          "wall_s": "0.018074873"
+        },
+        {
+          "composition": "none",
+          "solve": "4",
+          "iterations": "23",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.025026528261268523",
+          "estimated_residual": "5.9459773437371869e-07",
+          "true_residual": "5.9459773437056583e-07",
+          "true_relative": "2.3758698296590153e-05",
+          "target": "2.5026528261268525e-06",
+          "passed": "1",
+          "wall_s": "0.018647482"
+        },
+        {
+          "composition": "none",
+          "solve": "5",
+          "iterations": "20",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "449.7454077210906",
+          "estimated_residual": "0.011802347633830944",
+          "true_residual": "0.01180234763386461",
+          "true_relative": "2.6242286038379808e-05",
+          "target": "0.044974540772109065",
+          "passed": "1",
+          "wall_s": "0.025680598"
+        },
+        {
+          "composition": "none",
+          "solve": "6",
+          "iterations": "20",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.50742241475074812",
+          "estimated_residual": "3.0680815738903466e-05",
+          "true_residual": "3.0680815738942518e-05",
+          "true_relative": "6.046405292129891e-05",
+          "target": "5.0742241475074816e-05",
+          "passed": "1",
+          "wall_s": "0.016606361"
+        },
+        {
+          "composition": "none",
+          "solve": "7",
+          "iterations": "19",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "27.62688112916226",
+          "estimated_residual": "0.001954260180073923",
+          "true_residual": "0.0019542601800326131",
+          "true_relative": "7.0737633064549727e-05",
+          "target": "0.002762688112916226",
+          "passed": "1",
+          "wall_s": "0.015919761"
+        },
+        {
+          "composition": "none",
+          "solve": "8",
+          "iterations": "20",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.029876769813029353",
+          "estimated_residual": "1.8453190921260473e-06",
+          "true_residual": "1.8453190921233567e-06",
+          "true_relative": "6.1764344126606592e-05",
+          "target": "2.9876769813029354e-06",
+          "passed": "1",
+          "wall_s": "0.015646796"
+        }
+      ],
+      "KSP_true_residual_to_original_target_max": 0.8549916327937268,
+      "complete_stage_MPI_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "129855488",
+        "max_rank_hwm_bytes": "137256960",
+        "sum_rank_hwm_bytes": "531492864"
+      },
+      "transfer": [],
+      "transfer_remote": [],
+      "transfer_assembly": [],
+      "strict_hand_exact_support_passed": null,
+      "immutable_evidence": {
+        "source_unchanged": true,
+        "input_unchanged": true,
+        "cache_proofs_unchanged": true,
+        "executable_unchanged": true
+      },
+      "input_records": [
+        {
+          "path": "cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y30/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/manifest.json",
+          "bytes": 6391,
+          "sha256": "a1391c20a05491d7e75a57ebd1f6adb7031a1ae1fb4280e2d01228842058cbe7"
+        }
+      ],
+      "raw": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/run.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/run.json",
+          "bytes": 43015,
+          "sha256": "e43841aa823008b746cc39fc7b5477ed94fe29d36390b47fbcb1bddf8c3b5971"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/result.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/result.json",
+          "bytes": 80627,
+          "sha256": "c1301d2e1a80dc2415d268fe148abb51a088e9c490efe51c3becef58d4cd9360"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/solve.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/solve.log",
+          "bytes": 22884,
+          "sha256": "f3c4078080c922264b922fea2a3da0f5e7e6088a75182015ce2825cfbe720992"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/launch-evidence.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/launch-evidence.json",
+          "bytes": 53205,
+          "sha256": "2bd357309e2097fdfc89856573a2b25dfa49baeef52aa7ff52685f7d45791b35"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/options.txt",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/options.txt",
+          "bytes": 3039,
+          "sha256": "102a799e1b589469b5839e388e04396f9e583cdb828c924167edae897482a160"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/petsc.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/petsc.log",
+          "bytes": 24688,
+          "sha256": "5fcb76ae51c117b88acad7df1c41c599f4d48c3df507ebc2edeeb5fc7542c6cc"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/inputs.sha256",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/inputs.sha256",
+          "bytes": 501,
+          "sha256": "623687a374bfd3877059b41e282adecb9553eaf61886449c7a925957bd464924"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/command.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-ras-steps3/command.json",
+          "bytes": 2336,
+          "sha256": "82f7308b9f5d057be2ee3fad713207452deafad36828058279601366372e69e6"
+        }
+      ]
+    },
+    {
+      "run_id": "exodus-hand-steps3",
+      "storage": "exodus",
+      "method": "hand",
+      "role": "validation",
+      "independent_validation_passed": true,
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "solver_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.05281784804537892
+      },
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 4,
+        "hosts": [
+          "cn12162"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            3
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "job_cgroup_id": "2185581"
+      },
+      "shared_configuration_sha256": "1d42d43484aba926859fe65ce29e01da8b2bb924e881b6b8703ffbf8edc4d878",
+      "mesh_inputs": {
+        "mesh_format": "exodus",
+        "mesh": "geometry/y30/fine.e",
+        "bc_source_mesh": "geometry/y30/fine.e",
+        "bc_source_default": true,
+        "mesh_name": null
+      },
+      "mesh_signature": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "1432",
+          "coarse_dofs": "670",
+          "fine_layout": "211bf4a4a3dbf023"
+        }
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "19",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.8082723880125",
+        "wall_s": "5.326768749"
+      },
+      "TS_monitor_steps": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.001
+        ],
+        [
+          2,
+          0.002
+        ],
+        [
+          3,
+          0.003
+        ]
+      ],
+      "SNES_invocations": [
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "0.341287"
+            ],
+            [
+              1,
+              "0.0106445"
+            ],
+            [
+              2,
+              "8.5528e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "0.3412865",
+            "0.3412875"
+          ],
+          "final_printed_norm_interval": [
+            "8.55275E-7",
+            "8.55285E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "63.4142"
+            ],
+            [
+              1,
+              "0.0248336"
+            ],
+            [
+              2,
+              "1.02063e-06"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "63.41415",
+            "63.41425"
+          ],
+          "final_printed_norm_interval": [
+            "0.000001020625",
+            "0.000001020635"
+          ],
+          "original_reason_target_conservative": "0.006341415",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "449.746"
+            ],
+            [
+              1,
+              "0.508748"
+            ],
+            [
+              2,
+              "2.6967e-05"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "449.7455",
+            "449.7465"
+          ],
+          "final_printed_norm_interval": [
+            "0.0000269665",
+            "0.0000269675"
+          ],
+          "original_reason_target_conservative": "0.04497455",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "27.6266"
+            ],
+            [
+              1,
+              "0.029684"
+            ],
+            [
+              2,
+              "2.27881e-06"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "27.62655",
+            "27.62665"
+          ],
+          "final_printed_norm_interval": [
+            "0.000002278805",
+            "0.000002278815"
+          ],
+          "original_reason_target_conservative": "0.002762655",
+          "strict_original_threshold_proved": true
+        }
+      ],
+      "linear_solves": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "4",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "5.1029441283618845e-07",
+          "true_residual": "5.1029441383017579e-07",
+          "true_relative": "1.4952047253259897e-06",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.057537279"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "2",
+          "iterations": "2",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.010644544903789315",
+          "estimated_residual": "8.5554367020905167e-07",
+          "true_residual": "8.5554367020896633e-07",
+          "true_relative": "8.0373907756676777e-05",
+          "target": "1.0644544903789314e-06",
+          "passed": "1",
+          "wall_s": "0.018812684"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "3",
+          "iterations": "3",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "63.414238384529547",
+          "estimated_residual": "0.00035356169074772601",
+          "true_residual": "0.0003535616907514677",
+          "true_relative": "5.5754306880979928e-06",
+          "target": "0.0063414238384529552",
+          "passed": "1",
+          "wall_s": "0.021510155"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "4",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.024833557536110964",
+          "estimated_residual": "1.0203974398338456e-06",
+          "true_residual": "1.0203974398337611e-06",
+          "true_relative": "4.1089458824011871e-05",
+          "target": "2.4833557536110967e-06",
+          "passed": "1",
+          "wall_s": "0.018692842"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "5",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "449.74566990451001",
+          "estimated_residual": "0.034430759587445632",
+          "true_residual": "0.034430759587277232",
+          "true_relative": "7.6556066886842002e-05",
+          "target": "0.044974566990451006",
+          "passed": "1",
+          "wall_s": "0.018372867"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "6",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.50874785595441185",
+          "estimated_residual": "1.9106973514042969e-05",
+          "true_residual": "1.9106973514042752e-05",
+          "true_relative": "3.7556862973305382e-05",
+          "target": "5.0874785595441185e-05",
+          "passed": "1",
+          "wall_s": "0.018391877"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "7",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "27.626587184614095",
+          "estimated_residual": "0.0017673763033641699",
+          "true_residual": "0.0017673763033706625",
+          "true_relative": "6.3973747157410613e-05",
+          "target": "0.0027626587184614096",
+          "passed": "1",
+          "wall_s": "0.018130074"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "8",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.029683982262948307",
+          "estimated_residual": "2.2815129683016116e-06",
+          "true_residual": "2.2815129683017662e-06",
+          "true_relative": "7.6860070461285846e-05",
+          "target": "2.9683982262948309e-06",
+          "passed": "1",
+          "wall_s": "0.018010511"
+        }
+      ],
+      "KSP_true_residual_to_original_target_max": 0.8037390775667679,
+      "complete_stage_MPI_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "139931648",
+        "max_rank_hwm_bytes": "145141760",
+        "sum_rank_hwm_bytes": "568393728"
+      },
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.051630490",
+          "weight": "1"
+        }
+      ],
+      "transfer_remote": [
+        {
+          "moved_vertices": "1291",
+          "queries": "677",
+          "repaired": "0",
+          "unresolved": "1291",
+          "request_bytes": "18956",
+          "response_bytes": "73116",
+          "bytes": "92072",
+          "bbox_logical_bytes": "576",
+          "counts_logical_bytes": "48",
+          "comm_max_seconds": "0.003374101",
+          "total_max_seconds": "0.004736941",
+          "bbox_ranks": "4"
+        }
+      ],
+      "transfer_assembly": [
+        {
+          "owner_rows": "1",
+          "vertex_p1": "1",
+          "owned_vertices": "2176",
+          "snapped_vertices": "1291",
+          "max_snap": "0.03201302261814426",
+          "min_weight": "-5.859289522551589e-09"
+        }
+      ],
+      "strict_hand_exact_support_passed": false,
+      "immutable_evidence": {
+        "source_unchanged": true,
+        "input_unchanged": true,
+        "cache_proofs_unchanged": true,
+        "executable_unchanged": true
+      },
+      "input_records": [
+        {
+          "path": "cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y30/coarse-on.e",
+          "bytes": 56776,
+          "sha256": "4c778821030cb151f6bdc47e2550e5fb76902fd415a4f019224dfd551e32557e"
+        },
+        {
+          "path": "geometry/y30/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/manifest.json",
+          "bytes": 6391,
+          "sha256": "a1391c20a05491d7e75a57ebd1f6adb7031a1ae1fb4280e2d01228842058cbe7"
+        }
+      ],
+      "raw": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/run.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/run.json",
+          "bytes": 43640,
+          "sha256": "2df6c6c8de5ff6af4e25bf635fe67516171bb79fa8e1171de49fc70ede0af153"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/result.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/result.json",
+          "bytes": 83003,
+          "sha256": "36ae284bb792b107f1ea1e9892abe3b3cf4c426a909fc8f333f032d923c43c4e"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/solve.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/solve.log",
+          "bytes": 25499,
+          "sha256": "421b3c198cca9520644bbca4406ef44b533c9970373a45c9cc9383c85a6049af"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/launch-evidence.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/launch-evidence.json",
+          "bytes": 53443,
+          "sha256": "c8c6094392e4f1b5dfcf62dc4788aa2dffc71fbd64a17fe5d40629d4aabebaa2"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/options.txt",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/options.txt",
+          "bytes": 3302,
+          "sha256": "c5c1dd630c99fa9201aa4396e70acd959253ce2193dd56da3d0a8d20db45bdfd"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/petsc.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/petsc.log",
+          "bytes": 26368,
+          "sha256": "319d1e23cce57efc587c1b1633a09a495309cd1e920f6903f6b55b60a60a4587"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/inputs.sha256",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/inputs.sha256",
+          "bytes": 592,
+          "sha256": "0a4f8b1a848b025372ff299a0221953ca3371ec97f5bd2b06989ffb61bc415fe"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/command.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-hand-steps3/command.json",
+          "bytes": 2555,
+          "sha256": "86497c4c870b9c80d111af32daeb8ad2cf63bf4233f39b6fefbeecfdb15e7c25"
+        }
+      ]
+    },
+    {
+      "run_id": "exodus-centerline-steps3",
+      "storage": "exodus",
+      "method": "centerline",
+      "role": "validation",
+      "independent_validation_passed": true,
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "solver_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.05319538316689432
+      },
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 4,
+        "hosts": [
+          "cn12162"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            3
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "job_cgroup_id": "2185581"
+      },
+      "shared_configuration_sha256": "1d42d43484aba926859fe65ce29e01da8b2bb924e881b6b8703ffbf8edc4d878",
+      "mesh_inputs": {
+        "mesh_format": "exodus",
+        "mesh": "geometry/y30/fine.e",
+        "bc_source_mesh": "geometry/y30/fine.e",
+        "bc_source_default": true,
+        "mesh_name": null
+      },
+      "mesh_signature": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "0",
+          "coarse_dofs": "0",
+          "fine_layout": "211bf4a4a3dbf023"
+        }
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "41",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5701.2902529977591",
+        "wall_s": "5.298054875"
+      },
+      "TS_monitor_steps": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.001
+        ],
+        [
+          2,
+          0.002
+        ],
+        [
+          3,
+          0.003
+        ]
+      ],
+      "SNES_invocations": [
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "0.341287"
+            ],
+            [
+              1,
+              "0.0106444"
+            ],
+            [
+              2,
+              "1.05915e-06"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "0.3412865",
+            "0.3412875"
+          ],
+          "final_printed_norm_interval": [
+            "0.000001059145",
+            "0.000001059155"
+          ],
+          "original_reason_target_conservative": "0.00003412865",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "63.4142"
+            ],
+            [
+              1,
+              "0.0250272"
+            ],
+            [
+              2,
+              "9.46024e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "63.41415",
+            "63.41425"
+          ],
+          "final_printed_norm_interval": [
+            "9.460235E-7",
+            "9.460245E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "449.745"
+            ],
+            [
+              1,
+              "0.505316"
+            ],
+            [
+              2,
+              "3.18557e-05"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "449.7445",
+            "449.7455"
+          ],
+          "final_printed_norm_interval": [
+            "0.00003185565",
+            "0.00003185575"
+          ],
+          "original_reason_target_conservative": "0.04497445",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "27.6258"
+            ],
+            [
+              1,
+              "0.0298248"
+            ],
+            [
+              2,
+              "5.97058e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "27.62575",
+            "27.62585"
+          ],
+          "final_printed_norm_interval": [
+            "5.970575E-7",
+            "5.970585E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        }
+      ],
+      "linear_solves": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "8",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "4.2316839817121318e-06",
+          "true_residual": "4.2316839832862866e-06",
+          "true_relative": "1.2399183131175024e-05",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.057531488"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "2",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.010644438059101641",
+          "estimated_residual": "1.0592731698602345e-06",
+          "true_residual": "1.0592731698599427e-06",
+          "true_relative": "9.9514240580713401e-05",
+          "target": "1.0644438059101641e-06",
+          "passed": "1",
+          "wall_s": "0.022828894"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "3",
+          "iterations": "6",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "63.41421210267626",
+          "estimated_residual": "0.0018279814252674207",
+          "true_residual": "0.0018279814252585792",
+          "true_relative": "2.8826052782912889e-05",
+          "target": "0.0063414212102676261",
+          "passed": "1",
+          "wall_s": "0.028034543"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "4",
+          "iterations": "6",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.025027225979813595",
+          "estimated_residual": "9.3407225123146246e-07",
+          "true_residual": "9.3407225120293344e-07",
+          "true_relative": "3.7322244660927876e-05",
+          "target": "2.5027225979813596e-06",
+          "passed": "1",
+          "wall_s": "0.027874320"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "5",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "449.74530860663856",
+          "estimated_residual": "0.024036674809949005",
+          "true_residual": "0.024036674809846538",
+          "true_relative": "5.344508180488831e-05",
+          "target": "0.044974530860663858",
+          "passed": "1",
+          "wall_s": "0.023672336"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "6",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.50531617921755223",
+          "estimated_residual": "2.3477171118428837e-05",
+          "true_residual": "2.3477171118402575e-05",
+          "true_relative": "4.6460359046400175e-05",
+          "target": "5.0531617921755228e-05",
+          "passed": "1",
+          "wall_s": "0.022997857"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "7",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "27.625814072973615",
+          "estimated_residual": "0.0011982865080089663",
+          "true_residual": "0.001198286508010261",
+          "true_relative": "4.3375608944771226e-05",
+          "target": "0.0027625814072973617",
+          "passed": "1",
+          "wall_s": "0.023025487"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "8",
+          "iterations": "5",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.029824761574239481",
+          "estimated_residual": "5.7871291796702185e-07",
+          "true_residual": "5.7871291795890654e-07",
+          "true_relative": "1.9403773489299504e-05",
+          "target": "2.9824761574239481e-06",
+          "passed": "1",
+          "wall_s": "0.032056934"
+        }
+      ],
+      "KSP_true_residual_to_original_target_max": 0.995142405807134,
+      "complete_stage_MPI_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "135229440",
+        "max_rank_hwm_bytes": "142413824",
+        "sum_rank_hwm_bytes": "555814912"
+      },
+      "transfer": [
+        {
+          "coarse_dofs": "154",
+          "wall_s": "0.001877988",
+          "weight": "1"
+        }
+      ],
+      "transfer_remote": [],
+      "transfer_assembly": [],
+      "strict_hand_exact_support_passed": null,
+      "immutable_evidence": {
+        "source_unchanged": true,
+        "input_unchanged": true,
+        "cache_proofs_unchanged": true,
+        "executable_unchanged": true
+      },
+      "input_records": [
+        {
+          "path": "cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y30/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "geometry/y30/graph.txt",
+          "bytes": 3233,
+          "sha256": "f7b9e24ab76c330d71331c7ae99e9df9649c23b232284afbbc1cbbe5bf87e959"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/manifest.json",
+          "bytes": 6391,
+          "sha256": "a1391c20a05491d7e75a57ebd1f6adb7031a1ae1fb4280e2d01228842058cbe7"
+        }
+      ],
+      "raw": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/run.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/run.json",
+          "bytes": 43673,
+          "sha256": "1246a789a80eedf2353bd0220b193523612a1dde1dfc3bc7a15c94fe105290f3"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/result.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/result.json",
+          "bytes": 81350,
+          "sha256": "b9935474b43e9696f24b038369b427546189118e1be5c1307fe24a00dc392782"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/solve.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/solve.log",
+          "bytes": 23312,
+          "sha256": "24685c55e000af787d4131f36381dff8d2862682a6abccd82a1be1c0f3d59222"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/launch-evidence.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/launch-evidence.json",
+          "bytes": 53488,
+          "sha256": "99bad2bf1bb816876c053dc246084f7ae6b39ca1ea71c8893898f721fd0c6c36"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/options.txt",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/options.txt",
+          "bytes": 3312,
+          "sha256": "6b6c7de0de28c18bb3df0d3ef2f1cd6021ce0b7272faf82334b4d9474eb67ec5"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/petsc.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/petsc.log",
+          "bytes": 25324,
+          "sha256": "e73d4f7db9b4940d2f286bf3e368dcdbbc9fd8bea0d0d48d296292a4543323c5"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/inputs.sha256",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/inputs.sha256",
+          "bytes": 590,
+          "sha256": "508e01de8c9420aa6ba19eb1f7b791cc4e95927a2a14591616ff1c62f8a62e82"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/command.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/exodus-centerline-steps3/command.json",
+          "bytes": 2566,
+          "sha256": "deebbb4dff735545d2cb99544b65ed874a5fb7c040c3c8091b00a77a716715fb"
+        }
+      ]
+    },
+    {
+      "run_id": "cache-ras-steps3",
+      "storage": "cache",
+      "method": "ras",
+      "role": "validation",
+      "independent_validation_passed": true,
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "solver_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.0586335239931941
+      },
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 4,
+        "hosts": [
+          "cn12162"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            3
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "job_cgroup_id": "2185581"
+      },
+      "shared_configuration_sha256": "01ce58ea6096733d829b3a9c27290026b510f989a9cf6822c485dfcd3a08a44f",
+      "mesh_inputs": {
+        "mesh_format": "petsc_hdf5",
+        "mesh": "runs/ddconf-small-ts/stabmetric-prepare-001/topology.h5",
+        "bc_source_mesh": "geometry/y30/fine.e",
+        "bc_source_default": false,
+        "mesh_name": "ns_exo_topology",
+        "cache_admission": {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/admission-c5-copy.json",
+          "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe",
+          "schema_version": 2,
+          "scope": "topology_coordinates_labels_equivalence",
+          "verification_policy": "streaming-exhaustive-v1",
+          "reader_ranks": [
+            1,
+            2,
+            4
+          ],
+          "expected_reader_ranks": [
+            1,
+            2,
+            4
+          ],
+          "selected_reader_proof": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/cache-reader-p4/stream.json",
+            "bytes": 13180,
+            "sha256": "005146464bf8ac778e1ab02b66fe00b47750ef91244f4005dd58c55d822cb735",
+            "ranks": 4,
+            "format": "hdf5"
+          }
+        }
+      },
+      "mesh_signature": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "0",
+          "coarse_dofs": "0",
+          "fine_layout": "bf43b5e2d05bd6df"
+        }
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "167",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.3661682249167",
+        "wall_s": "5.429564484"
+      },
+      "TS_monitor_steps": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.001
+        ],
+        [
+          2,
+          0.002
+        ],
+        [
+          3,
+          0.003
+        ]
+      ],
+      "SNES_invocations": [
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "0.341287"
+            ],
+            [
+              1,
+              "0.0106442"
+            ],
+            [
+              2,
+              "2.8668e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "0.3412865",
+            "0.3412875"
+          ],
+          "final_printed_norm_interval": [
+            "2.86675E-7",
+            "2.86685E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "63.4142"
+            ],
+            [
+              1,
+              "0.0247853"
+            ],
+            [
+              2,
+              "9.93009e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "63.41415",
+            "63.41425"
+          ],
+          "final_printed_norm_interval": [
+            "9.930085E-7",
+            "9.930095E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "449.746"
+            ],
+            [
+              1,
+              "0.508429"
+            ],
+            [
+              2,
+              "4.58825e-05"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "449.7455",
+            "449.7465"
+          ],
+          "final_printed_norm_interval": [
+            "0.00004588245",
+            "0.00004588255"
+          ],
+          "original_reason_target_conservative": "0.04497455",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "27.6263"
+            ],
+            [
+              1,
+              "0.029841"
+            ],
+            [
+              2,
+              "8.09699e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "27.62625",
+            "27.62635"
+          ],
+          "final_printed_norm_interval": [
+            "8.096985E-7",
+            "8.096995E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        }
+      ],
+      "linear_solves": [
+        {
+          "composition": "none",
+          "solve": "1",
+          "iterations": "23",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "1.8489991074404651e-05",
+          "true_residual": "1.8489991050683205e-05",
+          "true_relative": "5.4177198967765671e-05",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.036532900"
+        },
+        {
+          "composition": "none",
+          "solve": "2",
+          "iterations": "22",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.010644205699004757",
+          "estimated_residual": "2.866903142893228e-07",
+          "true_residual": "2.8669031429014416e-07",
+          "true_relative": "2.6933932169025066e-05",
+          "target": "1.0644205699004757e-06",
+          "passed": "1",
+          "wall_s": "0.019813008"
+        },
+        {
+          "composition": "none",
+          "solve": "3",
+          "iterations": "22",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "63.41423817110018",
+          "estimated_residual": "0.0026543575760235175",
+          "true_residual": "0.0026543575760407685",
+          "true_relative": "4.1857438527905248e-05",
+          "target": "0.0063414238171100182",
+          "passed": "1",
+          "wall_s": "0.019642816"
+        },
+        {
+          "composition": "none",
+          "solve": "4",
+          "iterations": "22",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.024785259166565241",
+          "estimated_residual": "9.9187928599007406e-07",
+          "true_residual": "9.9187928585802395e-07",
+          "true_relative": "4.0018919277473075e-05",
+          "target": "2.4785259166565243e-06",
+          "passed": "1",
+          "wall_s": "0.018960846"
+        },
+        {
+          "composition": "none",
+          "solve": "5",
+          "iterations": "20",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "449.74562106046426",
+          "estimated_residual": "0.012758729430104384",
+          "true_residual": "0.012758729430107248",
+          "true_relative": "2.8368768549704126e-05",
+          "target": "0.044974562106046431",
+          "passed": "1",
+          "wall_s": "0.017744458"
+        },
+        {
+          "composition": "none",
+          "solve": "6",
+          "iterations": "18",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.50842919072703685",
+          "estimated_residual": "4.1855430795091553e-05",
+          "true_residual": "4.185543079522739e-05",
+          "true_relative": "8.2323028572327871e-05",
+          "target": "5.084291907270369e-05",
+          "passed": "1",
+          "wall_s": "0.016046231"
+        },
+        {
+          "composition": "none",
+          "solve": "7",
+          "iterations": "19",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "27.626287925841183",
+          "estimated_residual": "0.0011660515461868626",
+          "true_residual": "0.0011660515461929188",
+          "true_relative": "4.2208042909095039e-05",
+          "target": "0.0027626287925841186",
+          "passed": "1",
+          "wall_s": "0.017353651"
+        },
+        {
+          "composition": "none",
+          "solve": "8",
+          "iterations": "21",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.02984098534777007",
+          "estimated_residual": "8.0535455079528785e-07",
+          "true_residual": "8.0535455079517043e-07",
+          "true_relative": "2.6988202346855556e-05",
+          "target": "2.984098534777007e-06",
+          "passed": "1",
+          "wall_s": "0.019258410"
+        }
+      ],
+      "KSP_true_residual_to_original_target_max": 0.8232302857232786,
+      "complete_stage_MPI_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "140537856",
+        "max_rank_hwm_bytes": "145018880",
+        "sum_rank_hwm_bytes": "572600320"
+      },
+      "transfer": [],
+      "transfer_remote": [],
+      "transfer_assembly": [],
+      "strict_hand_exact_support_passed": null,
+      "immutable_evidence": {
+        "source_unchanged": true,
+        "input_unchanged": true,
+        "cache_proofs_unchanged": true,
+        "executable_unchanged": true
+      },
+      "input_records": [
+        {
+          "path": "cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y30/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/admission-c5-copy.json",
+          "bytes": 9731,
+          "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/manifest.json",
+          "bytes": 6391,
+          "sha256": "a1391c20a05491d7e75a57ebd1f6adb7031a1ae1fb4280e2d01228842058cbe7"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/topology.h5",
+          "bytes": 1487636,
+          "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+        }
+      ],
+      "raw": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/run.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/run.json",
+          "bytes": 48845,
+          "sha256": "913986ba4586e3e5262008619037df38ab53f01877ea9a0818fe4f320daa9b64"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/result.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/result.json",
+          "bytes": 80870,
+          "sha256": "8a4010c20cbbb0e494d93a89899309422db7be54eaa9b2d0acbfa90c3e8b6dd0"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/solve.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/solve.log",
+          "bytes": 23059,
+          "sha256": "328d60224406e1a8ba4d33c204af8f88c9cfda00c94022cb08a2b78a1128bc73"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/launch-evidence.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/launch-evidence.json",
+          "bytes": 53424,
+          "sha256": "d1e5d81a4cbcad29146e50c00426c58e3a79f0c6e4357943a0471050c4697543"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/options.txt",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/options.txt",
+          "bytes": 3323,
+          "sha256": "6c855eaf802bc839ccf1d08621f38c3d12b960f00b3ae38fdcfe08973dc60b5a"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/petsc.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/petsc.log",
+          "bytes": 25566,
+          "sha256": "c630a539c595a7fb98af451129cf6c0ec5184b527d1163b94637d26d65fbfd74"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/inputs.sha256",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/inputs.sha256",
+          "bytes": 3436,
+          "sha256": "72185b78633100bc98afc852dd3bd9559ac8cb04fafe9eb0268c130cedd6a97a"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/command.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-ras-steps3/command.json",
+          "bytes": 2553,
+          "sha256": "3d0ea4d7b41086b71a2f1087fcba7b6af7d5081f07d9b2c79c34e2ef9a5d7159"
+        }
+      ]
+    },
+    {
+      "run_id": "cache-hand-steps3",
+      "storage": "cache",
+      "method": "hand",
+      "role": "validation",
+      "independent_validation_passed": true,
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "solver_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.06231679813936353
+      },
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 4,
+        "hosts": [
+          "cn12162"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            3
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "job_cgroup_id": "2185581"
+      },
+      "shared_configuration_sha256": "01ce58ea6096733d829b3a9c27290026b510f989a9cf6822c485dfcd3a08a44f",
+      "mesh_inputs": {
+        "mesh_format": "petsc_hdf5",
+        "mesh": "runs/ddconf-small-ts/stabmetric-prepare-001/topology.h5",
+        "bc_source_mesh": "geometry/y30/fine.e",
+        "bc_source_default": false,
+        "mesh_name": "ns_exo_topology",
+        "cache_admission": {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/admission-c5-copy.json",
+          "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe",
+          "schema_version": 2,
+          "scope": "topology_coordinates_labels_equivalence",
+          "verification_policy": "streaming-exhaustive-v1",
+          "reader_ranks": [
+            1,
+            2,
+            4
+          ],
+          "expected_reader_ranks": [
+            1,
+            2,
+            4
+          ],
+          "selected_reader_proof": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/cache-reader-p4/stream.json",
+            "bytes": 13180,
+            "sha256": "005146464bf8ac778e1ab02b66fe00b47750ef91244f4005dd58c55d822cb735",
+            "ranks": 4,
+            "format": "hdf5"
+          }
+        }
+      },
+      "mesh_signature": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "1432",
+          "coarse_dofs": "670",
+          "fine_layout": "bf43b5e2d05bd6df"
+        }
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "21",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.8030200141575",
+        "wall_s": "5.418237524"
+      },
+      "TS_monitor_steps": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.001
+        ],
+        [
+          2,
+          0.002
+        ],
+        [
+          3,
+          0.003
+        ]
+      ],
+      "SNES_invocations": [
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "0.341287"
+            ],
+            [
+              1,
+              "0.0106446"
+            ],
+            [
+              2,
+              "1.50123e-08"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "0.3412865",
+            "0.3412875"
+          ],
+          "final_printed_norm_interval": [
+            "1.501225E-8",
+            "1.501235E-8"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "63.4142"
+            ],
+            [
+              1,
+              "0.0248475"
+            ],
+            [
+              2,
+              "1.06092e-06"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "63.41415",
+            "63.41425"
+          ],
+          "final_printed_norm_interval": [
+            "0.000001060915",
+            "0.000001060925"
+          ],
+          "original_reason_target_conservative": "0.006341415",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "449.746"
+            ],
+            [
+              1,
+              "0.509906"
+            ],
+            [
+              2,
+              "2.87081e-05"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "449.7455",
+            "449.7465"
+          ],
+          "final_printed_norm_interval": [
+            "0.00002870805",
+            "0.00002870815"
+          ],
+          "original_reason_target_conservative": "0.04497455",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "27.6266"
+            ],
+            [
+              1,
+              "0.0297299"
+            ],
+            [
+              2,
+              "1.00089e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "27.62655",
+            "27.62665"
+          ],
+          "final_printed_norm_interval": [
+            "1.000885E-7",
+            "1.000895E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        }
+      ],
+      "linear_solves": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "4",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "4.5590646431367318e-07",
+          "true_residual": "4.5590646682892762e-07",
+          "true_relative": "1.3358435542979464e-06",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.048655562"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "2",
+          "iterations": "3",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.01064455117749628",
+          "estimated_residual": "1.3072692401143144e-08",
+          "true_residual": "1.3072692401308792e-08",
+          "true_relative": "1.228111188844285e-06",
+          "target": "1.064455117749628e-06",
+          "passed": "1",
+          "wall_s": "0.021213639"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "3",
+          "iterations": "3",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "63.414239000409147",
+          "estimated_residual": "0.00031022623993663505",
+          "true_residual": "0.00031022623993907992",
+          "true_relative": "4.892059651414856e-06",
+          "target": "0.0063414239000409147",
+          "passed": "1",
+          "wall_s": "0.021666596"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "4",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.024847530807515207",
+          "estimated_residual": "1.0607651259818108e-06",
+          "true_residual": "1.060765125982401e-06",
+          "true_relative": "4.2690967331915713e-05",
+          "target": "2.4847530807515206e-06",
+          "passed": "1",
+          "wall_s": "0.017686906"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "5",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "449.74566913910729",
+          "estimated_residual": "0.024597346023571956",
+          "true_residual": "0.024597346023509856",
+          "true_relative": "5.4691679567684388e-05",
+          "target": "0.044974566913910732",
+          "passed": "1",
+          "wall_s": "0.018310795"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "6",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.50990574117037046",
+          "estimated_residual": "2.1007411824108283e-05",
+          "true_residual": "2.10074118241198e-05",
+          "true_relative": "4.1198617956138626e-05",
+          "target": "5.0990574117037051e-05",
+          "passed": "1",
+          "wall_s": "0.018074111"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "7",
+          "iterations": "2",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "27.626588720324182",
+          "estimated_residual": "0.0026835798137773261",
+          "true_residual": "0.0026835798137774653",
+          "true_relative": "9.7137574274713966e-05",
+          "target": "0.0027626588720324184",
+          "passed": "1",
+          "wall_s": "0.017717937"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "8",
+          "iterations": "3",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.029729939415160101",
+          "estimated_residual": "4.9478754986570326e-08",
+          "true_residual": "4.9478754984604839e-08",
+          "true_relative": "1.6642736567224313e-06",
+          "target": "2.9729939415160105e-06",
+          "passed": "1",
+          "wall_s": "0.021478803"
+        }
+      ],
+      "KSP_true_residual_to_original_target_max": 0.9713757427471396,
+      "complete_stage_MPI_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "147656704",
+        "max_rank_hwm_bytes": "153583616",
+        "sum_rank_hwm_bytes": "602648576"
+      },
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.051584226",
+          "weight": "1"
+        }
+      ],
+      "transfer_remote": [
+        {
+          "moved_vertices": "1291",
+          "queries": "670",
+          "repaired": "0",
+          "unresolved": "1291",
+          "request_bytes": "18760",
+          "response_bytes": "72360",
+          "bytes": "91120",
+          "bbox_logical_bytes": "576",
+          "counts_logical_bytes": "48",
+          "comm_max_seconds": "0.004728712",
+          "total_max_seconds": "0.005760746",
+          "bbox_ranks": "4"
+        }
+      ],
+      "transfer_assembly": [
+        {
+          "owner_rows": "1",
+          "vertex_p1": "1",
+          "owned_vertices": "2176",
+          "snapped_vertices": "1291",
+          "max_snap": "0.03201302261814426",
+          "min_weight": "-5.859289522551589e-09"
+        }
+      ],
+      "strict_hand_exact_support_passed": false,
+      "immutable_evidence": {
+        "source_unchanged": true,
+        "input_unchanged": true,
+        "cache_proofs_unchanged": true,
+        "executable_unchanged": true
+      },
+      "input_records": [
+        {
+          "path": "cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y30/coarse-on.e",
+          "bytes": 56776,
+          "sha256": "4c778821030cb151f6bdc47e2550e5fb76902fd415a4f019224dfd551e32557e"
+        },
+        {
+          "path": "geometry/y30/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/admission-c5-copy.json",
+          "bytes": 9731,
+          "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/manifest.json",
+          "bytes": 6391,
+          "sha256": "a1391c20a05491d7e75a57ebd1f6adb7031a1ae1fb4280e2d01228842058cbe7"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/topology.h5",
+          "bytes": 1487636,
+          "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+        }
+      ],
+      "raw": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/run.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/run.json",
+          "bytes": 49470,
+          "sha256": "83bd70d6f7d6a5ab1cd642766be48864e4a57b73e2b7dcaac1865268a04b4b9d"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/result.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/result.json",
+          "bytes": 83232,
+          "sha256": "b02e45353495ca99d14430642fc1203124c69c750c91ead6c1bdf6609db48e44"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/solve.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/solve.log",
+          "bytes": 25741,
+          "sha256": "29e19f3d1509ce64c983d91a2dd489fb5c562d9d3e9b22ca6eac40a3093e4f81"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/launch-evidence.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/launch-evidence.json",
+          "bytes": 53661,
+          "sha256": "1873e56457e0613c8f76b3345749b1e4daf40eed2a73bac999068c0844947649"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/options.txt",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/options.txt",
+          "bytes": 3586,
+          "sha256": "cfadecf74b237a01caea1ed1c1b6537a95231830de6a97069689c6de785d3a8b"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/petsc.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/petsc.log",
+          "bytes": 27250,
+          "sha256": "67dde1e96920717bd480365925c3939a07db9299118fa8ae27ae54e612aa202e"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/inputs.sha256",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/inputs.sha256",
+          "bytes": 3527,
+          "sha256": "34e401172233906275258573676bfa7bf3c9e7ce5d91a980bacf366cd22558cd"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/command.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-hand-steps3/command.json",
+          "bytes": 2772,
+          "sha256": "87adf5744a5dab7e4e1b1cf6e868e68d20ca07cc57f205e78f7c7a55704aa4b6"
+        }
+      ]
+    },
+    {
+      "run_id": "cache-centerline-steps3",
+      "storage": "cache",
+      "method": "centerline",
+      "role": "validation",
+      "independent_validation_passed": true,
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "solver_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.05840341793373227
+      },
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 4,
+        "hosts": [
+          "cn12162"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ],
+          "2": [
+            2
+          ],
+          "3": [
+            3
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "job_cgroup_id": "2185581"
+      },
+      "shared_configuration_sha256": "01ce58ea6096733d829b3a9c27290026b510f989a9cf6822c485dfcd3a08a44f",
+      "mesh_inputs": {
+        "mesh_format": "petsc_hdf5",
+        "mesh": "runs/ddconf-small-ts/stabmetric-prepare-001/topology.h5",
+        "bc_source_mesh": "geometry/y30/fine.e",
+        "bc_source_default": false,
+        "mesh_name": "ns_exo_topology",
+        "cache_admission": {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/admission-c5-copy.json",
+          "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe",
+          "schema_version": 2,
+          "scope": "topology_coordinates_labels_equivalence",
+          "verification_policy": "streaming-exhaustive-v1",
+          "reader_ranks": [
+            1,
+            2,
+            4
+          ],
+          "expected_reader_ranks": [
+            1,
+            2,
+            4
+          ],
+          "selected_reader_proof": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/cache-reader-p4/stream.json",
+            "bytes": 13180,
+            "sha256": "005146464bf8ac778e1ab02b66fe00b47750ef91244f4005dd58c55d822cb735",
+            "ranks": 4,
+            "format": "hdf5"
+          }
+        }
+      },
+      "mesh_signature": [
+        {
+          "fine_cells": "8477",
+          "fine_dofs": "4432",
+          "coarse_cells": "0",
+          "coarse_dofs": "0",
+          "fine_layout": "bf43b5e2d05bd6df"
+        }
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "40",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.0300777106086",
+        "wall_s": "5.394137961"
+      },
+      "TS_monitor_steps": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          0.001
+        ],
+        [
+          2,
+          0.002
+        ],
+        [
+          3,
+          0.003
+        ]
+      ],
+      "SNES_invocations": [
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "0.341287"
+            ],
+            [
+              1,
+              "0.0106433"
+            ],
+            [
+              2,
+              "2.38363e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "0.3412865",
+            "0.3412875"
+          ],
+          "final_printed_norm_interval": [
+            "2.383625E-7",
+            "2.383635E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "63.4142"
+            ],
+            [
+              1,
+              "0.0257671"
+            ],
+            [
+              2,
+              "2.37488e-06"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "63.41415",
+            "63.41425"
+          ],
+          "final_printed_norm_interval": [
+            "0.000002374875",
+            "0.000002374885"
+          ],
+          "original_reason_target_conservative": "0.006341415",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "449.745"
+            ],
+            [
+              1,
+              "0.505658"
+            ],
+            [
+              2,
+              "2.77388e-05"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "449.7445",
+            "449.7455"
+          ],
+          "final_printed_norm_interval": [
+            "0.00002773875",
+            "0.00002773885"
+          ],
+          "original_reason_target_conservative": "0.04497445",
+          "strict_original_threshold_proved": true
+        },
+        {
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "monitor_records": [
+            [
+              0,
+              "27.6261"
+            ],
+            [
+              1,
+              "0.029823"
+            ],
+            [
+              2,
+              "6.10896e-07"
+            ]
+          ],
+          "initial_printed_norm_interval": [
+            "27.62605",
+            "27.62615"
+          ],
+          "final_printed_norm_interval": [
+            "6.108955E-7",
+            "6.108965E-7"
+          ],
+          "original_reason_target_conservative": "0.000001",
+          "strict_original_threshold_proved": true
+        }
+      ],
+      "linear_solves": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "7",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213737",
+          "estimated_residual": "2.5631947965633507e-05",
+          "true_residual": "2.5631947967347919e-05",
+          "true_relative": "7.5103721854268501e-05",
+          "target": "3.4128732018213741e-05",
+          "passed": "1",
+          "wall_s": "0.054630911"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "2",
+          "iterations": "5",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.010643325085912059",
+          "estimated_residual": "2.3802664390242654e-07",
+          "true_residual": "2.380266439032138e-07",
+          "true_relative": "2.2363936268213362e-05",
+          "target": "1.064332508591206e-06",
+          "passed": "1",
+          "wall_s": "0.025265910"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "3",
+          "iterations": "5",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "63.414232871088771",
+          "estimated_residual": "0.0061487779945131587",
+          "true_residual": "0.0061487779945130442",
+          "true_relative": "9.6962112701300818e-05",
+          "target": "0.0063414232871088771",
+          "passed": "1",
+          "wall_s": "0.025406812"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "4",
+          "iterations": "6",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.02576707001756149",
+          "estimated_residual": "2.3775447493431251e-06",
+          "true_residual": "2.3775447493167121e-06",
+          "true_relative": "9.2270667471943909e-05",
+          "target": "2.576707001756149e-06",
+          "passed": "1",
+          "wall_s": "0.032206864"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "5",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "449.74544744099325",
+          "estimated_residual": "0.026501426265812551",
+          "true_residual": "0.02650142626593693",
+          "true_relative": "5.892539083325335e-05",
+          "target": "0.044974544744099329",
+          "passed": "1",
+          "wall_s": "0.023625855"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "6",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.50565835721881713",
+          "estimated_residual": "1.7292395426102398e-05",
+          "true_residual": "1.7292395426054744e-05",
+          "true_relative": "3.4197784292867296e-05",
+          "target": "5.0565835721881714e-05",
+          "passed": "1",
+          "wall_s": "0.022664020"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "7",
+          "iterations": "4",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "27.626084325789414",
+          "estimated_residual": "0.0012513037446054991",
+          "true_residual": "0.0012513037446017451",
+          "true_relative": "4.529428527927977e-05",
+          "target": "0.0027626084325789416",
+          "passed": "1",
+          "wall_s": "0.022622470"
+        },
+        {
+          "composition": "multiplicative",
+          "solve": "8",
+          "iterations": "5",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.029823033398191236",
+          "estimated_residual": "5.9316259783741451e-07",
+          "true_residual": "5.9316259783861857e-07",
+          "true_relative": "1.9889411982974e-05",
+          "target": "2.9823033398191238e-06",
+          "passed": "1",
+          "wall_s": "0.025006836"
+        }
+      ],
+      "KSP_true_residual_to_original_target_max": 0.9696211270130082,
+      "complete_stage_MPI_rank_HWM": {
+        "stage": "complete",
+        "available": "1",
+        "min_rank_hwm_bytes": "144596992",
+        "max_rank_hwm_bytes": "148058112",
+        "sum_rank_hwm_bytes": "585949184"
+      },
+      "transfer": [
+        {
+          "coarse_dofs": "154",
+          "wall_s": "0.002092202",
+          "weight": "1"
+        }
+      ],
+      "transfer_remote": [],
+      "transfer_assembly": [],
+      "strict_hand_exact_support_passed": null,
+      "immutable_evidence": {
+        "source_unchanged": true,
+        "input_unchanged": true,
+        "cache_proofs_unchanged": true,
+        "executable_unchanged": true
+      },
+      "input_records": [
+        {
+          "path": "cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y30/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "geometry/y30/graph.txt",
+          "bytes": 3233,
+          "sha256": "f7b9e24ab76c330d71331c7ae99e9df9649c23b232284afbbc1cbbe5bf87e959"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/admission-c5-copy.json",
+          "bytes": 9731,
+          "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/manifest.json",
+          "bytes": 6391,
+          "sha256": "a1391c20a05491d7e75a57ebd1f6adb7031a1ae1fb4280e2d01228842058cbe7"
+        },
+        {
+          "path": "runs/ddconf-small-ts/stabmetric-prepare-001/topology.h5",
+          "bytes": 1487636,
+          "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+        }
+      ],
+      "raw": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/run.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/run.json",
+          "bytes": 49503,
+          "sha256": "ba5e010d27cf2c50f8e69c42617695208da1d43a6524029cdf3802daece20997"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/result.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/result.json",
+          "bytes": 81575,
+          "sha256": "b6abee4450527610ee4160956eaadaf39c1c3afb57eab8af6a7031019547ef53"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/solve.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/solve.log",
+          "bytes": 23536,
+          "sha256": "4190f51c547e2d5691ee058087d948151748611c513d1799f58d83ddd1d7a3a5"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/launch-evidence.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/launch-evidence.json",
+          "bytes": 53705,
+          "sha256": "c0d66badeb738a0d5c6d7d6cba253135d71b1f0377eea5ed7f8691a9e742e995"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/options.txt",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/options.txt",
+          "bytes": 3596,
+          "sha256": "15426b0d5ba596bbcbe228bb48a849051e6892a370ca0e1a70ef0ebcc8fd1fd8"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/petsc.log",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/petsc.log",
+          "bytes": 26205,
+          "sha256": "2709769e711c1d252a8cef4d7dbe8eb52964bbcad6da06e403f7f70a4a4e3f88"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/inputs.sha256",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/inputs.sha256",
+          "bytes": 3525,
+          "sha256": "0e3ed22b47c5f2aac9e6221187ab81d5628fd49a91f70103c5a3409554778591"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/command.json",
+          "relative_path": "runs/ddconf/small-ts-stabmetric-v1-p4-20261120/cache-centerline-steps3/command.json",
+          "bytes": 2783,
+          "sha256": "54d58ee31b703df558f7351bc944ebd0af671937a8bffdd948ba84c8e7fc7d04"
+        }
+      ]
+    }
+  ],
+  "native_terminal": {
+    "job_id": "2185581",
+    "state": "SUCCEEDED",
+    "exitCode": 0,
+    "jobExitCode": 0,
+    "startTime": "2026-11-19T21:25:04Z",
+    "endTime": "2026-11-19T21:27:09Z",
+    "actual_exec_nodes": "cn12162",
+    "exclusive": true,
+    "replicas": 4,
+    "nodes": "1",
+    "typed_affinity": [
+      "core[count=1]"
+    ],
+    "memory_mb_per_replica": 2048,
+    "observed_utc": "2026-11-19T21:28:08.800786+00:00",
+    "observation_file": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\ts6-stabmetric-v1-independent-001\\native-terminal-observation.json",
+      "bytes": 608950,
+      "sha256": "05c4c4c643724e612bdcf92dbde904a459caa2fdb3cf712a7ed2f74a67f50f02"
+    }
+  },
+  "controller_outputs": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-small-ts/stabmetric-validation-001/exodus-audit.json",
+      "relative_path": "runs/ddconf-small-ts/stabmetric-validation-001/exodus-audit.json",
+      "bytes": 78121,
+      "sha256": "e5e5672dff05fc0121066a217dd3d5864f0c90990159df09a71c4f9771ae4890"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-small-ts/stabmetric-validation-001/cache-audit.json",
+      "relative_path": "runs/ddconf-small-ts/stabmetric-validation-001/cache-audit.json",
+      "bytes": 79415,
+      "sha256": "fd58bdea3b370b025fce4eb9621b199894e32e7d10b66477f46dce9f2fc2ac00"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-small-ts/stabmetric-validation-001/transient-gate.json",
+      "relative_path": "runs/ddconf-small-ts/stabmetric-validation-001/transient-gate.json",
+      "bytes": 167421,
+      "sha256": "2ebb90549bee4b21329e7d5a91e6e55b1500d59ad9a3eccc96b9675a2517bdfa"
+    }
+  ],
+  "raw_evidence_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\ts6-stabmetric-v1-independent-001\\index.json",
+    "bytes": 88391,
+    "sha256": "9c27aafc2c74906b2bd36b7b10074796cfda6f53a3076e1c88fbdc2801a77559",
+    "files": 88,
+    "original_file_bytes": 2187291,
+    "current_recorded_fingerprint_checks": 89
+  },
+  "limits": [
+    "Validation role, tiny y30 only; no P128/P256, large PDE or scaling acceptance.",
+    "Three steps require four SNES invocations here; actual total is eight Newton updates/eight KSP solves per run, not four KSP.",
+    "TS CONVERGED_ITS is the explicit three-step endpoint; outer KSP CONVERGED_ITS was rejected.",
+    "Both hand runs retain 1291 snapped/unresolved vertices and max displacement about .032013cm. The approximate coarse preconditioner can pass fine-system residuals without exact geometric support.",
+    "Packaged y30 hand mesh is not a new coarse generation or point/edge causal ablation.",
+    "Complete-stage memory is MPI rank HWM min/max/sum, not individually archived final per-rank RSS or all-node snapshots.",
+    "Final solution norms are diagnostics, not complete physical-field equality.",
+    "No directional derivative/full physical J-RHS equality gate is established by this TS-only execution audit."
+  ],
+  "independent_script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-previews\\audit-ts6-stabmetric-v1.py",
+    "sha256": "c9611c295f097ab07481d85acdabe99d839c13fb4b875102cab59a9798c2d3d0"
+  }
+}

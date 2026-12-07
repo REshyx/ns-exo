@@ -1,0 +1,1186 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_external_runtime_hardware_probe_preparation",
+  "passed": true,
+  "scope": "Source/Python syntax, synthetic parser and collector fixtures, real local descendant cleanup, and read-only real APP plans. No worker, MPI, scheduler submission, actual hardware observation, ns_fem execution, PDE or performance gate.",
+  "source_commit": "ddf0815a8767a28e690b25843fd14b403e150a9f",
+  "sdk_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001",
+  "sdk_source": {
+    "source_commit": "ddf0815a8767a28e690b25843fd14b403e150a9f",
+    "files": [
+      {
+        "relative_path": "experiments/ddconf/runtime_probe.py",
+        "bytes": 14732,
+        "sha256": "39ad918a7a36070a641f9a5137401928eb79a1fda1eacdf5940a06e6ca02abbb"
+      },
+      {
+        "relative_path": "experiments/ddconf/runtime_probe_common.py",
+        "bytes": 19223,
+        "sha256": "9cd76b4b8b496c38ac045cf5e6ee70a13ccbb37e15f8dee2930a90f2df0a7c5e"
+      },
+      {
+        "relative_path": "experiments/ddconf/runtime_probe_worker.py",
+        "bytes": 6697,
+        "sha256": "5c8a4fcdfc5eda2c676db9aeee1a803086d27b41be6d340a4f0f2c39cdc2ece5"
+      },
+      {
+        "relative_path": "experiments/ddconf/runtime_probe_processes.py",
+        "bytes": 5230,
+        "sha256": "c8783666f3f634b9b59bcbeb78e7a5443a912518f4ee1ef994b083ca52bef391"
+      },
+      {
+        "relative_path": "verify/check-runtime-hardware-probe.py",
+        "bytes": 12280,
+        "sha256": "c031e0d3305e9bd39217d1d8bd5f722a4738660421a39d0ead4212ec38909d4a"
+      },
+      {
+        "relative_path": "doc/ddconf-runtime-hardware-probe.md",
+        "bytes": 4896,
+        "sha256": "ab1694800ed38b1183819f4ae2079bc5c8a6c950aa41560571a830956266b002"
+      }
+    ]
+  },
+  "remote_artifacts": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/source-index.json",
+      "relative_path": "source-index.json",
+      "bytes": 1188,
+      "sha256": "ddbc506057e9681e08d56d99ebbcf0b77af61ad05e25369cbf30fe55a2be6da1"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/receipt.json",
+      "relative_path": "preparation-001/receipt.json",
+      "bytes": 5226,
+      "sha256": "0c6cb14a3957c70a636396b99b7bd3ca27f76068a3b1ab8abb5cabdb2fdc43d4"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/check-0.log",
+      "relative_path": "preparation-001/check-0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/check-1.log",
+      "relative_path": "preparation-001/check-1.log",
+      "bytes": 62,
+      "sha256": "13d4e65d69b5c16042c8471d894a29532f641c2470bda083a87a054025fffae6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p4.json",
+      "relative_path": "preparation-001/plan-p4.json",
+      "bytes": 11626,
+      "sha256": "7274e05670eb687e0e8b771c614bc7531d31bbbe6923d16581308aaaf2a40206"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p128.json",
+      "relative_path": "preparation-001/plan-p128.json",
+      "bytes": 11636,
+      "sha256": "83c4bebe03c7458fed1b5a1452cca3616b05a819a7b0a4adfe3a6d9b86077a43"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p256.json",
+      "relative_path": "preparation-001/plan-p256.json",
+      "bytes": 11636,
+      "sha256": "590204252a6498de89dc9c35da940913de6db0e07a3cd37319fcf2cf3bd6f6da"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p4.stderr",
+      "relative_path": "preparation-001/plan-p4.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p128.stderr",
+      "relative_path": "preparation-001/plan-p128.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p256.stderr",
+      "relative_path": "preparation-001/plan-p256.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/fixtures-login-001/result.json",
+      "relative_path": "fixtures-login-001/result.json",
+      "bytes": 4987,
+      "sha256": "04d7bf8bbfb0842fc2eedd7eea52db3440d3ba3579d2bc206c6b8de3a18cabbf"
+    }
+  ],
+  "preparation": {
+    "schema_version": 1,
+    "kind": "ns_exo_external_runtime_probe_preparation",
+    "passed": true,
+    "source_commit": "ddf0815a8767a28e690b25843fd14b403e150a9f",
+    "scope": "Login-node Python syntax, synthetic fixtures, local descendant cleanup and read-only real APP plans only. Worker not run; no MPI, scheduler submission or hardware/PDE qualification.",
+    "commands": [
+      {
+        "command": [
+          "/usr/bin/python3.9",
+          "-m",
+          "py_compile",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe.py",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_common.py",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_worker.py",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_processes.py"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/usr/bin/python3.9",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/verify/check-runtime-hardware-probe.py",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/fixtures-login-001"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/usr/bin/python3.9",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe.py",
+          "plan",
+          "--project",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001",
+          "--ranks",
+          "4",
+          "--nodes",
+          "1",
+          "--profile",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+          "--profile-sha256",
+          "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+          "--loader-review",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+          "--loader-review-sha256",
+          "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d",
+          "--observation-only",
+          "--timeout",
+          "90",
+          "--ucx-tls",
+          "tcp,sm,self"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/usr/bin/python3.9",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe.py",
+          "plan",
+          "--project",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p128-observe-001",
+          "--ranks",
+          "128",
+          "--nodes",
+          "1",
+          "--profile",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+          "--profile-sha256",
+          "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+          "--loader-review",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+          "--loader-review-sha256",
+          "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d",
+          "--observation-only",
+          "--timeout",
+          "90",
+          "--ucx-tls",
+          "tcp,sm,self"
+        ],
+        "exit_code": 0
+      },
+      {
+        "command": [
+          "/usr/bin/python3.9",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe.py",
+          "plan",
+          "--project",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p256-observe-001",
+          "--ranks",
+          "256",
+          "--nodes",
+          "2",
+          "--profile",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+          "--profile-sha256",
+          "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+          "--loader-review",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+          "--loader-review-sha256",
+          "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d",
+          "--observation-only",
+          "--timeout",
+          "90",
+          "--ucx-tls",
+          "tcp,sm,self"
+        ],
+        "exit_code": 0
+      }
+    ],
+    "source_after_matches": true
+  },
+  "fixture_results": {
+    "windows": {
+      "fingerprint": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-fixtures-windows-004\\result.json",
+        "bytes": 3754,
+        "sha256": "8070e5b305a1eab3fdacb54376820b4c3d35b3c1ca70c3de502017086b5a3e27"
+      },
+      "count": 47,
+      "checks": [
+        {
+          "name": "complete-1-ranks-1-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-4-ranks-1-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-4-ranks-2-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-8-ranks-2-hosts",
+          "passed": true
+        },
+        {
+          "name": "missing-rank",
+          "passed": true
+        },
+        {
+          "name": "duplicate-rank",
+          "passed": true
+        },
+        {
+          "name": "unknown-local-rank",
+          "passed": true
+        },
+        {
+          "name": "duplicate-local-rank",
+          "passed": true
+        },
+        {
+          "name": "forged-normalized-class",
+          "passed": true
+        },
+        {
+          "name": "missing-part",
+          "passed": true
+        },
+        {
+          "name": "coherent-mixed-cpu-class",
+          "passed": true
+        },
+        {
+          "name": "mixed-observation-does-not-qualify-homogeneous",
+          "passed": true
+        },
+        {
+          "name": "wrong-expected-class",
+          "passed": true
+        },
+        {
+          "name": "affinity-changed",
+          "passed": true
+        },
+        {
+          "name": "duplicate-bound-cpu",
+          "passed": true
+        },
+        {
+          "name": "duplicate-physical-core",
+          "passed": true
+        },
+        {
+          "name": "missing-physical-topology",
+          "passed": true
+        },
+        {
+          "name": "outside-cpuset",
+          "passed": true
+        },
+        {
+          "name": "unknown-cpuset",
+          "passed": true
+        },
+        {
+          "name": "worker-transport-drift",
+          "passed": true
+        },
+        {
+          "name": "launcher-transport-drift",
+          "passed": true
+        },
+        {
+          "name": "profile-drift",
+          "passed": true
+        },
+        {
+          "name": "worker-source-drift",
+          "passed": true
+        },
+        {
+          "name": "config-drift",
+          "passed": true
+        },
+        {
+          "name": "wrong-allocation",
+          "passed": true
+        },
+        {
+          "name": "worker-outside-job-cgroup",
+          "passed": true
+        },
+        {
+          "name": "original-job-containment-unproven",
+          "passed": true
+        },
+        {
+          "name": "missing-host-witness",
+          "passed": true
+        },
+        {
+          "name": "duplicate-host-witness",
+          "passed": true
+        },
+        {
+          "name": "foreign-host-witness",
+          "passed": true
+        },
+        {
+          "name": "nonleader-host-witness",
+          "passed": true
+        },
+        {
+          "name": "KML-content-drift",
+          "passed": true
+        },
+        {
+          "name": "KML-path-drift",
+          "passed": true
+        },
+        {
+          "name": "missing-library",
+          "passed": true
+        },
+        {
+          "name": "app-binary-drift",
+          "passed": true
+        },
+        {
+          "name": "PETSc-ldd-path-drift",
+          "passed": true
+        },
+        {
+          "name": "launcher-failed",
+          "passed": true
+        },
+        {
+          "name": "nonzero-launcher-exit",
+          "passed": true
+        },
+        {
+          "name": "original-binding-failed",
+          "passed": true
+        },
+        {
+          "name": "launcher-rank-missing",
+          "passed": true
+        },
+        {
+          "name": "host-count-mismatch",
+          "passed": true
+        },
+        {
+          "name": "cpu-not-present",
+          "passed": true
+        },
+        {
+          "name": "duplicate-processor",
+          "passed": true
+        },
+        {
+          "name": "missing-cpu-field",
+          "passed": true
+        },
+        {
+          "name": "oversized-cpuinfo",
+          "passed": true
+        },
+        {
+          "name": "missing-or-conflicting-local-rank-env",
+          "passed": true
+        },
+        {
+          "name": "missing-or-conflicting-local-rank-env",
+          "passed": true
+        }
+      ],
+      "owned_cleanup": {
+        "executed": false,
+        "reason": "requires Linux /proc"
+      }
+    },
+    "wsl": {
+      "fingerprint": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-fixtures-wsl-004\\result.json",
+        "bytes": 4985,
+        "sha256": "7f5894c24132adb35f944a36ae42cb6315b1bfa4fe75920f26a38f7bb55015da"
+      },
+      "count": 48,
+      "checks": [
+        {
+          "name": "complete-1-ranks-1-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-4-ranks-1-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-4-ranks-2-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-8-ranks-2-hosts",
+          "passed": true
+        },
+        {
+          "name": "missing-rank",
+          "passed": true
+        },
+        {
+          "name": "duplicate-rank",
+          "passed": true
+        },
+        {
+          "name": "unknown-local-rank",
+          "passed": true
+        },
+        {
+          "name": "duplicate-local-rank",
+          "passed": true
+        },
+        {
+          "name": "forged-normalized-class",
+          "passed": true
+        },
+        {
+          "name": "missing-part",
+          "passed": true
+        },
+        {
+          "name": "coherent-mixed-cpu-class",
+          "passed": true
+        },
+        {
+          "name": "mixed-observation-does-not-qualify-homogeneous",
+          "passed": true
+        },
+        {
+          "name": "wrong-expected-class",
+          "passed": true
+        },
+        {
+          "name": "affinity-changed",
+          "passed": true
+        },
+        {
+          "name": "duplicate-bound-cpu",
+          "passed": true
+        },
+        {
+          "name": "duplicate-physical-core",
+          "passed": true
+        },
+        {
+          "name": "missing-physical-topology",
+          "passed": true
+        },
+        {
+          "name": "outside-cpuset",
+          "passed": true
+        },
+        {
+          "name": "unknown-cpuset",
+          "passed": true
+        },
+        {
+          "name": "worker-transport-drift",
+          "passed": true
+        },
+        {
+          "name": "launcher-transport-drift",
+          "passed": true
+        },
+        {
+          "name": "profile-drift",
+          "passed": true
+        },
+        {
+          "name": "worker-source-drift",
+          "passed": true
+        },
+        {
+          "name": "config-drift",
+          "passed": true
+        },
+        {
+          "name": "wrong-allocation",
+          "passed": true
+        },
+        {
+          "name": "worker-outside-job-cgroup",
+          "passed": true
+        },
+        {
+          "name": "original-job-containment-unproven",
+          "passed": true
+        },
+        {
+          "name": "missing-host-witness",
+          "passed": true
+        },
+        {
+          "name": "duplicate-host-witness",
+          "passed": true
+        },
+        {
+          "name": "foreign-host-witness",
+          "passed": true
+        },
+        {
+          "name": "nonleader-host-witness",
+          "passed": true
+        },
+        {
+          "name": "KML-content-drift",
+          "passed": true
+        },
+        {
+          "name": "KML-path-drift",
+          "passed": true
+        },
+        {
+          "name": "missing-library",
+          "passed": true
+        },
+        {
+          "name": "app-binary-drift",
+          "passed": true
+        },
+        {
+          "name": "PETSc-ldd-path-drift",
+          "passed": true
+        },
+        {
+          "name": "launcher-failed",
+          "passed": true
+        },
+        {
+          "name": "nonzero-launcher-exit",
+          "passed": true
+        },
+        {
+          "name": "original-binding-failed",
+          "passed": true
+        },
+        {
+          "name": "launcher-rank-missing",
+          "passed": true
+        },
+        {
+          "name": "host-count-mismatch",
+          "passed": true
+        },
+        {
+          "name": "cpu-not-present",
+          "passed": true
+        },
+        {
+          "name": "duplicate-processor",
+          "passed": true
+        },
+        {
+          "name": "missing-cpu-field",
+          "passed": true
+        },
+        {
+          "name": "oversized-cpuinfo",
+          "passed": true
+        },
+        {
+          "name": "missing-or-conflicting-local-rank-env",
+          "passed": true
+        },
+        {
+          "name": "missing-or-conflicting-local-rank-env",
+          "passed": true
+        },
+        {
+          "name": "nested-new-session-owned-descendants-cleaned",
+          "passed": true
+        }
+      ],
+      "owned_cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [
+          {
+            "pid": 14154,
+            "ppid": 14153,
+            "session": 14154,
+            "start_ticks": 12690183,
+            "state": "S",
+            "depth": 0
+          },
+          {
+            "pid": 14155,
+            "ppid": 14154,
+            "session": 14155,
+            "start_ticks": 12690185,
+            "state": "S",
+            "depth": 1
+          }
+        ],
+        "signals": [
+          {
+            "pid": 14155,
+            "start_ticks": 12690185,
+            "signal": 15
+          },
+          {
+            "pid": 14154,
+            "start_ticks": 12690183,
+            "signal": 15
+          }
+        ],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 14154,
+            "ppid": 14153,
+            "session": 14154,
+            "start_ticks": 12690183,
+            "state": "R",
+            "depth": 0
+          },
+          {
+            "pid": 14155,
+            "ppid": 14154,
+            "session": 14155,
+            "start_ticks": 12690185,
+            "state": "R",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false,
+        "executed": true
+      }
+    },
+    "szcs_login": {
+      "fingerprint": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk-preparation-001\\fixtures-login-001\\result.json",
+        "bytes": 4987,
+        "sha256": "04d7bf8bbfb0842fc2eedd7eea52db3440d3ba3579d2bc206c6b8de3a18cabbf"
+      },
+      "count": 48,
+      "checks": [
+        {
+          "name": "complete-1-ranks-1-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-4-ranks-1-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-4-ranks-2-hosts",
+          "passed": true
+        },
+        {
+          "name": "complete-8-ranks-2-hosts",
+          "passed": true
+        },
+        {
+          "name": "missing-rank",
+          "passed": true
+        },
+        {
+          "name": "duplicate-rank",
+          "passed": true
+        },
+        {
+          "name": "unknown-local-rank",
+          "passed": true
+        },
+        {
+          "name": "duplicate-local-rank",
+          "passed": true
+        },
+        {
+          "name": "forged-normalized-class",
+          "passed": true
+        },
+        {
+          "name": "missing-part",
+          "passed": true
+        },
+        {
+          "name": "coherent-mixed-cpu-class",
+          "passed": true
+        },
+        {
+          "name": "mixed-observation-does-not-qualify-homogeneous",
+          "passed": true
+        },
+        {
+          "name": "wrong-expected-class",
+          "passed": true
+        },
+        {
+          "name": "affinity-changed",
+          "passed": true
+        },
+        {
+          "name": "duplicate-bound-cpu",
+          "passed": true
+        },
+        {
+          "name": "duplicate-physical-core",
+          "passed": true
+        },
+        {
+          "name": "missing-physical-topology",
+          "passed": true
+        },
+        {
+          "name": "outside-cpuset",
+          "passed": true
+        },
+        {
+          "name": "unknown-cpuset",
+          "passed": true
+        },
+        {
+          "name": "worker-transport-drift",
+          "passed": true
+        },
+        {
+          "name": "launcher-transport-drift",
+          "passed": true
+        },
+        {
+          "name": "profile-drift",
+          "passed": true
+        },
+        {
+          "name": "worker-source-drift",
+          "passed": true
+        },
+        {
+          "name": "config-drift",
+          "passed": true
+        },
+        {
+          "name": "wrong-allocation",
+          "passed": true
+        },
+        {
+          "name": "worker-outside-job-cgroup",
+          "passed": true
+        },
+        {
+          "name": "original-job-containment-unproven",
+          "passed": true
+        },
+        {
+          "name": "missing-host-witness",
+          "passed": true
+        },
+        {
+          "name": "duplicate-host-witness",
+          "passed": true
+        },
+        {
+          "name": "foreign-host-witness",
+          "passed": true
+        },
+        {
+          "name": "nonleader-host-witness",
+          "passed": true
+        },
+        {
+          "name": "KML-content-drift",
+          "passed": true
+        },
+        {
+          "name": "KML-path-drift",
+          "passed": true
+        },
+        {
+          "name": "missing-library",
+          "passed": true
+        },
+        {
+          "name": "app-binary-drift",
+          "passed": true
+        },
+        {
+          "name": "PETSc-ldd-path-drift",
+          "passed": true
+        },
+        {
+          "name": "launcher-failed",
+          "passed": true
+        },
+        {
+          "name": "nonzero-launcher-exit",
+          "passed": true
+        },
+        {
+          "name": "original-binding-failed",
+          "passed": true
+        },
+        {
+          "name": "launcher-rank-missing",
+          "passed": true
+        },
+        {
+          "name": "host-count-mismatch",
+          "passed": true
+        },
+        {
+          "name": "cpu-not-present",
+          "passed": true
+        },
+        {
+          "name": "duplicate-processor",
+          "passed": true
+        },
+        {
+          "name": "missing-cpu-field",
+          "passed": true
+        },
+        {
+          "name": "oversized-cpuinfo",
+          "passed": true
+        },
+        {
+          "name": "missing-or-conflicting-local-rank-env",
+          "passed": true
+        },
+        {
+          "name": "missing-or-conflicting-local-rank-env",
+          "passed": true
+        },
+        {
+          "name": "nested-new-session-owned-descendants-cleaned",
+          "passed": true
+        }
+      ],
+      "owned_cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [
+          {
+            "pid": 10547,
+            "ppid": 10503,
+            "session": 10547,
+            "start_ticks": 164021910,
+            "state": "S",
+            "depth": 0
+          },
+          {
+            "pid": 10548,
+            "ppid": 10547,
+            "session": 10548,
+            "start_ticks": 164021915,
+            "state": "S",
+            "depth": 1
+          }
+        ],
+        "signals": [
+          {
+            "pid": 10548,
+            "start_ticks": 164021915,
+            "signal": 15
+          },
+          {
+            "pid": 10547,
+            "start_ticks": 164021910,
+            "signal": 15
+          }
+        ],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 10547,
+            "ppid": 10503,
+            "session": 10547,
+            "start_ticks": 164021910,
+            "state": "R",
+            "depth": 0
+          },
+          {
+            "pid": 10548,
+            "ppid": 1,
+            "session": 10548,
+            "start_ticks": 164021915,
+            "state": "Z",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false,
+        "executed": true
+      }
+    }
+  },
+  "real_cli_plans": {
+    "4": {
+      "passed": true,
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p4.json",
+        "relative_path": "preparation-001/plan-p4.json",
+        "bytes": 11626,
+        "sha256": "7274e05670eb687e0e8b771c614bc7531d31bbbe6923d16581308aaaf2a40206"
+      },
+      "ranks": 4,
+      "nodes": 1,
+      "expected_ranks_per_host": 4,
+      "future_output": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001",
+      "command": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+        "szcs",
+        "4",
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_worker.py",
+        "--config",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/config.json",
+        "--config-sha256",
+        "{CONFIG_SHA256}"
+      ],
+      "environment_overrides": {
+        "DDCONF_EXPECT_NODES": "1",
+        "DDCONF_RUNTIME_AUDIT_SECONDS": "2",
+        "DDCONF_RUN_DIR": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch",
+        "DDCONF_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NS_EXO_PLATFORM_ENV": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "UCX_TLS": "tcp,sm,self"
+      },
+      "timeout_seconds": 90,
+      "per_host_kml_hash_bytes": 138383392,
+      "observation_only": true,
+      "expected_cpu_class": null
+    },
+    "128": {
+      "passed": true,
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p128.json",
+        "relative_path": "preparation-001/plan-p128.json",
+        "bytes": 11636,
+        "sha256": "83c4bebe03c7458fed1b5a1452cca3616b05a819a7b0a4adfe3a6d9b86077a43"
+      },
+      "ranks": 128,
+      "nodes": 1,
+      "expected_ranks_per_host": 128,
+      "future_output": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p128-observe-001",
+      "command": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+        "szcs",
+        "128",
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_worker.py",
+        "--config",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p128-observe-001/config.json",
+        "--config-sha256",
+        "{CONFIG_SHA256}"
+      ],
+      "environment_overrides": {
+        "DDCONF_EXPECT_NODES": "1",
+        "DDCONF_RUNTIME_AUDIT_SECONDS": "2",
+        "DDCONF_RUN_DIR": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p128-observe-001/launch",
+        "DDCONF_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NS_EXO_PLATFORM_ENV": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "UCX_TLS": "tcp,sm,self"
+      },
+      "timeout_seconds": 90,
+      "per_host_kml_hash_bytes": 138383392,
+      "observation_only": true,
+      "expected_cpu_class": null
+    },
+    "256": {
+      "passed": true,
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/preparation-001/plan-p256.json",
+        "relative_path": "preparation-001/plan-p256.json",
+        "bytes": 11636,
+        "sha256": "590204252a6498de89dc9c35da940913de6db0e07a3cd37319fcf2cf3bd6f6da"
+      },
+      "ranks": 256,
+      "nodes": 2,
+      "expected_ranks_per_host": 128,
+      "future_output": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p256-observe-001",
+      "command": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+        "szcs",
+        "256",
+        "/usr/bin/python3.9",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_worker.py",
+        "--config",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p256-observe-001/config.json",
+        "--config-sha256",
+        "{CONFIG_SHA256}"
+      ],
+      "environment_overrides": {
+        "DDCONF_EXPECT_NODES": "2",
+        "DDCONF_RUNTIME_AUDIT_SECONDS": "2",
+        "DDCONF_RUN_DIR": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p256-observe-001/launch",
+        "DDCONF_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NS_EXO_PLATFORM_ENV": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "UCX_TLS": "tcp,sm,self"
+      },
+      "timeout_seconds": 90,
+      "per_host_kml_hash_bytes": 138383392,
+      "observation_only": true,
+      "expected_cpu_class": null
+    }
+  },
+  "shared_input_identities": {
+    "app_executable": {
+      "bytes": 577856,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/ns_fem",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/ns_fem",
+      "sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b"
+    },
+    "build_receipt": {
+      "bytes": 20815,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/build/ddconf-build.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/build/ddconf-build.json",
+      "sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+    },
+    "loader_review": {
+      "bytes": 8414,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+      "sha256": "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d"
+    },
+    "profile": {
+      "bytes": 3602,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    "worker_python": {
+      "bytes": 67624,
+      "path": "/usr/bin/python3.9",
+      "resolved_path": "/usr/bin/python3.9",
+      "sha256": "41ed40932add50d0a953bbe92ba15a9e60a2ee476ce68cfd4798cf814647c383"
+    }
+  },
+  "shared_source_identities": {
+    "app/dawn-env.sh": {
+      "bytes": 1751,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/dawn-env.sh",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/dawn-env.sh",
+      "sha256": "215a2294b3f21d5d7b833b725a782f455242ab085a857626eda2cf80113ac885"
+    },
+    "app/experiments/ddconf/platforms/launch.py": {
+      "bytes": 15457,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.py",
+      "sha256": "f4d8daf025619fa14735cf50fdd499023c003ec5dbe640698931a018074bad4b"
+    },
+    "app/experiments/ddconf/platforms/launch.sh": {
+      "bytes": 1452,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+      "sha256": "5616b2a2b8e88f493746d83d7075f742ece180b599e4280af9e82fdb0d17e491"
+    },
+    "app/experiments/ddconf/platforms/rank_wrapper.py": {
+      "bytes": 5360,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/rank_wrapper.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/rank_wrapper.py",
+      "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+    },
+    "app/experiments/ddconf/platforms/runtime_affinity.py": {
+      "bytes": 1844,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/runtime_affinity.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/runtime_affinity.py",
+      "sha256": "36af46bcc6673060119045de632130dc6cfd580df163efab7953ba5e35303fd4"
+    },
+    "app/experiments/ddconf/platforms/transport_env.py": {
+      "bytes": 3068,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/transport_env.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/platforms/transport_env.py",
+      "sha256": "69066c17ac9ccc231d5d4fe03cc76848eab482ab264190bf6f11319d5af08bda"
+    },
+    "runtime_probe.py": {
+      "bytes": 14732,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe.py",
+      "sha256": "39ad918a7a36070a641f9a5137401928eb79a1fda1eacdf5940a06e6ca02abbb"
+    },
+    "runtime_probe_common.py": {
+      "bytes": 19223,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_common.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_common.py",
+      "sha256": "9cd76b4b8b496c38ac045cf5e6ee70a13ccbb37e15f8dee2930a90f2df0a7c5e"
+    },
+    "runtime_probe_processes.py": {
+      "bytes": 5230,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_processes.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_processes.py",
+      "sha256": "c8783666f3f634b9b59bcbeb78e7a5443a912518f4ee1ef994b083ca52bef391"
+    },
+    "runtime_probe_worker.py": {
+      "bytes": 6697,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_worker.py",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-001/experiments/ddconf/runtime_probe_worker.py",
+      "sha256": "5c8a4fcdfc5eda2c676db9aeee1a803086d27b41be6d340a4f0f2c39cdc2ece5"
+    }
+  },
+  "runtime_states": {
+    "worker_execution": "not_run",
+    "hardware_observed": "not_tested",
+    "runtime_libraries_match": "not_tested_on_compute",
+    "homogeneous_hardware": "not_tested",
+    "hardware_qualification_passed": false
+  },
+  "limitations": [
+    "The frozen APP launcher records Python, so its actual_libpetsc.exists=false is expected. This does not grant a solver dependency gate.",
+    "The per-host witness hashes only the seven KML contents, checks ns_fem and source/profile identities, and checks the PETSc ldd path. It is not ns_fem dladdr or a replacement for the production PETSc content gate.",
+    "A non-MPI Python drun step observes rank assignment, binding and environment; it does not test TCP message correctness or throughput.",
+    "Observation-only mixed CPU results cannot qualify homogeneous hardware. Strict mode requires a separately reviewed, predeclared CPU class.",
+    "OwnedProcesses confirms observed local descendant cleanup; independent remote process exit is not invented."
+  ],
+  "checks": {
+    "source_index_matches_published_code_and_git_checkout": true,
+    "python_syntax_passed": true,
+    "windows47_wsl48_szcs_login48_passed": true,
+    "real_p4_p128_p256_plans_passed_without_creating_future_outputs": true,
+    "app_source_and_inputs_equal_across_three_plans": true,
+    "sdk_source_after_equal": true,
+    "no_active_app_or_sdk_modified": true,
+    "no_worker_mpi_or_scheduler_submission": true
+  }
+}

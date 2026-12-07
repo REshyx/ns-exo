@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stream_v9_integration_build_check",
+  "passed": true,
+  "scope": "Fresh platform builds and numerical source identity only; not a new E0 or large FEM/PDE execution",
+  "builds": {
+    "szcs_frozen_v9": {
+      "source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+      "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+      "executable": {
+        "path": "ns_fem",
+        "sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+        "bytes": 578200
+      },
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "receipt": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-v9-evidence\\ddconf-large-stream-v9-20261120\\ns-exo\\build\\ddconf-build.json",
+        "bytes": 20812,
+        "sha256": "94e581eb0090e5f66226a2914b4ccbd1f69462895428e6bbb370de67053c094d"
+      }
+    },
+    "dawn_canonical": {
+      "source_commit": "8b1f573cf92704063a94f74290670d4c353f1996",
+      "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+      "executable": {
+        "path": "ns_fem",
+        "sha256": "8863c9aaa4578ac64681284f10856fae658a8dabb4e901ddef0c162c00992920",
+        "bytes": 642784
+      },
+      "actual_libpetsc": {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025",
+        "resolved_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo/baseline/petsc/arch-linux-c-release-plex/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "664904d19e7732bbcf81ec0a10fc1ecc8c9ef7ca6fd4165b70e19be76a0e6f31",
+        "bytes": 38905248,
+        "source": "ldd"
+      },
+      "receipt": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-v9-evidence\\dawn-integration-8b1f573-build.json",
+        "bytes": 21565,
+        "sha256": "4109775c4a63cb127ba262a18e51c8f7f47ac3c5932419e6461dd10fca8c0bfd"
+      }
+    }
+  },
+  "same_numerical_sources": true,
+  "different_source_commits_explanation": "Dawn canonical also includes subsequent evidence and independent auditing changes. SZ v9 remains frozen at its original source commit; the application numerical source collection is identical.",
+  "limitations": [
+    "The different platform binaries and PETSc libraries are recorded separately. No cross-platform timing or fresh numerical comparison is inferred.",
+    "The immutable running v9 source and A37/B61 utilities have not been changed."
+  ]
+}

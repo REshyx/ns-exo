@@ -1,0 +1,84 @@
+{
+  "kind": "ns_exo_cycle_SELF_operator_binding_failure_before_PDE",
+  "job_id": "23296039",
+  "native_status": "FAILED",
+  "native_exit_code": "1:0",
+  "host": "g09r3n07",
+  "controller_source": "0613720c5bdd8c215304bfbfed4a1418d72d4427",
+  "numerical_APP_source": "b97bc195cd7c373002c32a90a37abbbcd36b1902",
+  "numerical_inventory_sha256": "0bf7f3543bc6501ad23fea3eb6269c735ecad8fbec73facd5d96decbceda17dd",
+  "actual_unit_world_size": 1,
+  "unit_exit_code": 60,
+  "unit_elapsed_seconds": 0.10878698993474245,
+  "controller_elapsed_seconds": 2.60283469222486,
+  "first_error": "PCSetOperators: Cannot change local size of Amat after use old sizes4/4 new sizes-1/-1",
+  "first_error_stack": [
+    "PCSetOperators",
+    "BenchmarkCycleSetUp",
+    "PCSetUp_Shell",
+    "PCSetUp",
+    "KSPSetUp",
+    "SELF Check"
+  ],
+  "actual_public_PDE_invocations": 0,
+  "actual_new_cycle_apply_invocations": 0,
+  "reference_native_ASM_basis_calls": "Four completed calls inferred from the reached source control flow before Attach; no independent action-counter receipt or B values were output before failure. Do not relabel all PCApply calls as zero or reconstruct missing B.",
+  "not_executed": [
+    "ras1",
+    "ras2",
+    "hand-add",
+    "hand-pre",
+    "hand-full",
+    "cl-add",
+    "cl-pre",
+    "cl-full"
+  ],
+  "scope": "Fixture setup failed before composition/PDE; not a numerical convergence failure or a successful cycle gate.",
+  "cause": "The fixture bound J to the original PC to measure B, replaced the PC with a fresh Shell, then called KSPSetUp without binding the same J/P to the new PC. KSPSetPC does not transfer old operators. Production BenchFrozenSystem already sets operators after Attach.",
+  "minimal_new_fixture_fix": "287745a06e99cf214f0e80ddb32bfc0f04911a65: explicitly disable automatic DM computes, bind identical J/P after Attach, and witness actual operator flags/size/public IDs before and after setup. Core/FEM numerical source inventory unchanged; original thresholds and allocation budget unchanged.",
+  "original_native": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-cycle-controls-20261120/attempt-001/monitor-001/native-001.stdout",
+    "bytes": 1519,
+    "sha256": "88d12c561874a4a2fc98bcef864b0fce0d874ebe10993e5e0ea228ada5765c2d"
+  },
+  "original_controller": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-cycle-controls-20261120/attempt-001/ns-exo/runs/ddconf/e7-cycle-y30-p4-001/execution/result.json",
+    "bytes": 82122,
+    "sha256": "6fd1672333d1ec9ed667e9762d835964e2b9175decfb9d8100bd4be7ff557bde"
+  },
+  "original_unit_execution": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-cycle-controls-20261120/attempt-001/ns-exo/runs/ddconf/e7-cycle-y30-p4-001/execution/action-unit-execution.json",
+    "bytes": 1523,
+    "sha256": "2139dd6ec1e2838008a3d8528dc962093d5e5da800423f3cfa274a4f4b5c2415"
+  },
+  "original_unit_stdout": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-cycle-controls-20261120/attempt-001/ns-exo/runs/ddconf/e7-cycle-y30-p4-001/execution/action-unit.stdout",
+    "bytes": 122,
+    "sha256": "6a951a4d1fc9d7cd60425e7360296f6c58b957e69112fcec0743a1902e9b54fd"
+  },
+  "original_unit_stderr": {
+    "remote_path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-cycle-controls-20261120/attempt-001/ns-exo/runs/ddconf/e7-cycle-y30-p4-001/execution/action-unit.stderr",
+    "bytes": 4058,
+    "sha256": "c1d5ea1bcd84c58503494b6f11fcf955d15ca1a66846b6b93c26241839c2a6f6"
+  },
+  "installed_source_observation": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-001\\ksp-api-source-001.stdout",
+    "bytes": 3196,
+    "sha256": "3a74a1b876f1daa627f205d5d326930e293fcfacf2926f6edbbe19163d6b7f31"
+  },
+  "source_observation_scope": "Current installed source with hashes/line numbers; not immutable historical lib6649 source inventory",
+  "archive": {
+    "local_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-001\\closed-originals-001",
+    "proof_resolution_index": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\cycle-dawn-001\\closed-originals-001\\proof-resolution-index-windows.json",
+    "files_verified": 117,
+    "bytes_verified": 2921482,
+    "all_original_SHA256_verified": true
+  },
+  "qualification": {
+    "cycle": false,
+    "PDE": false,
+    "performance": false
+  },
+  "new_native_queries_during_archive": 0,
+  "old_failed_tuple_unchanged": true
+}

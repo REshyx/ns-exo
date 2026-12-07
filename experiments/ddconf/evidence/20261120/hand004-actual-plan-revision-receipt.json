@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_actual_protocol_retry_plan_revision_receipt",
+  "passed": true,
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-001/source-index.json",
+    "bytes": 1509,
+    "sha256": "d5e847ecdc5372d7c6fbc440c9dc97753365af74f720d4b9016f67c1123513e0"
+  },
+  "controls": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-001/controls.json",
+    "bytes": 2606,
+    "sha256": "aa3db2ec1fc1227fea51afa4a3a7a6180569022797c1cdd432a9925dd5f475f8"
+  },
+  "argv": [
+    "/usr/bin/python3.9",
+    "-B",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-protocol-retry-sdk-20261120/sdk-001/experiments/ddconf/numerics/large_protocol_retry_plan.py",
+    "--parent-plan",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-audit-plan.json",
+    "--parent-plan-sha256",
+    "118ae6ac1c39cbe6fd20c75b6aedddc3ef47984e19c94a17d252527ce56f8d22",
+    "--failed-execution",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/solver-execution.json",
+    "--failed-execution-sha256",
+    "1ebc038734ee29fc975bdacd62ff7712be1b6d7e5c2597d34f363bd06e5fb7cb",
+    "--failed-terminal",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-001/independent-observation-001/native-001.stdout",
+    "--failed-terminal-sha256",
+    "e19d0832fe1e4b7670f042926f3870184e11b05b22f64d9b13b833d608029540",
+    "--failed-final",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-001/independent-observation-001/linear-final-001.json",
+    "--failed-final-sha256",
+    "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c",
+    "--source-index",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/source-index.json",
+    "--source-index-sha256",
+    "a5976a0d005538be7360ca2878fac611c9a5c0380639e30ef0eac248ce8e9bd1",
+    "--publication",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-002/publication.json",
+    "--publication-sha256",
+    "fc23567c3c151e942caf9519f8c21c0e7974ff142fb95908000fe3cc0419060c",
+    "--output",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand004-001/final-audit-plan.json"
+  ],
+  "returncode": 0,
+  "plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand004-001/final-audit-plan.json",
+    "bytes": 39693,
+    "sha256": "7226fb7f8a082171d7e116aadd22f6f239f1ebd70f2f74989b4bbbe68d9db2e3"
+  },
+  "rows": 25,
+  "original24_and_all_original_fields_unchanged": true,
+  "original_plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-audit-plan.json",
+    "bytes": 34886,
+    "sha256": "118ae6ac1c39cbe6fd20c75b6aedddc3ef47984e19c94a17d252527ce56f8d22"
+  },
+  "failed_original_native_state": "FAILED",
+  "failed_original_main_attempted": false,
+  "new_sdk_metadata_accepts_hand004_request": true,
+  "retry_prepared": false,
+  "retry_executed": false,
+  "retry_PDE_passed": null,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0,
+  "app_clean": true
+}

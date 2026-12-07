@@ -1,0 +1,10 @@
+# Branch case: steady inlet, multiplier -5 (mean inlet speed 5 cm/s on a unit profile).
+# u_inlet(t) = exo_profile * inlet_scale * scale(t); negative = inflow along the stored normal.
+# The supplied BoundaryRadialValueNormal is a unit normal here (|n| up to 1.0000 on the inlet
+# nodes), unlike the tumour export, so the multiplier is a speed in cm/s.  Geometric inlet
+# area 10.109773 cm^2 (equivalent diameter 3.59 cm) gives Q ~= 50.5 mL/s at 5 cm/s and
+# Re ~= 600 with -nu 0.03, kept laminar so the coarse space rather than nonlinear
+# breakdown decides the comparison.
+
+0.0	-5.0
+1.0	-5.0

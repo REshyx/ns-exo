@@ -1,0 +1,1000 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_small_ts_cost_observations",
+  "scope": "six_existing_controlled_y30_transients_and_source_review",
+  "observations_complete": true,
+  "new_solver_executions": 0,
+  "parent_job_id": "2183685",
+  "parent_gate": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\run\\transient-gate.json",
+    "bytes": 163102,
+    "sha256": "19cddd7df562a47e5425d1aad33ba3e07679785f58943dcf24e0541b337fa645"
+  },
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\hash-index.json",
+    "bytes": 44826,
+    "sha256": "e53c79e6f561212374391735d2098c47234f3b7efc836a157d0c54c1593de608"
+  },
+  "app_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "binary_sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+  "reviewed_source_files": {
+    "src/fem/centerline_pc.cxx": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\centerline_pc.cxx",
+      "bytes": 59730,
+      "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+    },
+    "src/fem/ns_exo_overlap_test.cxx": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\ns_exo_overlap_test.cxx",
+      "bytes": 234106,
+      "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8"
+    },
+    "cases/boundary/y30/outlets.csv": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\cases\\boundary\\y30\\outlets.csv",
+      "bytes": 96,
+      "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+    }
+  },
+  "summary_script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\experiments\\ddconf\\numerics\\small_ts_cost_summary.py",
+    "bytes": 8485,
+    "sha256": "7be44c93ea4176f925f109450b0f8f44dd7323f1673fd846b04c64bf5bc05002"
+  },
+  "timing_contract": {
+    "bench_wall_times_are_printing_rank_times_not_explicit_mpi_max": true,
+    "ready_contains_transfer": true,
+    "transient_contains_linear_and_coarse_setup": true,
+    "linear_window_is_not_uniform_pure_iteration_cost": true,
+    "event_counts_are_max_per_rank_not_global_factor_totals": true,
+    "overlapping_windows_must_not_be_added": true
+  },
+  "limitations": [
+    "No new run or numerical gate: original run acceptance is retained.",
+    "One small run per storage/method; no causal or performance advantage inference.",
+    "PETSc events aggregate objects and nested work; timing maxima can occur on different ranks.",
+    "No per-object factor counters or complete coarse-construction timer were present.",
+    "Hand has 670 coarse DOFs, physical 1D graph has 154; RAS has one local apply, multiplicative two.",
+    "Across storage formats, fine layout/ASM observations differ; final scalar norms do not prove field equality."
+  ],
+  "runs": [
+    {
+      "run_id": "exodus-ras-steps3",
+      "storage": "exodus",
+      "method": "ras",
+      "original_numerical_gate_passed": true,
+      "evidence": {
+        "run.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-ras-steps3\\run.json",
+          "bytes": 42677,
+          "sha256": "98fc8b6377b1a9ae6d4e72a60975070901c4b661403207c1f2edcf1ff328bf23"
+        },
+        "result.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-ras-steps3\\result.json",
+          "bytes": 79854,
+          "sha256": "8f7df4105aa16327001c615078f370880a0e6ff8f2c69961b5caf63cd745c478"
+        },
+        "solve.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-ras-steps3\\solve.log",
+          "bytes": 22128,
+          "sha256": "8a200f9dff65d8e8f825b6dc0b818eaa3cf60222c6753ff99696910c5fdff01e"
+        },
+        "petsc.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-ras-steps3\\petsc.log",
+          "bytes": 24574,
+          "sha256": "f6599b80996574dc12a80cf97b72584b853da2a0912b81e306429f907b578ba9"
+        },
+        "options.txt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-ras-steps3\\options.txt",
+          "bytes": 2947,
+          "sha256": "dc78fc4eaf51990655ebcf9e2a92f2d9b44bfff9132562935fa34148788b3b69"
+        },
+        "launch-evidence.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-ras-steps3\\launch-evidence.json",
+          "bytes": 52431,
+          "sha256": "5d9384efbd0591dc77e527cd415ca66c01f63609166bbe215778920d89bba6f4"
+        }
+      },
+      "runtime_identity_sha256": "5d03a810a239d5b363e4d54b3ad430815d08ff889a421fbf02bac0c0d8b888f8",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "asm": {
+        "subdomains": "4",
+        "outer_dofs": "5513",
+        "inner_dofs": "4432",
+        "signature": "4f59bf58d1dac5c4"
+      },
+      "coarse_dimension": 0,
+      "ready_seconds": 0.613484954,
+      "transfer": [],
+      "linear_window_count": 8,
+      "linear_window_sum_seconds": 0.153236355,
+      "actual_composition": "none",
+      "coarse_factor_window_count": 0,
+      "coarse_factor_window_seconds": [],
+      "coarse_factor_window_sum_seconds": 0,
+      "smoothers_record_count": 0,
+      "asm_record_count": 1,
+      "ijacobian_begin_count": 8,
+      "outer_snes_reason_line_count": 4,
+      "centerline_reassembly_message_count": 0,
+      "centerline_reassembly_messages": [],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "168",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5703.7841043420931",
+        "wall_s": "5.138279620"
+      },
+      "petsc_events": {
+        "MatLUFactorNum": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.069931,
+          "wall_max_min_ratio": 1.5,
+          "raw_line": "MatLUFactorNum         8 1.0 6.9931e-02 1.5 9.23e+07 1.5 0.0e+00 0.0e+00 0.0e+00  1 19  0  0  0   1 19  0  0  0  4385"
+        },
+        "MatILUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.022569,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "MatILUFactorSym        1 1.0 2.2569e-02 1.4 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSetUp": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.00012365,
+          "wall_max_min_ratio": 2.0,
+          "raw_line": "KSPSetUp               8 1.0 1.2365e-04 2.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSolve": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.17789,
+          "wall_max_min_ratio": 1.2,
+          "raw_line": "KSPSolve               8 1.0 1.7789e-01 1.2 7.95e+07 1.2 2.2e+03 1.1e+03 3.4e+02  3 18 47 12 33   3 18 47 12 33  1612"
+        },
+        "PCSetUp": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.22597,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "PCSetUp                8 1.0 2.2597e-01 1.0 0.00e+00 0.0 8.1e+02 8.4e+03 1.3e+02  4  0 17 33 13   4  0 17 33 13     0"
+        },
+        "PCSetUpOnBlocks": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.093622,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "PCSetUpOnBlocks        8 1.0 9.3622e-02 1.4 9.23e+07 1.5 0.0e+00 0.0e+00 0.0e+00  1 19  0  0  0   1 19  0  0  0  3275"
+        },
+        "PCApply": {
+          "count_max": 176,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.093188,
+          "wall_max_min_ratio": 1.7,
+          "raw_line": "PCApply              176 1.0 9.3188e-02 1.7 5.44e+07 1.3 1.2e+03 1.2e+03 0.0e+00  1 12 26  7  0   1 12 26  7  0  2018"
+        },
+        "PCApplyOnBlocks": {
+          "count_max": 176,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.076879,
+          "wall_max_min_ratio": 1.8,
+          "raw_line": "PCApplyOnBlocks      176 1.0 7.6879e-02 1.8 5.44e+07 1.3 0.0e+00 0.0e+00 0.0e+00  1 12  0  0  0   1 12  0  0  0  2446"
+        }
+      }
+    },
+    {
+      "run_id": "exodus-hand-steps3",
+      "storage": "exodus",
+      "method": "hand",
+      "original_numerical_gate_passed": true,
+      "evidence": {
+        "run.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-hand-steps3\\run.json",
+          "bytes": 43274,
+          "sha256": "c880941b8223f29666b42c05e8bf535c2693b33b7e730abe4697d86567ae7cac"
+        },
+        "result.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-hand-steps3\\result.json",
+          "bytes": 82206,
+          "sha256": "2f32fadad1648b2c1a3b484103526864a9baf48379ada595a6c0ee09ccc8339e"
+        },
+        "solve.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-hand-steps3\\solve.log",
+          "bytes": 24651,
+          "sha256": "4cdc98d69c123e644e1e92d4c59184f39d2120479bc278d8290ca7ee442eb687"
+        },
+        "petsc.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-hand-steps3\\petsc.log",
+          "bytes": 26238,
+          "sha256": "3125250e5312626d2cecbf4177fb636af4a0cd1e4e745f08ac0510794c0da2d3"
+        },
+        "options.txt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-hand-steps3\\options.txt",
+          "bytes": 3196,
+          "sha256": "c241a23e2572849710345b55fd6f0ab32d464b963280ee4f3fc4be6494966cdd"
+        },
+        "launch-evidence.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-hand-steps3\\launch-evidence.json",
+          "bytes": 52656,
+          "sha256": "4d9313c0f0dd74646323835b1b070c9aabed209001d02f9d09b95f78d0ae60ec"
+        }
+      },
+      "runtime_identity_sha256": "5d03a810a239d5b363e4d54b3ad430815d08ff889a421fbf02bac0c0d8b888f8",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "1432",
+        "coarse_dofs": "670",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "asm": {
+        "subdomains": "4",
+        "outer_dofs": "5513",
+        "inner_dofs": "4432",
+        "signature": "4f59bf58d1dac5c4"
+      },
+      "coarse_dimension": 670,
+      "ready_seconds": 0.920321023,
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.051114298",
+          "weight": "1"
+        }
+      ],
+      "linear_window_count": 8,
+      "linear_window_sum_seconds": 0.189110077,
+      "actual_composition": "multiplicative",
+      "coarse_factor_window_count": 8,
+      "coarse_factor_window_seconds": [
+        0.051127429,
+        0.008160249,
+        0.008069529,
+        0.00786712,
+        0.007914789,
+        0.008241899,
+        0.008142129,
+        0.008253409
+      ],
+      "coarse_factor_window_sum_seconds": 0.107776553,
+      "smoothers_record_count": 0,
+      "asm_record_count": 1,
+      "ijacobian_begin_count": 8,
+      "outer_snes_reason_line_count": 4,
+      "centerline_reassembly_message_count": 0,
+      "centerline_reassembly_messages": [],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "19",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.8131323104626",
+        "wall_s": "4.734329282"
+      },
+      "petsc_events": {
+        "MatLUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.020807,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "MatLUFactorSym         1 1.0 2.0807e-02 1.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "MatLUFactorNum": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.12746,
+          "wall_max_min_ratio": 1.2,
+          "raw_line": "MatLUFactorNum        16 1.0 1.2746e-01 1.2 9.25e+07 1.5 0.0e+00 0.0e+00 0.0e+00  2 21  0  0  0   2 21  0  0  0  2409"
+        },
+        "MatILUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.022389,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "MatILUFactorSym        1 1.0 2.2389e-02 1.4 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "MatPtAPSymbolic": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.0076463,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "MatPtAPSymbolic        1 1.0 7.6463e-03 1.0 0.00e+00 0.0 3.6e+01 1.5e+03 7.0e+00  0  0  1  0  1   0  0  1  0  1     0"
+        },
+        "MatPtAPNumeric": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.026516,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "MatPtAPNumeric         8 1.0 2.6516e-02 1.4 3.31e+06 1.1 1.5e+02 5.8e+03 1.3e+01  0  1  3  4  1   0  1  3  4  1   482"
+        },
+        "KSPSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 7.847e-05,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "KSPSetUp              16 1.0 7.8470e-05 1.1 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSolve": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.18909,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "KSPSolve               8 1.0 1.8909e-01 1.0 1.18e+08 1.4 1.7e+03 6.7e+02 1.1e+02  3 27 32  5 10   3 27 32  5 10  2106"
+        },
+        "PCSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.37862,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "PCSetUp               16 1.0 3.7862e-01 1.1 9.57e+07 1.4 1.0e+03 7.7e+03 1.6e+02  6 22 19 35 14   6 22 19 35 14   845"
+        },
+        "PCApply": {
+          "count_max": 27,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.1815,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "PCApply               27 1.0 1.8150e-01 1.0 1.16e+08 1.4 1.6e+03 6.5e+02 6.7e+01  3 27 30  5  6   3 27 30  5  6  2149"
+        },
+        "PCApplyOnBlocks": {
+          "count_max": 54,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.11091,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "PCApplyOnBlocks       54 1.0 1.1091e-01 1.4 1.09e+08 1.4 0.0e+00 0.0e+00 0.0e+00  2 25  0  0  0   2 25  0  0  0  3285"
+        }
+      }
+    },
+    {
+      "run_id": "exodus-centerline-steps3",
+      "storage": "exodus",
+      "method": "centerline",
+      "original_numerical_gate_passed": true,
+      "evidence": {
+        "run.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-centerline-steps3\\run.json",
+          "bytes": 43307,
+          "sha256": "eb05182d8e660b5f0acc83a2f3a75375400afaa78449e8b863abc83083d57ef0"
+        },
+        "result.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-centerline-steps3\\result.json",
+          "bytes": 80552,
+          "sha256": "b52d00ad512f82e7356a29bd0d5ad51d4118f49f54c7279cfbcce6fb5bd3cb9e"
+        },
+        "solve.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-centerline-steps3\\solve.log",
+          "bytes": 22527,
+          "sha256": "1f8292751b1dfcf3731653c328689653641331acc676ee6963ffc3c9f0b5277a"
+        },
+        "petsc.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-centerline-steps3\\petsc.log",
+          "bytes": 25192,
+          "sha256": "c86c3af195ab8014845f1e33e015e950a7bcf1928dca8f398a2c837186673a8a"
+        },
+        "options.txt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-centerline-steps3\\options.txt",
+          "bytes": 3206,
+          "sha256": "626ef4b8c3a3abd31f95c75c7b403b81ad90c1ed5fb46d86d0c7c07cc43b18d8"
+        },
+        "launch-evidence.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\exodus-centerline-steps3\\launch-evidence.json",
+          "bytes": 52700,
+          "sha256": "0ff4b2ace712a0c8de3ba23e97438c4fb0d6643fd4229e89d6df47ad7ba0f3b1"
+        }
+      },
+      "runtime_identity_sha256": "5d03a810a239d5b363e4d54b3ad430815d08ff889a421fbf02bac0c0d8b888f8",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "asm": {
+        "subdomains": "4",
+        "outer_dofs": "5513",
+        "inner_dofs": "4432",
+        "signature": "4f59bf58d1dac5c4"
+      },
+      "coarse_dimension": 154,
+      "ready_seconds": 0.411565764,
+      "transfer": [
+        {
+          "coarse_dofs": "154",
+          "wall_s": "0.001862125",
+          "weight": "1"
+        }
+      ],
+      "linear_window_count": 8,
+      "linear_window_sum_seconds": 0.236930124,
+      "actual_composition": "multiplicative",
+      "coarse_factor_window_count": 2,
+      "coarse_factor_window_seconds": [
+        0.005261267,
+        0.003679041
+      ],
+      "coarse_factor_window_sum_seconds": 0.008940308000000001,
+      "smoothers_record_count": 0,
+      "asm_record_count": 1,
+      "ijacobian_begin_count": 8,
+      "outer_snes_reason_line_count": 4,
+      "centerline_reassembly_message_count": 1,
+      "centerline_reassembly_messages": [
+        "centerline: updating 1D Stokes for dt 0.001 -> 0.001 and outlet tangent"
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "41",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5701.295172867779",
+        "wall_s": "4.754292985"
+      },
+      "petsc_events": {
+        "MatLUFactorSym": {
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.0044413,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "MatLUFactorSym         2 1.0 4.4413e-03 1.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "MatLUFactorNum": {
+          "count_max": 10,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.07386,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "MatLUFactorNum        10 1.0 7.3860e-02 1.4 9.23e+07 1.5 0.0e+00 0.0e+00 0.0e+00  1 21  0  0  0   1 21  0  0  0  4152"
+        },
+        "MatILUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.022592,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "MatILUFactorSym        1 1.0 2.2592e-02 1.4 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.00014588,
+          "wall_max_min_ratio": 2.0,
+          "raw_line": "KSPSetUp              16 1.0 1.4588e-04 2.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSolve": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.24191,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "KSPSolve               8 1.0 2.4191e-01 1.0 1.37e+08 1.4 2.0e+03 9.1e+02 2.0e+02  5 31 44  9 21   5 31 44  9 21  1938"
+        },
+        "PCSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.29241,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "PCSetUp               16 1.0 2.9241e-01 1.1 9.23e+07 1.5 8.1e+02 8.4e+03 1.4e+02  5 21 18 34 14   5 21 18 34 14  1049"
+        },
+        "PCApply": {
+          "count_max": 49,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.22577,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "PCApply               49 1.0 2.2577e-01 1.0 1.33e+08 1.4 1.8e+03 9.0e+02 1.1e+02  4 30 38  8 11   4 30 38  8 11  1994"
+        },
+        "PCApplyOnBlocks": {
+          "count_max": 98,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.13036,
+          "wall_max_min_ratio": 1.5,
+          "raw_line": "PCApplyOnBlocks       98 1.0 1.3036e-01 1.5 1.23e+08 1.4 0.0e+00 0.0e+00 0.0e+00  2 28  0  0  0   2 28  0  0  0  3155"
+        }
+      }
+    },
+    {
+      "run_id": "cache-ras-steps3",
+      "storage": "cache",
+      "method": "ras",
+      "original_numerical_gate_passed": true,
+      "evidence": {
+        "run.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-ras-steps3\\run.json",
+          "bytes": 48413,
+          "sha256": "bce1650a3bf83f16f326021587f57088812d8380e7b22200e3fcdfd1bfac610f"
+        },
+        "result.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-ras-steps3\\result.json",
+          "bytes": 80077,
+          "sha256": "187d32ee77db06d6a2bc871b1678c4f2b259bbb209142c93cc23cefde14b9c16"
+        },
+        "solve.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-ras-steps3\\solve.log",
+          "bytes": 22264,
+          "sha256": "b0395e3b339f42a229644f4772368e0634a13ed3acbea5e31db3c6934771ae75"
+        },
+        "petsc.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-ras-steps3\\petsc.log",
+          "bytes": 25414,
+          "sha256": "8561cca09f6fe2fbc9a70fda059d871d5a27673879eeb33961206a813bdb286e"
+        },
+        "options.txt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-ras-steps3\\options.txt",
+          "bytes": 3195,
+          "sha256": "f670511591913139594cfb2e6579cfc5472c6a83ed7f10c61631bd3460ac688c"
+        },
+        "launch-evidence.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-ras-steps3\\launch-evidence.json",
+          "bytes": 52626,
+          "sha256": "cacaf4e3cddab2ee4c62f5a1c0cdf3950f5659fe5301f34c6dd5f3e498cdd754"
+        }
+      },
+      "runtime_identity_sha256": "5d03a810a239d5b363e4d54b3ad430815d08ff889a421fbf02bac0c0d8b888f8",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "bf43b5e2d05bd6df"
+      },
+      "asm": {
+        "subdomains": "4",
+        "outer_dofs": "5519",
+        "inner_dofs": "4432",
+        "signature": "bc68f71c05187107"
+      },
+      "coarse_dimension": 0,
+      "ready_seconds": 1.70986582,
+      "transfer": [],
+      "linear_window_count": 8,
+      "linear_window_sum_seconds": 0.163999998,
+      "actual_composition": "none",
+      "coarse_factor_window_count": 0,
+      "coarse_factor_window_seconds": [],
+      "coarse_factor_window_sum_seconds": 0,
+      "smoothers_record_count": 0,
+      "asm_record_count": 1,
+      "ijacobian_begin_count": 8,
+      "outer_snes_reason_line_count": 4,
+      "centerline_reassembly_message_count": 0,
+      "centerline_reassembly_messages": [],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "167",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.3707463246046",
+        "wall_s": "4.826700580"
+      },
+      "petsc_events": {
+        "MatLUFactorNum": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.068212,
+          "wall_max_min_ratio": 1.4,
+          "raw_line": "MatLUFactorNum         8 1.0 6.8212e-02 1.4 8.96e+07 1.3 0.0e+00 0.0e+00 0.0e+00  1 19  0  0  0   1 19  0  0  0  4412"
+        },
+        "MatILUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.02417,
+          "wall_max_min_ratio": 1.3,
+          "raw_line": "MatILUFactorSym        1 1.0 2.4170e-02 1.3 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSetUp": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 7.538e-05,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "KSPSetUp               8 1.0 7.5380e-05 1.1 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSolve": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.16397,
+          "wall_max_min_ratio": 1.2,
+          "raw_line": "KSPSolve               8 1.0 1.6397e-01 1.2 7.94e+07 1.2 2.7e+03 8.9e+02 3.4e+02  2 18 40  9 27   2 18 40  9 28  1741"
+        },
+        "PCSetUp": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.17872,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "PCSetUp                8 1.0 1.7872e-01 1.0 0.00e+00 0.0 8.4e+02 8.0e+03 1.3e+02  3  0 12 26 10   3  0 12 26 11     0"
+        },
+        "PCSetUpOnBlocks": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.092779,
+          "wall_max_min_ratio": 1.3,
+          "raw_line": "PCSetUpOnBlocks        8 1.0 9.2779e-02 1.3 8.96e+07 1.3 0.0e+00 0.0e+00 0.0e+00  1 19  0  0  0   1 19  0  0  0  3244"
+        },
+        "PCApply": {
+          "count_max": 175,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.09002,
+          "wall_max_min_ratio": 1.6,
+          "raw_line": "PCApply              175 1.0 9.0020e-02 1.6 5.40e+07 1.2 1.4e+03 1.1e+03 0.0e+00  1 12 20  6  0   1 12 20  6  0  2082"
+        },
+        "PCApplyOnBlocks": {
+          "count_max": 175,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.072827,
+          "wall_max_min_ratio": 1.6,
+          "raw_line": "PCApplyOnBlocks      175 1.0 7.2827e-02 1.6 5.40e+07 1.2 0.0e+00 0.0e+00 0.0e+00  1 12  0  0  0   1 12  0  0  0  2573"
+        }
+      }
+    },
+    {
+      "run_id": "cache-hand-steps3",
+      "storage": "cache",
+      "method": "hand",
+      "original_numerical_gate_passed": true,
+      "evidence": {
+        "run.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-hand-steps3\\run.json",
+          "bytes": 49010,
+          "sha256": "ecb556c1847783d894a63645479c0b3b9d9525b60ebf4c393e8e49298576caf4"
+        },
+        "result.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-hand-steps3\\result.json",
+          "bytes": 82424,
+          "sha256": "3c795283bfd91e6f4cfbc92c2934201ef5159125b7f635bc52b52e8b8c4c44f3"
+        },
+        "solve.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-hand-steps3\\solve.log",
+          "bytes": 24861,
+          "sha256": "42fd449bb52f6fc72da2f29a4cb2984f7eaf0c2604ab2cb7861ae6bcdf3f98cf"
+        },
+        "petsc.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-hand-steps3\\petsc.log",
+          "bytes": 27078,
+          "sha256": "5d412beefcddbd2f2e88e06446c596d21f4461ce6369654dd931ae05a2db48a5"
+        },
+        "options.txt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-hand-steps3\\options.txt",
+          "bytes": 3444,
+          "sha256": "59d926c2e6c1a06f249dae4c2f5daee6f16c47f3b6de81c05d14ccd997207f6d"
+        },
+        "launch-evidence.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-hand-steps3\\launch-evidence.json",
+          "bytes": 52848,
+          "sha256": "fa7bca6b02adeed266f61035a3ee79e267b9707f679d1f481e39466b14e38fe3"
+        }
+      },
+      "runtime_identity_sha256": "5d03a810a239d5b363e4d54b3ad430815d08ff889a421fbf02bac0c0d8b888f8",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "1432",
+        "coarse_dofs": "670",
+        "fine_layout": "bf43b5e2d05bd6df"
+      },
+      "asm": {
+        "subdomains": "4",
+        "outer_dofs": "5519",
+        "inner_dofs": "4432",
+        "signature": "bc68f71c05187107"
+      },
+      "coarse_dimension": 670,
+      "ready_seconds": 2.156933798,
+      "transfer": [
+        {
+          "coarse_dofs": "670",
+          "uncorrected_fine_rows": "0",
+          "wall_s": "0.051726675",
+          "weight": "1"
+        }
+      ],
+      "linear_window_count": 8,
+      "linear_window_sum_seconds": 0.187806517,
+      "actual_composition": "multiplicative",
+      "coarse_factor_window_count": 8,
+      "coarse_factor_window_seconds": [
+        0.019888227,
+        0.008099404,
+        0.008109004,
+        0.007637558,
+        0.008058554,
+        0.007662798,
+        0.007848527,
+        0.008209374
+      ],
+      "coarse_factor_window_sum_seconds": 0.075513446,
+      "smoothers_record_count": 0,
+      "asm_record_count": 1,
+      "ijacobian_begin_count": 8,
+      "outer_snes_reason_line_count": 4,
+      "centerline_reassembly_message_count": 0,
+      "centerline_reassembly_messages": [],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "21",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.807885293706",
+        "wall_s": "4.857428461"
+      },
+      "petsc_events": {
+        "MatLUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.0053853,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "MatLUFactorSym         1 1.0 5.3853e-03 1.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "MatLUFactorNum": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.1127,
+          "wall_max_min_ratio": 1.2,
+          "raw_line": "MatLUFactorNum        16 1.0 1.1270e-01 1.2 8.98e+07 1.3 0.0e+00 0.0e+00 0.0e+00  1 21  0  0  0   1 21  0  0  0  2674"
+        },
+        "MatILUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.022545,
+          "wall_max_min_ratio": 1.2,
+          "raw_line": "MatILUFactorSym        1 1.0 2.2545e-02 1.2 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "MatPtAPSymbolic": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.004912,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "MatPtAPSymbolic        1 1.0 4.9120e-03 1.0 0.00e+00 0.0 4.8e+01 1.1e+03 7.0e+00  0  0  1  0  1   0  0  1  0  1     0"
+        },
+        "MatPtAPNumeric": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.025607,
+          "wall_max_min_ratio": 1.3,
+          "raw_line": "MatPtAPNumeric         8 1.0 2.5607e-02 1.3 3.44e+06 1.2 2.0e+02 4.6e+03 1.3e+01  0  1  3  3  1   0  1  3  3  1   500"
+        },
+        "KSPSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 8.1119e-05,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "KSPSetUp              16 1.0 8.1119e-05 1.1 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSolve": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.18778,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "KSPSolve               8 1.0 1.8778e-01 1.0 1.17e+08 1.3 2.2e+03 5.4e+02 1.2e+02  3 27 29  4  9   3 27 29  4  9  2128"
+        },
+        "PCSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.3486,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "PCSetUp               16 1.0 3.4860e-01 1.1 9.32e+07 1.3 1.1e+03 7.1e+03 1.6e+02  5 21 14 28 12   5 21 14 28 12   901"
+        },
+        "PCApply": {
+          "count_max": 29,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.18109,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "PCApply               29 1.0 1.8109e-01 1.0 1.15e+08 1.3 2.1e+03 5.3e+02 6.9e+01  3 27 27  4  5   3 27 27  4  5  2157"
+        },
+        "PCApplyOnBlocks": {
+          "count_max": 58,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.10945,
+          "wall_max_min_ratio": 1.3,
+          "raw_line": "PCApplyOnBlocks       58 1.0 1.0945e-01 1.3 1.08e+08 1.3 0.0e+00 0.0e+00 0.0e+00  1 25  0  0  0   1 25  0  0  0  3317"
+        }
+      }
+    },
+    {
+      "run_id": "cache-centerline-steps3",
+      "storage": "cache",
+      "method": "centerline",
+      "original_numerical_gate_passed": true,
+      "evidence": {
+        "run.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-centerline-steps3\\run.json",
+          "bytes": 49043,
+          "sha256": "33a07a15a7c4f1d9aac044d366473187f6b44e038518a7d8062d5e5ba1142855"
+        },
+        "result.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-centerline-steps3\\result.json",
+          "bytes": 80775,
+          "sha256": "ed1c26a77640765d172effd6781184ac50ef512945667b58b987a7e9e00b2365"
+        },
+        "solve.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-centerline-steps3\\solve.log",
+          "bytes": 22729,
+          "sha256": "76cbed0b24936d6e52e622617111780a336c73533b2d934d9f23fbfe75aff163"
+        },
+        "petsc.log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-centerline-steps3\\petsc.log",
+          "bytes": 26036,
+          "sha256": "87ed1bddc2eaf018a96b575617540f147a56a192d4827df8199e1ed412cefc87"
+        },
+        "options.txt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-centerline-steps3\\options.txt",
+          "bytes": 3454,
+          "sha256": "b30b2c9ce79f051cf727b15e717d37e31a1c8191a4b23673e43942de86551223"
+        },
+        "launch-evidence.json": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\solvers\\cache-centerline-steps3\\launch-evidence.json",
+          "bytes": 52893,
+          "sha256": "53bea7a779c7ec6720eff83e369454c0c4d78266696920ba961e002cfa5e69a5"
+        }
+      },
+      "runtime_identity_sha256": "5d03a810a239d5b363e4d54b3ad430815d08ff889a421fbf02bac0c0d8b888f8",
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "bf43b5e2d05bd6df"
+      },
+      "asm": {
+        "subdomains": "4",
+        "outer_dofs": "5519",
+        "inner_dofs": "4432",
+        "signature": "bc68f71c05187107"
+      },
+      "coarse_dimension": 154,
+      "ready_seconds": 1.346553603,
+      "transfer": [
+        {
+          "coarse_dofs": "154",
+          "wall_s": "0.001797396",
+          "weight": "1"
+        }
+      ],
+      "linear_window_count": 8,
+      "linear_window_sum_seconds": 0.232691766,
+      "actual_composition": "multiplicative",
+      "coarse_factor_window_count": 2,
+      "coarse_factor_window_seconds": [
+        0.00524797,
+        0.003203305
+      ],
+      "coarse_factor_window_sum_seconds": 0.008451275000000001,
+      "smoothers_record_count": 0,
+      "asm_record_count": 1,
+      "ijacobian_begin_count": 8,
+      "outer_snes_reason_line_count": 4,
+      "centerline_reassembly_message_count": 1,
+      "centerline_reassembly_messages": [
+        "centerline: updating 1D Stokes for dt 0.001 -> 0.001 and outlet tangent"
+      ],
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "40",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.0349435074058",
+        "wall_s": "4.836659887"
+      },
+      "petsc_events": {
+        "MatLUFactorSym": {
+          "count_max": 2,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.0041834,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "MatLUFactorSym         2 1.0 4.1834e-03 1.0 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "MatLUFactorNum": {
+          "count_max": 10,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.072344,
+          "wall_max_min_ratio": 1.3,
+          "raw_line": "MatLUFactorNum        10 1.0 7.2344e-02 1.3 8.96e+07 1.3 0.0e+00 0.0e+00 0.0e+00  1 20  0  0  0   1 20  0  0  0  4160"
+        },
+        "MatILUFactorSym": {
+          "count_max": 1,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.022756,
+          "wall_max_min_ratio": 1.2,
+          "raw_line": "MatILUFactorSym        1 1.0 2.2756e-02 1.2 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 7.731e-05,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "KSPSetUp              16 1.0 7.7310e-05 1.1 0.00e+00 0.0 0.0e+00 0.0e+00 0.0e+00  0  0  0  0  0   0  0  0  0  0     0"
+        },
+        "KSPSolve": {
+          "count_max": 8,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.23794,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "KSPSolve               8 1.0 2.3794e-01 1.0 1.34e+08 1.3 2.3e+03 7.4e+02 1.9e+02  4 31 36  7 17   4 31 36  7 17  1933"
+        },
+        "PCSetUp": {
+          "count_max": 16,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.28017,
+          "wall_max_min_ratio": 1.1,
+          "raw_line": "PCSetUp               16 1.0 2.8017e-01 1.1 8.96e+07 1.3 8.4e+02 8.0e+03 1.4e+02  4 20 13 26 12   4 20 13 26 12  1074"
+        },
+        "PCApply": {
+          "count_max": 48,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.22117,
+          "wall_max_min_ratio": 1.0,
+          "raw_line": "PCApply               48 1.0 2.2117e-01 1.0 1.29e+08 1.3 2.0e+03 7.5e+02 1.1e+02  4 30 31  6  9   4 30 31  6  9  1998"
+        },
+        "PCApplyOnBlocks": {
+          "count_max": 96,
+          "count_max_min_ratio": 1.0,
+          "wall_seconds_max": 0.12121,
+          "wall_max_min_ratio": 1.3,
+          "raw_line": "PCApplyOnBlocks       96 1.0 1.2121e-01 1.3 1.19e+08 1.3 0.0e+00 0.0e+00 0.0e+00  2 27  0  0  0   2 27  0  0  0  3331"
+        }
+      }
+    }
+  ]
+}

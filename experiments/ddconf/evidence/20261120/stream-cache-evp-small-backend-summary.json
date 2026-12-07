@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stream_cache_validation_summary",
+  "role": "validation",
+  "scope": "small_backend_correctness_public_entry_and_actual_evp_provider_acceptance",
+  "passed": true,
+  "job_id": "2183332",
+  "scheduler_state": "SUCCEEDED",
+  "reported_job_wallclock_seconds": 205,
+  "source": {
+    "commit": "07c0a052548e9d64373fe5e80d59f39495528ff4",
+    "branch": "codex/ddconf-fast-validator-review",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "solver": {
+    "binary": {
+      "path": "ns_fem",
+      "sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+      "bytes": 578200
+    },
+    "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/build/ddconf-build.json",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/build/ddconf-build.json",
+      "exists": true,
+      "sha256": "3de6ac32abef138104f2b0410e45f6db67db6b110417fb7e9b06c8cb94a9389b",
+      "bytes": 20856,
+      "source": null
+    },
+    "actual_libpetsc": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "bytes": 33054712,
+      "source": "ldd"
+    }
+  },
+  "cache_utility": {
+    "source": {
+      "commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+      "branch": "codex/ddconf-sha256-evp",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/mesh_cache",
+      "bytes": 159928,
+      "sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4"
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+      "bytes": 24259,
+      "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c"
+    },
+    "reader_backend": "indexed",
+    "stream_builtin_key_reuse": true
+  },
+  "oracle_validator": {
+    "source": {
+      "commit": "37b6b6d3fa888d850ec05a76becc6dc657f7274a",
+      "branch": "",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validator-perf-dev-20261120/ns-exo/build/validator-evp-o2-001/mesh_stream_tool",
+      "bytes": 246512,
+      "sha256": "0e01d62311fa2305db73d1d3317f95dc8fb05385637efd597abc2599daab53f9"
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validator-perf-dev-20261120/ns-exo/build/validator-evp-o2-001/build.json",
+      "bytes": 15653,
+      "sha256": "b6b64541deec17ade354333c4e5c21eba45041a789ee4915fb4c21c672c122e8"
+    }
+  },
+  "crypto_acceptance": {
+    "passed": true,
+    "sha256_backend": "openssl-evp",
+    "optimization": "O2",
+    "provider": {
+      "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+      "bytes": 2832848,
+      "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+      "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+    },
+    "successful_cache_groups": 5,
+    "actual_cache_mpi_children": 9,
+    "successful_oracle_sort_operations": 6,
+    "scope": "build ldd and every successful actual child dladdr resolve to the same current provider bytes/SHA/version; no legacy or missing-field inference"
+  },
+  "physical": {
+    "records": {
+      "E": 41195,
+      "I": 33908,
+      "L": 96739
+    },
+    "counts": {
+      "vertices": 2176,
+      "edges": 12120,
+      "faces": 18422,
+      "tetrahedra": 8477,
+      "boundary_faces": 2936
+    },
+    "geometry": {
+      "passed": true,
+      "face_incidence_1_or_2": true,
+      "boundary_covered_once": true,
+      "positive_volumes": true,
+      "finite_positive_boundary_area": true,
+      "absolute_volume": 2.661301299105712,
+      "min_absolute_cell_volume": 9.613224134612674e-06,
+      "face_sets": {
+        "11": {
+          "faces": 102,
+          "area": 0.5466738532951102,
+          "area_normal": [
+            -0.5466738532951102,
+            0,
+            0
+          ]
+        },
+        "21": {
+          "faces": 2714,
+          "area": 14.812308582319215,
+          "area_normal": [
+            0.06725440731919778,
+            -0.03763180006036369,
+            -7.699153761023734e-18
+          ]
+        },
+        "101": {
+          "faces": 67,
+          "area": 0.31442474624929795,
+          "area_normal": [
+            0.2722998178303679,
+            0.15721237312464897,
+            2.830379026707546e-17
+          ]
+        },
+        "102": {
+          "faces": 53,
+          "area": 0.2391611461285706,
+          "area_normal": [
+            0.2071196281455445,
+            -0.1195805730642853,
+            -2.2352367368875665e-17
+          ]
+        }
+      }
+    },
+    "labels_registry_sha256": "50d14033e846abb46e382246f4f1682884bbcdd6a90e0be6af0dc84500cfe1e0",
+    "sha256": "6aee29f91ff7d0a6a648cd7ec8cc758725c27015e050c7abc1458f4e6c950155"
+  },
+  "cache_admission": {
+    "schema_version": 2,
+    "verification_policy": "streaming-exhaustive-v1",
+    "reader_ranks": [
+      1,
+      2,
+      4
+    ],
+    "passed": true,
+    "checks": {
+      "source_unchanged": true,
+      "cache_unchanged": true,
+      "physical_topology_coordinates_labels_equal": true,
+      "expected_reader_ranks_complete": true,
+      "producer_and_runtime_match": true,
+      "raw_oracle_independent": true,
+      "exhaustive_record_comparison": true,
+      "geometry_passed": true
+    }
+  },
+  "frozen_system": {
+    "reference": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005-solvers/frozen-exodus",
+    "actual": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005-solvers/frozen-cache",
+    "passed": true,
+    "physical_dofs": 4432,
+    "matrix_max_error": 1.3322676295501878e-15,
+    "matrix_max_magnitude": 3.902045417405865,
+    "matrix_failing_entries": 0,
+    "rhs_max_error": 0.0,
+    "rhs_passed": true,
+    "step_max_difference_report_only": 0.0712712827789801,
+    "residuals": {
+      "reference_own": {
+        "true_residual": 2.7333709179685392e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "actual_own": {
+        "true_residual": 1.849003939793993e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "reference_with_actual_step": {
+        "true_residual": 1.8490039397076687e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      },
+      "actual_with_reference_step": {
+        "true_residual": 2.7333709182016965e-05,
+        "rhs_norm": 0.34128732018213737,
+        "target": 3.412873201821374e-05,
+        "passed": true
+      }
+    }
+  },
+  "negative_controls": [
+    {
+      "mutation": "missing-label",
+      "rejected": true,
+      "rejected_at": "sort",
+      "error_code": "boundary_coverage",
+      "diagnostic": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-missing-label-sorted/failure.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-missing-label-sorted/failure.json",
+        "exists": true,
+        "sha256": "f088282b99051b995da7d7638af1fc61c89e59aefa5e4334f12c7fe819f512e4",
+        "bytes": 221,
+        "source": null
+      },
+      "group": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-missing-label/stream.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-missing-label/stream.json",
+        "exists": true,
+        "sha256": "b8af85f8c9924e6dd4c8629a53bae22b750211b09af3366f66d5b5fc938d0ea7",
+        "bytes": 8733,
+        "source": null
+      }
+    },
+    {
+      "mutation": "bad-facet",
+      "rejected": true,
+      "rejected_at": "sort",
+      "error_code": "boundary_coverage",
+      "diagnostic": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-bad-facet-sorted/failure.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-bad-facet-sorted/failure.json",
+        "exists": true,
+        "sha256": "f088282b99051b995da7d7638af1fc61c89e59aefa5e4334f12c7fe819f512e4",
+        "bytes": 221,
+        "source": null
+      },
+      "group": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-bad-facet/stream.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-bad-facet/stream.json",
+        "exists": true,
+        "sha256": "ac1e3f127c2979e8d351cd95c6b2d9167ea65b5d4e9c082f7ce170897a2853c2",
+        "bytes": 8725,
+        "source": null
+      }
+    },
+    {
+      "mutation": "changed-coordinate",
+      "rejected": true,
+      "rejected_at": "sort",
+      "error_code": "label_entity_mismatch",
+      "diagnostic": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-changed-coordinate-sorted/failure.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-changed-coordinate-sorted/failure.json",
+        "exists": true,
+        "sha256": "3895ee8a09898dd11761f21beccf4b688eb2896f3334dcc408a27811199c21a1",
+        "bytes": 183,
+        "source": null
+      },
+      "group": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-changed-coordinate/stream.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-changed-coordinate/stream.json",
+        "exists": true,
+        "sha256": "2973a6013fd52b5127c2d6bed336d9ee5b88fad59680e9a3fcf9e9a6a398881b",
+        "bytes": 8743,
+        "source": null
+      }
+    },
+    {
+      "mutation": "ghost-duplicate",
+      "rejected": true,
+      "rejected_at": "sort",
+      "error_code": "duplicate_owned_entity",
+      "diagnostic": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-ghost-duplicate-sorted/failure.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-ghost-duplicate-sorted/failure.json",
+        "exists": true,
+        "sha256": "c96fa46b0456760afc5a82672dbb55500ec794ff16c970ee88a96675086e6f1e",
+        "bytes": 196,
+        "source": null
+      },
+      "group": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-ghost-duplicate/stream.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-ghost-duplicate/stream.json",
+        "exists": true,
+        "sha256": "7d06c4023c882e544504848a320fd84467b5a6eba7d6b43867cd626e4c9b9e34",
+        "bytes": 8737,
+        "source": null
+      }
+    },
+    {
+      "mutation": "wrong-filehash",
+      "rejected": true,
+      "rejected_at": "sort",
+      "error_code": "input_hash_mismatch",
+      "diagnostic": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-wrong-filehash-sorted/failure.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-wrong-filehash-sorted/failure.json",
+        "exists": true,
+        "sha256": "2d3aef7918100ce35051d015ffe0954db66cfbd579af7d136a20650885e12bf3",
+        "bytes": 170,
+        "source": null
+      },
+      "group": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-wrong-filehash/stream.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/negative-wrong-filehash/stream.json",
+        "exists": true,
+        "sha256": "cbd40941d31fcf8329916a457d9a77b8dbbafacfafc30a30294d5be414077cf8",
+        "bytes": 8735,
+        "source": null
+      }
+    }
+  ],
+  "bc_equivalence": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/bc-equivalence.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/bc-equivalence.json",
+    "exists": true,
+    "sha256": "4420a36e7f0a86276f105373ac5e00446b638a23f337a50db4da1da52f5a1eb4",
+    "bytes": 2204,
+    "source": null
+  },
+  "launches": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/audit-cache/launch-evidence.json",
+      "ranks": 4,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/audit-exodus/launch-evidence.json",
+      "ranks": 4,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/builtin-baseline-generated/launch/launch-evidence.json",
+      "ranks": 1,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/cache-reader-p1/launch/launch-evidence.json",
+      "ranks": 1,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/cache-reader-p2/launch/launch-evidence.json",
+      "ranks": 2,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/cache-reader-p4/launch/launch-evidence.json",
+      "ranks": 4,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/generated/launch/launch-evidence.json",
+      "ranks": 1,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/geometry-api/launch-evidence.json",
+      "ranks": 1,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005-solvers/frozen-cache/launch-evidence.json",
+      "ranks": 4,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005-solvers/frozen-exodus/launch-evidence.json",
+      "ranks": 4,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005-solvers/mesh-cache/launch-evidence.json",
+      "ranks": 4,
+      "hosts": [
+        "cn12052"
+      ],
+      "process_manager": "drun-pmix",
+      "passed": true
+    }
+  ],
+  "evidence": {
+    "validation": {
+      "bytes": 95320,
+      "sha256": "fdfcdf1e79b25ad1c6b68787dba0c1d27c5655f48a6c6b6cb452b341763ff495",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/validation.json"
+    },
+    "backend_gate": {
+      "bytes": 19349,
+      "sha256": "c40ae7108b40e43c646838b9ad8360ba42959c10a437258d237eb697e4602ed5",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/backend-gate.json"
+    },
+    "admission": {
+      "bytes": 9731,
+      "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/admission.json"
+    },
+    "three_way": {
+      "bytes": 3674,
+      "sha256": "6b1dbf22a9d650a241a2ba88c5e89113004baac2ded41a5833907d430e921d68",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/native-reference-comparison.json"
+    },
+    "builtin_control": {
+      "bytes": 3680,
+      "sha256": "aef7e475d2cad050cd1bf4ff9d49b7fbe3328da5f4c48afcc2bbb329716d059b",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/builtin-baseline-comparison.json"
+    },
+    "bc_equivalence": {
+      "bytes": 2204,
+      "sha256": "4420a36e7f0a86276f105373ac5e00446b638a23f337a50db4da1da52f5a1eb4",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/bc-equivalence.json"
+    },
+    "frozen_comparison": {
+      "bytes": 10811,
+      "sha256": "757335284b4716d47881bd1673017f9153b2336a060d5507d577f6f5b6b538b6",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/frozen-comparison.json"
+    }
+  },
+  "local_archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332",
+    "files": 276,
+    "bytes": 8783944,
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\hash-index.json",
+      "bytes": 128784,
+      "sha256": "cdd6c51a20d227c6960948d4c052c04393657852aa180fb3e7ebc6f6cf4b6a38"
+    },
+    "local_binary_reread_passed": true,
+    "local_binary_reread": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\local-frozen-reread.json",
+      "bytes": 10011,
+      "sha256": "78fa00f66798eb9aed1fbae80b7c65e026309c560d23099d725c40c6653be830"
+    }
+  },
+  "preserved_failed_job_ids": [
+    "2182883",
+    "2182926",
+    "2182963"
+  ],
+  "separate_previous_successful_gate_job_id": "2182987",
+  "limitations": [
+    "Small y30 backend and physical-system correctness only; no 37M cache admission or P128/P256 PDE success is inferred.",
+    "Single-node explicit sm,self does not prove multi-node transport/scalability.",
+    "No speedup claim. Approximately solved steps use original own/cross true residual targets.",
+    "Geometry canonical-format review, crypto identities and full physical gate are distinct evidence layers."
+  ]
+}

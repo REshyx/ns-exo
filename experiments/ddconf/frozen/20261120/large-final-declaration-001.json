@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_prospective_experiment_plan",
+  "status": "declared_not_submitted",
+  "geometry_proof_continuation": "Use the completed 2183395 A37/B61 same-file oracle/prewrite/cache proof and new actual-P readers. Input proof is independent of the corrected FEM; no old PDE results are reused.",
+  "scope": "Prospective corrected-metric first-pass matrix. Not an executable audit plan, submission, or execution result.",
+  "frozen_application": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "source_exodus_sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+  },
+  "pending_measured_identities": {
+    "final_P128_P256_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "final_manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+    "actual_free_dofs": 23151328,
+    "actual_free_dofs_scope": "Measured P128 APP4c/f623 mesh2186480; corresponding P256 main mesh still required."
+  },
+  "runtime_design": {
+    "platform": "szcs",
+    "scaling_layouts": [
+      "128:1x128",
+      "256:2x128"
+    ],
+    "UCX_TLS": "tcp,sm,self",
+    "threads_per_rank": 1,
+    "transport_scope": "requested and actual delivered environment; not a final-wire transport claim",
+    "mathematical_library_closure": "Actual build/prelaunch/rank loader paths and identities must match. Preserve the cn12091 KML NEON versus SVE512/SME rejection; do not pool different hardware/library paths as comparable timings.",
+    "fixed_NEON_profile_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+    "hardware_qualification": "SDK004 strict006/2186385 passed the actual small external-login handshake, expected CPU class and native-exclusive policy. Kernel masks remain unknown. Every future solver still requires its own allocation-wide probe, verified RUNNING/terminal native evidence and actual main CPU coverage; small qualification is not P128/P256 performance evidence.",
+    "expected_cpu_class_declaration": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/cpu-class-d22-001/expected-cpu-class.json",
+      "bytes": 2035,
+      "sha256": "939f58406a2983d78e78ee9114d5be664bbc8ab54629d23fe617dfd1eb2bcad6",
+      "class_sha256": "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3",
+      "scope": "Predeclared expectation from four actual CPUs on cn12093; all future ranks/hosts must be observed independently. Not P128/P256 homogeneity, main coverage or PDE evidence."
+    }
+  },
+  "geometry_gates": [
+    {
+      "ranks": [
+        128
+      ],
+      "status": "independently_passed",
+      "native_job": "2186080",
+      "admission_sha256": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2",
+      "evidence": "experiments/ddconf/evidence/20261120/stream-cache-p128-2186080-admitted.json",
+      "scope": "Complete closed reader, canonical geometry, two exhaustive comparisons, admission, bootstrap and native terminal; no main mesh, free DOF or PDE."
+    },
+    {
+      "ranks": [
+        128,
+        256
+      ],
+      "status": "independently_passed",
+      "native_job": "2186458",
+      "submission_sha256": "af6c31ac10918b3c488479540b36902f6c4347845a13d2333a1ce32d2912775e",
+      "closed_reader_stage": {
+        "passed": true,
+        "ranks": 256,
+        "wall_seconds": 896.022007106,
+        "max_rank_process_HWM_bytes": 461705216,
+        "owned_tetrahedra_checked": 37563960,
+        "canonical_payload_bytes": 82552396960,
+        "evidence": "experiments/ddconf/evidence/20261120/stream-reader-p256-2186458-closed-stage.json",
+        "scope": "Reader stage only; native job, canonical sorting, full comparison and union admission remain pending. Not a like-profile reader timing/scaling pair with old P128."
+      },
+      "controller_timeout_seconds": 12600,
+      "native_timeout_seconds": 13200,
+      "scope": "One new P256 reader, qualified 895 validator, three full bytewise pairs and a distinct union certificate are required. No raw oracle or conversion rerun.",
+      "actual_admission": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+        "bytes": 23478,
+        "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+      },
+      "comparison_bytes_compared": 247657190880,
+      "comparison_payload_bytes_read": 495314381760
+    }
+  ],
+  "capacity_gates": [
+    {
+      "id": "mesh-p128-ras-001",
+      "ranks": 128,
+      "phase": "mesh",
+      "admission_scope": "actual [128] is sufficient; preserve this early independent certificate and do not mix it into final solver cohort",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p128-001/ras-mesh",
+      "case": "fine1-red1-cache",
+      "method": "ras",
+      "status": "failed_before_main",
+      "native_job": "2186437",
+      "evidence": "experiments/ddconf/evidence/20261120/large-p128-capacity-failed-2186437.json",
+      "failure": "Capacity replay passed a generic election fingerprint without resolved_path to frozen SDK002. Native and controller remain FAILED; the original 128-rank probe passed, but no public main mesh was launched. A new immutable controller and fresh attempt are required.",
+      "child_timeout_seconds": 3600,
+      "scheduler_timeout_seconds": 5400,
+      "memory_review_status": "Initial request independently reviewed and P128 geometry admitted. This failed attempt did not enter the main program; main free DOF and peak memory remain unknown.",
+      "public_wrapper_timeout_seconds": 4800,
+      "resource_review": "doc/ddconf-f623-main-capacity-review.md"
+    },
+    {
+      "id": "mesh-p128-ras-002",
+      "ranks": 128,
+      "phase": "mesh",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p128-002/ras-mesh",
+      "case": "fine1-red1-cache",
+      "method": "ras",
+      "status": "independently_passed",
+      "native_job": "2186480",
+      "submission_sha256": "43da0c8925b24fe191a81b5bc331430b81e0a32f8c94abc5ae340a98fdb8d918",
+      "evidence": "experiments/ddconf/evidence/20261120/large-p128-capacity-success-2186480.json",
+      "actual_capacity_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/independent-observation-001/capacity-final-001.json",
+        "bytes": 210927,
+        "sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4"
+      },
+      "measured_fine_cells": 37563960,
+      "measured_free_dofs": 23151328,
+      "measured_ready_setup_seconds": 821.586870749,
+      "measured_max_rank_HWM_bytes": 1310859264,
+      "performance_qualified": false,
+      "large_pde_success": null,
+      "controller_sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624",
+      "child_timeout_seconds": 3600,
+      "public_wrapper_timeout_seconds": 4800,
+      "scheduler_timeout_seconds": 5400,
+      "memory_mb_per_rank": 3072,
+      "memory_review_status": "Complete P128 construction measured. No PC, matrix or solve was executed; measured mesh HWM is a lower bound for solver memory, not a sufficiency proof. Original failed001 is preserved.",
+      "admission_scope": "Early actual [128] certificate 4e19138b; final common solver admission remains pending."
+    },
+    {
+      "id": "mesh-p256-ras-001",
+      "ranks": 256,
+      "phase": "mesh",
+      "admission_scope": "actual P256 required; prefer the new [128,256] final admission",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p256-001/ras-mesh",
+      "case": "fine1-red1-cache",
+      "method": "ras",
+      "status": "not_executed",
+      "child_timeout_seconds": 3600,
+      "public_wrapper_timeout_seconds": 4800,
+      "scheduler_timeout_seconds": 5400,
+      "wiring_draft": "experiments/ddconf/plans/main-capacity-p256-001.draft.json",
+      "wiring_ready_to_execute": false,
+      "required_cross_P_free_dofs": 23151328,
+      "memory_review_status": "Reviewed finite initial request only. Actual complete common admission and independent P256 main capacity are pending; P128 capacity is not a P256 memory or DOF proof."
+    }
+  ],
+  "planned_first_pass": [
+    {
+      "id": "linear-p128-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": 7200,
+      "scheduler_timeout_seconds": 9600,
+      "memory_review_status": "Root-reviewed conditional first attempt: 3072MiB/rank, actual same-P mesh capacity and common input/runtime gates mandatory; PC/matrix/factor peak unknown, any failure retained.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed",
+      "public_wrapper_timeout_seconds": 8400
+    },
+    {
+      "id": "transient-p128-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "Initial resource request only; finalize from actual same-P main mesh and matrix/PC evidence, retaining any failed attempt.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed"
+    },
+    {
+      "id": "linear-p128-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": 7200,
+      "scheduler_timeout_seconds": 9600,
+      "memory_review_status": "Root-reviewed conditional first attempt: 3072MiB/rank, actual same-P mesh capacity and common input/runtime gates mandatory; PC/matrix/factor peak unknown, any failure retained.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed",
+      "public_wrapper_timeout_seconds": 8400
+    },
+    {
+      "id": "transient-p128-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "Initial resource request only; finalize from actual same-P main mesh and matrix/PC evidence, retaining any failed attempt.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed"
+    },
+    {
+      "id": "linear-p128-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": 7200,
+      "scheduler_timeout_seconds": 9600,
+      "memory_review_status": "Root-reviewed conditional first attempt: 3072MiB/rank, actual same-P mesh capacity and common input/runtime gates mandatory; PC/matrix/factor peak unknown, any failure retained.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed",
+      "public_wrapper_timeout_seconds": 8400
+    },
+    {
+      "id": "transient-p128-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "Initial resource request only; finalize from actual same-P main mesh and matrix/PC evidence, retaining any failed attempt.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed"
+    },
+    {
+      "id": "linear-p256-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": 7200,
+      "scheduler_timeout_seconds": 9600,
+      "memory_review_status": "Root-reviewed conditional first attempt: 3072MiB/rank, actual same-P mesh capacity and common input/runtime gates mandatory; PC/matrix/factor peak unknown, any failure retained.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed",
+      "public_wrapper_timeout_seconds": 8400
+    },
+    {
+      "id": "transient-p256-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "Initial resource request only; finalize from actual same-P main mesh and matrix/PC evidence, retaining any failed attempt.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed"
+    },
+    {
+      "id": "linear-p256-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": 7200,
+      "scheduler_timeout_seconds": 9600,
+      "memory_review_status": "Root-reviewed conditional first attempt: 3072MiB/rank, actual same-P mesh capacity and common input/runtime gates mandatory; PC/matrix/factor peak unknown, any failure retained.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed",
+      "public_wrapper_timeout_seconds": 8400
+    },
+    {
+      "id": "transient-p256-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "Initial resource request only; finalize from actual same-P main mesh and matrix/PC evidence, retaining any failed attempt.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed"
+    },
+    {
+      "id": "linear-p256-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": 7200,
+      "scheduler_timeout_seconds": 9600,
+      "memory_review_status": "Root-reviewed conditional first attempt: 3072MiB/rank, actual same-P mesh capacity and common input/runtime gates mandatory; PC/matrix/factor peak unknown, any failure retained.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed",
+      "public_wrapper_timeout_seconds": 8400
+    },
+    {
+      "id": "transient-p256-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "corrected_cohort_production_consumer_passed",
+        "corrected_cohort_six_small_TS_passed",
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "Initial resource request only; finalize from actual same-P main mesh and matrix/PC evidence, retaining any failed attempt.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      },
+      "status": "not_executed"
+    }
+  ],
+  "timing_repeat_rule": {
+    "accepted_linear_runs_per_P_method_target": 3,
+    "first_pass_success_required_for_additional_repeats": true,
+    "additional_repeat_ids": [
+      "002",
+      "003"
+    ],
+    "failed_runs_retained": true,
+    "do_not_pool_changed_profile_source_layout_or_transport": true
+  },
+  "acceptance": {
+    "frozen_linear": "independent original-profile true residual and legal KSP reason; exactly one frozen solve; complete provenance and actual layout",
+    "transient": "exactly three accepted steps, zero rejected, time=.003, normal TS, all original KSP targets and all actual SNES reasons/cumulative counters",
+    "method_scope": "centerline is the current 1D graph coarse space; hand is the supplied 3D independent coarse mesh, not new Steiner ablation",
+    "failed_precondition": "not executed is distinct from numerical failure; retain the planned row and the blocking gate",
+    "performance": "complete frozen KSPSolve and full phase costs; failed times never speedup denominators; coarse geometry/count equality is distinct from transfer/RAP identity",
+    "hand_support": "Report actual unresolved/snapped counts and maximum distance; successful fine original true residual does not prove strict geometric support or partition-independent transfer.",
+    "source_change": "Do not pool old 551/558, failed e7c, or another repaired source/binary cohort with this 4c/f623/923 cohort.",
+    "startup": "Fresh fixed-step BDF2 has half-step startup plus three full steps; inspect every actual SNES/KSP and cumulative counter, not a fixed Newton/KSP count.",
+    "parallelism": "P128=one node and P256=two nodes. Report actual ranks/hosts/unique CPU/TCP environment; no P512+ or universal scaling conclusion."
+  },
+  "next_steps": [
+    "Use the independently closed actual joint certificate; retain all old failures and early P128 capacity.",
+    "Materialize 24 prospective rows. Actual corresponding-P capacity remains mandatory at each solver preparation.",
+    "Begin original controlled frozen-linear first passes, then only corresponding strict-passed three-step and timing repeats."
+  ],
+  "supersedes_for_future_PDE": "large-stream-v9-first-pass.json; original 551 plan remains held and unchanged",
+  "measured_geometry_inputs": {
+    "source_exodus_bytes": 975748264,
+    "cache_bytes": 5650099066,
+    "cache_sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "cache_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "tetrahedra": 37563960,
+    "vertices": 7183990,
+    "raw_prewrite_canonical_bytes": 82552396960,
+    "prepare_job": "2183395",
+    "prepared_sha256": "77e04a4f59cb6a885b91aac09c7d3ac2957241567e2b144eae17d30be0f66672",
+    "interpretation": "Measured input/geometry identities only. Refinement increases resolution of the same anatomy, not anatomical complexity."
+  },
+  "qualification_gates": [
+    {
+      "id": "cell_metric_helper",
+      "status": "independently_passed",
+      "native_job": "2185501",
+      "evidence": "experiments/ddconf/evidence/20261120/stabilization-aux-966-independent-actual-audit-002.json",
+      "scope": "18 positive PETSc integration phases at P1/P2/P4, shape/ghost/empty/cross-DM coverage; not the whole production PDE"
+    },
+    {
+      "id": "production_consumer",
+      "status": "independently_passed",
+      "failed_native_job": "2185605",
+      "failure": "Controller expected WK_AUDIT but actual source emits BC_AUDIT wk; native gate remains failed even though all seven MPI children exited zero and a separate readonly derived audit passed. A corrected immutable controller and fully fresh gate are required.",
+      "native_job": "2185813",
+      "evidence": "experiments/ddconf/evidence/20261120/stabilized-consumer-attempt-004.json",
+      "failed_native_jobs_preserved": [
+        "2185605",
+        "2185701",
+        "2185741"
+      ],
+      "scope": "Complete fresh small production consumers and fixed-NEON profile qualified; no hardware homogeneity or large PDE inferred."
+    },
+    {
+      "id": "six_small_TS",
+      "status": "independently_passed",
+      "native_job": "2185581",
+      "evidence": "experiments/ddconf/evidence/20261120/stabmetric-six-ts-independent-audit-001.json",
+      "scope": "RAS/hand/1D centerline x Exodus/cache, 3 accepted/0 rejected, 24 SNES and 48 outer KSP at original tolerances; no timing advantage or large-P success inferred"
+    }
+  ],
+  "resource_and_timeout_policy": {
+    "finite_limits_required_before_submission": true,
+    "mesh_cap_scope": "Includes actual BC global arrays, cached DMPlex load, ParMETIS, overlap=1, auxiliary tensor, FE/section and cleanup. Excludes PC/matrix/solve. Capture complete-stage maximum rank HWM; native aggregate memory is a different field.",
+    "PDE_limits": "Set concrete child/native ceilings in each reviewed submission after actual main capacity. No unbounded launcher timeout. A finite ceiling is not a predicted completion time.",
+    "failed_limit": "Keep the original attempt and full failure; a changed resource/timeout/profile is a separate declared attempt, never overwrite or silently remove a row.",
+    "main_public_input_digest_bytes_per_run": 19877541990,
+    "main_public_digest_scope": "3 full S+H passes in the current frozen public run; controller/preparation/dry-run overhead is additional. No hash checks removed.",
+    "first_linear_root_review": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/first-linear-resource-root-review-001.json",
+      "bytes": 2161,
+      "sha256": "8eeac56c397870dbdb736ccc1075e59dc8a3687d3ae40f26c54ccbffaaef2c35"
+    }
+  },
+  "qualified_small_validator": {
+    "native_job": "2185842",
+    "source_commit": "ac46f9d5b678bb1098dd32e017b6700344cc7fd7",
+    "binary_sha256": "895c373836f0e0049a374b6ccfa06e7c3d8e32af8b5d6164435f9302f30a665f",
+    "gate_sha256": "fba3eff5b6c40b7f32126af18036e59c8bffe7ebbf852e8d57c03045aea15245",
+    "evidence": "experiments/ddconf/evidence/20261120/buffered-writer-c6-summary.json",
+    "scope": "Small full backend gate only; large actual-P comparison/admission still required."
+  },
+  "frozen_common_input_binding": {
+    "admission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+      "bytes": 23478,
+      "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+    },
+    "manifest": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json",
+      "bytes": 4803,
+      "sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6"
+    },
+    "runtime_contract": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/runtime-contract.json",
+      "bytes": 7784,
+      "sha256": "eb49846af20cb94109f75ca89e70e4ba48ef423969ee915eb4eb6a8dcc29956d"
+    },
+    "kind": "actual_geometry_inputs_and_declared_future_solver_matrix",
+    "future_PDE_executions_accepted": 0
+  },
+  "source_prospective_declaration": {
+    "git_commit": "0268882",
+    "repository_path": "experiments/ddconf/plans/large-stabmetric-v1-first-pass.json",
+    "bytes": 31692,
+    "sha256": "2ead6445f47139e200720150acfae122957efd37bfa876be97db3ccd1456b925",
+    "scope": "Independent immutable copy with actual common IDs bound; live progress plan may continue to change."
+  }
+}

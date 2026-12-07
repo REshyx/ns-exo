@@ -1,0 +1,2849 @@
+{
+  "kind": "ns_exo_2193608_coarse_correction_residual_ray_evidence",
+  "schema_version": 1,
+  "passed": true,
+  "job": "2193608",
+  "scope": "Single saved post-RAS vector and coarse direction per snapshot; finite offline line scan, not GMRES or a new PDE run",
+  "source_commit": "b4b2b5c8acde16b4be72cd9345b39b4cacc5b84f",
+  "source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\numerics\\coarse_correction_residual_ray.py",
+    "bytes": 16201,
+    "sha256": "002754ad9acb3c38f65c14f45f05014783bb280ce45b55da04b5b4731d842dfc"
+  },
+  "FE_readback_source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\numerics\\coarse_correction_readback.py",
+    "bytes": 35421,
+    "sha256": "7a62acfe32e88cf37340b0731565bac185f88e14699bb4fbbddeaee3c634e2b5"
+  },
+  "native_original": {
+    "member": "observations/poll-0036.stdout",
+    "original": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-modal-coarse-correction-20261120/attempt-001/observations/poll-0036.stdout",
+      "bytes": 4081,
+      "sha256": "0cdee19e7fda87fbda9a853d90fd4316d16fb729a4684d5026991125a33e71f7"
+    },
+    "state": "SUCCEEDED",
+    "job_id": "2193608"
+  },
+  "archive_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\raw\\closed-index.json",
+    "bytes": 117677,
+    "sha256": "17bdcaf36747160f882f22493d4067d39f8f328eddb7cf8f59e9a15fb7c8c6b1"
+  },
+  "archive_tar": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\all-originals.tar.gz",
+    "bytes": 9406347,
+    "sha256": "826dbc7176a02b137639a6b48fd84afa7f44e00b69fda6c4f3f9330c44823c93"
+  },
+  "closed_receipt": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-modal-szcs-001\\closed\\receipt.json",
+    "bytes": 784,
+    "sha256": "b1c50fc817142156d10c731e3f8748575ad762ea4da81ee5aeef7d11c2e846e1"
+  },
+  "configurations": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\evidence\\20261120\\coarse-correction-2193608\\y30-step-0.json",
+      "bytes": 5504,
+      "sha256": "4084ca29fa4bd57928df9dd8adab2efb0495fc5160eb299b87ba0f0ac359adda"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\evidence\\20261120\\coarse-correction-2193608\\y30-step-2.json",
+      "bytes": 5503,
+      "sha256": "b5f59966be7d3030d1f280aa591a73e0e4f7384651c82be03f0bb6b83e7de1c6"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\evidence\\20261120\\coarse-correction-2193608\\y65-step-0.json",
+      "bytes": 5504,
+      "sha256": "473b61aa0ab2681aac031af6ca9b9f32d484fe718190be8a87108837fe19175c"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\evidence\\20261120\\coarse-correction-2193608\\y65-step-2.json",
+      "bytes": 5503,
+      "sha256": "8f5adabf0ed9542485df2c3b3242e93921e55228f4836df046236b9d8a1ec05f"
+    }
+  ],
+  "original_count": 333,
+  "artifacts": {
+    "analysis.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-correction-2193608-residual-ray-002\\analysis.json",
+      "bytes": 251967,
+      "sha256": "e37f66e4c03fec68003394fabeb4c23389c67595d3ca4d984cfbf7455452e843"
+    },
+    "replay-command.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-correction-2193608-residual-ray-002\\replay-command.json",
+      "bytes": 1802,
+      "sha256": "53177320e5376e552a2be4d5390889f6e77c5f430637df37aca52cf4cb008c14"
+    },
+    "residual-ray-table.csv": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-correction-2193608-residual-ray-002\\residual-ray-table.csv",
+      "bytes": 1961,
+      "sha256": "ac8bde1acf19dfdc3c55f6bcb39d7f976cea6c22c7e0cb0def26b014de38269d"
+    },
+    "observed-input-index.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-correction-2193608-residual-ray-002\\observed-input-index.json",
+      "bytes": 100550,
+      "sha256": "c746a6bff108191ebf9d35639a46bf9673af544e696b4754e3794f622c846970"
+    }
+  },
+  "tests": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\coarse-correction-ray-controls-win-003.json",
+      "bytes": 1605,
+      "sha256": "0f36c5eb379c1d2b18bbddf5a1c99c9d1772bfa58ceb8bb66e63eee76648209a",
+      "count": 46,
+      "passed": true
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\coarse-correction-ray-controls-wsl-002.json",
+      "bytes": 1605,
+      "sha256": "0f36c5eb379c1d2b18bbddf5a1c99c9d1772bfa58ceb8bb66e63eee76648209a",
+      "count": 46,
+      "passed": true
+    }
+  ],
+  "rows": [
+    {
+      "case": "y30",
+      "step": 0,
+      "method": "centerline",
+      "state": {
+        "step": 0,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/snapshots/step_0.bin",
+        "bytes": 2293309,
+        "sha256": "d3d6a7c4ebbaea900609d20658e54013577c3d9daa93edca0ed71cd5655957d8"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/reference/step_0.bin",
+        "bytes": 106392,
+        "sha256": "04e7c4d39fc2b4fafabd9b565fc64de8621648ef980a1981c5a8550b14b39346"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_0-solution.bin",
+        "bytes": 35464,
+        "sha256": "58d2aa7151ead59805b6f62f3f6f9d729d4fbf68a9ae9083e2f64c22a3ce5095"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "1590181fed498454d445dd0a05163f7e3320da9d046aa9f8908609250c31a5d2",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2176,
+        "free_velocity_vertices": 752,
+        "constrained_velocity_vertices": 1424,
+        "missing_constrained_velocity_components": 4272
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 0.34128732018213737,
+        "true_residual": 1.346237962938501e-12,
+        "relative_true_residual": 3.944588278931793e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 3.060397884443276e-10
+      },
+      "coefficients": {
+        "residual_norm": 1.1602531101895386,
+        "direction_norm": 46.628338748070306,
+        "r_squared": 1.3461872797044976,
+        "r_dot_Jc": 5.624036476263002,
+        "Jc_squared": 2174.201974404795,
+        "direction_cosine": 0.10395501480345337,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 40.18807477314421,
+          "status": "finite",
+          "numerator": 46.628338748070306,
+          "denominator": 1.1602531101895386,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": 0.0025867129836466213,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.0025867129836466213,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": -11.248072952526003,
+        "positive_weight_initial_descent": true,
+        "unit_squared_change": 2162.953901452269,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 1.1602531101895386,
+      "norm_unit": 46.52203874221306,
+      "norm_unconstrained_minimum": 1.1539668589395649,
+      "norm_unit_interval_minimum": 1.1539668589395649,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.45260249875332687,
+          "status": "finite",
+          "numerator": 0.21075511650784576,
+          "denominator": 0.4656516857250263,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 1.0,
+          "status": "finite",
+          "numerator": 0.05944949220754446,
+          "denominator": 0.05944949220754446,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.5054682798792212,
+          "status": "finite",
+          "numerator": 1340.1441991886134,
+          "denominator": 2651.2923808173155,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.6541962665423999,
+          "status": "finite",
+          "numerator": 18.83670521331729,
+          "denominator": 28.793660521595843,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.5054883995016184,
+          "status": "finite",
+          "numerator": 1340.276574473412,
+          "denominator": 2651.4487291792357,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.1602531101895386,
+          "true_updated_residual_norm": 1.1602531101895386,
+          "squared_direct": 1.3461872797044976,
+          "squared_polynomial_raw": 1.3461872797044976,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.652188740533447e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.7105830831112999e-15,
+          "direct_restitution_envelope": 4.073770140427759e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.4656516857250263,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544495,
+            "velocity_total": 0.4694312884142828,
+            "pressure_segment_mean": 2651.2923808173155,
+            "pressure_within_segment": 28.793660521595843,
+            "pressure_total": 2651.4487291792357,
+            "pressure_energy_partition_defect": -2.9240254661999643e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 11.594041247204215,
+          "true_updated_residual_norm": 11.594041247204215,
+          "squared_direct": 134.42179244187267,
+          "squared_polynomial_raw": 134.42179244187267,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.960683712902646e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 7.952665045597852e-15,
+          "direct_restitution_envelope": 7.906511500509751e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.34746007883936925,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.05944949220754448,
+            "velocity_total": 0.35250921762529214,
+            "pressure_segment_mean": 2323.4959411000386,
+            "pressure_within_segment": 26.100635885857024,
+            "pressure_total": 2323.642535223953,
+            "pressure_energy_partition_defect": -1.2596501619555056e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.7461802233108401,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.876363526675158,
+            "pressure_within_segment": 0.9064716126065668,
+            "pressure_total": 0.8763671383316712
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 23.222244603066265,
+          "true_updated_residual_norm": 23.222244603066265,
+          "squared_direct": 539.2726444046402,
+          "squared_polynomial_raw": 539.2726444046402,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 3.12934797282859e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.571593350100518e-14,
+          "direct_restitution_envelope": 1.5605622857468698e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2448643478115469,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544474,
+            "velocity_total": 0.2519777588457146,
+            "pressure_segment_mean": 1995.7037069392288,
+            "pressure_within_segment": 23.514330218554647,
+            "pressure_total": 1995.8422306426444,
+            "pressure_energy_partition_defect": -3.3526248444104567e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5258530255942049,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.752728639579167,
+            "pressure_within_segment": 0.816649560791981,
+            "pressure_total": 0.7527364978543122
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 34.86973964869837,
+          "true_updated_residual_norm": 34.86973964869837,
+          "squared_direct": 1215.898743168007,
+          "squared_polynomial_raw": 1215.898743168007,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.007490993355509e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.175321185615319e-14,
+          "direct_restitution_envelope": 2.3309939977699983e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.18579994549218573,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544474,
+            "velocity_total": 0.19507911694652014,
+            "pressure_segment_mean": 1667.9181578626165,
+            "pressure_within_segment": 21.074071324173257,
+            "pressure_total": 1668.0512875238583,
+            "pressure_energy_partition_defect": 4.76404693472432e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.3990105720392541,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.6290962739267731,
+            "pressure_within_segment": 0.7318996939749035,
+            "pressure_total": 0.6291093880741223
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 46.52203874221306,
+          "true_updated_residual_norm": 46.52203874221306,
+          "squared_direct": 2164.3000887319736,
+          "squared_polynomial_raw": 2164.300088731973,
+          "quadratic_defect": -4.547473508864641e-13,
+          "quadratic_envelope": 1.2430497432871024e-10,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.022428365681676e-14,
+          "direct_restitution_envelope": 3.1015608380861727e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.21075511650784576,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.05944949220754446,
+            "velocity_total": 0.2189793626302957,
+            "pressure_segment_mean": 1340.1441991886134,
+            "pressure_within_segment": 18.83670521331729,
+            "pressure_total": 1340.276574473412,
+            "pressure_energy_partition_defect": 2.1390178517322056e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.45260249875332687,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.5054682798792212,
+            "pressure_within_segment": 0.6541962665423999,
+            "pressure_total": 0.5054883995016184
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": 0.0025867129836466213,
+          "saved_r_minus_alpha_Jc_norm": 1.1539668589395649,
+          "true_updated_residual_norm": 1.153966858939565,
+          "squared_direct": 1.3316395115308457,
+          "squared_polynomial_raw": 1.331639511530846,
+          "quadratic_defect": 2.220446049250313e-16,
+          "quadratic_envelope": 7.900272204468891e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.86977983969943e-15,
+          "direct_restitution_envelope": 4.665666194084574e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.46438801402999136,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544495,
+            "velocity_total": 0.4681778184605229,
+            "pressure_segment_mean": 2647.900703362367,
+            "pressure_within_segment": 28.765350563007054,
+            "pressure_total": 2648.0569443008453,
+            "pressure_energy_partition_defect": 1.4631496014771983e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9972862297425867,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9987207455958128,
+            "pressure_within_segment": 0.999016798903788,
+            "pressure_total": 0.9987207805147942
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.0025867129836466213,
+          "saved_r_minus_alpha_Jc_norm": 1.1539668589395649,
+          "true_updated_residual_norm": 1.153966858939565,
+          "squared_direct": 1.3316395115308457,
+          "squared_polynomial_raw": 1.331639511530846,
+          "quadratic_defect": 2.220446049250313e-16,
+          "quadratic_envelope": 7.900272204468891e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.86977983969943e-15,
+          "direct_restitution_envelope": 4.665666194084574e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.46438801402999136,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544495,
+            "velocity_total": 0.4681778184605229,
+            "pressure_segment_mean": 2647.900703362367,
+            "pressure_within_segment": 28.765350563007054,
+            "pressure_total": 2648.0569443008453,
+            "pressure_energy_partition_defect": 1.4631496014771983e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9972862297425867,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9987207455958128,
+            "pressure_within_segment": 0.999016798903788,
+            "pressure_total": 0.9987207805147942
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 1.7105830831112999e-15
+    },
+    {
+      "case": "y30",
+      "step": 0,
+      "method": "hand",
+      "state": {
+        "step": 0,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/snapshots/step_0.bin",
+        "bytes": 2293309,
+        "sha256": "d3d6a7c4ebbaea900609d20658e54013577c3d9daa93edca0ed71cd5655957d8"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/reference/step_0.bin",
+        "bytes": 106392,
+        "sha256": "04e7c4d39fc2b4fafabd9b565fc64de8621648ef980a1981c5a8550b14b39346"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_0-solution.bin",
+        "bytes": 35464,
+        "sha256": "55416d9affbc81b62f3167528c63b9554cb090f76cbf8b1c056437b868a66ee6"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "1590181fed498454d445dd0a05163f7e3320da9d046aa9f8908609250c31a5d2",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2176,
+        "free_velocity_vertices": 752,
+        "constrained_velocity_vertices": 1424,
+        "missing_constrained_velocity_components": 4272
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 0.34128732018213737,
+        "true_residual": 1.346237962938501e-12,
+        "relative_true_residual": 3.944588278931793e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 3.060397884443276e-10
+      },
+      "coefficients": {
+        "residual_norm": 1.1602531101895386,
+        "direction_norm": 19.699927758314956,
+        "r_squared": 1.3461872797044976,
+        "r_dot_Jc": -1.5525394158476724,
+        "Jc_squared": 388.0871536828283,
+        "direction_cosine": -0.06792431385230979,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 16.978991553917734,
+          "status": "finite",
+          "numerator": 19.699927758314956,
+          "denominator": 1.1602531101895386,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": -0.004000491645019807,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.0,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": 3.105078831695345,
+        "positive_weight_initial_descent": false,
+        "unit_squared_change": 391.1922325145236,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 1.1602531101895386,
+      "norm_unit": 19.81258236056643,
+      "norm_unconstrained_minimum": 1.1575734787661796,
+      "norm_unit_interval_minimum": 1.1602531101895386,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.4921281691373015,
+          "status": "finite",
+          "numerator": 0.2291603115515553,
+          "denominator": 0.4656516857250263,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 0.547427532079515,
+          "status": "finite",
+          "numerator": 0.03254428880255642,
+          "denominator": 0.05944949220754446,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.003053068108316992,
+          "status": "finite",
+          "numerator": 8.094576213697176,
+          "denominator": 2651.2923808173155,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.12608235213255065,
+          "status": "finite",
+          "numerator": 3.6303724450689687,
+          "denominator": 28.793660521595843,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.003345869601396082,
+          "status": "finite",
+          "numerator": 8.871401702621077,
+          "denominator": 2651.4487291792357,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.1602531101895386,
+          "true_updated_residual_norm": 1.1602531101895386,
+          "squared_direct": 1.3461872797044976,
+          "squared_polynomial_raw": 1.3461872797044976,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.652188740533447e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.7105830831112999e-15,
+          "direct_restitution_envelope": 4.073770140427759e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.4656516857250263,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544495,
+            "velocity_total": 0.4694312884142828,
+            "pressure_segment_mean": 2651.2923808173155,
+            "pressure_within_segment": 28.793660521595843,
+            "pressure_total": 2651.4487291792357,
+            "pressure_energy_partition_defect": -2.9240254661999643e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 5.135942376312754,
+          "true_updated_residual_norm": 5.135942376312753,
+          "squared_direct": 26.3779040928051,
+          "squared_polynomial_raw": 26.3779040928051,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.4994102510175423e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.6142424433819316e-14,
+          "direct_restitution_envelope": 1.5487972095056435e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.3797685504150091,
+            "transverse": 0.04863311231092323,
+            "source_formula_transverse": 0.04863311231092325,
+            "velocity_total": 0.38286986235190174,
+            "pressure_segment_mean": 1987.4389300440114,
+            "pressure_within_segment": 21.66642614534281,
+            "pressure_total": 1987.5570267734197,
+            "pressure_energy_partition_defect": -1.0686562745831907e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.8155635683433725,
+            "transverse": 0.8180576570972196,
+            "pressure_segment_mean": 0.7496113761060719,
+            "pressure_within_segment": 0.7524720981235624,
+            "pressure_total": 0.7496117141170119
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 9.996024965768104,
+          "true_updated_residual_norm": 9.996024965768104,
+          "squared_direct": 99.92051511625924,
+          "squared_polynomial_raw": 99.92051511625924,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 5.679823693541223e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.0199378173523504e-14,
+          "direct_restitution_envelope": 3.0779959621555356e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.3043608566075442,
+            "transverse": 0.03953446021475971,
+            "source_formula_transverse": 0.039534460214759724,
+            "velocity_total": 0.3069177488829059,
+            "pressure_segment_mean": 1323.5885351107738,
+            "pressure_within_segment": 14.614074954668128,
+            "pressure_total": 1323.6692114963862,
+            "pressure_energy_partition_defect": -1.943476490851026e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.6536234398757733,
+            "transverse": 0.665009216171952,
+            "pressure_segment_mean": 0.49922390479723344,
+            "pressure_within_segment": 0.5075448793218656,
+            "pressure_total": 0.4992248942736042
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 14.89879258027532,
+          "true_updated_residual_norm": 14.898792580275316,
+          "squared_direct": 221.9740203500669,
+          "squared_polynomial_raw": 221.9740203500669,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.2617762214976375e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 6.074308961748444e-14,
+          "direct_restitution_envelope": 4.6074739314894067e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.24912974505313676,
+            "transverse": 0.033580111941616975,
+            "source_formula_transverse": 0.033580111941617,
+            "velocity_total": 0.2513826839467119,
+            "pressure_segment_mean": 659.7504205732264,
+            "pressure_within_segment": 7.841325196680648,
+            "pressure_total": 659.797017140415,
+            "pressure_energy_partition_defect": -2.9196201012382517e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5350130852962299,
+            "transverse": 0.5648511146972501,
+            "pressure_segment_mean": 0.24884106534106387,
+            "pressure_within_segment": 0.2723281810869268,
+            "pressure_total": 0.24884396589658261
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 19.81258236056643,
+          "true_updated_residual_norm": 19.81258236056643,
+          "squared_direct": 392.5384197942281,
+          "squared_polynomial_raw": 392.5384197942281,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 2.2313225815323e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.729383736703673e-14,
+          "direct_restitution_envelope": 6.137024341527637e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2291603115515553,
+            "transverse": 0.03254428880255642,
+            "source_formula_transverse": 0.03254428880255643,
+            "velocity_total": 0.23145967062119072,
+            "pressure_segment_mean": 8.094576213697176,
+            "pressure_within_segment": 3.6303724450689687,
+            "pressure_total": 8.871401702621077,
+            "pressure_energy_partition_defect": -1.7763568394002505e-15
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4921281691373015,
+            "transverse": 0.547427532079515,
+            "pressure_segment_mean": 0.003053068108316992,
+            "pressure_within_segment": 0.12608235213255065,
+            "pressure_total": 0.003345869601396082
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": -0.004000491645019807,
+          "saved_r_minus_alpha_Jc_norm": 1.1575734787661796,
+          "true_updated_residual_norm": 1.1575734787661798,
+          "squared_direct": 1.3399763587428348,
+          "squared_polynomial_raw": 1.339976358742835,
+          "quadratic_defect": 2.220446049250313e-16,
+          "quadratic_envelope": 7.758103735053994e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.9049215322934036e-15,
+          "direct_restitution_envelope": 4.935643307560145e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.4670805221134278,
+            "transverse": 0.05963163258198352,
+            "source_formula_transverse": 0.05963163258198354,
+            "velocity_total": 0.4708716871315848,
+            "pressure_segment_mean": 2661.915353902362,
+            "pressure_within_segment": 28.908017234936317,
+            "pressure_total": 2662.072317725721,
+            "pressure_energy_partition_defect": 2.361275619477965e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0030684660492033,
+            "transverse": 1.0030637835190113,
+            "pressure_segment_mean": 1.0040067150503302,
+            "pressure_within_segment": 1.0039715934434492,
+            "pressure_total": 1.0040067109084827
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.1602531101895386,
+          "true_updated_residual_norm": 1.1602531101895386,
+          "squared_direct": 1.3461872797044976,
+          "squared_polynomial_raw": 1.3461872797044976,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.652188740533447e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.7105830831112999e-15,
+          "direct_restitution_envelope": 4.073770140427759e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.4656516857250263,
+            "transverse": 0.05944949220754446,
+            "source_formula_transverse": 0.059449492207544495,
+            "velocity_total": 0.4694312884142828,
+            "pressure_segment_mean": 2651.2923808173155,
+            "pressure_within_segment": 28.793660521595843,
+            "pressure_total": 2651.4487291792357,
+            "pressure_energy_partition_defect": -2.9240254661999643e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 1.7105830831112999e-15
+    },
+    {
+      "case": "y30",
+      "step": 2,
+      "method": "centerline",
+      "state": {
+        "step": 2,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/snapshots/step_2.bin",
+        "bytes": 2293309,
+        "sha256": "095b2875dedc75f9c74a052ff8cd19046554257f98e777b69b7504815e82fe77"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/reference/step_2.bin",
+        "bytes": 106392,
+        "sha256": "37debf7f3155647dcc8de95bcf4cdfd36521699b09543f8f11505ef542e449a4"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_2-solution.bin",
+        "bytes": 35464,
+        "sha256": "218ba62ac9502da89ca812272663e93d26d9f71d13392a82d60ed4729f96ad63"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "1590181fed498454d445dd0a05163f7e3320da9d046aa9f8908609250c31a5d2",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2176,
+        "free_velocity_vertices": 752,
+        "constrained_velocity_vertices": 1424,
+        "missing_constrained_velocity_components": 4272
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 27.62581407297361,
+        "true_residual": 4.465837847138569e-11,
+        "relative_true_residual": 1.616545248347091e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.4730669186627936e-10
+      },
+      "coefficients": {
+        "residual_norm": 1.092587149477626,
+        "direction_norm": 16.09498083497337,
+        "r_squared": 1.1937466792036444,
+        "r_dot_Jc": 2.0034508680063956,
+        "Jc_squared": 259.04840807816004,
+        "direction_cosine": 0.11392843831330639,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 14.731072796040571,
+          "status": "finite",
+          "numerator": 16.09498083497337,
+          "denominator": 1.092587149477626,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": 0.00773388604419416,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.00773388604419416,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": -4.006901736012791,
+        "positive_weight_initial_descent": true,
+        "unit_squared_change": 255.04150634214724,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 1.092587149477626,
+      "norm_unit": 16.007349968728455,
+      "norm_unconstrained_minimum": 1.085473269360117,
+      "norm_unit_interval_minimum": 1.085473269360117,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.4095112351701109,
+          "status": "finite",
+          "numerator": 0.11615464513538232,
+          "denominator": 0.2836421449759045,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 1.0,
+          "status": "finite",
+          "numerator": 0.03646194663619415,
+          "denominator": 0.03646194663619415,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.37300541267592174,
+          "status": "finite",
+          "numerator": 463.42051571704457,
+          "denominator": 1242.3962225976547,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.5811136119506146,
+          "status": "finite",
+          "numerator": 7.500858808121439,
+          "denominator": 12.907732074875046,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.3730341378493908,
+          "status": "finite",
+          "numerator": 463.48121566068994,
+          "denominator": 1242.4632724842365,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.092587149477626,
+          "true_updated_residual_norm": 1.092587149477626,
+          "squared_direct": 1.1937466792036444,
+          "squared_polynomial_raw": 1.1937466792036444,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 6.785664249967138e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.047003076629555e-15,
+          "direct_restitution_envelope": 7.358374849869168e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2836421449759045,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.03646194663619417,
+            "velocity_total": 0.2859761178123668,
+            "pressure_segment_mean": 1242.3962225976547,
+            "pressure_within_segment": 12.907732074875046,
+            "pressure_total": 1242.4632724842365,
+            "pressure_energy_partition_defect": -1.956834694283316e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 4.047535886201066,
+          "true_updated_residual_norm": 4.047535886201066,
+          "squared_direct": 16.38254675008545,
+          "squared_polynomial_raw": 16.38254675008545,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.0451229637790133e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 7.701790019468465e-15,
+          "direct_restitution_envelope": 5.042756904398172e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.21425235553252,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.036461946636194155,
+            "velocity_total": 0.2173327987298144,
+            "pressure_segment_mean": 1047.6485740815153,
+            "pressure_within_segment": 11.38629408341469,
+            "pressure_total": 1047.7104478184735,
+            "pressure_energy_partition_defect": -6.94910795573378e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.7553614980267506,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.8432483575095289,
+            "pressure_within_segment": 0.8821297201836222,
+            "pressure_total": 0.8432526506185044
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 7.997024311000765,
+          "true_updated_residual_norm": 7.997024311000764,
+          "squared_direct": 63.952397830737254,
+          "squared_polynomial_raw": 63.952397830737254,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 3.863038930759902e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.2190843734219697e-14,
+          "direct_restitution_envelope": 9.567487974004957e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.15240618818188745,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.036461946636194155,
+            "velocity_total": 0.15670711454376782,
+            "pressure_segment_mean": 852.9022736919069,
+            "pressure_within_segment": 9.946655924992529,
+            "pressure_total": 852.9602713098158,
+            "pressure_energy_partition_defect": -2.141575805580942e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5373185574902292,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.6864978001209813,
+            "pressure_within_segment": 0.7705967142247813,
+            "pressure_total": 0.6865074326135765
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 11.99597015339564,
+          "true_updated_residual_norm": 11.995970153395644,
+          "squared_direct": 143.90329992115906,
+          "squared_polynomial_raw": 143.90329992115906,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 8.521604543442336e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 2.0297600466412895e-14,
+          "direct_restitution_envelope": 1.4109070738471286e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.11146115664764403,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.03646194663619415,
+            "velocity_total": 0.11727345391746297,
+            "pressure_segment_mean": 658.1585181446013,
+            "pressure_within_segment": 8.629852879702634,
+            "pressure_total": 658.2150935423941,
+            "pressure_energy_partition_defect": -5.1514348342607263e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.39296401688512367,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.529749291066336,
+            "pressure_within_segment": 0.668580106066865,
+            "pressure_total": 0.529766237859353
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 16.007349968728455,
+          "true_updated_residual_norm": 16.007349968728455,
+          "squared_direct": 256.2352530213509,
+          "squared_polynomial_raw": 256.2352530213509,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.502081980182632e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 2.3594128248987336e-14,
+          "direct_restitution_envelope": 1.8655591279767484e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.11615464513538232,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.03646194663619414,
+            "velocity_total": 0.12174307018893217,
+            "pressure_segment_mean": 463.42051571704457,
+            "pressure_within_segment": 7.500858808121439,
+            "pressure_total": 463.48121566068994,
+            "pressure_energy_partition_defect": 1.4928502878319705e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4095112351701109,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.37300541267592174,
+            "pressure_within_segment": 0.5811136119506146,
+            "pressure_total": 0.3730341378493908
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": 0.00773388604419416,
+          "saved_r_minus_alpha_Jc_norm": 1.085473269360117,
+          "true_updated_residual_norm": 1.085473269360117,
+          "squared_direct": 1.178252218495341,
+          "squared_polynomial_raw": 1.178252218495341,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.049891685986463e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.039916650091816e-15,
+          "direct_restitution_envelope": 8.416995833559738e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.28143582310251614,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.036461946636194176,
+            "velocity_total": 0.28378794209390124,
+            "pressure_segment_mean": 1236.3715841737176,
+            "pressure_within_segment": 12.859721125718126,
+            "pressure_total": 1236.4384604903146,
+            "pressure_energy_partition_defect": -7.30437932361383e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9922214596368399,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9951507914187467,
+            "pressure_within_segment": 0.9962804504402153,
+            "pressure_total": 0.9951509134093954
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.00773388604419416,
+          "saved_r_minus_alpha_Jc_norm": 1.085473269360117,
+          "true_updated_residual_norm": 1.085473269360117,
+          "squared_direct": 1.178252218495341,
+          "squared_polynomial_raw": 1.178252218495341,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.049891685986463e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.039916650091816e-15,
+          "direct_restitution_envelope": 8.416995833559738e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.28143582310251614,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.036461946636194176,
+            "velocity_total": 0.28378794209390124,
+            "pressure_segment_mean": 1236.3715841737176,
+            "pressure_within_segment": 12.859721125718126,
+            "pressure_total": 1236.4384604903146,
+            "pressure_energy_partition_defect": -7.30437932361383e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9922214596368399,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9951507914187467,
+            "pressure_within_segment": 0.9962804504402153,
+            "pressure_total": 0.9951509134093954
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 5.047003076629555e-15
+    },
+    {
+      "case": "y30",
+      "step": 2,
+      "method": "hand",
+      "state": {
+        "step": 2,
+        "layout": "211bf4a4a3dbf023",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/snapshots/step_2.bin",
+        "bytes": 2293309,
+        "sha256": "095b2875dedc75f9c74a052ff8cd19046554257f98e777b69b7504815e82fe77"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/reference/step_2.bin",
+        "bytes": 106392,
+        "sha256": "37debf7f3155647dcc8de95bcf4cdfd36521699b09543f8f11505ef542e449a4"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_2-solution.bin",
+        "bytes": 35464,
+        "sha256": "9635f3c646400c3d99b31bedccd16212d368d2cad3ebc05bdc9ba73873b8b392"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "1590181fed498454d445dd0a05163f7e3320da9d046aa9f8908609250c31a5d2",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2176,
+        "free_velocity_vertices": 752,
+        "constrained_velocity_vertices": 1424,
+        "missing_constrained_velocity_components": 4272
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 27.62581407297361,
+        "true_residual": 4.465837847138569e-11,
+        "relative_true_residual": 1.616545248347091e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.4730669186627936e-10
+      },
+      "coefficients": {
+        "residual_norm": 1.092587149477626,
+        "direction_norm": 8.862978426147688,
+        "r_squared": 1.1937466792036444,
+        "r_dot_Jc": -0.24711006680042932,
+        "Jc_squared": 78.55238658235933,
+        "direction_cosine": -0.02551847150932025,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 8.111918971759042,
+          "status": "finite",
+          "numerator": 8.862978426147688,
+          "denominator": 1.092587149477626,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": -0.003145799606500095,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.0,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": 0.49422013360085865,
+        "positive_weight_initial_descent": false,
+        "unit_squared_change": 79.0466067159602,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 1.092587149477626,
+      "norm_unit": 8.957697996425413,
+      "norm_unconstrained_minimum": 1.0922313493270286,
+      "norm_unit_interval_minimum": 1.092587149477626,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.49010637126590173,
+          "status": "finite",
+          "numerator": 0.13901482241221738,
+          "denominator": 0.2836421449759045,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 0.5801888957614842,
+          "status": "finite",
+          "numerator": 0.021154816556167647,
+          "denominator": 0.03646194663619415,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.029785276885742448,
+          "status": "finite",
+          "numerator": 37.005115491871656,
+          "denominator": 1242.3962225976547,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.1345905476261271,
+          "status": "finite",
+          "numerator": 1.7372587285687582,
+          "denominator": 12.907732074875046,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.02981647259224274,
+          "status": "finite",
+          "numerator": 37.045872110894464,
+          "denominator": 1242.4632724842365,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.092587149477626,
+          "true_updated_residual_norm": 1.092587149477626,
+          "squared_direct": 1.1937466792036444,
+          "squared_polynomial_raw": 1.1937466792036444,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 6.785664249967138e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.047003076629555e-15,
+          "direct_restitution_envelope": 7.358374849869168e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2836421449759045,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.03646194663619417,
+            "velocity_total": 0.2859761178123668,
+            "pressure_segment_mean": 1242.3962225976547,
+            "pressure_within_segment": 12.907732074875046,
+            "pressure_total": 1242.4632724842365,
+            "pressure_energy_partition_defect": -1.956834694283316e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 2.495360870495752,
+          "true_updated_residual_norm": 2.495360870495752,
+          "squared_direct": 6.226825874001317,
+          "squared_polynomial_raw": 6.226825874001317,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 3.5395407132917384e-13,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.0296224398732473e-14,
+          "direct_restitution_envelope": 7.857702861770146e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2293796552895535,
+            "transverse": 0.03063873530290357,
+            "source_formula_transverse": 0.030638735302903595,
+            "velocity_total": 0.23141684977917185,
+            "pressure_segment_mean": 922.5622291200399,
+            "pressure_within_segment": 9.64892024287637,
+            "pressure_total": 922.6126859418258,
+            "pressure_energy_partition_defect": -1.2995826637052232e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.8086938395880463,
+            "transverse": 0.8402934601546991,
+            "pressure_segment_mean": 0.7425668336234214,
+            "pressure_within_segment": 0.7475302544943611,
+            "pressure_total": 0.7425673711039464
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 4.591182134439224,
+          "true_updated_residual_norm": 4.591182134439224,
+          "squared_direct": 21.07895339159391,
+          "squared_polynomial_raw": 21.078953391593906,
+          "quadratic_defect": -3.552713678800501e-15,
+          "quadratic_envelope": 1.1981997767858223e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.8738319719919278e-14,
+          "direct_restitution_envelope": 1.5230896698109592e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.18206534162068455,
+            "transverse": 0.02571952051689602,
+            "source_formula_transverse": 0.02571952051689602,
+            "velocity_total": 0.18387300605329646,
+            "pressure_segment_mean": 602.7289039014275,
+            "pressure_within_segment": 6.4291357735290955,
+            "pressure_total": 602.7631917967542,
+            "pressure_energy_partition_defect": 3.6784797430300387e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.6418839542908937,
+            "transverse": 0.7053797970118634,
+            "pressure_segment_mean": 0.4851342051259753,
+            "pressure_within_segment": 0.49808407365717133,
+            "pressure_total": 0.4851356214269115
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 6.763884182330551,
+          "true_updated_residual_norm": 6.7638841823305516,
+          "squared_direct": 45.75012923198142,
+          "squared_polynomial_raw": 45.75012923198141,
+          "quadratic_defect": -7.105427357601002e-15,
+          "quadratic_envelope": 2.6005937588696167e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.507048459084259e-14,
+          "direct_restitution_envelope": 2.2616270712078932e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.14849630797645627,
+            "transverse": 0.022310501035915958,
+            "source_formula_transverse": 0.022310501035915968,
+            "velocity_total": 0.15016295128663448,
+            "pressure_segment_mean": 282.8985134686281,
+            "pressure_within_segment": 3.362428012612989,
+            "pressure_total": 282.918495056261,
+            "pressure_energy_partition_defect": 1.354827361410571e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5235340044021705,
+            "transverse": 0.6118845287807348,
+            "pressure_segment_mean": 0.22770393882648152,
+            "pressure_within_segment": 0.2604971960301197,
+            "pressure_total": 0.22770773295421534
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 8.957697996425413,
+          "true_updated_residual_norm": 8.957697996425413,
+          "squared_direct": 80.24035339516384,
+          "squared_polynomial_raw": 80.24035339516384,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 4.5611360175805565e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.536045879756755e-14,
+          "direct_restitution_envelope": 3.0004941826536515e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.13901482241221738,
+            "transverse": 0.021154816556167647,
+            "source_formula_transverse": 0.02115481655616766,
+            "velocity_total": 0.1406152449552517,
+            "pressure_segment_mean": 37.005115491871656,
+            "pressure_within_segment": 1.7372587285687582,
+            "pressure_total": 37.045872110894464,
+            "pressure_energy_partition_defect": -5.062616992290714e-14
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.49010637126590173,
+            "transverse": 0.5801888957614842,
+            "pressure_segment_mean": 0.029785276885742448,
+            "pressure_within_segment": 0.1345905476261271,
+            "pressure_total": 0.02981647259224274
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": -0.003145799606500095,
+          "saved_r_minus_alpha_Jc_norm": 1.0922313493270286,
+          "true_updated_residual_norm": 1.0922313493270286,
+          "squared_direct": 1.1929693204527414,
+          "squared_polynomial_raw": 1.1929693204527414,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 6.798920568691946e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.171803133180131e-15,
+          "direct_restitution_envelope": 7.794886940750413e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.28435274332511773,
+            "transverse": 0.036539204034965786,
+            "source_formula_transverse": 0.036539204034965814,
+            "velocity_total": 0.2866907673226139,
+            "pressure_segment_mean": 1246.4207592596667,
+            "pressure_within_segment": 12.948861424098586,
+            "pressure_total": 1246.4880192467253,
+            "pressure_energy_partition_defect": 2.1105961423018016e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.002505263628131,
+            "transverse": 1.0021188500861593,
+            "pressure_segment_mean": 1.0032393342709924,
+            "pressure_within_segment": 1.0031864117557567,
+            "pressure_total": 1.0032393285593397
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.092587149477626,
+          "true_updated_residual_norm": 1.092587149477626,
+          "squared_direct": 1.1937466792036444,
+          "squared_polynomial_raw": 1.1937466792036444,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 6.785664249967138e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.047003076629555e-15,
+          "direct_restitution_envelope": 7.358374849869168e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2836421449759045,
+            "transverse": 0.03646194663619415,
+            "source_formula_transverse": 0.03646194663619417,
+            "velocity_total": 0.2859761178123668,
+            "pressure_segment_mean": 1242.3962225976547,
+            "pressure_within_segment": 12.907732074875046,
+            "pressure_total": 1242.4632724842365,
+            "pressure_energy_partition_defect": -1.956834694283316e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 5.047003076629555e-15
+    },
+    {
+      "case": "y65",
+      "step": 0,
+      "method": "centerline",
+      "state": {
+        "step": 0,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/snapshots/step_0.bin",
+        "bytes": 3046357,
+        "sha256": "b547a79b8a1fe367cecc9e38809259371e0f17e2efef0894aba423dd351f0eba"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/reference/step_0.bin",
+        "bytes": 136944,
+        "sha256": "fca1b287d79d5d273b576bd6b93f470dd2a26e47f6750efebd1588efb558759d"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/centerline/step_0-solution.bin",
+        "bytes": 45648,
+        "sha256": "972f3faf1a7f8d78cfe00a3b67d6deebf71e3d363755feccfc64a8f9a6a17355"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "72fee6d1c8937f7e78da61cebabe194fd22f0a12ad1702df2c6b278402236b4c",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2705,
+        "free_velocity_vertices": 1000,
+        "constrained_velocity_vertices": 1705,
+        "missing_constrained_velocity_components": 5115
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 0.32059810391059307,
+        "true_residual": 2.1078600335356504e-12,
+        "relative_true_residual": 6.5747738611812896e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 2.9207751719189605e-10
+      },
+      "coefficients": {
+        "residual_norm": 1.1214661952818366,
+        "direction_norm": 43.524259170014204,
+        "r_squared": 1.2576864271599184,
+        "r_dot_Jc": 4.760838897701674,
+        "Jc_squared": 1894.3611362985657,
+        "direction_cosine": 0.09753621782347931,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 38.810139220537174,
+          "status": "finite",
+          "numerator": 43.524259170014204,
+          "denominator": 1.1214661952818366,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": 0.002513163306867656,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.002513163306867656,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": -9.521677795403347,
+        "positive_weight_initial_descent": true,
+        "unit_squared_change": 1884.8394585031624,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 1.1214661952818366,
+      "norm_unit": 43.42921994383876,
+      "norm_unconstrained_minimum": 1.1161190176375932,
+      "norm_unit_interval_minimum": 1.1161190176375932,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.4833409092299461,
+          "status": "finite",
+          "numerator": 0.2193684510777324,
+          "denominator": 0.45385864694802686,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 1.0,
+          "status": "finite",
+          "numerator": 0.06748333830015694,
+          "denominator": 0.06748333830015694,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.4833371918091345,
+          "status": "finite",
+          "numerator": 1223.7321944524651,
+          "denominator": 2531.8395008503835,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.7361295468276853,
+          "status": "finite",
+          "numerator": 22.97543309473346,
+          "denominator": 31.211127435035014,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.48338564389696526,
+          "status": "finite",
+          "numerator": 1223.9478560238326,
+          "denominator": 2532.0318703646067,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.1214661952818366,
+          "true_updated_residual_norm": 1.1214661952818363,
+          "squared_direct": 1.2576864271599184,
+          "squared_polynomial_raw": 1.2576864271599184,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.149119637460435e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.5107271621502312e-15,
+          "direct_restitution_envelope": 4.222015212165862e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.45385864694802686,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015693,
+            "velocity_total": 0.4588482018681419,
+            "pressure_segment_mean": 2531.8395008503835,
+            "pressure_within_segment": 31.211127435035014,
+            "pressure_total": 2532.0318703646067,
+            "pressure_energy_partition_defect": 1.617195266589988e-09
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 10.829350765256864,
+          "true_updated_residual_norm": 10.829350765256864,
+          "squared_direct": 117.27483799696945,
+          "squared_polynomial_raw": 117.27483799696944,
+          "quadratic_defect": -1.4210854715202004e-14,
+          "quadratic_envelope": 6.936925097686021e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 8.044040874509998e-15,
+          "direct_restitution_envelope": 7.883922206727262e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.3375365840828726,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015693,
+            "velocity_total": 0.34421642398710084,
+            "pressure_segment_mean": 2204.7476678654484,
+            "pressure_within_segment": 28.872000380789913,
+            "pressure_total": 2204.936704616285,
+            "pressure_energy_partition_defect": 5.019273885409348e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.7437042047180061,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.8708086223968491,
+            "pressure_within_segment": 0.92505470816093,
+            "pressure_total": 0.8708171213890682
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 21.68149283615175,
+          "true_updated_residual_norm": 21.68149283615175,
+          "squared_direct": 470.0871316040997,
+          "squared_polynomial_raw": 470.0871316040997,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 2.7262604442029385e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.5237244554540316e-14,
+          "direct_restitution_envelope": 1.5549149842315846e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.23860953733887633,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015694,
+            "velocity_total": 0.2479687727460981,
+            "pressure_segment_mean": 1877.6840762494965,
+            "pressure_within_segment": 26.690217766375405,
+            "pressure_total": 1877.8737598479142,
+            "pressure_energy_partition_defect": 7.017888492555358e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5257353560263895,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.7416283992799811,
+            "pressure_within_segment": 0.8551507093721705,
+            "pressure_total": 0.7416469681234719
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 32.5529502080618,
+          "true_updated_residual_norm": 32.552950208061795,
+          "squared_direct": 1059.6945672485506,
+          "squared_polynomial_raw": 1059.6945672485506,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 6.10485292294047e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.227118657426437e-14,
+          "direct_restitution_envelope": 2.3219919969311373e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.18707850906426707,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015694,
+            "velocity_total": 0.19887777528382222,
+            "pressure_segment_mean": 1550.6665959498503,
+            "pressure_within_segment": 24.70749746636882,
+            "pressure_total": 1550.863421525489,
+            "pressure_energy_partition_defect": -1.1243628250667825e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.41219553780075974,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.6124663887379191,
+            "pressure_within_segment": 0.7916246382895556,
+            "pressure_total": 0.6124975912337819
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 43.42921994383876,
+          "true_updated_residual_norm": 43.42921994383876,
+          "squared_direct": 1886.0971449303224,
+          "squared_polynomial_raw": 1886.0971449303222,
+          "quadratic_defect": -2.2737367544323206e-13,
+          "quadratic_envelope": 1.0829469945981197e-10,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.1829952556402565e-14,
+          "direct_restitution_envelope": 3.089213187105212e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2193684510777324,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015694,
+            "velocity_total": 0.2295136559692623,
+            "pressure_segment_mean": 1223.7321944524651,
+            "pressure_within_segment": 22.97543309473346,
+            "pressure_total": 1223.9478560238326,
+            "pressure_energy_partition_defect": -3.108198143308982e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4833409092299461,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.4833371918091345,
+            "pressure_within_segment": 0.7361295468276853,
+            "pressure_total": 0.48338564389696526
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": 0.002513163306867656,
+          "saved_r_minus_alpha_Jc_norm": 1.1161190176375932,
+          "true_updated_residual_norm": 1.116119017637593,
+          "squared_direct": 1.2457216615323063,
+          "squared_polynomial_raw": 1.2457216615323063,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.35315509270296e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.7194267708058674e-15,
+          "direct_restitution_envelope": 4.796334374387543e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.4526453403215004,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015693,
+            "velocity_total": 0.4576481236309184,
+            "pressure_segment_mean": 2528.551255728988,
+            "pressure_within_segment": 31.186944955215132,
+            "pressure_total": 2528.7435770327293,
+            "pressure_energy_partition_defect": 3.155946615152061e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9973266861065987,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9987012426655437,
+            "pressure_within_segment": 0.99922519685102,
+            "pressure_total": 0.9987013222975728
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.002513163306867656,
+          "saved_r_minus_alpha_Jc_norm": 1.1161190176375932,
+          "true_updated_residual_norm": 1.116119017637593,
+          "squared_direct": 1.2457216615323063,
+          "squared_polynomial_raw": 1.2457216615323063,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.35315509270296e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.7194267708058674e-15,
+          "direct_restitution_envelope": 4.796334374387543e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.4526453403215004,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015693,
+            "velocity_total": 0.4576481236309184,
+            "pressure_segment_mean": 2528.551255728988,
+            "pressure_within_segment": 31.186944955215132,
+            "pressure_total": 2528.7435770327293,
+            "pressure_energy_partition_defect": 3.155946615152061e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9973266861065987,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9987012426655437,
+            "pressure_within_segment": 0.99922519685102,
+            "pressure_total": 0.9987013222975728
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 1.5107271621502312e-15
+    },
+    {
+      "case": "y65",
+      "step": 0,
+      "method": "hand",
+      "state": {
+        "step": 0,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.0005,
+        "shift": 2000.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/snapshots/step_0.bin",
+        "bytes": 3046357,
+        "sha256": "b547a79b8a1fe367cecc9e38809259371e0f17e2efef0894aba423dd351f0eba"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/reference/step_0.bin",
+        "bytes": 136944,
+        "sha256": "fca1b287d79d5d273b576bd6b93f470dd2a26e47f6750efebd1588efb558759d"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/hand/step_0-solution.bin",
+        "bytes": 45648,
+        "sha256": "17f0abcdde562e25b3d4d3dc38d3592c009e7d05d8cecbe5dafd715205ccb9a4"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "72fee6d1c8937f7e78da61cebabe194fd22f0a12ad1702df2c6b278402236b4c",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2705,
+        "free_velocity_vertices": 1000,
+        "constrained_velocity_vertices": 1705,
+        "missing_constrained_velocity_components": 5115
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 0.32059810391059307,
+        "true_residual": 2.1078600335356504e-12,
+        "relative_true_residual": 6.5747738611812896e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 2.9207751719189605e-10
+      },
+      "coefficients": {
+        "residual_norm": 1.1214661952818366,
+        "direction_norm": 17.539013983858208,
+        "r_squared": 1.2576864271599184,
+        "r_dot_Jc": -1.323370344439519,
+        "Jc_squared": 307.61701152597374,
+        "direction_cosine": -0.06728062805245565,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 15.639360381656859,
+          "status": "finite",
+          "numerator": 17.539013983858208,
+          "denominator": 1.1214661952818366,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": -0.004302006374337915,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.0,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": 2.646740688879038,
+        "positive_weight_initial_descent": false,
+        "unit_squared_change": 310.2637522148528,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 1.1214661952818366,
+      "norm_unit": 17.649969933175885,
+      "norm_unconstrained_minimum": 1.1189250553555987,
+      "norm_unit_interval_minimum": 1.1214661952818366,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.4855721546355958,
+          "status": "finite",
+          "numerator": 0.22038112109854957,
+          "denominator": 0.45385864694802686,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 0.5417355318370453,
+          "status": "finite",
+          "numerator": 0.03655812216417477,
+          "denominator": 0.06748333830015694,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.003366807312838723,
+          "status": "finite",
+          "numerator": 8.524215746397013,
+          "denominator": 2531.8395008503835,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.13022980996065192,
+          "status": "finite",
+          "numerator": 4.064619194522299,
+          "denominator": 31.211127435035014,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.0037296905840422264,
+          "status": "finite",
+          "numerator": 9.4436954253937,
+          "denominator": 2532.0318703646067,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.1214661952818366,
+          "true_updated_residual_norm": 1.1214661952818363,
+          "squared_direct": 1.2576864271599184,
+          "squared_polynomial_raw": 1.2576864271599184,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.149119637460435e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.5107271621502312e-15,
+          "direct_restitution_envelope": 4.222015212165862e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.45385864694802686,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015693,
+            "velocity_total": 0.4588482018681419,
+            "pressure_segment_mean": 2531.8395008503835,
+            "pressure_within_segment": 31.211127435035014,
+            "pressure_total": 2532.0318703646067,
+            "pressure_energy_partition_defect": 1.617195266589988e-09
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 4.598416555701869,
+          "true_updated_residual_norm": 4.598416555701868,
+          "squared_direct": 21.145434819753035,
+          "squared_polynomial_raw": 21.145434819753035,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.2019788084531362e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.4413984742527164e-14,
+          "direct_restitution_envelope": 1.4776608296942755e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.3693724108488764,
+            "transverse": 0.05548279662029144,
+            "source_formula_transverse": 0.05548279662029144,
+            "velocity_total": 0.37351615576453956,
+            "pressure_segment_mean": 1898.4847975886214,
+            "pressure_within_segment": 23.56285950280314,
+            "pressure_total": 1898.6310160278792,
+            "pressure_energy_partition_defect": -1.064108801074326e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.8138490107717936,
+            "transverse": 0.8221703018530487,
+            "pressure_segment_mean": 0.7498440548664188,
+            "pressure_within_segment": 0.7549506038142485,
+            "pressure_total": 0.7498448334121801
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 8.915453418256016,
+          "true_updated_residual_norm": 8.915453418256014,
+          "squared_direct": 79.48530965309287,
+          "squared_polynomial_raw": 79.48530965309287,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 4.5182167498917846e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 2.937504211118616e-14,
+          "direct_restitution_envelope": 2.9345288390661083e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.29498379827787774,
+            "transverse": 0.0452791696372615,
+            "source_formula_transverse": 0.045279169637261495,
+            "velocity_total": 0.29843867787115586,
+            "pressure_segment_mean": 1265.1347162427667,
+            "pressure_within_segment": 15.998877489213701,
+            "pressure_total": 1265.2358729990153,
+            "pressure_energy_partition_defect": -2.467004378559068e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.6499464101025655,
+            "transverse": 0.6709681349174778,
+            "pressure_segment_mean": 0.4996899352497813,
+            "pressure_within_segment": 0.5126017162473501,
+            "pressure_total": 0.49969192244678357
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 13.276946596532632,
+          "true_updated_residual_norm": 13.27694659653263,
+          "squared_direct": 176.27731092717943,
+          "squared_polynomial_raw": 176.27731092717943,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.002020502069055e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 6.182169937513684e-14,
+          "direct_restitution_envelope": 4.391704690683264e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2402624845037009,
+            "transverse": 0.03833521090104073,
+            "source_formula_transverse": 0.03833521090104073,
+            "velocity_total": 0.2433015615542128,
+            "pressure_segment_mean": 631.8031566627326,
+            "pressure_within_segment": 8.74080514964622,
+            "pressure_total": 631.863616964656,
+            "pressure_energy_partition_defect": 3.178968199790688e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5293773427461311,
+            "transverse": 0.5680692726037173,
+            "pressure_segment_mean": 0.249543131170252,
+            "pressure_within_segment": 0.28005413030464643,
+            "pressure_total": 0.24954805046496872
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 17.649969933175885,
+          "true_updated_residual_norm": 17.649969933175885,
+          "squared_direct": 311.5214386420127,
+          "squared_polynomial_raw": 311.5214386420127,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 1.770794362084943e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.897843424893481e-14,
+          "direct_restitution_envelope": 5.848961878720972e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.22038112109854957,
+            "transverse": 0.03655812216417477,
+            "source_formula_transverse": 0.036558122164174776,
+            "velocity_total": 0.22339278151458766,
+            "pressure_segment_mean": 8.524215746397013,
+            "pressure_within_segment": 4.064619194522299,
+            "pressure_total": 9.4436954253937,
+            "pressure_energy_partition_defect": 3.552713678800501e-15
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4855721546355958,
+            "transverse": 0.5417355318370453,
+            "pressure_segment_mean": 0.003366807312838723,
+            "pressure_within_segment": 0.13022980996065192,
+            "pressure_total": 0.0037296905840422264
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": -0.004302006374337915,
+          "saved_r_minus_alpha_Jc_norm": 1.1189250553555987,
+          "true_updated_residual_norm": 1.1189250553555985,
+          "squared_direct": 1.25199327950253,
+          "squared_polynomial_raw": 1.25199327950253,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.246205030538045e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.9086847591606244e-15,
+          "direct_restitution_envelope": 5.0992281290761675e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.45536876049570785,
+            "transverse": 0.06770015433806634,
+            "source_formula_transverse": 0.06770015433806632,
+            "velocity_total": 0.46037378176085936,
+            "pressure_segment_mean": 2542.7383048594297,
+            "pressure_within_segment": 31.343114576831,
+            "pressure_total": 2542.9314732864477,
+            "pressure_energy_partition_defect": 1.001353666651994e-09
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.003327277243335,
+            "transverse": 1.003212882518423,
+            "pressure_segment_mean": 1.0043046978315118,
+            "pressure_within_segment": 1.0042288488959814,
+            "pressure_total": 1.004304686307235
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 1.1214661952818366,
+          "true_updated_residual_norm": 1.1214661952818363,
+          "squared_direct": 1.2576864271599184,
+          "squared_polynomial_raw": 1.2576864271599184,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 7.149119637460435e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.5107271621502312e-15,
+          "direct_restitution_envelope": 4.222015212165862e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.45385864694802686,
+            "transverse": 0.06748333830015694,
+            "source_formula_transverse": 0.06748333830015693,
+            "velocity_total": 0.4588482018681419,
+            "pressure_segment_mean": 2531.8395008503835,
+            "pressure_within_segment": 31.211127435035014,
+            "pressure_total": 2532.0318703646067,
+            "pressure_energy_partition_defect": 1.617195266589988e-09
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 1.5107271621502312e-15
+    },
+    {
+      "case": "y65",
+      "step": 2,
+      "method": "centerline",
+      "state": {
+        "step": 2,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/snapshots/step_2.bin",
+        "bytes": 3046357,
+        "sha256": "6394f737b831986379325d212168b775c0c0b64ace7dbf4f31387f0b4b6d2d27"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/reference/step_2.bin",
+        "bytes": 136944,
+        "sha256": "576b9a9d161648f8c212d8b16380da241d0d41555359228e8a52a889b4f039f0"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/centerline/step_2-solution.bin",
+        "bytes": 45648,
+        "sha256": "4d37425d8eff76aa4ed422e8e6f6c81f8a92343447e53e0abf67123072592d97"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "72fee6d1c8937f7e78da61cebabe194fd22f0a12ad1702df2c6b278402236b4c",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2705,
+        "free_velocity_vertices": 1000,
+        "constrained_velocity_vertices": 1705,
+        "missing_constrained_velocity_components": 5115
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 26.76997300989035,
+        "true_residual": 9.90622671202226e-11,
+        "relative_true_residual": 3.700499327497393e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.312708421616363e-10
+      },
+      "coefficients": {
+        "residual_norm": 0.9705573709790632,
+        "direction_norm": 14.31398025773208,
+        "r_squared": 0.9419816103617908,
+        "r_dot_Jc": 0.3023112939745038,
+        "Jc_squared": 204.89003081874375,
+        "direction_cosine": 0.021760694207704025,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 14.748206222258302,
+          "status": "finite",
+          "numerator": 14.31398025773208,
+          "denominator": 0.9705573709790632,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": 0.0014754807384549807,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.0014754807384549807,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": -0.6046225879490076,
+        "positive_weight_initial_descent": true,
+        "unit_squared_change": 204.28540823079476,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 0.9705573709790632,
+      "norm_unit": 14.325759660177065,
+      "norm_unconstrained_minimum": 0.9703275508149369,
+      "norm_unit_interval_minimum": 0.9703275508149369,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.4264227972356863,
+          "status": "finite",
+          "numerator": 0.1112274212273996,
+          "denominator": 0.26083835561428387,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 1.0000000000000002,
+          "status": "finite",
+          "numerator": 0.030199690577900958,
+          "denominator": 0.030199690577900954,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.3526906942150507,
+          "status": "finite",
+          "numerator": 391.7243292376053,
+          "denominator": 1110.6738444274179,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.5931000083605181,
+          "status": "finite",
+          "numerator": 6.834057104202449,
+          "denominator": 11.522604970270613,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.35272538247329915,
+          "status": "finite",
+          "numerator": 391.78393848287766,
+          "denominator": 1110.7336130326123,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 0.9705573709790632,
+          "true_updated_residual_norm": 0.9705573709790632,
+          "squared_direct": 0.9419816103617908,
+          "squared_polynomial_raw": 0.9419816103617908,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 5.354545523697373e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.175073978810205e-15,
+          "direct_restitution_envelope": 7.1630164658337005e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.26083835561428387,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900944,
+            "velocity_total": 0.26258078579851296,
+            "pressure_segment_mean": 1110.6738444274179,
+            "pressure_within_segment": 11.522604970270613,
+            "pressure_total": 1110.7336130326123,
+            "pressure_energy_partition_defect": 1.4014744920132216e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 3.687336828870672,
+          "true_updated_residual_norm": 3.687336828870672,
+          "squared_direct": 13.596452889546022,
+          "squared_polynomial_raw": 13.596452889546024,
+          "quadratic_defect": 1.7763568394002505e-15,
+          "quadratic_envelope": 7.900532741314536e-13,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 7.340386717915705e-15,
+          "direct_restitution_envelope": 4.651219090879569e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.19680880331776354,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900954,
+            "velocity_total": 0.19911234611236714,
+            "pressure_segment_mean": 930.8980146852905,
+            "pressure_within_segment": 10.174043256974267,
+            "pressure_total": 930.9536104990462,
+            "pressure_energy_partition_defect": -1.730171561575844e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.7545240148990804,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.8381380540794074,
+            "pressure_within_segment": 0.8829638161877665,
+            "pressure_total": 0.8381430070863557
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 7.201539975663068,
+          "true_updated_residual_norm": 7.201539975663068,
+          "squared_direct": 51.86217802107322,
+          "squared_polynomial_raw": 51.86217802107323,
+          "quadratic_defect": 7.105427357601002e-15,
+          "quadratic_envelope": 2.982392323305148e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.1360585143209088e-14,
+          "direct_restitution_envelope": 8.799620017421275e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.14031585587592946,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900954,
+            "velocity_total": 0.14352895429562484,
+            "pressure_segment_mean": 751.1355507930679,
+            "pressure_within_segment": 8.91143750243709,
+            "pressure_total": 751.1884113746466,
+            "pressure_energy_partition_defect": 5.191225227463292e-11
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5379418051669606,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.67628814215959,
+            "pressure_within_segment": 0.7733874002822646,
+            "pressure_total": 0.676299341768989
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 10.758213467158168,
+          "true_updated_residual_norm": 10.758213467158168,
+          "squared_direct": 115.7391570049434,
+          "squared_polynomial_raw": 115.7391570049434,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 6.630562602758056e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.844942481293958e-14,
+          "direct_restitution_envelope": 1.2964380075214745e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.1044085762762668,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900954,
+            "velocity_total": 0.10868841755696872,
+            "pressure_segment_mean": 571.3990676014015,
+            "pressure_within_segment": 7.776767438729347,
+            "pressure_total": 571.4519862311681,
+            "pressure_energy_partition_defect": 6.394884621840902e-14
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4002807640401688,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.5144616220758966,
+            "pressure_within_segment": 0.6749140024147426,
+            "pressure_total": 0.5144815818357608
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 14.325759660177065,
+          "true_updated_residual_norm": 14.325759660177065,
+          "squared_direct": 205.2273898411565,
+          "squared_polynomial_raw": 205.22738984115654,
+          "quadratic_defect": 2.842170943040401e-14,
+          "quadratic_envelope": 1.173456411249018e-11,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 2.206813462419685e-14,
+          "direct_restitution_envelope": 1.7134145543163734e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.1112274212273996,
+            "transverse": 0.030199690577900958,
+            "source_formula_transverse": 0.030199690577900954,
+            "velocity_total": 0.11525432982711906,
+            "pressure_segment_mean": 391.7243292376053,
+            "pressure_within_segment": 6.834057104202449,
+            "pressure_total": 391.78393848287766,
+            "pressure_energy_partition_defect": -8.455458555545192e-12
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4264227972356863,
+            "transverse": 1.0000000000000002,
+            "pressure_segment_mean": 0.3526906942150507,
+            "pressure_within_segment": 0.5931000083605181,
+            "pressure_total": 0.35272538247329915
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": 0.0014754807384549807,
+          "saved_r_minus_alpha_Jc_norm": 0.9703275508149369,
+          "true_updated_residual_norm": 0.9703275508149372,
+          "squared_direct": 0.9415355558705141,
+          "squared_polynomial_raw": 0.9415355558705141,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 5.36215210238209e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.2641320399923475e-15,
+          "direct_restitution_envelope": 7.304747617840065e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2604488671458662,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900947,
+            "velocity_total": 0.2621938857192631,
+            "pressure_segment_mean": 1109.6127947894001,
+            "pressure_within_segment": 11.514451653638138,
+            "pressure_total": 1109.6725359119362,
+            "pressure_energy_partition_defect": 1.39010580824106e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9985067822272518,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9990446793688882,
+            "pressure_within_segment": 0.9992924068252351,
+            "pressure_total": 0.9990447060319179
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.0014754807384549807,
+          "saved_r_minus_alpha_Jc_norm": 0.9703275508149369,
+          "true_updated_residual_norm": 0.9703275508149372,
+          "squared_direct": 0.9415355558705141,
+          "squared_polynomial_raw": 0.9415355558705141,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 5.36215210238209e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.2641320399923475e-15,
+          "direct_restitution_envelope": 7.304747617840065e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2604488671458662,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900947,
+            "velocity_total": 0.2621938857192631,
+            "pressure_segment_mean": 1109.6127947894001,
+            "pressure_within_segment": 11.514451653638138,
+            "pressure_total": 1109.6725359119362,
+            "pressure_energy_partition_defect": 1.39010580824106e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.9985067822272518,
+            "transverse": 1.0,
+            "pressure_segment_mean": 0.9990446793688882,
+            "pressure_within_segment": 0.9992924068252351,
+            "pressure_total": 0.9990447060319179
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 5.175073978810205e-15
+    },
+    {
+      "case": "y65",
+      "step": 2,
+      "method": "hand",
+      "state": {
+        "step": 2,
+        "layout": "e4034b882116ea5d",
+        "dt": 0.001,
+        "time": 0.003,
+        "shift": 1500.0
+      },
+      "units": {
+        "coordinates": "cm",
+        "lumped_volume": "cm^3",
+        "velocity_modes": "same native unit as velocity Vec entries",
+        "pressure_modes": "same native unit as pressure Vec entries",
+        "conversion": "none; graph coordinate unit is asserted to match the pinned mesh, not inferred from its unitless text"
+      },
+      "snapshot": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/snapshots/step_2.bin",
+        "bytes": 3046357,
+        "sha256": "6394f737b831986379325d212168b775c0c0b64ace7dbf4f31387f0b4b6d2d27"
+      },
+      "shared_ref_RAS_r": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/reference/step_2.bin",
+        "bytes": 136944,
+        "sha256": "576b9a9d161648f8c212d8b16380da241d0d41555359228e8a52a889b4f039f0"
+      },
+      "correction": {
+        "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y65/hand/step_2-solution.bin",
+        "bytes": 45648,
+        "sha256": "2aef7d4e399e1b70420c3e975705d6097e7fd89f5d3d1e30b10be7d7ee37b30f"
+      },
+      "mapping": {
+        "ordered_node_component_sha256": "72fee6d1c8937f7e78da61cebabe194fd22f0a12ad1702df2c6b278402236b4c",
+        "coordinate_match_abs_tolerance": 1e-11,
+        "max_coordinate_error": 8.881784197001252e-16,
+        "component_match_abs_tolerance": 1e-10,
+        "max_component_error": 0.0,
+        "pressure_dofs": 2705,
+        "free_velocity_vertices": 1000,
+        "constrained_velocity_vertices": 1705,
+        "missing_constrained_velocity_components": 5115
+      },
+      "original_FE_unit_checks_passed": true,
+      "shared_reference": {
+        "rhs_norm": 26.76997300989035,
+        "true_residual": 9.90622671202226e-11,
+        "relative_true_residual": 3.700499327497393e-12,
+        "zero_rhs": false,
+        "reference_matvec_roundoff_envelope": 1.312708421616363e-10
+      },
+      "coefficients": {
+        "residual_norm": 0.9705573709790632,
+        "direction_norm": 7.768786780794804,
+        "r_squared": 0.9419816103617908,
+        "r_dot_Jc": -0.42366900825329795,
+        "Jc_squared": 60.3540480454521,
+        "direction_cosine": -0.056189126638273586,
+        "cosine_roundoff_clamped": false,
+        "cosine_status": "finite",
+        "direction_over_residual": {
+          "value": 8.004459100607244,
+          "status": "finite",
+          "numerator": 7.768786780794804,
+          "denominator": 0.9705573709790632,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "unconstrained_minimum_weight": -0.007019728120543572,
+        "unconstrained_status": "unique",
+        "unit_interval_minimum_weight": 0.0,
+        "unit_interval_status": "unique",
+        "objective_slope_at_zero": 0.8473380165065959,
+        "positive_weight_initial_descent": false,
+        "unit_squared_change": 61.2013860619587,
+        "unit_increases_squared_residual": true
+      },
+      "norm_before": 0.9705573709790632,
+      "norm_unit": 7.883106473486229,
+      "norm_unconstrained_minimum": 0.969024029170976,
+      "norm_unit_interval_minimum": 0.9705573709790632,
+      "original_unit_physical_ratios": {
+        "axial": {
+          "value": 0.4961509285461653,
+          "status": "finite",
+          "numerator": 0.1294151923384818,
+          "denominator": 0.26083835561428387,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "transverse": {
+          "value": 0.7076150403330881,
+          "status": "finite",
+          "numerator": 0.021369755266328165,
+          "denominator": 0.030199690577900954,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_segment_mean": {
+          "value": 0.03007505687775958,
+          "status": "finite",
+          "numerator": 33.40357904379449,
+          "denominator": 1110.6738444274179,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_within_segment": {
+          "value": 0.15163614579073376,
+          "status": "finite",
+          "numerator": 1.7472434071609881,
+          "denominator": 11.522604970270613,
+          "zero_denominator": false,
+          "zero_case": null
+        },
+        "pressure_total": {
+          "value": 0.03011455134729762,
+          "status": "finite",
+          "numerator": 33.44924442284001,
+          "denominator": 1110.7336130326123,
+          "zero_denominator": false,
+          "zero_case": null
+        }
+      },
+      "probes": {
+        "zero": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 0.9705573709790632,
+          "true_updated_residual_norm": 0.9705573709790632,
+          "squared_direct": 0.9419816103617908,
+          "squared_polynomial_raw": 0.9419816103617908,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 5.354545523697373e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.175073978810205e-15,
+          "direct_restitution_envelope": 7.1630164658337005e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.26083835561428387,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900944,
+            "velocity_total": 0.26258078579851296,
+            "pressure_segment_mean": 1110.6738444274179,
+            "pressure_within_segment": 11.522604970270613,
+            "pressure_total": 1110.7336130326123,
+            "pressure_energy_partition_defect": 1.4014744920132216e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        },
+        "quarter": {
+          "weight": 0.25,
+          "saved_r_minus_alpha_Jc_norm": 2.219446804347695,
+          "true_updated_residual_norm": 2.2194468043476956,
+          "squared_direct": 4.9259441173291965,
+          "squared_polynomial_raw": 4.9259441173291965,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 2.8000750474627673e-13,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 9.592507826461574e-15,
+          "direct_restitution_envelope": 7.02448305586541e-11,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.21138129256961294,
+            "transverse": 0.026469282795139215,
+            "source_formula_transverse": 0.026469282795139205,
+            "velocity_total": 0.21303209565717876,
+            "pressure_segment_mean": 824.658987636384,
+            "pressure_within_segment": 8.622311545210504,
+            "pressure_total": 824.7040621616026,
+            "pressure_energy_partition_defect": -1.9610979506978765e-12
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.8103919075544019,
+            "transverse": 0.8764752978796572,
+            "pressure_segment_mean": 0.7424852865437899,
+            "pressure_within_segment": 0.7482953349053331,
+            "pressure_total": 0.7424859142507902
+          }
+        },
+        "half": {
+          "weight": 0.5,
+          "saved_r_minus_alpha_Jc_norm": 4.056373088114321,
+          "true_updated_residual_norm": 4.056373088114321,
+          "squared_direct": 16.454162629978114,
+          "squared_polynomial_raw": 16.454162629978114,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 9.353108583797004e-13,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 1.663324070475488e-14,
+          "direct_restitution_envelope": 1.3576437939425954e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.16837198674191514,
+            "transverse": 0.023542819006554503,
+            "source_formula_transverse": 0.023542819006554503,
+            "velocity_total": 0.17000997101992293,
+            "pressure_segment_mean": 538.6443167996115,
+            "pressure_within_segment": 5.766218210151767,
+            "pressure_total": 538.6751797632478,
+            "pressure_energy_partition_defect": -6.430411758628907e-12
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.6455031751192917,
+            "transverse": 0.779571530569995,
+            "pressure_segment_mean": 0.4849707405123032,
+            "pressure_within_segment": 0.5004266157721404,
+            "pressure_total": 0.48497243033144055
+          }
+        },
+        "three_quarters": {
+          "weight": 0.75,
+          "saved_r_minus_alpha_Jc_norm": 5.9604225645761515,
+          "true_updated_residual_norm": 5.9604225645761515,
+          "squared_direct": 35.526637148308545,
+          "squared_polynomial_raw": 35.526637148308545,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 2.019455516137245e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.046846743236127e-14,
+          "direct_restitution_envelope": 2.0140830111474239e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.13797779883960182,
+            "transverse": 0.02174731009251381,
+            "source_formula_transverse": 0.021747310092513815,
+            "velocity_total": 0.13968113139891725,
+            "pressure_segment_mean": 252.6304635002345,
+            "pressure_within_segment": 3.0798495895338105,
+            "pressure_total": 252.64923621859117,
+            "pressure_energy_partition_defect": 2.9949376312288223e-12
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.5289781808149306,
+            "transverse": 0.7201169838616728,
+            "pressure_segment_mean": 0.22745693055414687,
+            "pressure_within_segment": 0.2672876139970178,
+            "pressure_total": 0.227461592279348
+          }
+        },
+        "unit": {
+          "weight": 1.0,
+          "saved_r_minus_alpha_Jc_norm": 7.883106473486229,
+          "true_updated_residual_norm": 7.883106473486229,
+          "squared_direct": 62.143367672320494,
+          "squared_polynomial_raw": 62.14336767232049,
+          "quadratic_defect": -7.105427357601002e-15,
+          "quadratic_envelope": 3.53244147801891e-12,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 3.134824777492447e-14,
+          "direct_restitution_envelope": 2.67084105179679e-10,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.1294151923384818,
+            "transverse": 0.021369755266328165,
+            "source_formula_transverse": 0.021369755266328165,
+            "velocity_total": 0.13116767303016777,
+            "pressure_segment_mean": 33.40357904379449,
+            "pressure_within_segment": 1.7472434071609881,
+            "pressure_total": 33.44924442284001,
+            "pressure_energy_partition_defect": -5.639932965095795e-14
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 0.4961509285461653,
+            "transverse": 0.7076150403330881,
+            "pressure_segment_mean": 0.03007505687775958,
+            "pressure_within_segment": 0.15163614579073376,
+            "pressure_total": 0.03011455134729762
+          }
+        },
+        "unconstrained_minimum": {
+          "weight": -0.007019728120543572,
+          "saved_r_minus_alpha_Jc_norm": 0.969024029170976,
+          "true_updated_residual_norm": 0.969024029170976,
+          "squared_direct": 0.9390075691107524,
+          "squared_polynomial_raw": 0.9390075691107523,
+          "quadratic_defect": -1.1102230246251565e-16,
+          "quadratic_envelope": 5.405261925460004e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.277593420075087e-15,
+          "direct_restitution_envelope": 8.229558746494571e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.2622856609325664,
+            "transverse": 0.030313295930363606,
+            "source_formula_transverse": 0.030313295930363613,
+            "velocity_total": 0.2640315584186765,
+            "pressure_segment_mean": 1118.704831852173,
+            "pressure_within_segment": 11.604357852564938,
+            "pressure_total": 1118.7650164045033,
+            "pressure_energy_partition_defect": -1.1621636986092199e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0055486675449785,
+            "transverse": 1.0037618051804076,
+            "pressure_segment_mean": 1.007230734265553,
+            "pressure_within_segment": 1.0070950000026258,
+            "pressure_total": 1.0072307196592016
+          }
+        },
+        "unit_interval_minimum": {
+          "weight": 0.0,
+          "saved_r_minus_alpha_Jc_norm": 0.9705573709790632,
+          "true_updated_residual_norm": 0.9705573709790632,
+          "squared_direct": 0.9419816103617908,
+          "squared_polynomial_raw": 0.9419816103617908,
+          "quadratic_defect": 0.0,
+          "quadratic_envelope": 5.354545523697373e-14,
+          "quadratic_verified": true,
+          "direct_restitution_vector_difference": 5.175073978810205e-15,
+          "direct_restitution_envelope": 7.1630164658337005e-12,
+          "direct_restitution_verified": true,
+          "physical_error_modes": {
+            "axial": 0.26083835561428387,
+            "transverse": 0.030199690577900954,
+            "source_formula_transverse": 0.030199690577900944,
+            "velocity_total": 0.26258078579851296,
+            "pressure_segment_mean": 1110.6738444274179,
+            "pressure_within_segment": 11.522604970270613,
+            "pressure_total": 1110.7336130326123,
+            "pressure_energy_partition_defect": 1.4014744920132216e-10
+          },
+          "physical_ratios_to_original_RAS": {
+            "axial": 1.0,
+            "transverse": 1.0,
+            "pressure_segment_mean": 1.0,
+            "pressure_within_segment": 1.0,
+            "pressure_total": 1.0
+          }
+        }
+      },
+      "unit_counterexample_retained": true,
+      "original_stored_vs_recomputed_RAS_residual_difference": 5.175073978810205e-15
+    }
+  ],
+  "finite_probe_labels_per_direction": 7,
+  "total_recorded_probes": 56,
+  "max_absolute_quadratic_defect": 4.547473508864641e-13,
+  "max_direct_restitution_vector_difference": 6.182169937513684e-14,
+  "readback": {
+    "read_bytes": 79677151,
+    "wall_seconds": 5.977730200014776,
+    "process_CPU_seconds": 5.828125,
+    "scope": "Local Windows offline replay cost only; not native SZ throughput or a PDE timing sample"
+  },
+  "interpretation": [
+    "All eight original unit corrections worsen algebraic Euclidean residual while reducing the measured axial/segment-pressure physical errors.",
+    "Four1D directions have positive r.Jc but small cosine and large ||Jc||/||r||. Unit weight overshoots their residual-ray minimizers.",
+    "Four3D directions have negative r.Jc. Every positive weight increases this saved residual; the[0,1]minimizer is0.",
+    "Residual-ray optimal1D weights largely remove the observed physical improvement; bounded-optimal3D weights do nothing. These contrary observations are retained.",
+    "These finite, retrospective coefficients neither change the original unit-weight experiment nor represent complete multi-direction GMRES."
+  ],
+  "limitations": [
+    "alpha is a retrospective one-dimensional residual minimizer from stored J/r/c. It does not rerun or propose a replacement for GMRES/PC behavior.",
+    "Physical errors are the same geometric lumped-mass nodal measures relative to the tight saved linear reference, not continuum error.",
+    "Algebraic Euclidean residual and field-specific physical error use different metrics and units. Reduction of one does not imply reduction of the other.",
+    "r is the stored residual. Its finite-precision difference from b-J*RAS and each direct b-J*(RAS+alpha*c) are retained separately.",
+    "No gauge, tolerance, unit conversion, original acceptance, source, coarse operator or native result is changed.",
+    "Negative unconstrained weights and zero-direction/zero-residual cases remain explicit; no failed direction is omitted."
+  ],
+  "new_MPI": 0,
+  "new_PDE": 0,
+  "new_scheduler_queries": 0,
+  "new_submissions": 0,
+  "new_numerical_acceptance": false,
+  "performance_qualified": false
+}

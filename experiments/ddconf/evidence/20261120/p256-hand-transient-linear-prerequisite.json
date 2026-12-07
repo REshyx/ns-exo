@@ -1,0 +1,718 @@
+{
+  "batch_snapshot": {
+    "bytes": 502452,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/transient-p256-hand-001/linear-prerequisite-batch-snapshot.json",
+    "sha256": "c247a7128d4b42279435b3a20961c9fd9bcf1855a388229db45f97de33c88c1f"
+  },
+  "expected_cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+    "mesh_format": "petsc_hdf5",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "future_or_failed_other_rows_retained": true,
+  "kind": "ns_exo_transient_linear_precondition",
+  "limitations": [
+    "A passed linear prerequisite does not prove transient convergence, mesh capacity or resource availability.",
+    "The complete batch may still fail because pending/failed rows are preserved; a failed elapsed time never becomes a speedup denominator."
+  ],
+  "linear": {
+    "actual_launch": {
+      "hosts": [
+        "cn12150",
+        "cn12159"
+      ],
+      "process_manager": "drun-pmix",
+      "ranks": 256
+    },
+    "bc_coordinate_sample": {
+      "errors": [],
+      "global_bc_coverage_proved": false,
+      "no_observed_mismatch": true,
+      "observed": true,
+      "records": [
+        {
+          "checked": 20,
+          "mismatches": 0,
+          "rank": 0,
+          "raw": "BcDataVerifyMeshCoords: checked 20 vertices, mismatches 0 (rank 0)"
+        }
+      ],
+      "scope": "optional rank0 sample of at most20 local vertices; zero mismatches does not prove global BC sampling or inlet coverage"
+    },
+    "case": "fine1-red1-cache",
+    "classification": "passed",
+    "coarse_workload": {
+      "cells": 156679,
+      "count_source": "BENCH mesh",
+      "counts_kind": "tetrahedra_and_3d_free_dofs",
+      "dofs": 71611,
+      "geometry": {
+        "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "scope": "provided manual coarse mesh bytes",
+        "status": "known_input_geometry"
+      },
+      "mesh_record_counts_diagnostic": {
+        "coarse_cells": 156679,
+        "coarse_dofs": 71611
+      }
+    },
+    "configuration": {
+      "actual_policy_options": {
+        "-bench_coarse_weight": "0x1.0000000000000p+0",
+        "-bench_composition": "multiplicative",
+        "-ksp_atol": "0x1.0c6f7a0b5ed8dp-20",
+        "-ksp_converged_reason": true,
+        "-ksp_gmres_restart": "0x1.e000000000000p+4",
+        "-ksp_max_it": "0x1.2c00000000000p+9",
+        "-ksp_pc_side": "right",
+        "-ksp_rtol": "0x1.a36e2eb1c432dp-14",
+        "-ksp_type": "gmres",
+        "-mesh_coarse_overlap": "0x1.0000000000000p+0",
+        "-mesh_coarse_repart": "wrap",
+        "-mesh_fine_overlap": "0x1.0000000000000p+0",
+        "-pc_asm_dm_subdomains": true,
+        "-pc_asm_type": "restrict",
+        "-pc_type": "asm",
+        "-petscpartitioner_type": "parmetis",
+        "-snes_atol": "0x1.0c6f7a0b5ed8dp-20",
+        "-snes_converged_reason": true,
+        "-snes_max_it": "0x1.4000000000000p+4",
+        "-snes_monitor_short": true,
+        "-snes_rtol": "0x1.a36e2eb1c432dp-14",
+        "-snes_stol": "0x0.0p+0",
+        "-snes_type": "newtonls",
+        "-sub_ksp_type": "preonly",
+        "-sub_pc_factor_levels": "0x1.0000000000000p+0",
+        "-sub_pc_factor_shift_type": "nonzero",
+        "-sub_pc_type": "ilu"
+      },
+      "coarse_weight": 1.0,
+      "composition": "multiplicative",
+      "method": "hand",
+      "method_input_fingerprints": {
+        "-mesh_coarse": {
+          "bytes": 13960420,
+          "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c"
+        }
+      },
+      "profile": "controlled",
+      "shared_configuration_sha256": "6ccd07f24be3c98ba0837aa01d1993ecf9772d4752d4b4ec97247fd9afc19ab6",
+      "threads_per_rank": 1
+    },
+    "errors": [],
+    "execution_contract": {
+      "errors": [],
+      "observed": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled",
+        "ranks": 256,
+        "role": "formal",
+        "threads_per_rank": 1
+      },
+      "passed": true
+    },
+    "expected_execution": {
+      "case": "fine1-red1-cache",
+      "method": "hand",
+      "phase": "linear",
+      "profile": "controlled",
+      "ranks": 256,
+      "role": "formal",
+      "threads_per_rank": 1
+    },
+    "frozen_profile_controls": {
+      "-dt": "0.001",
+      "-ksp_atol": "1e-6",
+      "-ksp_max_it": "600",
+      "-ksp_pc_side": "right",
+      "-ksp_rtol": "1e-4",
+      "-ksp_type": "gmres",
+      "-snes_atol": "1e-6",
+      "-snes_max_it": "20",
+      "-snes_rtol": "1e-4",
+      "-snes_stol": "0",
+      "-snes_type": "newtonls",
+      "-ts_adapt_type": "none",
+      "-ts_bdf_order": "2",
+      "-ts_max_snes_failures": "1",
+      "-ts_max_step_rejections": "0",
+      "-ts_type": "bdf"
+    },
+    "independent_run_acceptance": true,
+    "inputs": [
+      {
+        "bytes": 50905,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/run.json",
+        "sha256": "0a344b7478d13320a5353bd180601ffaaf2ca4ce23eb900ec7cccf369dbfde72"
+      },
+      {
+        "bytes": 1954753,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/result.json",
+        "sha256": "24ebef95ed07aa6d90bebb0ecee3082b250e9578fd4fde850393dac73b85b37a"
+      },
+      {
+        "bytes": 158565,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/solve.log",
+        "sha256": "c649d3bbbc124606f4e0825916ad0859f0e0c32d0ed07ec57ace6ef097da1fce"
+      },
+      {
+        "bytes": 3620,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/options.txt",
+        "sha256": "ff4f648ed4a6b1bafd8dffbbab0f88c31cb3d3c9a0b915619a1f1cbc02955b67"
+      },
+      {
+        "bytes": 1724347,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/launch-evidence.json",
+        "sha256": "cb707677ef172493ddc7272f408b15d78106e27a70567aef4a1c5a00c3099c01"
+      }
+    ],
+    "levels": {
+      "construction_completed": true,
+      "linear_applicable": true,
+      "linear_passed": true,
+      "three_step_transient_passed": null
+    },
+    "linear_checks": [
+      {
+        "displayed_target": 4.0588483525900625e-05,
+        "errors": [],
+        "independent_target": 4.0588483525900625e-05,
+        "passed": true,
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": 0.4058848352590062,
+        "solve": 1,
+        "true_residual": 3.990838944123186e-05
+      }
+    ],
+    "mesh": {
+      "coarse_cells": "156679",
+      "coarse_dofs": "71611",
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "fine_layout": "807af72d70e48512"
+    },
+    "method": "hand",
+    "numerical_and_original_evidence_acceptance": true,
+    "passed": true,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004",
+    "phase": "linear",
+    "plan_id": "linear-p256-hand-004",
+    "provenance": {
+      "errors": [],
+      "identity": {
+        "bc_source": {
+          "bytes": 975748264,
+          "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+        },
+        "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+        "boundary_inputs": [
+          [
+            "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72",
+            3694
+          ],
+          [
+            "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f",
+            834
+          ],
+          [
+            "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+            2069
+          ],
+          [
+            "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+            2069
+          ],
+          [
+            "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+            3613
+          ],
+          [
+            "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+            3613
+          ]
+        ],
+        "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+        "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+        "fine_mesh": {
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        },
+        "libraries": {
+          "actual_libpetsc": {
+            "bytes": 33054712,
+            "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+          },
+          "libpetsc": {
+            "bytes": 33054712,
+            "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+          },
+          "petscconf": {
+            "bytes": 8561,
+            "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b"
+          },
+          "petscvariables": {
+            "bytes": 19896,
+            "sha256": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10"
+          }
+        },
+        "linked_library_paths": {
+          "libHYPRE-3.1.0.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libHYPRE-3.1.0.so",
+          "libbz2.so.1": "/usr/lib64/libbz2.so.1",
+          "libc.so.6": "/usr/lib64/libc.so.6",
+          "libdl.so.2": "/usr/lib64/libdl.so.2",
+          "libesmumps.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libesmumps.so.7.0",
+          "libexodus.so.2": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libexodus.so.2",
+          "libgcc_s.so.1": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1",
+          "libgfortran.so.5": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5",
+          "libgomp.so.1": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgomp.so.1",
+          "libhdf5.so.310": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310",
+          "libhdf5_hl.so.310": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310",
+          "libjansson.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib/libjansson.so.4",
+          "libkblas.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+          "libklapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+          "libklapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+          "libkm.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+          "libkscalapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+          "libkscalapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+          "libkservice.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+          "liblzma.so.5": "/usr/lib64/liblzma.so.5",
+          "libm.so.6": "/usr/lib64/libm.so.6",
+          "libmetis.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmetis.so",
+          "libmmg.so.5": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg.so.5",
+          "libmmg3d.so.5": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5",
+          "libmpi.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40",
+          "libmpi_mpifh.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40",
+          "libmpi_usempi_ignore_tkr.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40",
+          "libmpi_usempif08.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40",
+          "libnetcdf.so.19": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19",
+          "libopen-pal.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40",
+          "libopen-rte.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40",
+          "libp4est.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libp4est.so.4",
+          "libparmetis.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmetis.so",
+          "libparmmg.so.1": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+          "libpetsc.so.3.025": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "libpnetcdf.so.7": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7",
+          "libptesmumps.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptesmumps.so.7.0",
+          "libpthread.so.0": "/usr/lib64/libpthread.so.0",
+          "libptscotch.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotch.so.7.0",
+          "libptscotcherr.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotcherr.so.7.0",
+          "libptscotchparmetisv3.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotchparmetisv3.so.7.0",
+          "libsc.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libsc.so.4",
+          "libscotch.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotch.so.7.0",
+          "libscotcherr.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherr.so.7.0",
+          "libscotcherrexit.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherrexit.so.7.0",
+          "libstdc++.so.6": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6",
+          "libz.so.1": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1",
+          "libzstd.so.1": "/usr/lib64/libzstd.so.1"
+        },
+        "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+        "mesh_format": "petsc_hdf5",
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "physics_options": {
+          "-dt": "0x1.0624dd2f1a9fcp-10",
+          "-inlet_scale": "0x1.0000000000000p+0",
+          "-nu": "0x1.eb851eb851eb8p-6",
+          "-outlet_bc": "rc",
+          "-outlet_wk_consistent_jacobian": true,
+          "-outlet_wk_pv": "0x0.0p+0",
+          "-physics": "ns",
+          "-pres_petscspace_degree": "0x1.0000000000000p+0",
+          "-stabilization": true,
+          "-ts_adapt_type": "none",
+          "-ts_bdf_order": "0x1.0000000000000p+1",
+          "-ts_converged_reason": true,
+          "-ts_max_snes_failures": "0x1.0000000000000p+0",
+          "-ts_max_step_rejections": "0x0.0p+0",
+          "-ts_max_steps": "0x1.0000000000000p+0",
+          "-ts_monitor": true,
+          "-ts_type": "bdf",
+          "-vel_petscspace_degree": "0x1.0000000000000p+0"
+        },
+        "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+      },
+      "passed": true,
+      "scope": "raw small proof fingerprints and recorded pre/post source/build/input/runtime identities; PETSc/config content fingerprints plus other ldd paths; no full mesh/all-library rehash or matrix-equality proof",
+      "selected_reader_proof": {
+        "bytes": 405622,
+        "format": "hdf5",
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p256-tcp-002/reader/stream.json",
+        "ranks": 256,
+        "sha256": "ac9c49cff373cadf590c1a61f70977f22e9c5532dd5387ae88deafdea2051c00"
+      }
+    },
+    "recorded_run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004",
+    "reported_passed": true,
+    "requested": {
+      "platform": "szcs",
+      "ranks": 256,
+      "threads_per_rank": 1
+    },
+    "role": "formal",
+    "run_id": "linear-p256-hand-004",
+    "runtime": {
+      "actual_hosts_count": 2,
+      "actual_ranks": 256,
+      "fingerprint_sha256": "9e4539547a4da2a4240a0134a74fe59b5dcc1e7011dab26f20aee11736b18278",
+      "process_manager": "drun-pmix",
+      "ranks_per_host_shape": [
+        128,
+        128
+      ],
+      "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity",
+      "status": "known",
+      "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063"
+    },
+    "runtime_contract": {
+      "applicable": true,
+      "errors": [],
+      "execution": {
+        "bytes": 2536,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/runtime-evidence/linear-p256-hand-004/runtime-execution.json",
+        "sha256": "a6a2da981afc65c454f949fa8d35d3ca3f46cf408e3d7d3d965ca156ce2adff5"
+      },
+      "expected_cpu_class_matches": true,
+      "external_native_observer": {
+        "capture_mode": "external_login_observer_v1",
+        "compute_local_interpreter_rehashed_on_login": false,
+        "cross_host_clock_order_assumed": false,
+        "login_host_event_order_rechecked": true,
+        "observer": {
+          "cli": {
+            "bytes": 5805072,
+            "path": "/opt/batch/cli/bin/djob",
+            "resolved_path": "/opt/batch/cli/bin/djob",
+            "sha256": "0a8a14fdfb418b5917610a57fb1870aa77ff0053c38f00f8f2850dd8daf07af5"
+          },
+          "host": "login05",
+          "pid": 2503640,
+          "source": {
+            "bytes": 17188,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+            "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-004/experiments/ddconf/runtime_probe_observer.py",
+            "sha256": "0967326146f6fef4c16069128a0c9f1b58c32233cf12d2f0d047205778cd113c"
+          },
+          "uid": 29408,
+          "user": "nsls_chenrl"
+        },
+        "own_running_job_rechecked": true,
+        "request": {
+          "bytes": 13759,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/execution/hardware-probe/native-allocation/request.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/execution/hardware-probe/native-allocation/request.json",
+          "sha256": "045bf7359bc5be968e5775f80ff222f1ec25634bb9f8e7669588903475ba91bf"
+        },
+        "request_created_ns": 1795145980571666403,
+        "request_nonce": "87401f8ff8cb4ee982985dad4801a340",
+        "source_intent_sha256": "3c718f4f8311858a6ec9e180204220496194f25aaa2bbc0feec32e1cac890468"
+      },
+      "hardware_homogeneous": true,
+      "hosts": [
+        "cn12150",
+        "cn12159"
+      ],
+      "isolation_evidence_passed": true,
+      "isolation_policy": "native_exclusive_allocation_v1",
+      "kernel_cpuset_status": "unknown_unreadable",
+      "main_actual_cpu_coverage_passed": true,
+      "main_kernel_cpuset_status": "unknown_unreadable",
+      "mode": "require_performance",
+      "native_state": "SUCCEEDED",
+      "observed_cpu_classes": {
+        "70156668021475ee891cd336d9847c91a33c048952d2612b83590ff1e35e65d3": {
+          "architecture": "8",
+          "features": [
+            "aes",
+            "afp",
+            "asimd",
+            "asimddp",
+            "asimdfhm",
+            "asimdhp",
+            "asimdrdm",
+            "atomics",
+            "bf16",
+            "cpuid",
+            "crc32",
+            "dcpodp",
+            "dcpop",
+            "dgh",
+            "dit",
+            "ecv",
+            "evtstrm",
+            "fcma",
+            "flagm",
+            "flagm2",
+            "fp",
+            "fphp",
+            "frint",
+            "i8mm",
+            "ilrcpc",
+            "jscvt",
+            "lrcpc",
+            "paca",
+            "pacg",
+            "pmull",
+            "rpres",
+            "sb",
+            "sha1",
+            "sha2",
+            "sha3",
+            "sha512",
+            "sm3",
+            "sm4",
+            "sme",
+            "smeb16f32",
+            "smef16f32",
+            "smef32f32",
+            "smef64f64",
+            "smefa64",
+            "smei8i32",
+            "ssbs",
+            "sve",
+            "sve2",
+            "sveaes",
+            "svebf16",
+            "svebitperm",
+            "svei8mm",
+            "svepmull",
+            "svesha3",
+            "svesm4",
+            "uscat",
+            "wfxt"
+          ],
+          "implementer": "0x48",
+          "part": "0xd22",
+          "revision": "0",
+          "variant": "0x0"
+        }
+      },
+      "passed": true,
+      "performance_identity": "d1cae5a0340264f401b2b6f75cc7002cc37e8abd9f6439636b904dd483db47a0",
+      "performance_qualified": true,
+      "profile_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+      "ranks": 256,
+      "ranks_per_host": [
+        128,
+        128
+      ],
+      "reviewed_probe_implementation": "sdk004-5d706cbc",
+      "scheduler_job_id": "2187828",
+      "scope": "independent bounded raw hardware/library and same-allocation CPU coverage; not PDE or final UCX wire selection",
+      "small_metadata_bytes": 10225339,
+      "small_metadata_files": 289,
+      "terminal_core_request_scope": {
+        "affResource_invented": false,
+        "evidence_source": "same_job_verified_RUNNING_and_terminal_actual_core_allocation",
+        "running_observation": {
+          "bytes": 5901,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/execution/hardware-probe/native-allocation/observation.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/execution/hardware-probe/native-allocation/observation.json",
+          "sha256": "e4e520993292ca66e28cacab15085a55a9a7721fb16ca10d8058ac272b8809ee"
+        },
+        "running_raw": {
+          "bytes": 4520,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/execution/hardware-probe/native-allocation/native.stdout",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/execution/hardware-probe/native-allocation/native.stdout",
+          "sha256": "dd706f3308d8d491d1035335f4701b7e14d7636c7763e06cd5d1b21246867441"
+        },
+        "terminal": {
+          "bytes": 4755,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/independent-monitor-2187828/native-000064.stdout",
+          "sha256": "469aee6cbbea1537e0cd4988f0ace7bafe396296cec631d15aaabc5ebd24924f"
+        }
+      }
+    },
+    "snapshot_before": [
+      {
+        "bytes": 50905,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/run.json",
+        "sha256": "0a344b7478d13320a5353bd180601ffaaf2ca4ce23eb900ec7cccf369dbfde72"
+      },
+      {
+        "bytes": 1954753,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/result.json",
+        "sha256": "24ebef95ed07aa6d90bebb0ecee3082b250e9578fd4fde850393dac73b85b37a"
+      },
+      {
+        "bytes": 158565,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/solve.log",
+        "sha256": "c649d3bbbc124606f4e0825916ad0859f0e0c32d0ed07ec57ace6ef097da1fce"
+      },
+      {
+        "bytes": 3620,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/options.txt",
+        "sha256": "ff4f648ed4a6b1bafd8dffbbab0f88c31cb3d3c9a0b915619a1f1cbc02955b67"
+      },
+      {
+        "bytes": 1724347,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/launch-evidence.json",
+        "sha256": "cb707677ef172493ddc7272f408b15d78106e27a70567aef4a1c5a00c3099c01"
+      }
+    ],
+    "snes_checks": {
+      "applicable": false,
+      "passed": null,
+      "scope": "frozen linear does not execute SNESSolve"
+    },
+    "solver_observations": {
+      "actual_observed": {
+        "active_compositions": [
+          "multiplicative"
+        ],
+        "asm": [
+          {
+            "inner_dofs": "23151328",
+            "outer_dofs": "24260230",
+            "signature": "436d9eb0221d8ac2",
+            "subdomains": "256"
+          }
+        ],
+        "coarse_setup_window_count": 1,
+        "coarse_setup_window_sum_seconds": 11.856456567,
+        "coarse_setup_windows": [
+          {
+            "wall_s": "11.856456567"
+          }
+        ],
+        "printed_dt": [
+          0.001
+        ],
+        "smoothers": []
+      },
+      "errors": [],
+      "frozen_startup": {
+        "actual_shift": 2000.0,
+        "actual_time": 0.0005,
+        "applicable": true,
+        "expected_shift": 2000.0,
+        "expected_time": 0.0005,
+        "no_time_step_accepted": true,
+        "reviewed_source_contract": true,
+        "rhs_definition": "-IFunction(dt/2, initial zero free vector, zero udot)"
+      },
+      "options_intent": {
+        "-bench_coarse_weight": "1.0",
+        "-ksp_pc_side": "right",
+        "-ksp_type": "gmres",
+        "-pc_asm_dm_subdomains": true,
+        "-pc_asm_type": "restrict",
+        "-pc_type": "asm",
+        "-sub_ksp_type": "preonly",
+        "-sub_pc_factor_levels": "1",
+        "-sub_pc_factor_shift_type": "nonzero",
+        "-sub_pc_type": "ilu"
+      },
+      "source_inferred": {
+        "coarse_defaults": {
+          "factor_solver": "mumps",
+          "ksp_type": "preonly",
+          "pc_type": "lu",
+          "prefix": "coarse_"
+        },
+        "local_applies_per_pc_apply": 2,
+        "matched_files": {
+          "src/fem/centerline_pc.cxx": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c",
+          "src/fem/ns_exo_overlap_test.cxx": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf"
+        },
+        "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+        "post_factor_policy": "reuse_inner",
+        "scope": "source defaults and control flow; options can override defaults; not actual child KSP/factor introspection",
+        "status": "reviewed_source"
+      },
+      "view_limitations": [
+        "options.txt records options database entries, not every runtime object default.",
+        "Outer shell has no custom view; ksp_view does not introspect its inner ASM.",
+        "coarse_ksp_view prints after every coarse KSPSolve; default ASCII ASM view shows rank-0 first block, not every rank/block.",
+        "Setup-window count is not an independently measured numeric-factorization count."
+      ]
+    },
+    "system": {
+      "assembly_s": "1744.954174131",
+      "jacobian_probe_norm": "11.855368265105138",
+      "rhs_norm": "0.4058848352590062",
+      "shift": "2000",
+      "t": "0.00050000000000000001"
+    },
+    "timing": {
+      "complete_phase_seconds": 132.891922998,
+      "monitor_window_sum_seconds_diagnostic_only": 79.216294157,
+      "process_seconds_diagnostic_only": 3639.9369510181714,
+      "scope": "frozen KSPSolve including PC/setup-on-blocks"
+    },
+    "timing_qualified": true,
+    "transfer_diagnostics": {
+      "applicable": true,
+      "assembly": [
+        {
+          "max_snap": "0.16746102929098955",
+          "min_weight": "-5.8542091174729194e-09",
+          "owned_vertices": "7183990",
+          "owner_rows": "1",
+          "snapped_vertices": "1953267",
+          "vertex_p1": "1"
+        }
+      ],
+      "complete": true,
+      "errors": [],
+      "limitations": [
+        "Unresolved exact repairs retain local nearest projection when a support exists; this can depend on partition.",
+        "Nonzero projection is reported, not a new zero-projection acceptance threshold.",
+        "These are interpolation-build statistics, not per-Krylov-iteration timings."
+      ],
+      "remote": [
+        {
+          "bbox_logical_bytes": "3133440",
+          "bbox_ranks": "256",
+          "bytes": "251368664",
+          "comm_max_seconds": "5.14535624",
+          "counts_logical_bytes": "261120",
+          "moved_vertices": "1954803",
+          "queries": "1848299",
+          "repaired": "1536",
+          "request_bytes": "51752372",
+          "response_bytes": "199616292",
+          "total_max_seconds": "5.18525049",
+          "unresolved": "1953267"
+        }
+      ],
+      "scope": "local/halo nearest support, global exact repair, then remaining local projection; no global coarse-domain membership proof",
+      "transfer": [
+        {
+          "coarse_dofs": "71611",
+          "uncorrected_fine_rows": "362964",
+          "wall_s": "19.253371457",
+          "weight": "1"
+        }
+      ],
+      "wrap_centroid_after_nearest_unassigned": [
+        0
+      ],
+      "wrap_centroid_exact": [
+        {
+          "exact": 156656,
+          "remaining": 23,
+          "total": 156679
+        }
+      ]
+    },
+    "transient": null
+  },
+  "linear_plan_id": "linear-p256-hand-004",
+  "observed_utc": "2026-11-20T04:51:56.101209+00:00",
+  "passed": true,
+  "plan": {
+    "bytes": 51239,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p256004-001/final-audit-plan.json",
+    "sha256": "af138806fcd55ff7df4ba349709452679b13191b0263157a42dc958f95526397"
+  },
+  "schema_version": 1,
+  "scope": "read-only strict actual linear prerequisite; no transient execution or capacity acceptance inferred",
+  "transient_plan_id": "transient-p256-hand-001",
+  "unexecuted_transient_blocks_this_prerequisite": false
+}

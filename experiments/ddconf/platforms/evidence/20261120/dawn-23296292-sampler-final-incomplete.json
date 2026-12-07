@@ -1,0 +1,566 @@
+{
+  "kind": "ns_exo_dawn_23296292_sampler_closure_diagnosis",
+  "original_job_id": "23296292",
+  "original_failure_unchanged": true,
+  "rows": [
+    {
+      "run_id": "cl-pre-off",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 0,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/cl-pre-off/runtime-affinity-h02r4n06-897592543.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2363365 deadline_monotonic=10448982.952747",
+      "launcher_started_ns": 1795185085746121061,
+      "launcher_finished_ns": 1795185089032686397,
+      "original_frozen_records": [
+        {
+          "composition": "multiplicative",
+          "wall_s": "0.183338068"
+        }
+      ],
+      "original_linear_records": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "10",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213731",
+          "estimated_residual": "2.6587261381572139e-05",
+          "true_residual": "2.6587261040817547e-05",
+          "true_relative": "7.7902867960721566e-05",
+          "target": "3.4128732018213734e-05",
+          "passed": "1",
+          "wall_s": "0.024783980"
+        }
+      ],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-off\\runtime-affinity-h02r4n06-897592543.json",
+            "bytes": 8076,
+            "sha256": "3c34db310cedb5d9d9b0bd506f6d06a9e67c53b6cc1f3e8e62e61ba5a7902a10"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "samples_per_rank": {
+            "0": 6,
+            "3": 6,
+            "2": 6,
+            "1": 6
+          },
+          "minimum_sample_ns": 1795185086838724253,
+          "maximum_sample_ns": 1795185087921433492
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-off\\launch-evidence.json",
+        "bytes": 147581,
+        "sha256": "ad761e728795228b3f8fd8aa9340d5fa10dbc181df5a6142120259749e7922c1"
+      }
+    },
+    {
+      "run_id": "cl-pre-on",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 56,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/cl-pre-on/runtime-affinity-h02r4n06-897592582.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2139005 deadline_monotonic=10449059.338031",
+      "launcher_started_ns": 1795185163657862588,
+      "launcher_finished_ns": 1795185165417976428,
+      "original_frozen_records": [],
+      "original_linear_records": [],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-on\\runtime-affinity-h02r4n06-897592582.json",
+            "bytes": 7280,
+            "sha256": "fb6ebabcf940c0d985590013ae3c6ac03b449d85431e49a23257cd43f6695136"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "samples_per_rank": {
+            "3": 4,
+            "2": 4,
+            "0": 4,
+            "1": 4
+          },
+          "minimum_sample_ns": 1795185164682361427,
+          "maximum_sample_ns": 1795185165326671005
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\cl-pre-on\\launch-evidence.json",
+        "bytes": 147679,
+        "sha256": "156830ece5ab9f044cdcda06ce40577166429af93acb6f791e51211245c3a18b"
+      }
+    },
+    {
+      "run_id": "hand-full-on",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 56,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-full-on/runtime-affinity-h02r4n06-897592591.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2339145 deadline_monotonic=10449077.683439",
+      "launcher_started_ns": 1795185182016236827,
+      "launcher_finished_ns": 1795185183763394431,
+      "original_frozen_records": [],
+      "original_linear_records": [],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-full-on\\runtime-affinity-h02r4n06-897592591.json",
+            "bytes": 8076,
+            "sha256": "50aa323737431c4ff89ceffc1c5d7b1341ac72c05fb678811e2ac8d11407b4ad"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            2,
+            0,
+            3,
+            1
+          ],
+          "samples_per_rank": {
+            "2": 6,
+            "0": 6,
+            "3": 6,
+            "1": 6
+          },
+          "minimum_sample_ns": 1795185182679340083,
+          "maximum_sample_ns": 1795185183745283862
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-full-on\\launch-evidence.json",
+        "bytes": 147002,
+        "sha256": "fa6d52b34b3b2a760483ab6542f74f4c8343e05f30ce2ff11ecef626c4229678"
+      }
+    },
+    {
+      "run_id": "hand-legacy-off",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 0,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-legacy-off/runtime-affinity-h02r4n06-897592521.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2470729 deadline_monotonic=10448940.514633",
+      "launcher_started_ns": 1795185042205296275,
+      "launcher_finished_ns": 1795185046594585912,
+      "original_frozen_records": [
+        {
+          "composition": "multiplicative",
+          "wall_s": "0.167177969"
+        }
+      ],
+      "original_linear_records": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "4",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.34128732018213731",
+          "estimated_residual": "5.1029441283579162e-07",
+          "true_residual": "5.1029440077288e-07",
+          "true_relative": "1.4952046870670361e-06",
+          "target": "3.4128732018213734e-05",
+          "passed": "1",
+          "wall_s": "0.034087464"
+        }
+      ],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-off\\runtime-affinity-h02r4n06-897592521.json",
+            "bytes": 8474,
+            "sha256": "03ac8f898e5bf189bcdb4a9fbe98fd2856e9166db42ea812de5e31c9c650130c"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            1,
+            2,
+            3,
+            0
+          ],
+          "samples_per_rank": {
+            "1": 7,
+            "2": 7,
+            "3": 7,
+            "0": 7
+          },
+          "minimum_sample_ns": 1795185044090224180,
+          "maximum_sample_ns": 1795185045405553669
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-off\\launch-evidence.json",
+        "bytes": 148680,
+        "sha256": "df04c5a84a91eaa00e45fdfeea4096686fb63c597f359ca6c0075879f2db3bab"
+      }
+    },
+    {
+      "run_id": "hand-legacy-on",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 0,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-legacy-on/runtime-affinity-h02r4n06-897592562.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2462251 deadline_monotonic=10449021.750838",
+      "launcher_started_ns": 1795185123928446039,
+      "launcher_finished_ns": 1795185127830770557,
+      "original_frozen_records": [
+        {
+          "composition": "multiplicative",
+          "wall_s": "0.169944916"
+        }
+      ],
+      "original_linear_records": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "4",
+          "reason": "CONVERGED_ATOL",
+          "rhs_norm": "0.34128732018213731",
+          "estimated_residual": "5.1029441283579162e-07",
+          "true_residual": "5.1029440077288e-07",
+          "true_relative": "1.4952046870670361e-06",
+          "target": "3.4128732018213734e-05",
+          "passed": "1",
+          "wall_s": "0.032423112"
+        }
+      ],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-on\\runtime-affinity-h02r4n06-897592562.json",
+            "bytes": 8474,
+            "sha256": "c98c47af7b27d7615f84b8859ddd69fc072635879bf6a0ab4cdd1737fed8485f"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "samples_per_rank": {
+            "3": 7,
+            "1": 7,
+            "2": 7,
+            "0": 7
+          },
+          "minimum_sample_ns": 1795185125320664187,
+          "maximum_sample_ns": 1795185126611845573
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-legacy-on\\launch-evidence.json",
+        "bytes": 147972,
+        "sha256": "e63a9947c599598dce3e409daad00b7471bfc24c023a237ba94e1b77ea271c59"
+      }
+    },
+    {
+      "run_id": "hand-pre-off",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 0,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-pre-off/runtime-affinity-h02r4n06-897592533.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2470717 deadline_monotonic=10448963.026863",
+      "launcher_started_ns": 1795185064509372735,
+      "launcher_finished_ns": 1795185069106823629,
+      "original_frozen_records": [
+        {
+          "composition": "multiplicative",
+          "wall_s": "0.156625762"
+        }
+      ],
+      "original_linear_records": [
+        {
+          "composition": "multiplicative",
+          "solve": "1",
+          "iterations": "5",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213731",
+          "estimated_residual": "1.2911303340748057e-05",
+          "true_residual": "1.2911303349343133e-05",
+          "true_relative": "3.7831183832006012e-05",
+          "target": "3.4128732018213734e-05",
+          "passed": "1",
+          "wall_s": "0.009612901"
+        }
+      ],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-off\\runtime-affinity-h02r4n06-897592533.json",
+            "bytes": 8474,
+            "sha256": "29387c23a636e18fdf68eea827ba990f02cc3b333049c46a677dae2ee8c2ad16"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "samples_per_rank": {
+            "0": 7,
+            "1": 7,
+            "3": 7,
+            "2": 7
+          },
+          "minimum_sample_ns": 1795185066724664981,
+          "maximum_sample_ns": 1795185068000134336
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-off\\launch-evidence.json",
+        "bytes": 147797,
+        "sha256": "e0f75beac51a320f6bf3af729e96d82025a091c65c26f8366319334d99983f27"
+      }
+    },
+    {
+      "run_id": "hand-pre-on",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 56,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/hand-pre-on/runtime-affinity-h02r4n06-897592572.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2347217 deadline_monotonic=10449040.977958",
+      "launcher_started_ns": 1795185144727556734,
+      "launcher_finished_ns": 1795185147057904143,
+      "original_frozen_records": [],
+      "original_linear_records": [],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-on\\runtime-affinity-h02r4n06-897592572.json",
+            "bytes": 8076,
+            "sha256": "a9dc2a20f0f36690ca4fe6ba0b14b506b16c8ef2c5d81b42eae7356d0b752c13"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            3,
+            0,
+            2,
+            1
+          ],
+          "samples_per_rank": {
+            "3": 6,
+            "0": 6,
+            "2": 6,
+            "1": 6
+          },
+          "minimum_sample_ns": 1795185145926601246,
+          "maximum_sample_ns": 1795185146999605002
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\hand-pre-on\\launch-evidence.json",
+        "bytes": 147092,
+        "sha256": "73a85de204773175c5041850c38c6dbd6907fe9c9a681a9841a653c25a7ff77d"
+      }
+    },
+    {
+      "run_id": "ras2-off",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 0,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/ras2-off/runtime-affinity-h02r4n06-897592511.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2347205 deadline_monotonic=10448919.399430",
+      "launcher_started_ns": 1795185020857805730,
+      "launcher_finished_ns": 1795185025479377271,
+      "original_frozen_records": [
+        {
+          "composition": "none",
+          "wall_s": "0.152874117"
+        }
+      ],
+      "original_linear_records": [
+        {
+          "composition": "none",
+          "solve": "1",
+          "iterations": "15",
+          "reason": "CONVERGED_RTOL",
+          "rhs_norm": "0.34128732018213731",
+          "estimated_residual": "9.7772723139168329e-06",
+          "true_residual": "9.7772723134939551e-06",
+          "true_relative": "2.8648214379239306e-05",
+          "target": "3.4128732018213734e-05",
+          "passed": "1",
+          "wall_s": "0.016709408"
+        }
+      ],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-off\\runtime-affinity-h02r4n06-897592511.json",
+            "bytes": 8076,
+            "sha256": "81b9d731e319cc659e9ade65743b6a8f8c7658f3135bd098036b0f077d9ff342"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            2,
+            1,
+            0,
+            3
+          ],
+          "samples_per_rank": {
+            "2": 6,
+            "1": 6,
+            "0": 6,
+            "3": 6
+          },
+          "minimum_sample_ns": 1795185023325137376,
+          "maximum_sample_ns": 1795185024408320822
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-off\\launch-evidence.json",
+        "bytes": 145975,
+        "sha256": "2f765c7a4889cc741f60f15667e758f6f92dded59e61eafc6b4a920ddb79aa7e"
+      }
+    },
+    {
+      "run_id": "ras2-on",
+      "source": {
+        "commit": "72de2d77e14a005759ff39d0609face239f7a470",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "original_public_passed": false,
+      "original_launcher_exit": 56,
+      "original_error": "runtime affinity coverage/completion missing paths=['/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-001/ns-exo/runs/ddconf/merged-rc-cycle-p4-001/ras2-on/runtime-affinity-h02r4n06-897592553.json'] observed_ranks=[0, 1, 2, 3] requested_ranks=4 bytes=2124437 deadline_monotonic=10449001.055136",
+      "launcher_started_ns": 1795185105661305946,
+      "launcher_finished_ns": 1795185107135076348,
+      "original_frozen_records": [],
+      "original_linear_records": [],
+      "ranks_recorded": 4,
+      "actual_rank_placement_files": 4,
+      "samples": [
+        {
+          "original": {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-on\\runtime-affinity-h02r4n06-897592553.json",
+            "bytes": 7280,
+            "sha256": "0abf1be3a38904e886f6c9073b751d73ff56270d25dc9ca8fd58415e2dcaa3cb"
+          },
+          "publication_completed": false,
+          "rank_ids": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "samples_per_rank": {
+            "2": 4,
+            "3": 4,
+            "0": 4,
+            "1": 4
+          },
+          "minimum_sample_ns": 1795185106373094687,
+          "maximum_sample_ns": 1795185107016204854
+        }
+      ],
+      "original_launch": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\ns-exo\\runs\\ddconf\\merged-rc-cycle-p4-001\\ras2-on\\launch-evidence.json",
+        "bytes": 146069,
+        "sha256": "912d94edc6c457ab56e38be429838adeadac8d7e0cba4a277a640c41446310aa"
+      }
+    }
+  ],
+  "original_sources": [
+    {
+      "git_commit": "72de2d77e14a005759ff39d0609face239f7a470",
+      "git_path": "experiments/ddconf/platforms/launch.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\original-launch.py",
+      "bytes": 21732,
+      "sha256": "fa8d7370a252e1c61035a26651cffd3461fb371cdf9bb66e2633a0535e6408a8"
+    },
+    {
+      "git_commit": "72de2d77e14a005759ff39d0609face239f7a470",
+      "git_path": "experiments/ddconf/platforms/rank_wrapper.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\original-rank_wrapper.py",
+      "bytes": 10355,
+      "sha256": "bb56b6da3ead6fd790a77d59a88a7e6450f649ce0fc63fc30a720aaeabe59219"
+    },
+    {
+      "git_commit": "72de2d77e14a005759ff39d0609face239f7a470",
+      "git_path": "experiments/ddconf/platforms/runtime_affinity.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\dawn-final-sampler-001\\original-runtime_affinity.py",
+      "bytes": 2040,
+      "sha256": "a14f73ff1c6e5098a997264b393ff68c37d8831d051d2007f3c7d55935e99134"
+    }
+  ],
+  "closed_index": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-merged-dawn-001\\closed\\raw\\closed-index.json",
+    "bytes": 113271,
+    "sha256": "9d7f6a389b1a546212234a41f9e151dd731cac7b7c9e45866b12a1de09e922af"
+  },
+  "proven": [
+    "Original rank wrapper execs the solver in its recorded PID.",
+    "Its sampler is created as a rank child with start_new_session=True, then has no waiting rank parent.",
+    "New POSIX session creation does not move a child out of its inherited Slurm cgroup.",
+    "Every archived runtime envelope remains publication_completed=false despite actual executable samples."
+  ],
+  "not_observed": [
+    "Sampler PID, return code, stderr and actual completion/failure signal were not captured.",
+    "The original data do not identify SIGKILL as the definite historical cause.",
+    "No original failure is retrospectively promoted by this diagnosis."
+  ],
+  "new_MPI": 0,
+  "new_native_queries": 0
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "ns_exo_failed_patient_solver",
+  "job": "2192918",
+  "run": "linear-p256-hand-003",
+  "scope": "linear",
+  "accepted": false,
+  "performance_qualified": false,
+  "classification": "missing_or_mismatched_original_evidence",
+  "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+  "native_state": "FAILED",
+  "native_exits": [
+    10001,
+    1
+  ],
+  "preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-003/preparation.json",
+    "bytes": 59700,
+    "sha256": "f2ebef9be6b90032430348bb28aea53abd0f3d4121a514be2e1ec4fe8d7c808f"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-003/independent-observation-2192918/native-20261120T154343695621Z.stdout",
+    "bytes": 4803,
+    "sha256": "b30bebbd79a797b3b6b074067e0d7e5e0ded86af0664b2032b55a58c92846db3"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-003/independent-observation-2192918/formal-final.json",
+    "bytes": 366,
+    "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+  },
+  "public_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-003",
+  "original_public": {
+    "run.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-003/run.json",
+      "bytes": 48275,
+      "sha256": "1b0cccb2ae329bbc5426e2a727da766868d226dc15fb60fed810d26cb84ee9ea"
+    },
+    "result.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-003/result.json",
+      "bytes": 36713,
+      "sha256": "d299b4db6ec469312b48902b9cc39cf21a7556c377ba0ae19b242948e4437339"
+    },
+    "launch-evidence.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-003/launch-evidence.json",
+      "bytes": 20153,
+      "sha256": "d2e4f9a8ad33e47086cf8328b59320a31139de7d373d45ad4617eb95359c2341"
+    }
+  },
+  "all_originals": {
+    "files": 1409,
+    "bytes": 18144412,
+    "archive_sha256": "359d6bbd9ecba9e5c039e2a524c3b5706c46bdf018f2cd18f6a694c0049ea6e1",
+    "index_sha256": "c96e05cb77ec0ed886f41dc0e9a08e3d969de37c627f7fd308320128efa58b09"
+  },
+  "public_process_exit": 0,
+  "public_evidence_passed": false,
+  "public_numerical_passed": true,
+  "public_numerical_errors": [],
+  "mesh": [
+    {
+      "fine_cells": "37563960",
+      "fine_dofs": "23151328",
+      "coarse_cells": "156679",
+      "coarse_dofs": "71611",
+      "fine_layout": "807af72d70e48512"
+    }
+  ],
+  "ready": [
+    {
+      "setup_s": "1756.117034892"
+    }
+  ],
+  "system": [
+    {
+      "t": "0.00050000000000000001",
+      "shift": "2000",
+      "rhs_norm": "0.4058848352590062",
+      "jacobian_probe_norm": "11.855368265105138",
+      "assembly_s": "58.779643672"
+    }
+  ],
+  "linear": [
+    {
+      "composition": "multiplicative",
+      "solve": "1",
+      "iterations": "15",
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": "0.4058848352590062",
+      "estimated_residual": "3.9908389437967386e-05",
+      "true_residual": "3.9908389438474597e-05",
+      "true_relative": "9.8324416119188005e-05",
+      "target": "4.0588483525900625e-05",
+      "passed": "1",
+      "wall_s": "42.842579003"
+    }
+  ],
+  "frozen": [
+    {
+      "composition": "multiplicative",
+      "wall_s": "83.702696221"
+    }
+  ],
+  "transient": [],
+  "actual_ranks": 0,
+  "hosts": [],
+  "launcher_checks": null,
+  "runtime_observation_seconds": 2.0,
+  "observed_runtime_rank_count": 0
+}

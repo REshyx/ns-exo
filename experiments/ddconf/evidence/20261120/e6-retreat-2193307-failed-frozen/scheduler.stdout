@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/ns-exo/experiments/ddconf/e6_retreat_execution.py", line 363, in <module>
+    raise SystemExit(main())
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/ns-exo/experiments/ddconf/e6_retreat_execution.py", line 357, in main
+    value=prepare(args.output) if args.action == 'prepare' else run(args.config)
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-002/ns-exo/experiments/ddconf/e6_retreat_execution.py", line 246, in run
+    libraries_before = dict(app=c.libraries(APP/'ns_fem')['actual_libraries'],
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/experiments/ddconf/construct.py", line 88, in libraries
+    "actual_libraries": [fingerprint(p) for p in sorted(set(paths))]}
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/experiments/ddconf/construct.py", line 88, in <listcomp>
+    "actual_libraries": [fingerprint(p) for p in sorted(set(paths))]}
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/experiments/ddconf/numerics/e6_plc.py", line 28, in fingerprint
+    path = Path(path).resolve(); before = path.stat(); require(before.st_size <= 32*1024**2, "E6 small-input bound")
+  File "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/experiments/ddconf/numerics/e6_geometry.py", line 10, in require
+    if not value: raise ValueError(message)
+ValueError: E6 small-input bound

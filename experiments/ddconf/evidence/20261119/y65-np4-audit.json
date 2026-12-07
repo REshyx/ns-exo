@@ -1,0 +1,653 @@
+{
+  "schema_version": 1,
+  "kind": "formal_frozen_linear_batch_audit",
+  "observed_utc": "2026-11-19T13:33:51.168313+00:00",
+  "campaign": "foundation-v3-szcs-e3-y65-np4-r1",
+  "batch_id": "controlled-linear-y65-np4-r1",
+  "stage": "e3-synthetic",
+  "passed": true,
+  "batch_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/batch.json",
+    "sha256": "e8be7dbdd467240aede7368a976c17a6896a2d8a2f853de521285fc425d3eef9",
+    "bytes": 3997
+  },
+  "summary_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/summary.json",
+    "sha256": "a90158be0f51bb62ad973d222aff6290c64e736839c42317d54df45033483665",
+    "bytes": 16612
+  },
+  "plan_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/plan.json",
+    "sha256": "f4263595b699d827557585072ec2d4316017b953c6106e40f859a6c3419c47f5",
+    "bytes": 17074
+  },
+  "scheduler": {
+    "job_id": "2180793",
+    "state": "SUCCEEDED",
+    "exit_code": "0",
+    "exclusive_requested": true,
+    "exclusive_reported": "true",
+    "exec_nodes": "cn12072",
+    "start_time": "2026/11/19 21:29:22",
+    "end_time": "2026/11/19 21:30:54",
+    "requested_ranks": 4,
+    "requested_nodes": 1,
+    "memory_mb_per_rank": 2048,
+    "time_limit_seconds": 3600,
+    "submission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-y65-np4-r1/submission.json",
+      "sha256": "dd32e322dadce708dbbacc01ab2513b3f9654c84bf02e52387e7a1d733ddc02e",
+      "bytes": 2458
+    },
+    "raw": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-y65-np4-r1/djob-final.txt",
+      "sha256": "e576fed356b90104504d5e5771c673e3715ecd060ade3e658bc3faf4d1632761",
+      "bytes": 8243
+    }
+  },
+  "resources": {
+    "before": {
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-y65-np4-r1/resource-before.json",
+        "sha256": "34bea996e80ba719b7438fbc75734dfed82da17a0392995147cb9a32c78ce951",
+        "bytes": 77415
+      },
+      "host": "cn12072",
+      "memory_kb": {
+        "MemTotal": 592446016,
+        "MemAvailable": 498248100
+      },
+      "initial_cpus": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "after": {
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-y65-np4-r1/resource-after.json",
+        "sha256": "7bb8957a901ec6d9c6c6b5073ddbffb9cce3e97e241e73c5b19be8b8343df1c2",
+        "bytes": 77412
+      },
+      "host": "cn12072",
+      "memory_kb": {
+        "MemTotal": 592446016,
+        "MemAvailable": 498084724
+      },
+      "initial_cpus": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "rows": [
+    {
+      "method": "ras",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "8ce828a743e9118e109ab60c855ee7fe9a8af132e76816b97f316311c3d0af9f",
+      "composition": "multiplicative",
+      "ranks": 4,
+      "actual_hosts": [
+        "cn12072"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-ras-controlled-linear-np4-rep1/run.json",
+        "sha256": "7c2488712bf23e98a354dac6bfa12186d2812d9a0d0553d438e4f1befbc0aa9c",
+        "bytes": 39503
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-ras-controlled-linear-np4-rep1/result.json",
+        "sha256": "7a1a056e6d0ff993f0eca42f54a830405fe66a67e092e020ab88d518e5fcdfab",
+        "bytes": 56962
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-ras-controlled-linear-np4-rep1/launch-evidence.json",
+        "sha256": "9345ace635039c08c0d589326d8da69d83883f59b2565b66bd349d658b899f26",
+        "bytes": 46431
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/y65/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y65/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y65/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y65/fine.e",
+          "bytes": 332936,
+          "sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 0.0,
+      "coarse_dofs": 0,
+      "iterations": 25,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 1.3365796001736657e-05,
+      "true_relative": 4.169019042440765e-05,
+      "target": 3.205981039105931e-05,
+      "setup_seconds": 0.596235769,
+      "system_assembly_seconds": 0.704865885,
+      "transfer_seconds": null,
+      "coarse_rap_factor_seconds": null,
+      "pc_setup_and_solve_seconds": 0.346129767,
+      "iteration_solve_seconds": 0.043194746,
+      "process_seconds": 14.32696107099764,
+      "owned_vertices": null,
+      "snapped_vertices": null,
+      "max_snap_cm": null,
+      "remote_moved_vertices": null,
+      "remote_queries": null,
+      "remote_repaired": null,
+      "remote_unresolved": null,
+      "remote_payload_bytes": null,
+      "remote_comm_max_seconds": null,
+      "max_rank_hwm_bytes": 345247744.0,
+      "sum_rank_hwm_bytes": 1368358912.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "e4034b882116ea5d",
+      "asm_signature": "0ef17f945ab9673c",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.32059810391059312",
+        "jacobian_probe_norm": "95.203009631671421",
+        "assembly_s": "0.704865885"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "0.383124985",
+        "coarse_generate_load_s": "0.000000470",
+        "overlap_wrap_s": "0.064395732"
+      },
+      "accounted_phase_seconds": 1.6472314209999999
+    },
+    {
+      "method": "coarse-off",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "8ce828a743e9118e109ab60c855ee7fe9a8af132e76816b97f316311c3d0af9f",
+      "composition": "multiplicative",
+      "ranks": 4,
+      "actual_hosts": [
+        "cn12072"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-coarse-off-controlled-linear-np4-rep1/run.json",
+        "sha256": "b2d93b72d03b207404af9af6c4544470a7f67acc82ad90370f122ae52e84a879",
+        "bytes": 40169
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-coarse-off-controlled-linear-np4-rep1/result.json",
+        "sha256": "ae65f8362485228b5c466d3bb0e718b830219578068e70934c1e265b0864c474",
+        "bytes": 58289
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-coarse-off-controlled-linear-np4-rep1/launch-evidence.json",
+        "sha256": "894e829caaaeb8dee73a385c0be4a893cb28adc72064e5cd2680ed21b10b7e83",
+        "bytes": 46714
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/y65/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y65/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y65/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y65/coarse-off.e",
+          "bytes": 83544,
+          "sha256": "481b22effdef947edb925f37dfc92bffeabf945df252937428422723b51fd6b7"
+        },
+        {
+          "path": "geometry/y65/fine.e",
+          "bytes": 332936,
+          "sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 2324.0,
+      "coarse_dofs": 1148.0,
+      "iterations": 4,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 1.8121368801700058e-06,
+      "true_relative": 5.652363061621119e-06,
+      "target": 3.205981039105931e-05,
+      "setup_seconds": 1.799558632,
+      "system_assembly_seconds": 0.726466078,
+      "transfer_seconds": 0.092400767,
+      "coarse_rap_factor_seconds": 0.094261857,
+      "pc_setup_and_solve_seconds": 0.448740677,
+      "iteration_solve_seconds": 0.081762369,
+      "process_seconds": 12.43385111214593,
+      "owned_vertices": 2705.0,
+      "snapped_vertices": 1537.0,
+      "max_snap_cm": 0.02991797741564573,
+      "remote_moved_vertices": 1537.0,
+      "remote_queries": 1112.0,
+      "remote_repaired": 0.0,
+      "remote_unresolved": 1537.0,
+      "remote_payload_bytes": 151232.0,
+      "remote_comm_max_seconds": 0.011960851,
+      "max_rank_hwm_bytes": 357605376.0,
+      "sum_rank_hwm_bytes": 1412530176.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "e4034b882116ea5d",
+      "asm_signature": "0ef17f945ab9673c",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.32059810391059312",
+        "jacobian_probe_norm": "95.203009631671421",
+        "assembly_s": "0.726466078"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "0.433022508",
+        "coarse_generate_load_s": "0.066543327",
+        "overlap_wrap_s": "0.995298278"
+      },
+      "accounted_phase_seconds": 2.974765387
+    },
+    {
+      "method": "coarse-on",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "8ce828a743e9118e109ab60c855ee7fe9a8af132e76816b97f316311c3d0af9f",
+      "composition": "multiplicative",
+      "ranks": 4,
+      "actual_hosts": [
+        "cn12072"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-coarse-on-controlled-linear-np4-rep1/run.json",
+        "sha256": "41a1feed36de5625826bfd987c42de12f9eedbfc7f8ae05dbaa338e2e075eff2",
+        "bytes": 40157
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-coarse-on-controlled-linear-np4-rep1/result.json",
+        "sha256": "56fa530f718b42be2ebf44ac50fa13f31c23a011eb744c84e3c7f6a9b92805e1",
+        "bytes": 58277
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-coarse-on-controlled-linear-np4-rep1/launch-evidence.json",
+        "sha256": "22fab626893481fd9580aff4575e1d674cfe29b58370efba1c1d1ded6135cb05",
+        "bytes": 46706
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/y65/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y65/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y65/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y65/coarse-on.e",
+          "bytes": 73848,
+          "sha256": "4214268af7c48c8b1b1fdc1cb86eee3c00729d6140a3917b971dca8c9b6b125d"
+        },
+        {
+          "path": "geometry/y65/fine.e",
+          "bytes": 332936,
+          "sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 1910.0,
+      "coarse_dofs": 892.0,
+      "iterations": 4,
+      "converged_reason": "CONVERGED_ATOL",
+      "true_residual": 8.197365173981351e-07,
+      "true_relative": 2.5568975842313134e-06,
+      "target": 3.205981039105931e-05,
+      "setup_seconds": 1.277936958,
+      "system_assembly_seconds": 0.70203663,
+      "transfer_seconds": 0.067308999,
+      "coarse_rap_factor_seconds": 0.042423534,
+      "pc_setup_and_solve_seconds": 0.384817222,
+      "iteration_solve_seconds": 0.075781574,
+      "process_seconds": 12.036706981947646,
+      "owned_vertices": 2705.0,
+      "snapped_vertices": 1537.0,
+      "max_snap_cm": 0.033089475164727475,
+      "remote_moved_vertices": 1537.0,
+      "remote_queries": 1038.0,
+      "remote_repaired": 0.0,
+      "remote_unresolved": 1537.0,
+      "remote_payload_bytes": 141168.0,
+      "remote_comm_max_seconds": 0.007069563,
+      "max_rank_hwm_bytes": 354877440.0,
+      "sum_rank_hwm_bytes": 1405652992.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "e4034b882116ea5d",
+      "asm_signature": "0ef17f945ab9673c",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.32059810391059312",
+        "jacobian_probe_norm": "95.203009631671421",
+        "assembly_s": "0.702036630"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "0.297292042",
+        "coarse_generate_load_s": "0.045706196",
+        "overlap_wrap_s": "0.674919719"
+      },
+      "accounted_phase_seconds": 2.36479081
+    },
+    {
+      "method": "centerline",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "8ce828a743e9118e109ab60c855ee7fe9a8af132e76816b97f316311c3d0af9f",
+      "composition": "multiplicative",
+      "ranks": 4,
+      "actual_hosts": [
+        "cn12072"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-centerline-controlled-linear-np4-rep1/run.json",
+        "sha256": "a60d6c1c4202db525c3db54f99738b56451580a56a7c919579ad5e1ef4ab2e89",
+        "bytes": 40145
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-centerline-controlled-linear-np4-rep1/result.json",
+        "sha256": "bed6ea75781f6b8b691c59037da4112d7586280518d451f182e069a9671126c0",
+        "bytes": 57515
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-centerline-controlled-linear-np4-rep1/launch-evidence.json",
+        "sha256": "e58b4fbc23595c4511b63df34ced63dba1445c103219fb7ba9e7021d291223be",
+        "bytes": 46704
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/y65/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y65/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y65/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y65/fine.e",
+          "bytes": 332936,
+          "sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf"
+        },
+        {
+          "path": "geometry/y65/graph.txt",
+          "bytes": 3406,
+          "sha256": "89b27bab872cabb4e7cd073d1c40c89c00c0b55b01fba03aef126dcda60bec52"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 0.0,
+      "coarse_dofs": 154.0,
+      "iterations": 7,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 1.4800150607579097e-05,
+      "true_relative": 4.616418633500868e-05,
+      "target": 3.205981039105931e-05,
+      "setup_seconds": 0.584555455,
+      "system_assembly_seconds": 0.724204843,
+      "transfer_seconds": 0.002350937,
+      "coarse_rap_factor_seconds": 0.00506512,
+      "pc_setup_and_solve_seconds": 0.354716844,
+      "iteration_solve_seconds": 0.083201221,
+      "process_seconds": 11.429654025938362,
+      "owned_vertices": null,
+      "snapped_vertices": null,
+      "max_snap_cm": null,
+      "remote_moved_vertices": null,
+      "remote_queries": null,
+      "remote_repaired": null,
+      "remote_unresolved": null,
+      "remote_payload_bytes": null,
+      "remote_comm_max_seconds": null,
+      "max_rank_hwm_bytes": 351535104.0,
+      "sum_rank_hwm_bytes": 1388273664.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "e4034b882116ea5d",
+      "asm_signature": "0ef17f945ab9673c",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.32059810391059312",
+        "jacobian_probe_norm": "95.203009631671421",
+        "assembly_s": "0.724204843"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "0.357495298",
+        "coarse_generate_load_s": "0.000000650",
+        "overlap_wrap_s": "0.063920156"
+      },
+      "accounted_phase_seconds": 1.6634771419999999
+    },
+    {
+      "method": "parmmg",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "8ce828a743e9118e109ab60c855ee7fe9a8af132e76816b97f316311c3d0af9f",
+      "composition": "multiplicative",
+      "ranks": 4,
+      "actual_hosts": [
+        "cn12072"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/run.json",
+        "sha256": "6123b663c121727c2004a034f7287a5fc2df1e34299edbfe432b8350ce93ab6c",
+        "bytes": 40030
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/result.json",
+        "sha256": "dd2bc00fa26fcb1a70ea51f4c582d794bc222e94de988b28f460c0fd3e9895aa",
+        "bytes": 55701
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/e3-synthetic-y65-parmmg-controlled-linear-np4-rep1/launch-evidence.json",
+        "sha256": "4120554f3f175e2226d57fdbecf950e6370226dc4dfb1aa975890091015249f6",
+        "bytes": 44717
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/y65/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "cases/boundary/y65/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "cases/boundary/y65/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "geometry/y65/fine.e",
+          "bytes": 332936,
+          "sha256": "4af69be5340d281ac9982af9e9f9e56c8692d0955d76856477cfaafc1aaec7cf"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-y65-np4-r1/batches/controlled-linear-y65-np4-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 10825,
+      "fine_dofs": 5705,
+      "coarse_cells": 3915.0,
+      "coarse_dofs": 2261.0,
+      "iterations": 4,
+      "converged_reason": "CONVERGED_ATOL",
+      "true_residual": 5.33446416561345e-07,
+      "true_relative": 1.6639100794872761e-06,
+      "target": 3.205981039105931e-05,
+      "setup_seconds": 1.905318575,
+      "system_assembly_seconds": 0.718357881,
+      "transfer_seconds": 0.094902598,
+      "coarse_rap_factor_seconds": 0.133497461,
+      "pc_setup_and_solve_seconds": 0.486334065,
+      "iteration_solve_seconds": 0.083265223,
+      "process_seconds": 13.945249682059512,
+      "owned_vertices": 2705.0,
+      "snapped_vertices": 1413.0,
+      "max_snap_cm": 0.13675680291548467,
+      "remote_moved_vertices": 1413.0,
+      "remote_queries": 451.0,
+      "remote_repaired": 0.0,
+      "remote_unresolved": 1413.0,
+      "remote_payload_bytes": 61336.0,
+      "remote_comm_max_seconds": 0.003782451,
+      "max_rank_hwm_bytes": 1119334400.0,
+      "sum_rank_hwm_bytes": 4447502336.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "e4034b882116ea5d",
+      "asm_signature": "0ef17f945ab9673c",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "0.32059810391059312",
+        "jacobian_probe_norm": "95.203009631671421",
+        "assembly_s": "0.718357881"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "0.394222362",
+        "coarse_generate_load_s": "1.087921371",
+        "overlap_wrap_s": "0.102753842"
+      },
+      "accounted_phase_seconds": 3.110010521
+    }
+  ],
+  "time_definitions": {
+    "setup_seconds": "BENCH ready setup_s: mesh/partition/overlap/BC/discretization/transfer preparation.",
+    "system_assembly_seconds": "BENCH system assembly_s: frozen residual and Jacobian assembly.",
+    "transfer_seconds": "BENCH transfer wall_s: P/transfer construction; excludes later RAP/factor.",
+    "coarse_rap_factor_seconds": "BENCH coarse_factor wall_s: coarse operator formation and coarse solver setup together; these parts are not separately instrumented.",
+    "pc_setup_and_solve_seconds": "BENCH frozen wall_s: KSPSolve including initial PC setup.",
+    "iteration_solve_seconds": "BENCH linear wall_s: monitor-measured solve interval; excludes initial PC setup.",
+    "process_seconds": "Public runner elapsed launch interval; includes MPI startup and platform evidence collection, excludes some driver preparation.",
+    "accounted_phase_seconds": "Sum of setup+system assembly+PC setup and solve; partial accounted phases, not a separately measured end-to-end timer."
+  },
+  "limitations": [
+    "One repetition; frozen BDF startup linear system, not a completed transient run.",
+    "Packaged coarse-on/off are different coarse meshes, not a matched-point edge-constraint ablation.",
+    "A true-residual pass does not assert zero geometric projection. Snap/unresolved counts remain explicit."
+  ]
+}

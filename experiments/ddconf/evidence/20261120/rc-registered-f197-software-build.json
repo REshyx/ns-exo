@@ -1,0 +1,1613 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_registered_f197_compile_only_evidence",
+  "passed": true,
+  "scope": "Fresh isolated forced j2 FEM compilation and library/source provenance only. No MPI, runtime numeric, transient or performance qualification.",
+  "created_utc": "2026-11-20T06:09:04.689078+00:00",
+  "source_commit": "f197b8874e59d29704aa01bcf8da89ded25f180c",
+  "dev_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/ns-exo",
+  "source_clean_at_start": true,
+  "numerical_source_before_and_after_sha256": "f3fd5235e24634268e2fbd47ea82964ceb40e0079cc056bc935219d0e6cdb4d4",
+  "numerical_source_files": {
+    "sha256": "f3fd5235e24634268e2fbd47ea82964ceb40e0079cc056bc935219d0e6cdb4d4",
+    "files": [
+      {
+        "path": "Makefile",
+        "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7",
+        "bytes": 1539
+      },
+      {
+        "path": "config/petsc/commit.txt",
+        "sha256": "6e64632a8f52e57f340e9c178e04603849e5e7f97b738be3af8aa0d855b66eaa",
+        "bytes": 41
+      },
+      {
+        "path": "config/petsc/configure-options.txt",
+        "sha256": "304b0bfbfc1244763d953af795fe90d79df52024ecab25315ebbb029d2473322",
+        "bytes": 2371
+      },
+      {
+        "path": "config/petsc/source-status.txt",
+        "sha256": "5ce3449f5310191724cdd885c755c601103d16a676da502f9ac22b19f5acc55e",
+        "bytes": 271
+      },
+      {
+        "path": "config/petsc/source.patch",
+        "sha256": "ad61acff521a539aea9f84cf0d46b8761c04602c74e1caa0ce003ad8a92dcea5",
+        "bytes": 34178
+      },
+      {
+        "path": "src/common/bc_config.cxx",
+        "sha256": "8a7a1b7b033f5d9651cf585d7c710a0fbe7a70f2f2a844fd8a1f7bcffd980fb3",
+        "bytes": 13379
+      },
+      {
+        "path": "src/common/bc_config.hxx",
+        "sha256": "7fb90dc0902b6bbe195c7b89cecb40ca37e7f227f5ddb009b90e42ca31c78ea2",
+        "bytes": 1039
+      },
+      {
+        "path": "src/common/bc_data.cxx",
+        "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348",
+        "bytes": 30508
+      },
+      {
+        "path": "src/common/bc_data.hxx",
+        "sha256": "704b6c801b639c0e1da1530d8ea9b72814de2d3666fac1baa6cff7b45b1bb654",
+        "bytes": 2840
+      },
+      {
+        "path": "src/common/mesh_serial.cxx",
+        "sha256": "4201f0855b057b91a27520a30f9ac20423cb2840b0236a3298132201089382bf",
+        "bytes": 5408
+      },
+      {
+        "path": "src/common/mesh_serial.hxx",
+        "sha256": "34f217c4757f4687fdc370b5c61da0f372a9c47abc663a5530433222b068a4a3",
+        "bytes": 89
+      },
+      {
+        "path": "src/common/solver_options.cxx",
+        "sha256": "03c680c522f39dfc46136baf1135ba3198f21180f122c5f9b0fa4a8eae6c52bf",
+        "bytes": 5108
+      },
+      {
+        "path": "src/common/solver_options.hxx",
+        "sha256": "cc0f4cdb06d995651fb89b78cbf83a06b5f05f97c482645824170042508b584d",
+        "bytes": 138
+      },
+      {
+        "path": "src/fem/bench_ijacobian_stages.hxx",
+        "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e",
+        "bytes": 4296
+      },
+      {
+        "path": "src/fem/centerline_pc.cxx",
+        "sha256": "74fb3fc59e5b566b8a75293d4950f78ef3fec81f87f0c110e8734c4e9b7002d2",
+        "bytes": 71408
+      },
+      {
+        "path": "src/fem/centerline_pc.hxx",
+        "sha256": "e5dc22c4594ab04115529eb607eb99043cf0c18385a78b3b61138d84b24b8241",
+        "bytes": 2918
+      },
+      {
+        "path": "src/fem/fine_pattern_pc.hxx",
+        "sha256": "40bc2561e7dd5a1adaa998f9114f8e7755ff65ec97a035eca75f3d19838d3035",
+        "bytes": 12813
+      },
+      {
+        "path": "src/fem/mesh_transfer.cxx",
+        "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8",
+        "bytes": 18319
+      },
+      {
+        "path": "src/fem/mesh_transfer.hxx",
+        "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea",
+        "bytes": 356
+      },
+      {
+        "path": "src/fem/mesh_transfer_remote.cxx",
+        "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16",
+        "bytes": 14330
+      },
+      {
+        "path": "src/fem/mesh_transfer_remote.hxx",
+        "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480",
+        "bytes": 1103
+      },
+      {
+        "path": "src/fem/ns_exo_overlap_test.cxx",
+        "sha256": "a4e1ec5b861672f667ff7c2069038341f21398301dc6c6eaacdc26a142883861",
+        "bytes": 246817
+      },
+      {
+        "path": "src/fem/wk_rc_graph_preallocation.hxx",
+        "sha256": "9b4245deb8aa88b0f2cadfdd58eae107faf81cda356468d7b4c82d653fa824d1",
+        "bytes": 27089
+      },
+      {
+        "path": "src/fvm/ns_exo.cxx",
+        "sha256": "78680b0e3c3ea1ba778ce4bfa04b80f285bc7b3b182a7fded27247af86f46158",
+        "bytes": 74140
+      }
+    ]
+  },
+  "executable": {
+    "path": "ns_fem",
+    "sha256": "cac5535ca89ee4be54313f8265d097089987ee4de34dbc45bfb9347e65a506d2",
+    "bytes": 714920
+  },
+  "actual_libpetsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/ns-exo/build/ddconf-build.json",
+    "bytes": 22166,
+    "sha256": "6a22e6ca86a9429691062ee4c9075ba5de8c1769da07e27234ee0f6fd81d2c72"
+  },
+  "build_report": {
+    "schema_version": 1,
+    "kind": "ns_fem_build",
+    "status": "passed",
+    "passed": true,
+    "build_id": "20261120T060554.359411Z-3819920",
+    "source": {
+      "commit": "f197b8874e59d29704aa01bcf8da89ded25f180c",
+      "branch": "codex/ddconf-rc-integrated-build-f197",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "source_files": {
+      "sha256": "f3fd5235e24634268e2fbd47ea82964ceb40e0079cc056bc935219d0e6cdb4d4",
+      "files": [
+        {
+          "path": "Makefile",
+          "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7",
+          "bytes": 1539
+        },
+        {
+          "path": "config/petsc/commit.txt",
+          "sha256": "6e64632a8f52e57f340e9c178e04603849e5e7f97b738be3af8aa0d855b66eaa",
+          "bytes": 41
+        },
+        {
+          "path": "config/petsc/configure-options.txt",
+          "sha256": "304b0bfbfc1244763d953af795fe90d79df52024ecab25315ebbb029d2473322",
+          "bytes": 2371
+        },
+        {
+          "path": "config/petsc/source-status.txt",
+          "sha256": "5ce3449f5310191724cdd885c755c601103d16a676da502f9ac22b19f5acc55e",
+          "bytes": 271
+        },
+        {
+          "path": "config/petsc/source.patch",
+          "sha256": "ad61acff521a539aea9f84cf0d46b8761c04602c74e1caa0ce003ad8a92dcea5",
+          "bytes": 34178
+        },
+        {
+          "path": "src/common/bc_config.cxx",
+          "sha256": "8a7a1b7b033f5d9651cf585d7c710a0fbe7a70f2f2a844fd8a1f7bcffd980fb3",
+          "bytes": 13379
+        },
+        {
+          "path": "src/common/bc_config.hxx",
+          "sha256": "7fb90dc0902b6bbe195c7b89cecb40ca37e7f227f5ddb009b90e42ca31c78ea2",
+          "bytes": 1039
+        },
+        {
+          "path": "src/common/bc_data.cxx",
+          "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348",
+          "bytes": 30508
+        },
+        {
+          "path": "src/common/bc_data.hxx",
+          "sha256": "704b6c801b639c0e1da1530d8ea9b72814de2d3666fac1baa6cff7b45b1bb654",
+          "bytes": 2840
+        },
+        {
+          "path": "src/common/mesh_serial.cxx",
+          "sha256": "4201f0855b057b91a27520a30f9ac20423cb2840b0236a3298132201089382bf",
+          "bytes": 5408
+        },
+        {
+          "path": "src/common/mesh_serial.hxx",
+          "sha256": "34f217c4757f4687fdc370b5c61da0f372a9c47abc663a5530433222b068a4a3",
+          "bytes": 89
+        },
+        {
+          "path": "src/common/solver_options.cxx",
+          "sha256": "03c680c522f39dfc46136baf1135ba3198f21180f122c5f9b0fa4a8eae6c52bf",
+          "bytes": 5108
+        },
+        {
+          "path": "src/common/solver_options.hxx",
+          "sha256": "cc0f4cdb06d995651fb89b78cbf83a06b5f05f97c482645824170042508b584d",
+          "bytes": 138
+        },
+        {
+          "path": "src/fem/bench_ijacobian_stages.hxx",
+          "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e",
+          "bytes": 4296
+        },
+        {
+          "path": "src/fem/centerline_pc.cxx",
+          "sha256": "74fb3fc59e5b566b8a75293d4950f78ef3fec81f87f0c110e8734c4e9b7002d2",
+          "bytes": 71408
+        },
+        {
+          "path": "src/fem/centerline_pc.hxx",
+          "sha256": "e5dc22c4594ab04115529eb607eb99043cf0c18385a78b3b61138d84b24b8241",
+          "bytes": 2918
+        },
+        {
+          "path": "src/fem/fine_pattern_pc.hxx",
+          "sha256": "40bc2561e7dd5a1adaa998f9114f8e7755ff65ec97a035eca75f3d19838d3035",
+          "bytes": 12813
+        },
+        {
+          "path": "src/fem/mesh_transfer.cxx",
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8",
+          "bytes": 18319
+        },
+        {
+          "path": "src/fem/mesh_transfer.hxx",
+          "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea",
+          "bytes": 356
+        },
+        {
+          "path": "src/fem/mesh_transfer_remote.cxx",
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16",
+          "bytes": 14330
+        },
+        {
+          "path": "src/fem/mesh_transfer_remote.hxx",
+          "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480",
+          "bytes": 1103
+        },
+        {
+          "path": "src/fem/ns_exo_overlap_test.cxx",
+          "sha256": "a4e1ec5b861672f667ff7c2069038341f21398301dc6c6eaacdc26a142883861",
+          "bytes": 246817
+        },
+        {
+          "path": "src/fem/wk_rc_graph_preallocation.hxx",
+          "sha256": "9b4245deb8aa88b0f2cadfdd58eae107faf81cda356468d7b4c82d653fa824d1",
+          "bytes": 27089
+        },
+        {
+          "path": "src/fvm/ns_exo.cxx",
+          "sha256": "78680b0e3c3ea1ba778ce4bfa04b80f285bc7b3b182a7fded27247af86f46158",
+          "bytes": 74140
+        }
+      ]
+    },
+    "command": [
+      "make",
+      "-B",
+      "-j2",
+      "ns_fem"
+    ],
+    "started_utc": "2026-11-20T06:05:54.363329+00:00",
+    "build_log": "build/ddconf-builds/20261120T060554.359411Z-3819920/build.log",
+    "toolchain": {
+      "make": {
+        "argv": [
+          "make",
+          "--version"
+        ],
+        "returncode": 0,
+        "output": "GNU Make 4.3\nBuilt for aarch64-kylin-linux-gnu\nCopyright (C) 1988-2020 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\nThis is free software: you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.\n"
+      },
+      "mpicc": {
+        "argv": [
+          "mpicc",
+          "--version"
+        ],
+        "returncode": 0,
+        "output": "gcc (gcc for openEuler 3.0.3) 12.3.1\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+      },
+      "mpicc_show": {
+        "argv": [
+          "mpicc",
+          "-show"
+        ],
+        "returncode": 0,
+        "output": "gcc -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -L/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib -Wl,-rpath -Wl,/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib -Wl,--enable-new-dtags -lmpi\n"
+      },
+      "mpicxx": {
+        "argv": [
+          "mpicxx",
+          "--version"
+        ],
+        "returncode": 0,
+        "output": "g++ (gcc for openEuler 3.0.3) 12.3.1\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+      },
+      "mpicxx_show": {
+        "argv": [
+          "mpicxx",
+          "-show"
+        ],
+        "returncode": 0,
+        "output": "g++ -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi/opal/mca/event/libevent2022/libevent -I/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/include/openmpi/opal/mca/event/libevent2022/libevent/include -L/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib -Wl,-rpath -Wl,/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib -Wl,--enable-new-dtags -lmpi\n"
+      },
+      "gcc": {
+        "argv": [
+          "gcc",
+          "--version"
+        ],
+        "returncode": 0,
+        "output": "gcc (gcc for openEuler 3.0.3) 12.3.1\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n"
+      }
+    },
+    "executable": {
+      "path": "ns_fem",
+      "sha256": "cac5535ca89ee4be54313f8265d097089987ee4de34dbc45bfb9347e65a506d2",
+      "bytes": 714920
+    },
+    "dependencies": {
+      "ldd": {
+        "argv": [
+          "ldd",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/ns-exo/ns_fem"
+        ],
+        "returncode": 0,
+        "output": "\tlinux-vdso.so.1 (0x000040000cc2b000)\n\tlibpetsc.so.3.025 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025 (0x000040000cc50000)\n\tlibHYPRE-3.1.0.so => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libHYPRE-3.1.0.so (0x000040000eb90000)\n\tlibkscalapack.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1 (0x000040000f270000)\n\tlibkscalapack_full.so => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so (0x0000400010c10000)\n\tlibp4est.so.4 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libp4est.so.4 (0x0000400012a10000)\n\tlibsc.so.4 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libsc.so.4 (0x0000400012b10000)\n\tlibkblas.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1 (0x0000400012b70000)\n\tlibklapack.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1 (0x0000400018290000)\n\tlibklapack_full.so => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so (0x0000400019d00000)\n\tlibkservice.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1 (0x000040001bed0000)\n\tlibkm.so.25.2.1 => /work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1 (0x000040001bf00000)\n\tlibparmmg.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1 (0x000040001bfe0000)\n\tlibmmg.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg.so.5 (0x000040001c0d0000)\n\tlibmmg3d.so.5 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5 (0x000040001c280000)\n\tlibptesmumps.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptesmumps.so.7.0 (0x000040001c3a0000)\n\tlibptscotchparmetisv3.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotchparmetisv3.so.7.0 (0x000040001c3e0000)\n\tlibptscotch.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotch.so.7.0 (0x000040001c410000)\n\tlibptscotcherr.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotcherr.so.7.0 (0x000040001c480000)\n\tlibesmumps.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libesmumps.so.7.0 (0x000040001c4b0000)\n\tlibscotch.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotch.so.7.0 (0x000040001c4e0000)\n\tlibscotcherr.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherr.so.7.0 (0x000040001c5a0000)\n\tlibexodus.so.2 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libexodus.so.2 (0x000040001c5d0000)\n\tlibnetcdf.so.19 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19 (0x000040001c660000)\n\tlibhdf5_hl.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310 (0x000040001c870000)\n\tlibhdf5.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310 (0x000040001c8c0000)\n\tlibparmetis.so => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmetis.so (0x000040001ce60000)\n\tlibmetis.so => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmetis.so (0x000040001ced0000)\n\tlibpnetcdf.so.7 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7 (0x000040001cf70000)\n\tlibz.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1 (0x000040001d730000)\n\tlibmpi_usempif08.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40 (0x000040001d770000)\n\tlibmpi_usempi_ignore_tkr.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40 (0x000040001d7d0000)\n\tlibmpi_mpifh.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40 (0x000040001d800000)\n\tlibmpi.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40 (0x000040001d880000)\n\tlibgfortran.so.5 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5 (0x000040001d9d0000)\n\tlibm.so.6 => /usr/lib64/libm.so.6 (0x000040001db70000)\n\tlibgcc_s.so.1 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1 (0x000040001dc20000)\n\tlibstdc++.so.6 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6 (0x000040001dc60000)\n\tlibjansson.so.4 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib/libjansson.so.4 (0x000040001de90000)\n\tlibc.so.6 => /usr/lib64/libc.so.6 (0x000040001dec0000)\n\t/lib/ld-linux-aarch64.so.1 (0x000040000cc01000)\n\tlibgomp.so.1 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgomp.so.1 (0x000040001e080000)\n\tlibscotcherrexit.so.7.0 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherrexit.so.7.0 (0x000040001e0f0000)\n\tlibbz2.so.1 => /usr/lib64/libbz2.so.1 (0x000040001e120000)\n\tliblzma.so.5 => /usr/lib64/liblzma.so.5 (0x000040001e150000)\n\tlibzstd.so.1 => /usr/lib64/libzstd.so.1 (0x000040001e1a0000)\n\tlibopen-rte.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40 (0x000040001e2b0000)\n\tlibopen-pal.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40 (0x000040001e390000)\n\tlibdl.so.2 => /usr/lib64/libdl.so.2 (0x000040001e4b0000)\n\tlibpthread.so.0 => /usr/lib64/libpthread.so.0 (0x000040001e4e0000)\n"
+      },
+      "files": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscconf.h",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscconf.h",
+          "exists": true,
+          "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b",
+          "bytes": 8561,
+          "source": "PETSC_DIR"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/petsc/conf/petscvariables",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/petsc/conf/petscvariables",
+          "exists": true,
+          "sha256": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10",
+          "bytes": 19896,
+          "source": "PETSC_DIR"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "exists": true,
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "bytes": 33054712,
+          "source": "PETSC_DIR"
+        }
+      ],
+      "environment": {
+        "PETSC_DIR": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt",
+        "PETSC_ARCH": "",
+        "NS_EXO_PETSC_DIR": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt",
+        "NS_EXO_PETSC_ARCH": "",
+        "NS_EXO_PLATFORM_ENV": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "petscconf": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscconf.h",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include/petscconf.h",
+        "exists": true,
+        "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b",
+        "bytes": 8561,
+        "source": "PETSC_DIR"
+      },
+      "petscvariables": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/petsc/conf/petscvariables",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/petsc/conf/petscvariables",
+        "exists": true,
+        "sha256": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10",
+        "bytes": 19896,
+        "source": "PETSC_DIR"
+      },
+      "libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "PETSC_DIR"
+      },
+      "actual_libpetsc": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "exists": true,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "bytes": 33054712,
+        "source": "ldd"
+      },
+      "platform_env_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    "execution": {
+      "exit_code": 0,
+      "error": null,
+      "wall_seconds": 23.777828491991386
+    },
+    "errors": [],
+    "source_after": {
+      "commit": "f197b8874e59d29704aa01bcf8da89ded25f180c",
+      "branch": "codex/ddconf-rc-integrated-build-f197",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "source_files_after": {
+      "sha256": "f3fd5235e24634268e2fbd47ea82964ceb40e0079cc056bc935219d0e6cdb4d4",
+      "files": [
+        {
+          "path": "Makefile",
+          "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7",
+          "bytes": 1539
+        },
+        {
+          "path": "config/petsc/commit.txt",
+          "sha256": "6e64632a8f52e57f340e9c178e04603849e5e7f97b738be3af8aa0d855b66eaa",
+          "bytes": 41
+        },
+        {
+          "path": "config/petsc/configure-options.txt",
+          "sha256": "304b0bfbfc1244763d953af795fe90d79df52024ecab25315ebbb029d2473322",
+          "bytes": 2371
+        },
+        {
+          "path": "config/petsc/source-status.txt",
+          "sha256": "5ce3449f5310191724cdd885c755c601103d16a676da502f9ac22b19f5acc55e",
+          "bytes": 271
+        },
+        {
+          "path": "config/petsc/source.patch",
+          "sha256": "ad61acff521a539aea9f84cf0d46b8761c04602c74e1caa0ce003ad8a92dcea5",
+          "bytes": 34178
+        },
+        {
+          "path": "src/common/bc_config.cxx",
+          "sha256": "8a7a1b7b033f5d9651cf585d7c710a0fbe7a70f2f2a844fd8a1f7bcffd980fb3",
+          "bytes": 13379
+        },
+        {
+          "path": "src/common/bc_config.hxx",
+          "sha256": "7fb90dc0902b6bbe195c7b89cecb40ca37e7f227f5ddb009b90e42ca31c78ea2",
+          "bytes": 1039
+        },
+        {
+          "path": "src/common/bc_data.cxx",
+          "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348",
+          "bytes": 30508
+        },
+        {
+          "path": "src/common/bc_data.hxx",
+          "sha256": "704b6c801b639c0e1da1530d8ea9b72814de2d3666fac1baa6cff7b45b1bb654",
+          "bytes": 2840
+        },
+        {
+          "path": "src/common/mesh_serial.cxx",
+          "sha256": "4201f0855b057b91a27520a30f9ac20423cb2840b0236a3298132201089382bf",
+          "bytes": 5408
+        },
+        {
+          "path": "src/common/mesh_serial.hxx",
+          "sha256": "34f217c4757f4687fdc370b5c61da0f372a9c47abc663a5530433222b068a4a3",
+          "bytes": 89
+        },
+        {
+          "path": "src/common/solver_options.cxx",
+          "sha256": "03c680c522f39dfc46136baf1135ba3198f21180f122c5f9b0fa4a8eae6c52bf",
+          "bytes": 5108
+        },
+        {
+          "path": "src/common/solver_options.hxx",
+          "sha256": "cc0f4cdb06d995651fb89b78cbf83a06b5f05f97c482645824170042508b584d",
+          "bytes": 138
+        },
+        {
+          "path": "src/fem/bench_ijacobian_stages.hxx",
+          "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e",
+          "bytes": 4296
+        },
+        {
+          "path": "src/fem/centerline_pc.cxx",
+          "sha256": "74fb3fc59e5b566b8a75293d4950f78ef3fec81f87f0c110e8734c4e9b7002d2",
+          "bytes": 71408
+        },
+        {
+          "path": "src/fem/centerline_pc.hxx",
+          "sha256": "e5dc22c4594ab04115529eb607eb99043cf0c18385a78b3b61138d84b24b8241",
+          "bytes": 2918
+        },
+        {
+          "path": "src/fem/fine_pattern_pc.hxx",
+          "sha256": "40bc2561e7dd5a1adaa998f9114f8e7755ff65ec97a035eca75f3d19838d3035",
+          "bytes": 12813
+        },
+        {
+          "path": "src/fem/mesh_transfer.cxx",
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8",
+          "bytes": 18319
+        },
+        {
+          "path": "src/fem/mesh_transfer.hxx",
+          "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea",
+          "bytes": 356
+        },
+        {
+          "path": "src/fem/mesh_transfer_remote.cxx",
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16",
+          "bytes": 14330
+        },
+        {
+          "path": "src/fem/mesh_transfer_remote.hxx",
+          "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480",
+          "bytes": 1103
+        },
+        {
+          "path": "src/fem/ns_exo_overlap_test.cxx",
+          "sha256": "a4e1ec5b861672f667ff7c2069038341f21398301dc6c6eaacdc26a142883861",
+          "bytes": 246817
+        },
+        {
+          "path": "src/fem/wk_rc_graph_preallocation.hxx",
+          "sha256": "9b4245deb8aa88b0f2cadfdd58eae107faf81cda356468d7b4c82d653fa824d1",
+          "bytes": 27089
+        },
+        {
+          "path": "src/fvm/ns_exo.cxx",
+          "sha256": "78680b0e3c3ea1ba778ce4bfa04b80f285bc7b3b182a7fded27247af86f46158",
+          "bytes": 74140
+        }
+      ]
+    },
+    "completed_utc": "2026-11-20T06:06:18.441838+00:00"
+  },
+  "execution": {
+    "command": [
+      "bash",
+      "-c",
+      "set -euo pipefail\nprintf \"%s  %s\\n\" \"$2\" \"$1\" | sha256sum --check --status -\nexport NS_EXO_PLATFORM_ENV=\"$1\"\nsource \"$1\"\nshift 2\nunset PETSC_OPTIONS PETSC_OPTIONS_YAML\nexport BENCH_PYTHON=\"$1\" UCX_TLS=tcp,sm,self OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1\nexport BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nexec \"$@\"",
+      "ddconf-capacity-profile",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+      "/usr/bin/python3.9",
+      "-B",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/ns-exo/experiments/ddconf/build.py",
+      "--root",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/ns-exo",
+      "--jobs",
+      "2",
+      "--timeout",
+      "600"
+    ],
+    "timeout_seconds": 650,
+    "passed": true,
+    "exit_code": 0,
+    "owned_cleanup": {
+      "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+      "before": [],
+      "signals": [],
+      "remaining_running": [],
+      "known": [
+        {
+          "pid": 3819920,
+          "ppid": 3819633,
+          "session": 3819920,
+          "start_ticks": 166731783,
+          "state": "R",
+          "depth": 0
+        },
+        {
+          "pid": 3819937,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731787,
+          "state": "S",
+          "depth": 1
+        },
+        {
+          "pid": 3819938,
+          "ppid": 3819937,
+          "session": 3819920,
+          "start_ticks": 166731792,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3819941,
+          "ppid": 3819938,
+          "session": 3819920,
+          "start_ticks": 166731793,
+          "state": "R",
+          "depth": 3
+        },
+        {
+          "pid": 3819963,
+          "ppid": 3819937,
+          "session": 3819920,
+          "start_ticks": 166731802,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3819964,
+          "ppid": 3819963,
+          "session": 3819920,
+          "start_ticks": 166731803,
+          "state": "D",
+          "depth": 3
+        },
+        {
+          "pid": 3819965,
+          "ppid": 3819963,
+          "session": 3819920,
+          "start_ticks": 166731803,
+          "state": "R",
+          "depth": 3
+        },
+        {
+          "pid": 3819966,
+          "ppid": 3819963,
+          "session": 3819920,
+          "start_ticks": 166731803,
+          "state": "D",
+          "depth": 3
+        },
+        {
+          "pid": 3819977,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731813,
+          "state": "R",
+          "depth": 1
+        },
+        {
+          "pid": 3819978,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731814,
+          "state": "R",
+          "depth": 1
+        },
+        {
+          "pid": 3820018,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731841,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3820032,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731862,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3820073,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731869,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3820194,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731881,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3820206,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166731892,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3820208,
+          "ppid": 3819920,
+          "session": 3820208,
+          "start_ticks": 166731900,
+          "state": "S",
+          "depth": 1
+        },
+        {
+          "pid": 3820211,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166731909,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3820212,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166731909,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3820213,
+          "ppid": 3820211,
+          "session": 3820208,
+          "start_ticks": 166731914,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3820222,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166731922,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3820214,
+          "ppid": 3820212,
+          "session": 3820208,
+          "start_ticks": 166731916,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3820223,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166731924,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3820270,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166731933,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3820269,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166731933,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3820283,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166731943,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3820284,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166731943,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3820296,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166731953,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3820295,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166731953,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3820308,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166731963,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3820312,
+          "ppid": 3820308,
+          "session": 3820208,
+          "start_ticks": 166731965,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3820307,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166731963,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3820313,
+          "ppid": 3820307,
+          "session": 3820208,
+          "start_ticks": 166731965,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3820326,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166731974,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3820324,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166731974,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3821179,
+          "ppid": 3820214,
+          "session": 3820208,
+          "start_ticks": 166732532,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821215,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166732548,
+          "state": "D",
+          "depth": 2
+        },
+        {
+          "pid": 3821216,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166732553,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3821220,
+          "ppid": 3821216,
+          "session": 3820208,
+          "start_ticks": 166732558,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3821222,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732561,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821228,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732571,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821237,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732582,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821243,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732592,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821251,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732602,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821260,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732612,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3821261,
+          "ppid": 3821260,
+          "session": 3820208,
+          "start_ticks": 166732614,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3821263,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732617,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3821704,
+          "ppid": 3821220,
+          "session": 3820208,
+          "start_ticks": 166732892,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3821708,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166732904,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3821709,
+          "ppid": 3821708,
+          "session": 3820208,
+          "start_ticks": 166732909,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3821710,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732912,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3821716,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732923,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3821717,
+          "ppid": 3821716,
+          "session": 3820208,
+          "start_ticks": 166732925,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3821718,
+          "ppid": 3821716,
+          "session": 3820208,
+          "start_ticks": 166732925,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3821723,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732933,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3821725,
+          "ppid": 3821723,
+          "session": 3820208,
+          "start_ticks": 166732935,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3821729,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732942,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3821731,
+          "ppid": 3821729,
+          "session": 3820208,
+          "start_ticks": 166732945,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3821768,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732953,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3821770,
+          "ppid": 3821768,
+          "session": 3820208,
+          "start_ticks": 166732955,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3821774,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732962,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3821776,
+          "ppid": 3821774,
+          "session": 3820208,
+          "start_ticks": 166732965,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3821787,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166732968,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3822364,
+          "ppid": 3820213,
+          "session": 3820208,
+          "start_ticks": 166733286,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3822378,
+          "ppid": 3821709,
+          "session": 3820208,
+          "start_ticks": 166733339,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3822379,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166733339,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3822380,
+          "ppid": 3822379,
+          "session": 3820208,
+          "start_ticks": 166733345,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3822386,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733348,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822388,
+          "ppid": 3822386,
+          "session": 3820208,
+          "start_ticks": 166733350,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3822389,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166733350,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3822394,
+          "ppid": 3822389,
+          "session": 3820208,
+          "start_ticks": 166733356,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3822400,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733358,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822410,
+          "ppid": 3822400,
+          "session": 3820208,
+          "start_ticks": 166733361,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3822393,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733353,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822399,
+          "ppid": 3822393,
+          "session": 3820208,
+          "start_ticks": 166733357,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3822451,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733369,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822456,
+          "ppid": 3822451,
+          "session": 3820208,
+          "start_ticks": 166733371,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3822448,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733366,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822464,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733378,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822468,
+          "ppid": 3822464,
+          "session": 3820208,
+          "start_ticks": 166733381,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3822469,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733382,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3822476,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733388,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3822480,
+          "ppid": 3822476,
+          "session": 3820208,
+          "start_ticks": 166733390,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3822481,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733391,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3822494,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733403,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3822493,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733401,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3822504,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733412,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3822500,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733406,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3823154,
+          "ppid": 3822394,
+          "session": 3820208,
+          "start_ticks": 166733857,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3823165,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166733872,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3823200,
+          "ppid": 3823165,
+          "session": 3820208,
+          "start_ticks": 166733878,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3823201,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733882,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3823203,
+          "ppid": 3823201,
+          "session": 3820208,
+          "start_ticks": 166733884,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3823199,
+          "ppid": 3822380,
+          "session": 3820208,
+          "start_ticks": 166733876,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823219,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733892,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3823222,
+          "ppid": 3823219,
+          "session": 3820208,
+          "start_ticks": 166733894,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3823220,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166733894,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3823226,
+          "ppid": 3823220,
+          "session": 3820208,
+          "start_ticks": 166733901,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3823228,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733904,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3823227,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733904,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823261,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733915,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823258,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733914,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823267,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733920,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3823272,
+          "ppid": 3823267,
+          "session": 3820208,
+          "start_ticks": 166733922,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3823273,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733925,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823286,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733933,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3823302,
+          "ppid": 3823286,
+          "session": 3820208,
+          "start_ticks": 166733935,
+          "state": "D",
+          "depth": 5
+        },
+        {
+          "pid": 3823301,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733935,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823341,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733943,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3823344,
+          "ppid": 3823341,
+          "session": 3820208,
+          "start_ticks": 166733945,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3823315,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166733940,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3823351,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733958,
+          "state": "D",
+          "depth": 4
+        },
+        {
+          "pid": 3823354,
+          "ppid": 3823226,
+          "session": 3820208,
+          "start_ticks": 166733963,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3823647,
+          "ppid": 3823200,
+          "session": 3820208,
+          "start_ticks": 166734168,
+          "state": "R",
+          "depth": 4
+        },
+        {
+          "pid": 3823650,
+          "ppid": 3820208,
+          "session": 3820208,
+          "start_ticks": 166734179,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 3823685,
+          "ppid": 3823650,
+          "session": 3820208,
+          "start_ticks": 166734185,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 3823687,
+          "ppid": 3823685,
+          "session": 3820208,
+          "start_ticks": 166734189,
+          "state": "S",
+          "depth": 4
+        },
+        {
+          "pid": 3823688,
+          "ppid": 3823687,
+          "session": 3820208,
+          "start_ticks": 166734192,
+          "state": "R",
+          "depth": 5
+        },
+        {
+          "pid": 3823829,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166734229,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3823891,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166734237,
+          "state": "D",
+          "depth": 1
+        },
+        {
+          "pid": 3823946,
+          "ppid": 3819920,
+          "session": 3819920,
+          "start_ticks": 166734262,
+          "state": "R",
+          "depth": 1
+        }
+      ],
+      "tracking_errors": [],
+      "passed": true,
+      "remote_process_exit_independently_verified": false
+    },
+    "wall_seconds": 25.034329110989347,
+    "log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/controls/compile.log",
+      "bytes": 142,
+      "sha256": "68bbcb35fb30c35f4889942a63f526a41057a60759d4c2aded348bf6c318cc11"
+    },
+    "stderr": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-f197b88-dev-20261120/controls/compile.log.stderr",
+      "bytes": 276,
+      "sha256": "22be0038e2dcf9798f0e40235b475202655455f8db7657359dd25a6abf831e0e"
+    }
+  },
+  "profile_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "archive": {
+    "payload": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-registered-f197-build-evidence-001\\raw-builds.tar.gz",
+      "bytes": 153400,
+      "sha256": "dd56645d0a402c5daca35bb06fa527b0ce9e77c15100364ca034f52ed80b11bf"
+    },
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-registered-f197-build-evidence-001\\raw-builds\\hash-index.json",
+      "bytes": 13704,
+      "sha256": "1d98c06a3b07bd2083d023902342cc636146f2dc505b09f49f5b82005090fcd1"
+    },
+    "files": 41,
+    "raw_total_bytes": 690937,
+    "all_raw_SHA_verified": true
+  },
+  "superseded_for_new_numeric_gate": true,
+  "later_source_only_registry_fix": {
+    "commit": "0076dd957d7ef1f40cf4e5c7c400a57f6d765478",
+    "reason": "Reject every unknown PC registry type before checking operator association. Main authorizes only its own shell context independently of A/P binding.",
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-0076dd9-dev-20261120/ns-exo",
+    "source_only": true,
+    "software_build_qualification_from_this_receipt": false
+  },
+  "limitations": [
+    "No new numeric solver or lifecycle acceptance is inferred from a successful compilation.",
+    "Associated ASM requires already materialized subsolvers; TS cold-path behavior still needs a separate gate.",
+    "Old ef3/6cf builds and rejected state2-to-state2 runs remain unchanged.",
+    "An integrated final source freeze requires its own fresh build before numerical gates."
+  ],
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0
+}

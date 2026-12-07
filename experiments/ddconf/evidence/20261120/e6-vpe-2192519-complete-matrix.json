@@ -1,0 +1,1453 @@
+{
+  "kind": "ns_exo_e6_terminal_geometry_comparison",
+  "job": "2192519",
+  "native_state": "SUCCEEDED",
+  "native_exits": [
+    0,
+    0
+  ],
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/controls/formal-operator-indexed-001/observe-2192519/20261120T114651849202Z.native.stdout",
+    "bytes": 4171,
+    "sha256": "7f5672263bc52120e08f0c08bf26dd23df8f95b7cafa2f9b56320ebd6bc26383"
+  },
+  "plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/plan.json",
+    "bytes": 13019,
+    "sha256": "13391ae04f51f2f78a3a446416a472feca9105f251a385d391ba680f3c8057a4"
+  },
+  "run": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/run.json",
+    "bytes": 19422,
+    "sha256": "9096eee25120f7469a5ba314c2b6b84518f58b20baea53995f8c78d5773a84b0"
+  },
+  "result": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/result.json",
+    "bytes": 14188,
+    "sha256": "119bdc60fa7bc7c1ae34dff7f3d326a4bae0c82303d21b6892074d4eca31e335"
+  },
+  "source_commit": "cb270a733a9d7df373b93afb520d6f2e037b5985",
+  "allocation": {
+    "affinity": [
+      1
+    ],
+    "hostname": "cn12038",
+    "job_env": {
+      "CCS_JOB_ID": "2192519",
+      "CCS_JOB_NAME": "e6-vpe-route-a-indexed-001"
+    },
+    "purpose": "geometry construction only; not PDE or parallel solver performance qualification",
+    "python": {
+      "executable": "/usr/bin/python3.9",
+      "version": "3.9.9"
+    },
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "generation_passed": true,
+  "native_and_generation_passed": true,
+  "completed_rows": [
+    {
+      "case": "y30",
+      "budget": 32,
+      "method": "V",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/V/construction.json",
+        "bytes": 47319,
+        "sha256": "8b28cd5e1b2b3b731e6ce46c533f4abbcb6a5b8e7645498d2f4f242ece14d501"
+      },
+      "coarse_vertices": 1502,
+      "surface_vertices": 1470,
+      "coarse_tetrahedra": 4753,
+      "predicted_free_dof": 1736,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 173616,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/V/coarse.e",
+        "sha256": "967e3da5bd6e68907d4e6ac230de2eab0ba9a3470641df9c082d20dde2463708"
+      },
+      "point_file": {
+        "bytes": 90418,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/V-points.txt",
+        "sha256": "729ff8438d9bf479730716b719ec6d86ef3b7e28abff1775bd1a8442d214a795"
+      },
+      "surface_sha256": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.011699919789703996,
+          "p05": 0.08002152666148042,
+          "median": 0.3458968950354162,
+          "p95": 0.7740133319954896,
+          "max": 0.9818879210535366
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.09146944075578745,
+          "p05": 1.7534249349891866,
+          "median": 27.72019158331912,
+          "p95": 56.02469018614162,
+          "max": 63.68875149003331
+        },
+        "radius_edge": {
+          "min": 0.649306058328407,
+          "p05": 0.9023171812257911,
+          "median": 1.9933421822406958,
+          "p95": 3.3096373337762057,
+          "max": 24.76416105019067
+        }
+      },
+      "minimum_dihedral_below_1_degree": 163,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.29514347443299316,
+          0.25692175244515253,
+          -0.3019005585388581
+        ],
+        "coarse_cells": [
+          3266,
+          3296
+        ],
+        "coarse_face": [
+          2,
+          39,
+          87
+        ],
+        "coarse_hat_vertex": 1493,
+        "faces_examined": 9,
+        "fine_barycentric_left": [
+          0.034939745609333106,
+          0.1504685748582283,
+          0.6527156390350932,
+          0.1618760404973454
+        ],
+        "fine_barycentric_right": [
+          0.03459129308852016,
+          0.16566269802744196,
+          0.6442655446259556,
+          0.1554804642580823
+        ],
+        "fine_cell": 4751,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.001207502004825891,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.29530074620895747,
+          0.2568741455745605,
+          -0.3013577438300305
+        ],
+        "midpoint_affinity_defect": 0.0006037510024129455,
+        "right": [
+          0.29498620265702885,
+          0.25696935931574455,
+          -0.3024433732476857
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.080463257,
+      "tetgen_process_hwm_kib": 48568,
+      "geometry_audit_seconds": 7.591556786999718,
+      "centroid_coverage": {
+        "checked": 4753,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y30",
+      "budget": 32,
+      "method": "P",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P/construction.json",
+        "bytes": 47693,
+        "sha256": "e2a7531633488c8867a62518d5ed72b2966a9ab0db7ccb3f31376897af5ad55f"
+      },
+      "coarse_vertices": 1502,
+      "surface_vertices": 1470,
+      "coarse_tetrahedra": 3844,
+      "predicted_free_dof": 1736,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 159072,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P/coarse.e",
+        "sha256": "f7e35c7640f9fa00f076e22e4945d1d30d82d443b6edbe167d354831aa48d45c"
+      },
+      "point_file": {
+        "bytes": 89560,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P-points.txt",
+        "sha256": "f4fcfdbbd4957eb32b8723ad05afb9879f163d08c343e5956018e5ccf321cb31"
+      },
+      "surface_sha256": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.08451236700831978,
+          "p05": 0.31874453116505597,
+          "median": 0.4538646227875933,
+          "p95": 0.7272081171894319,
+          "max": 0.9497750346278372
+        },
+        "minimum_dihedral_degrees": {
+          "min": 1.265962252813722,
+          "p05": 12.439027688653592,
+          "median": 52.69237707303401,
+          "p95": 60.204486866042515,
+          "max": 62.629309115595035
+        },
+        "radius_edge": {
+          "min": 0.6532943537065479,
+          "p05": 0.9877706673922624,
+          "median": 1.7184405020621256,
+          "p95": 2.245637648642649,
+          "max": 6.11923034033721
+        }
+      },
+      "minimum_dihedral_below_1_degree": 0,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.29514347443299316,
+          0.25692175244515253,
+          -0.3019005585388581
+        ],
+        "coarse_cells": [
+          973,
+          3266
+        ],
+        "coarse_face": [
+          2,
+          39,
+          87
+        ],
+        "coarse_hat_vertex": 680,
+        "faces_examined": 9,
+        "fine_barycentric_left": [
+          0.03459129308852016,
+          0.16566269802744196,
+          0.6442655446259556,
+          0.1554804642580823
+        ],
+        "fine_barycentric_right": [
+          0.034939745609333106,
+          0.1504685748582283,
+          0.6527156390350932,
+          0.1618760404973454
+        ],
+        "fine_cell": 4751,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.010782503866488055,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.29498620265702885,
+          0.25696935931574455,
+          -0.3024433732476857
+        ],
+        "midpoint_affinity_defect": 0.005391251933244028,
+        "right": [
+          0.29530074620895747,
+          0.2568741455745605,
+          -0.3013577438300305
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.077593636,
+      "tetgen_process_hwm_kib": 50840,
+      "geometry_audit_seconds": 5.954980649999925,
+      "centroid_coverage": {
+        "checked": 3844,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y30",
+      "budget": 32,
+      "method": "E",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/E/construction.json",
+        "bytes": 47694,
+        "sha256": "c731a6135dd2ec43abca1d3eecdb5e6372ef89e76e0b0b377f220f90992ccdd7"
+      },
+      "coarse_vertices": 1502,
+      "surface_vertices": 1470,
+      "coarse_tetrahedra": 3844,
+      "predicted_free_dof": 1736,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 159072,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/E/coarse.e",
+        "sha256": "f7e35c7640f9fa00f076e22e4945d1d30d82d443b6edbe167d354831aa48d45c"
+      },
+      "point_file": {
+        "bytes": 89560,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P-points.txt",
+        "sha256": "f4fcfdbbd4957eb32b8723ad05afb9879f163d08c343e5956018e5ccf321cb31"
+      },
+      "surface_sha256": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.08451236700831978,
+          "p05": 0.31874453116505597,
+          "median": 0.4538646227875933,
+          "p95": 0.7272081171894319,
+          "max": 0.9497750346278372
+        },
+        "minimum_dihedral_degrees": {
+          "min": 1.265962252813722,
+          "p05": 12.439027688653592,
+          "median": 52.69237707303401,
+          "p95": 60.204486866042515,
+          "max": 62.629309115595035
+        },
+        "radius_edge": {
+          "min": 0.6532943537065479,
+          "p05": 0.9877706673922624,
+          "median": 1.7184405020621256,
+          "p95": 2.245637648642649,
+          "max": 6.11923034033721
+        }
+      },
+      "minimum_dihedral_below_1_degree": 0,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.29514347443299316,
+          0.25692175244515253,
+          -0.3019005585388581
+        ],
+        "coarse_cells": [
+          973,
+          3266
+        ],
+        "coarse_face": [
+          2,
+          39,
+          87
+        ],
+        "coarse_hat_vertex": 680,
+        "faces_examined": 9,
+        "fine_barycentric_left": [
+          0.03459129308852016,
+          0.16566269802744196,
+          0.6442655446259556,
+          0.1554804642580823
+        ],
+        "fine_barycentric_right": [
+          0.034939745609333106,
+          0.1504685748582283,
+          0.6527156390350932,
+          0.1618760404973454
+        ],
+        "fine_cell": 4751,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.010782503866488055,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.29498620265702885,
+          0.25696935931574455,
+          -0.3024433732476857
+        ],
+        "midpoint_affinity_defect": 0.005391251933244028,
+        "right": [
+          0.29530074620895747,
+          0.2568741455745605,
+          -0.3013577438300305
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.093605584,
+      "tetgen_process_hwm_kib": 54944,
+      "geometry_audit_seconds": 5.7649870320019545,
+      "centroid_coverage": {
+        "checked": 3844,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y30",
+      "budget": 64,
+      "method": "V",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/V/construction.json",
+        "bytes": 48212,
+        "sha256": "0d9008a9ffceb4a02141406c9d195c251665f22380dd0af972ce2168aaff27cf"
+      },
+      "coarse_vertices": 1534,
+      "surface_vertices": 1470,
+      "coarse_tetrahedra": 4471,
+      "predicted_free_dof": 1864,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 170640,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/V/coarse.e",
+        "sha256": "5e1eea1897c14e73287c30626e1142037607e5ba6503a97f670bd8c7ee9f1c4d"
+      },
+      "point_file": {
+        "bytes": 92378,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/V-points.txt",
+        "sha256": "93b19a84baa42f1fedeb8a41d9ceaa43026a35fc0061ca7a9f953e1e932abfc4"
+      },
+      "surface_sha256": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.011985827794305088,
+          "p05": 0.20119208565361402,
+          "median": 0.43589782388786696,
+          "p95": 0.8208066612492781,
+          "max": 0.9818879210535366
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.09146944075578745,
+          "p05": 7.552316395266587,
+          "median": 33.10783335045562,
+          "p95": 57.41736958352241,
+          "max": 65.38398906242584
+        },
+        "radius_edge": {
+          "min": 0.649306058328407,
+          "p05": 0.8497611844462116,
+          "median": 1.7576071899219907,
+          "p95": 2.8869669256491592,
+          "max": 24.76416105019067
+        }
+      },
+      "minimum_dihedral_below_1_degree": 43,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.29514347443299316,
+          0.25692175244515253,
+          -0.3019005585388581
+        ],
+        "coarse_cells": [
+          3752,
+          3806
+        ],
+        "coarse_face": [
+          2,
+          39,
+          87
+        ],
+        "coarse_hat_vertex": 680,
+        "faces_examined": 9,
+        "fine_barycentric_left": [
+          0.03459129308852016,
+          0.16566269802744196,
+          0.6442655446259556,
+          0.1554804642580823
+        ],
+        "fine_barycentric_right": [
+          0.034939745609333106,
+          0.1504685748582283,
+          0.6527156390350932,
+          0.1618760404973454
+        ],
+        "fine_cell": 4751,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.010782503866488055,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.29498620265702885,
+          0.25696935931574455,
+          -0.3024433732476857
+        ],
+        "midpoint_affinity_defect": 0.005391251933244028,
+        "right": [
+          0.29530074620895747,
+          0.2568741455745605,
+          -0.3013577438300305
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.077671601,
+      "tetgen_process_hwm_kib": 54944,
+      "geometry_audit_seconds": 8.073626867000712,
+      "centroid_coverage": {
+        "checked": 4471,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y30",
+      "budget": 64,
+      "method": "P",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/P/construction.json",
+        "bytes": 48975,
+        "sha256": "75faa494539f4a915ec334fcd2121f1016d990280a520c7e8084e9e75de5671a"
+      },
+      "coarse_vertices": 1534,
+      "surface_vertices": 1470,
+      "coarse_tetrahedra": 4528,
+      "predicted_free_dof": 1864,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 171552,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/P/coarse.e",
+        "sha256": "f67ca34786abfe95d79bc942528b5db19294213c2e8583953f0213e9c5dc6b93"
+      },
+      "point_file": {
+        "bytes": 90684,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/P-points.txt",
+        "sha256": "0a1ea32932b5bdbbd02ce13bb0b9f8ec3010a16fc642c02a4aacf4ed9ef4cf3d"
+      },
+      "surface_sha256": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.05886085354730418,
+          "p05": 0.24904670126707848,
+          "median": 0.40232119718972814,
+          "p95": 0.6697448590870047,
+          "max": 0.991454276525207
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.9505651094760026,
+          "p05": 10.712962770823982,
+          "median": 48.64033691603423,
+          "p95": 60.37515287207737,
+          "max": 66.01997615151078
+        },
+        "radius_edge": {
+          "min": 0.6532943537065479,
+          "p05": 1.0918075840269907,
+          "median": 1.6846542799392659,
+          "p95": 2.1746274170113886,
+          "max": 5.952741471601866
+        }
+      },
+      "minimum_dihedral_below_1_degree": 1,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.29514347443299316,
+          0.25692175244515253,
+          -0.3019005585388581
+        ],
+        "coarse_cells": [
+          3884,
+          3915
+        ],
+        "coarse_face": [
+          2,
+          39,
+          87
+        ],
+        "coarse_hat_vertex": 1495,
+        "faces_examined": 9,
+        "fine_barycentric_left": [
+          0.034939745609333106,
+          0.1504685748582283,
+          0.6527156390350932,
+          0.1618760404973454
+        ],
+        "fine_barycentric_right": [
+          0.03459129308852016,
+          0.16566269802744196,
+          0.6442655446259556,
+          0.1554804642580823
+        ],
+        "fine_cell": 4751,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.0019285702041727864,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.29530074620895747,
+          0.2568741455745605,
+          -0.3013577438300305
+        ],
+        "midpoint_affinity_defect": 0.0009642851020863932,
+        "right": [
+          0.29498620265702885,
+          0.25696935931574455,
+          -0.3024433732476857
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.079807491,
+      "tetgen_process_hwm_kib": 57044,
+      "geometry_audit_seconds": 6.7127104889987095,
+      "centroid_coverage": {
+        "checked": 4528,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y30",
+      "budget": 64,
+      "method": "E",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/E/construction.json",
+        "bytes": 48976,
+        "sha256": "6203bc7aa9530b55c01bb798fb003e1de12bf676a84e41ace20f28cfa6a29fbb"
+      },
+      "coarse_vertices": 1534,
+      "surface_vertices": 1470,
+      "coarse_tetrahedra": 4528,
+      "predicted_free_dof": 1864,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 171552,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/E/coarse.e",
+        "sha256": "f67ca34786abfe95d79bc942528b5db19294213c2e8583953f0213e9c5dc6b93"
+      },
+      "point_file": {
+        "bytes": 90684,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/P-points.txt",
+        "sha256": "0a1ea32932b5bdbbd02ce13bb0b9f8ec3010a16fc642c02a4aacf4ed9ef4cf3d"
+      },
+      "surface_sha256": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.05886085354730418,
+          "p05": 0.24904670126707848,
+          "median": 0.40232119718972814,
+          "p95": 0.6697448590870047,
+          "max": 0.991454276525207
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.9505651094760026,
+          "p05": 10.712962770823982,
+          "median": 48.64033691603423,
+          "p95": 60.37515287207737,
+          "max": 66.01997615151078
+        },
+        "radius_edge": {
+          "min": 0.6532943537065479,
+          "p05": 1.0918075840269907,
+          "median": 1.6846542799392659,
+          "p95": 2.1746274170113886,
+          "max": 5.952741471601866
+        }
+      },
+      "minimum_dihedral_below_1_degree": 1,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.29514347443299316,
+          0.25692175244515253,
+          -0.3019005585388581
+        ],
+        "coarse_cells": [
+          3884,
+          3915
+        ],
+        "coarse_face": [
+          2,
+          39,
+          87
+        ],
+        "coarse_hat_vertex": 1495,
+        "faces_examined": 9,
+        "fine_barycentric_left": [
+          0.034939745609333106,
+          0.1504685748582283,
+          0.6527156390350932,
+          0.1618760404973454
+        ],
+        "fine_barycentric_right": [
+          0.03459129308852016,
+          0.16566269802744196,
+          0.6442655446259556,
+          0.1554804642580823
+        ],
+        "fine_cell": 4751,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.0019285702041727864,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.29530074620895747,
+          0.2568741455745605,
+          -0.3013577438300305
+        ],
+        "midpoint_affinity_defect": 0.0009642851020863932,
+        "right": [
+          0.29498620265702885,
+          0.25696935931574455,
+          -0.3024433732476857
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.087356521,
+      "tetgen_process_hwm_kib": 58944,
+      "geometry_audit_seconds": 6.621722798001429,
+      "centroid_coverage": {
+        "checked": 4528,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y65",
+      "budget": 32,
+      "method": "V",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/V/construction.json",
+        "bytes": 55191,
+        "sha256": "dc3ea35c96ae1663ab93c235fc99e8a5e9267ec5885047a81415d0c28f676751"
+      },
+      "coarse_vertices": 1783,
+      "surface_vertices": 1751,
+      "coarse_tetrahedra": 5277,
+      "predicted_free_dof": 2017,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 199984,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/V/coarse.e",
+        "sha256": "8e5388237f8b90b1150ddfd68857c72178cde9e194dfc966d973ce116b8d0511"
+      },
+      "point_file": {
+        "bytes": 107798,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/V-points.txt",
+        "sha256": "00db6f2c22becd8e69d007e8d047127de8dcf30a0f22c49901c0786c233b4b1b"
+      },
+      "surface_sha256": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.014183962832813235,
+          "p05": 0.11590080124861626,
+          "median": 0.32613664578736085,
+          "p95": 0.7650733056170748,
+          "max": 0.9734756872521343
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.14944479038305758,
+          "p05": 4.068373198721099,
+          "median": 29.26051830988922,
+          "p95": 56.92745218998995,
+          "max": 65.10340596986025
+        },
+        "radius_edge": {
+          "min": 0.6516810232000944,
+          "p05": 0.935221773710434,
+          "median": 2.1756548250031584,
+          "p95": 4.37249311998367,
+          "max": 25.295794666919758
+        }
+      },
+      "minimum_dihedral_below_1_degree": 46,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.2463100539480046,
+          0.3224321538937409,
+          -0.30017254685691724
+        ],
+        "coarse_cells": [
+          4355,
+          4805
+        ],
+        "coarse_face": [
+          2,
+          53,
+          1280
+        ],
+        "coarse_hat_vertex": 930,
+        "faces_examined": 10,
+        "fine_barycentric_left": [
+          0.33167663625407096,
+          0.5721379254296816,
+          0.03775039265304979,
+          0.058435045663197654
+        ],
+        "fine_barycentric_right": [
+          0.3281463426486353,
+          0.5626917915446598,
+          0.04021688468951162,
+          0.06894498111719341
+        ],
+        "fine_cell": 9336,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.028985650262362106,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.24648825741349112,
+          0.32248117386917124,
+          -0.3007420559914233
+        ],
+        "midpoint_affinity_defect": 0.014492825131181053,
+        "right": [
+          0.24613185048251807,
+          0.3223831339183106,
+          -0.2996030377224112
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.101822761,
+      "tetgen_process_hwm_kib": 72368,
+      "geometry_audit_seconds": 13.53990940299991,
+      "centroid_coverage": {
+        "checked": 5277,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y65",
+      "budget": 32,
+      "method": "P",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/P/construction.json",
+        "bytes": 55565,
+        "sha256": "d1e3b7a93a8331aa9fe946520a08a04f5d9c507b3ae79cb511fd652cb429be35"
+      },
+      "coarse_vertices": 1783,
+      "surface_vertices": 1751,
+      "coarse_tetrahedra": 4519,
+      "predicted_free_dof": 2017,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 187856,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/P/coarse.e",
+        "sha256": "0ee4afe94f432ea342dbdf1f76e02b64a246e4c9496bdee1b022fdf69164330f"
+      },
+      "point_file": {
+        "bytes": 106928,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/P-points.txt",
+        "sha256": "7a870ae26181cabe54ba70171d7e0e33a24200588b4fba5606635d33583c43d0"
+      },
+      "surface_sha256": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.029268850174760084,
+          "p05": 0.19844742225840287,
+          "median": 0.40785466577930335,
+          "p95": 0.6950052146401682,
+          "max": 0.9503883645701736
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.632399818344652,
+          "p05": 10.724395920003507,
+          "median": 51.183538912775646,
+          "p95": 60.12097778310835,
+          "max": 62.67551508373454
+        },
+        "radius_edge": {
+          "min": 0.6516810232000944,
+          "p05": 1.0023343871410513,
+          "median": 1.864668122429167,
+          "p95": 3.524660297803975,
+          "max": 21.08929011955355
+        }
+      },
+      "minimum_dihedral_below_1_degree": 3,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.2509047034377629,
+          0.33476138793309174,
+          -0.19351101283556793
+        ],
+        "coarse_cells": [
+          3714,
+          3834
+        ],
+        "coarse_face": [
+          2,
+          53,
+          1764
+        ],
+        "coarse_hat_vertex": 109,
+        "faces_examined": 10,
+        "fine_barycentric_left": [
+          0.12548153842806253,
+          0.19423234843018097,
+          0.3036037789259754,
+          0.37668233421578107
+        ],
+        "fine_barycentric_right": [
+          0.12396466772863135,
+          0.18785055376832527,
+          0.3092038425026613,
+          0.3789809360003821
+        ],
+        "fine_cell": 834,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.005257126529534917,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.25101003598469523,
+          0.33421325055788625,
+          -0.19329433205689114
+        ],
+        "midpoint_affinity_defect": 0.0026285632647674584,
+        "right": [
+          0.25079937089083054,
+          0.3353095253082972,
+          -0.19372769361424472
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.104765881,
+      "tetgen_process_hwm_kib": 72368,
+      "geometry_audit_seconds": 11.775468836000073,
+      "centroid_coverage": {
+        "checked": 4519,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y65",
+      "budget": 32,
+      "method": "E",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/E/construction.json",
+        "bytes": 55566,
+        "sha256": "be619992d8f62b5a12cb02abc9b380e7a634810e57e3a8d3e05803c767b5e159"
+      },
+      "coarse_vertices": 1783,
+      "surface_vertices": 1751,
+      "coarse_tetrahedra": 4519,
+      "predicted_free_dof": 2017,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 187856,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/E/coarse.e",
+        "sha256": "0ee4afe94f432ea342dbdf1f76e02b64a246e4c9496bdee1b022fdf69164330f"
+      },
+      "point_file": {
+        "bytes": 106928,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/P-points.txt",
+        "sha256": "7a870ae26181cabe54ba70171d7e0e33a24200588b4fba5606635d33583c43d0"
+      },
+      "surface_sha256": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.029268850174760084,
+          "p05": 0.19844742225840287,
+          "median": 0.40785466577930335,
+          "p95": 0.6950052146401682,
+          "max": 0.9503883645701736
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.632399818344652,
+          "p05": 10.724395920003507,
+          "median": 51.183538912775646,
+          "p95": 60.12097778310835,
+          "max": 62.67551508373454
+        },
+        "radius_edge": {
+          "min": 0.6516810232000944,
+          "p05": 1.0023343871410513,
+          "median": 1.864668122429167,
+          "p95": 3.524660297803975,
+          "max": 21.08929011955355
+        }
+      },
+      "minimum_dihedral_below_1_degree": 3,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.2509047034377629,
+          0.33476138793309174,
+          -0.19351101283556793
+        ],
+        "coarse_cells": [
+          3714,
+          3834
+        ],
+        "coarse_face": [
+          2,
+          53,
+          1764
+        ],
+        "coarse_hat_vertex": 109,
+        "faces_examined": 10,
+        "fine_barycentric_left": [
+          0.12548153842806253,
+          0.19423234843018097,
+          0.3036037789259754,
+          0.37668233421578107
+        ],
+        "fine_barycentric_right": [
+          0.12396466772863135,
+          0.18785055376832527,
+          0.3092038425026613,
+          0.3789809360003821
+        ],
+        "fine_cell": 834,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.005257126529534917,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.25101003598469523,
+          0.33421325055788625,
+          -0.19329433205689114
+        ],
+        "midpoint_affinity_defect": 0.0026285632647674584,
+        "right": [
+          0.25079937089083054,
+          0.3353095253082972,
+          -0.19372769361424472
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.113390569,
+      "tetgen_process_hwm_kib": 72368,
+      "geometry_audit_seconds": 11.628956594999181,
+      "centroid_coverage": {
+        "checked": 4519,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y65",
+      "budget": 64,
+      "method": "V",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/V/construction.json",
+        "bytes": 56077,
+        "sha256": "73fb6969a457339da26aceaa618ea4f158c763d00d56b6822f0a8b760c001275"
+      },
+      "coarse_vertices": 1815,
+      "surface_vertices": 1751,
+      "coarse_tetrahedra": 4890,
+      "predicted_free_dof": 2145,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 195328,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/V/coarse.e",
+        "sha256": "c266315fba9a95d9e44e2aef3e93d07f19819b87c871f249fb84f18db48fd82a"
+      },
+      "point_file": {
+        "bytes": 109756,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/V-points.txt",
+        "sha256": "9def4405f92d1c05e6d9e9d527432793f7ee41bcabf5cb8c0415b95612b961d3"
+      },
+      "surface_sha256": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.02025198722109796,
+          "p05": 0.1888831489691847,
+          "median": 0.4412833028812242,
+          "p95": 0.7981933448824904,
+          "max": 0.973475687252134
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.374301691696985,
+          "p05": 9.217942466898533,
+          "median": 38.86098216755069,
+          "p95": 58.811420821744456,
+          "max": 65.80676319856462
+        },
+        "radius_edge": {
+          "min": 0.6516810232000946,
+          "p05": 0.885808890445462,
+          "median": 1.830688973861363,
+          "p95": 3.7203858505316347,
+          "max": 26.64741911652813
+        }
+      },
+      "minimum_dihedral_below_1_degree": 3,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.25904515173283216,
+          0.31203743846360654,
+          -0.2537728003774198
+        ],
+        "coarse_cells": [
+          3541,
+          4102
+        ],
+        "coarse_face": [
+          2,
+          53,
+          1784
+        ],
+        "coarse_hat_vertex": 109,
+        "faces_examined": 10,
+        "fine_barycentric_left": [
+          0.044086222181497714,
+          0.134733644282969,
+          0.4256747589361622,
+          0.3955053745993711
+        ],
+        "fine_barycentric_right": [
+          0.0575538090257407,
+          0.12957424321180214,
+          0.41877075885080584,
+          0.39410118891165136
+        ],
+        "fine_cell": 9336,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.005257320253141422,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.25915273602393113,
+          0.3114877444687248,
+          -0.25356122953895643
+        ],
+        "midpoint_affinity_defect": 0.002628660126570711,
+        "right": [
+          0.2589375674417332,
+          0.3125871324584883,
+          -0.25398437121588313
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.101608171,
+      "tetgen_process_hwm_kib": 72368,
+      "geometry_audit_seconds": 13.458653890000278,
+      "centroid_coverage": {
+        "checked": 4890,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y65",
+      "budget": 64,
+      "method": "P",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/P/construction.json",
+        "bytes": 56856,
+        "sha256": "f36240e887f5cd3779aef7538c72c8f09d10bc68939f2e017f896b1a82a087c4"
+      },
+      "coarse_vertices": 1815,
+      "surface_vertices": 1751,
+      "coarse_tetrahedra": 5230,
+      "predicted_free_dof": 2145,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 200768,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/P/coarse.e",
+        "sha256": "2229604b61e5cc5f77be9b853b2f4bfe4200eabf5e627882c477bbbc72dc3dab"
+      },
+      "point_file": {
+        "bytes": 108069,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/P-points.txt",
+        "sha256": "482f3d669ce67a52fef82171787372e784eeda367be65c26dce17c38b2c1ee09"
+      },
+      "surface_sha256": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.027057101481903326,
+          "p05": 0.19703757113965778,
+          "median": 0.37893954778478034,
+          "p95": 0.6390950447546759,
+          "max": 0.9503883645701736
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.3274774675799961,
+          "p05": 9.95639878599849,
+          "median": 47.681618893856765,
+          "p95": 60.34335995128973,
+          "max": 62.67551508373454
+        },
+        "radius_edge": {
+          "min": 0.6516810232000944,
+          "p05": 1.1184662657732352,
+          "median": 1.8254844819236444,
+          "p95": 3.252781769148554,
+          "max": 20.360022853273996
+        }
+      },
+      "minimum_dihedral_below_1_degree": 8,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.23540870050727059,
+          0.30153010240841455,
+          -0.19351101283556793
+        ],
+        "coarse_cells": [
+          2969,
+          4004
+        ],
+        "coarse_face": [
+          2,
+          53,
+          1776
+        ],
+        "coarse_hat_vertex": 1777,
+        "faces_examined": 10,
+        "fine_barycentric_left": [
+          0.1414751624651731,
+          0.2318605398492014,
+          0.07439963988506042,
+          0.552264657800565
+        ],
+        "fine_barycentric_right": [
+          0.14528521745777578,
+          0.23699206938106823,
+          0.06762934473659353,
+          0.5500933684245625
+        ],
+        "fine_cell": 834,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.007247058472740425,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.23524667616414144,
+          0.30210185827838915,
+          -0.19358411156860442
+        ],
+        "midpoint_affinity_defect": 0.0036235292363702124,
+        "right": [
+          0.23557072485039973,
+          0.30095834653843995,
+          -0.19343791410253144
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.106335404,
+      "tetgen_process_hwm_kib": 72368,
+      "geometry_audit_seconds": 13.92365954699926,
+      "centroid_coverage": {
+        "checked": 5230,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    },
+    {
+      "case": "y65",
+      "budget": 64,
+      "method": "E",
+      "generation_passed": true,
+      "error": null,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/E/construction.json",
+        "bytes": 56857,
+        "sha256": "2e9f32ded49a655846ef373701d6984c7401950b56502b3f7199e51b8d3d186f"
+      },
+      "coarse_vertices": 1815,
+      "surface_vertices": 1751,
+      "coarse_tetrahedra": 5230,
+      "predicted_free_dof": 2145,
+      "actual_petsc_free_dof": null,
+      "output": {
+        "bytes": 200768,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/E/coarse.e",
+        "sha256": "9789c704a6ede5d2441b8f2aee9bfd3393862b1f72e42c7cd9ad4c1236fef75f"
+      },
+      "point_file": {
+        "bytes": 108069,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/P-points.txt",
+        "sha256": "482f3d669ce67a52fef82171787372e784eeda367be65c26dce17c38b2c1ee09"
+      },
+      "surface_sha256": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "quality_distributions": {
+        "mean_ratio": {
+          "min": 0.027057101481903326,
+          "p05": 0.19703757113965778,
+          "median": 0.37893954778478034,
+          "p95": 0.6390950447546759,
+          "max": 0.9503883645701736
+        },
+        "minimum_dihedral_degrees": {
+          "min": 0.3274774675799961,
+          "p05": 9.95639878599849,
+          "median": 47.681618893856765,
+          "p95": 60.34335995128973,
+          "max": 62.67551508373454
+        },
+        "radius_edge": {
+          "min": 0.6516810232000944,
+          "p05": 1.1184662657732352,
+          "median": 1.8254844819236444,
+          "p95": 3.252781769148554,
+          "max": 20.360022853273996
+        }
+      },
+      "minimum_dihedral_below_1_degree": 8,
+      "nonnested_scalar_hat": {
+        "center": [
+          0.23540870050727059,
+          0.30153010240841455,
+          -0.19351101283556793
+        ],
+        "coarse_cells": [
+          2969,
+          4005
+        ],
+        "coarse_face": [
+          2,
+          53,
+          1776
+        ],
+        "coarse_hat_vertex": 1777,
+        "faces_examined": 10,
+        "fine_barycentric_left": [
+          0.1414751624651731,
+          0.2318605398492014,
+          0.07439963988506042,
+          0.552264657800565
+        ],
+        "fine_barycentric_right": [
+          0.14528521745777578,
+          0.23699206938106823,
+          0.06762934473659353,
+          0.5500933684245625
+        ],
+        "fine_cell": 834,
+        "found": true,
+        "hat_values_left_center_right": [
+          0.007247058472740425,
+          0.0,
+          0.0
+        ],
+        "left": [
+          0.23524667616414144,
+          0.30210185827838915,
+          -0.19358411156860442
+        ],
+        "midpoint_affinity_defect": 0.0036235292363702124,
+        "right": [
+          0.23557072485039973,
+          0.30095834653843995,
+          -0.19343791410253144
+        ],
+        "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+      },
+      "tetgen_kernel_seconds": 0.116339204,
+      "tetgen_process_hwm_kib": 72368,
+      "geometry_audit_seconds": 13.185752489000151,
+      "centroid_coverage": {
+        "checked": 5230,
+        "scope": "every coarse centroid located without projection; with exact PLC/positive volume/incidence/volume checks",
+        "unresolved": 0
+      }
+    }
+  ],
+  "unexecuted_rows": [],
+  "top_error": null,
+  "PE": [
+    {
+      "case": "y30",
+      "budget": 32,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/PE-mechanism.json",
+        "bytes": 590,
+        "sha256": "ded6a7c7fbf860d44c890993b4814e25ee8f01a3eb0693db0ae42eea4efa1a85"
+      },
+      "same_ordered_point_file": {
+        "bytes": 89560,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P-points.txt",
+        "sha256": "f4fcfdbbd4957eb32b8723ad05afb9879f163d08c343e5956018e5ccf321cb31"
+      },
+      "PLC_signature": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "prescribed_edges": 31,
+      "already_present_in_P": 31,
+      "newly_recovered_by_E": 0,
+      "tet_symmetric_difference": 0,
+      "mesh_edge_symmetric_difference": 0,
+      "zero_connectivity_effect": true
+    },
+    {
+      "case": "y30",
+      "budget": 64,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/PE-mechanism.json",
+        "bytes": 590,
+        "sha256": "bca4b6ea3f53c8e822d64f0f6206ea372d37badc8b64e48ce2c8b6531b742ae3"
+      },
+      "same_ordered_point_file": {
+        "bytes": 90684,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K64/P-points.txt",
+        "sha256": "0a1ea32932b5bdbbd02ce13bb0b9f8ec3010a16fc642c02a4aacf4ed9ef4cf3d"
+      },
+      "PLC_signature": "69a28cdb073babed03de394dd23d073108d6af0415c32c8d1253e62ff0048012",
+      "prescribed_edges": 63,
+      "already_present_in_P": 63,
+      "newly_recovered_by_E": 0,
+      "tet_symmetric_difference": 0,
+      "mesh_edge_symmetric_difference": 0,
+      "zero_connectivity_effect": true
+    },
+    {
+      "case": "y65",
+      "budget": 32,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/PE-mechanism.json",
+        "bytes": 591,
+        "sha256": "8b4c87a506d50848e5530b554d193200327dab82bd88fb2e042a82c51583deb7"
+      },
+      "same_ordered_point_file": {
+        "bytes": 106928,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K32/P-points.txt",
+        "sha256": "7a870ae26181cabe54ba70171d7e0e33a24200588b4fba5606635d33583c43d0"
+      },
+      "PLC_signature": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "prescribed_edges": 31,
+      "already_present_in_P": 31,
+      "newly_recovered_by_E": 0,
+      "tet_symmetric_difference": 0,
+      "mesh_edge_symmetric_difference": 0,
+      "zero_connectivity_effect": true
+    },
+    {
+      "case": "y65",
+      "budget": 64,
+      "record": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/PE-mechanism.json",
+        "bytes": 591,
+        "sha256": "bef55886e2ce505db1c5a469de3dc732d475e6a2c26823d354a199dafd13ec3e"
+      },
+      "same_ordered_point_file": {
+        "bytes": 108069,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y65/K64/P-points.txt",
+        "sha256": "482f3d669ce67a52fef82171787372e784eeda367be65c26dce17c38b2c1ee09"
+      },
+      "PLC_signature": "beb246a370b29ad05f9f04ce1fdaee83c5a22767fdfd75c20b5fd2266a2fd9d9",
+      "prescribed_edges": 63,
+      "already_present_in_P": 63,
+      "newly_recovered_by_E": 0,
+      "tet_symmetric_difference": 0,
+      "mesh_edge_symmetric_difference": 0,
+      "zero_connectivity_effect": true
+    }
+  ],
+  "geometry_controller_seconds": 564.0980072839993,
+  "fe_admission_passed": null,
+  "solve_passed": null
+}

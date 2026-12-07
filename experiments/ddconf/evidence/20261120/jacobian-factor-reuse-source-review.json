@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_jacobian_factor_reuse_static_review",
+  "scope": "Read-only source mechanism and future first-versus-reuse experiment design; no runtime object/factor counts or new mathematical result",
+  "application": {
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "source_files": [
+      {
+        "path": "src/fem/ns_exo_overlap_test.cxx",
+        "bytes": 238205,
+        "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+        "source_scope": "exact local/remote frozen APP bytes verified earlier"
+      },
+      {
+        "path": "src/fem/centerline_pc.cxx",
+        "bytes": 59730,
+        "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c",
+        "source_scope": "exact local/remote frozen APP bytes verified earlier"
+      }
+    ]
+  },
+  "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+  "petsc_source_scope": "current matching configured candidate tree only; no immutable complete historical source build inventory",
+  "petsc_source_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/snes/interface/snes.c",
+      "bytes": 244038,
+      "sha256": "c4514beb4091c87aef7c9fc126dd153264ea056676e4d91e126f0ebceb90d989"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/impls/bdf/bdf.c",
+      "bytes": 19643,
+      "sha256": "b5cd4f61fd7015784811165c07c07bbe0194df0c14d81a06aa2324436db93fd4"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/utils/dmplexts.c",
+      "bytes": 17709,
+      "sha256": "d46c031e135a3b582acbe9cf9846b6672bd135130aec414ce3a94a66fdc6790b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/interface/matrix.c",
+      "bytes": 469995,
+      "sha256": "2c2dae1167e3a678bd25f1a8b572897b04ce08ee181167e22df79b2e42ca0766"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/mpi/mpiaij.c",
+      "bytes": 342950,
+      "sha256": "4cddfc720ed09f579b9fd2c84ec1d01cff3ec31d65f0f6254a62afdc972a83e7"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/seq/aij.c",
+      "bytes": 208790,
+      "sha256": "51dbecc5f5d2e41cc5ca63b4687f7a435dc62ace29cead23f36e3dee59cc267d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/interface/precon.c",
+      "bytes": 72542,
+      "sha256": "372439e11191e9d46703997205f88ec774772ccf6ceec4d0f0bc762099c51b91"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/asm/asm.c",
+      "bytes": 76651,
+      "sha256": "301f3ba7ef6fc713d175721d36e2d380384d41d1771abc832eb08e194b4b446b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/factor/lu/lu.c",
+      "bytes": 11736,
+      "sha256": "3034d025ac28d0bfcf778839b5428cfc1e7ffb1e15a5e36da839a4f8d2402f36"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/factor/ilu/ilu.c",
+      "bytes": 13941,
+      "sha256": "d0ed5d78eed3623a382fead3eec3df64c7eaab6207d89dd4c01db955f36a0bdf"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/interface/itfunc.c",
+      "bytes": 120506,
+      "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834"
+    }
+  ],
+  "static_mechanisms": {
+    "transient_Mat_lifecycle": {
+      "APP": "SolveNS creates one TS/DM and registers local Jacobian; no application-level per-Jac matrix recreation in the controlled static path",
+      "PETSc": "SNESSetUpMatrices creates only when jacobian_pre absent; BDF passes stored J/P to TSComputeIJacobian",
+      "actual_big_TS_pointer_reuse_observed": false
+    },
+    "fine_graph": {
+      "zeroing": "DMPlexTSComputeIJacobianFEM uses MatZeroEntries; MPIAIJ delegates to A/B, SeqAIJ zeros a without resetting i/j",
+      "numerical_state": "MatZeroEntries increases object-state; identical reassembled values do not imply unchanged state",
+      "future_graph_growth_excluded": false,
+      "all_first_Jac_time_is_reallocation": false
+    },
+    "hand_coarse": {
+      "E_rebuilt_per_Jacobian": false,
+      "RAP": "each actual shell setup calls MatGalerkin with MAT_REUSE_MATRIX once A0 exists",
+      "coarse_zero_row_handling": "MatGalerkin finds all-zero rows and sets their diagonal to1",
+      "numeric_factor_kept_across_new_values_by_default": false,
+      "symbolic_reuse": "conditional on PC matrix/nonzero state and backend; not a measured count"
+    },
+    "physical_1D_coarse": {
+      "default_operator": "1D Stokes beta0, not Galerkin",
+      "fine_J_change_alone_invalidates": false,
+      "dt_threshold": "abs(new-old)>1e-14*max(1,abs(old))",
+      "tangent_equality": "exact elementwise comparison",
+      "on_change": "destroy coarse KSP/A/vectors then ClAssembleStokes; transfer remains",
+      "constant_dt_guarantees_one_factor": false
+    },
+    "local_pre_post": {
+      "controlled": "pre/post apply same inner PC object; no separate post flag in profile",
+      "applications_per_multiplicative_cycle": 2,
+      "factor_instances_per_cycle_inferred": "one shared local factor set, not2",
+      "across_Jacobian_numeric_reuse": "not implied; current operators forwarded on setup"
+    },
+    "factor_setup": {
+      "PC": "same numeric state or explicit reuse may skip; same graph/new values goes SAME_NONZERO_PATTERN",
+      "PCLU": "symbolic first/different pattern; numeric each actual setup",
+      "PCILU": "symbolic first/different pattern; MatLUFactorNumeric each actual setup",
+      "actual_MUMPS_internal_phase_counts": "unmeasured"
+    },
+    "timing": "complete frozen KSPSolve is the linear main window; monitor/coarse/factor events are nested and cannot be summed"
+  },
+  "future_controls": [
+    "force first and second actual assembly on same Mat; then same-graph new state and fresh same-state Mat comparison",
+    "same matrix without reassembly versus identical reassembly versus new values versus changed graph",
+    "3D RAP refresh versus 1D unchanged dt/tangent and deliberate invalidation",
+    "shared versus separate same-config pre/post with object-scoped factor/apply event deltas",
+    "small actual TS startup/subsequent-step measurements before proposing large3-step budgets"
+  ],
+  "actual_future_counts_or_costs_accepted": false,
+  "new_MPI": 0,
+  "new_native_queries_for_this_review": 0,
+  "APP_or_profiles_changed": false,
+  "PDE_or_performance_claim": null,
+  "limitations": [
+    "No first-Jacobian duration is multiplied into a future TS budget.",
+    "No promise is made that sparse allocation happens only once.",
+    "Object storage/symbolic/within-cycle sharing/cross-Jacobian numeric reuse are different contracts.",
+    "Source intent/defaults are not substituted for actual per-object factor events or runtime solver views."
+  ]
+}

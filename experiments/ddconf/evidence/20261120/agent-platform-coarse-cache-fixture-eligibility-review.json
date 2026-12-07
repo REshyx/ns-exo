@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_coarse_cache_fixture_eligibility_source_review",
+  "scope": "Read-only complete frozen WK/shared/project preconditions and fixture metadata-owner design; no new fixture implementation or compute qualification",
+  "production_source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+  "inspected_sources": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d",
+      "relative_path": "src/fem/wk_rc_graph_preallocation.hxx",
+      "matches_v4_git_blob": true
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\fine_pattern_pc.hxx",
+      "bytes": 13452,
+      "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c",
+      "relative_path": "src/fem/fine_pattern_pc.hxx",
+      "matches_v4_git_blob": true
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\centerline_pc.cxx",
+      "bytes": 72297,
+      "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8",
+      "relative_path": "src/fem/centerline_pc.cxx",
+      "matches_v4_git_blob": true
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\src\\fem\\centerline_pc.hxx",
+      "bytes": 3285,
+      "sha256": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7",
+      "relative_path": "src/fem/centerline_pc.hxx",
+      "matches_v4_git_blob": true
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\coarse-cache-lifecycle.cxx",
+      "bytes": 38694,
+      "sha256": "16fcb67f0c258cdbb7aabddcdf5a518957f042987d00e41a39b07ebcade2d697",
+      "relative_path": "verify/coarse-cache-lifecycle.cxx",
+      "last_path_commit": "f725390be408e25713f8f376e90b418b6f5d9475"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\experiments\\ddconf\\rc_graph_lifecycle.cxx",
+      "bytes": 63400,
+      "sha256": "c236ba7878bf8b25faeb7c38200b46a3472e3a08a01bc93e186d090fa69ed5f8",
+      "relative_path": "experiments/ddconf/rc_graph_lifecycle.cxx",
+      "last_path_commit": "c80d3d911315c6c3d4a2cd972380a0891e151083"
+    }
+  ],
+  "review_document": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-coarse-cache-fixture-eligibility-review.md",
+    "bytes": 11674,
+    "sha256": "3a57d0b5f55387316cd863d92a10b23723abbef539008863a78245cc4bbdbb98"
+  },
+  "source_guard_groups": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08",
+    "W09",
+    "W10",
+    "W11",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "owner_phase_contract_groups": 8,
+  "static_read_complete": true,
+  "new_fixture_source": null,
+  "new_fixture_ready": false,
+  "current_blockers": [
+    "Old f725 manual AIJ fine/fresh creation has no Mat DM; observed 2190314 refusal was before API commit.",
+    "Replacement owner factory must be frozen and reviewed before readiness can be declared.",
+    "Do not copy generic bs2: tiny PETSC_DECIDE N6/P4 must use actual-compatible bs/vbs (agreed bs1).",
+    "Final fine Mat ref1 alone cannot prove six metadata owners return to creation baseline."
+  ],
+  "required_new_owner_summary": {
+    "fine_and_fresh": "bounded WORLD line DMPlex metadata owner, never a claimed six-DOF FEM discretization",
+    "fixed_bs": 1,
+    "variable_blocks": "one per actual owned row; sum equals local rows",
+    "row_map": "distinct object of actual owned globals",
+    "column_map": "distinct object of full 0..5 globals",
+    "nullspace_and_transpose": "has_constant=false,n=0",
+    "near_nullspace": "constant allowed only as near metadata",
+    "creation_baseline": "six public owner reference counts; preserve actual values",
+    "terminal_order": "destroy outer KSP, CenterlinePC and all fine/fresh Mat owners, assert six metadata refs return to baseline, then release owner handles"
+  },
+  "prior_attempt_scope": [
+    {
+      "job_id": "2190199",
+      "status": "FAILED",
+      "scope": "factor-event initialization before tested API; no promotion"
+    },
+    {
+      "job_id": "2190314",
+      "status": "FAILED",
+      "scope": "P1 ptap_shared cold and cold_numeric checkpoints reported; first Ensure ARG_INCOMP75 at frozen WK344 before handler/commit; not API success"
+    }
+  ],
+  "prior_attempt_information_source": "Closed Root/C reports; this source-only review did not reread native or compute raw evidence.",
+  "production_files_modified": false,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "new_actual_preparations": 0,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "previous_review_document": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-coarse-cache-fixture-eligibility-review.md",
+    "bytes": 11147,
+    "sha256": "efb3f9ef93a4943bd78b835457007c3d07bfe8e281be8cde51ed8fb8097516e6"
+  },
+  "mat_reference_scope_clarification": {
+    "generic_direct": "exact Mat-reference invariant does not automatically apply to matched Galerkin product destruction",
+    "matched_product_drop_delta": null,
+    "required_evidence": "pinned actual MatProduct operand/metadata reference lifetime source and explicit before/after stage observations; no guessed universal -1",
+    "negative_no_drop_physical": "no borrowed allowance from matched product drop",
+    "final_six_owner_creation_baseline": "unchanged hard requirement",
+    "new_fixture_source": null
+  }
+}

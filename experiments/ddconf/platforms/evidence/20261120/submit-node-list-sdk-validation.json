@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_literal_node_list_submission_sdk_validation",
+  "passed": true,
+  "source_commit": "caf34eddcb250d2f9c5d0ab9195b6192d5b892eb",
+  "source_base": "4c6568e0f26e07753e51864671a60892e298b376",
+  "sdk_manifest": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/sdk-manifest.json",
+    "bytes": 3456,
+    "sha256": "f483165e7e416895658a905144e5a9b1af279cf3e867658839655d2a4217d380"
+  },
+  "source_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/submit.py",
+      "relative_path": "experiments/ddconf/platforms/submit.py",
+      "bytes": 8684,
+      "sha256": "211c23e8d6be473ebfca4fc5ac0a92e07ae1655fa09b29180804f83ca78c3025"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/allocation_entry.py",
+      "relative_path": "experiments/ddconf/platforms/allocation_entry.py",
+      "bytes": 1210,
+      "sha256": "236e981b107b448385dc525d7afb80740d715de9b5f0ed887f86ab3100dd21a2"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/rank_wrapper.py",
+      "relative_path": "experiments/ddconf/platforms/rank_wrapper.py",
+      "bytes": 5360,
+      "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/transport_env.py",
+      "relative_path": "experiments/ddconf/platforms/transport_env.py",
+      "bytes": 3068,
+      "sha256": "69066c17ac9ccc231d5d4fe03cc76848eab482ab264190bf6f11319d5af08bda"
+    }
+  ],
+  "native_help": {
+    "argv": [
+      "dsub",
+      "--help"
+    ],
+    "returncode": 0,
+    "documented_option": "-nl, --node-list",
+    "documented_example": "rack1 host1 respool+3 host[10-20]+2 !host15",
+    "evidence": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/evidence/native-dsub-help.txt",
+      "bytes": 5701,
+      "sha256": "aaa73551438aad1a25923dbfcdc2c6a9113e1bcdf87a2e9664b0e6d705c76f59"
+    }
+  },
+  "actual_dry_run_checks": {
+    "default_native_argv_matches_APP551": true,
+    "allocation_entry_and_imported_dependency_bytes_match_APP551": true,
+    "literal_pin_argument": "cn12078",
+    "literal_exclude_argument": "!cn12062",
+    "node_list_receipt_explicit": true,
+    "no_shell_used_for_scheduler_argv": true,
+    "Dawn_unsupported_rejected": true,
+    "core_and_memory_ceilings_rejected": true,
+    "actual_submission_directory_not_created": true,
+    "scheduler_job_submitted": false
+  },
+  "pin_submission_command": [
+    "dsub",
+    "-n",
+    "stream-reader-p128-tcp-002",
+    "-q",
+    "q_hpcapp",
+    "--mpi",
+    "hmpi",
+    "-N",
+    "128",
+    "-R",
+    "core=1,mem=3072MB",
+    "-nn",
+    "1",
+    "-rpn",
+    "128",
+    "-T",
+    "11400",
+    "--cwd",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+    "-oo",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-002/scheduler.log",
+    "--exclusive",
+    "job",
+    "-nl",
+    "cn12078",
+    "bash",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-002/job.sh"
+  ],
+  "evidence_files": {
+    "evidence/native-dsub-help.txt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/evidence/native-dsub-help.txt",
+      "bytes": 5701,
+      "sha256": "aaa73551438aad1a25923dbfcdc2c6a9113e1bcdf87a2e9664b0e6d705c76f59"
+    },
+    "sdk-manifest.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/sdk-manifest.json",
+      "bytes": 3456,
+      "sha256": "f483165e7e416895658a905144e5a9b1af279cf3e867658839655d2a4217d380"
+    },
+    "evidence/rejections.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/evidence/rejections.json",
+      "bytes": 2544,
+      "sha256": "c2b20299c6aa625a7ab626e876fdf33f8b38b7f3bda1d5f18bf5aea86230c430"
+    },
+    "evidence/preview-pin.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/evidence/preview-pin.json",
+      "bytes": 3828,
+      "sha256": "7fa495f42547f4c28b63b9ca921a8ca3616d78f528855858ae9b30cef77f208b"
+    },
+    "evidence/preview-exclude.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/evidence/preview-exclude.json",
+      "bytes": 3831,
+      "sha256": "ab2ee8c96747cc28d4f94af64df9d7b03fe7722b5133aa94f50e19c02a1f4bb8"
+    },
+    "evidence/preview-default.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/evidence/preview-default.json",
+      "bytes": 3759,
+      "sha256": "c0bf0086aded54b17e2a96083c19dfe286faa7378ecf2eb4011f361ad7265ef9"
+    }
+  },
+  "node_query_observation": {
+    "utc": "2026-11-19T21:12:12.432841+00:00",
+    "argv": [
+      "dnode",
+      "-l",
+      "-J",
+      "cn12078"
+    ],
+    "returncode": 0,
+    "status": "OK",
+    "running_jobs_count": 0,
+    "cpuFree_native": 592,
+    "memSched_native_MB": 451840,
+    "queue": "q_hpcapp",
+    "architecture": "aarch64",
+    "scope": "Native scheduler query and prior successful2183395 identify a candidate; no guarantee of a future hook or allocation is inferred."
+  },
+  "local_archive": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\submit-nodelist-sdk-001",
+  "limitations": [
+    "Dry-run produces prospective requests and does not invoke dsub submission.",
+    "Node constraints leave actual allocation, binding, hook completion and loader validation as runtime gates.",
+    "APP551/controller/bootstrap payload/production launcher remain unchanged; the new SDK supplies submit and byte-identical allocation-entry dependencies.",
+    "The failed2185517 pre-hook attempt and all earlier evidence are retained."
+  ]
+}

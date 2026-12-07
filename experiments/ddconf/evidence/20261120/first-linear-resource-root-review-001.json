@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_root_first_linear_resource_review",
+  "status": "reviewed_conditional_first_attempt_budget_not_submitted",
+  "review_basis": "doc/ddconf-first-linear-resource-budget.md; independent static review8496cfaf and actual P128 mesh2186480",
+  "actual_P128_capacity_final_sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4",
+  "actual_P128_free_dofs": 23151328,
+  "actual_P128_max_rank_HWM_bytes": 1310859264,
+  "small_P4_strict_integration_job": "2186592",
+  "small_P4_root_independent_audit_sha256": "b1eddf3d0292bd26a40b325cccd95cb0b8cc519f03acf802dc9ab74726cbd278",
+  "first_linear_limits_seconds": {
+    "prepare": 1800,
+    "hardware_child": 120,
+    "hardware_postprocess_P128": 60,
+    "hardware_postprocess_P256": 90,
+    "hardware_wrapper_P128": 360,
+    "hardware_wrapper_P256": 390,
+    "solver_child": 7200,
+    "public_cli": 8400,
+    "postprocess": 120,
+    "native": 9600
+  },
+  "resources": {
+    "ranks_per_node": 128,
+    "cores_per_rank": 1,
+    "memory_mib_per_rank": 3072,
+    "exclusive": true,
+    "UCX_TLS": "tcp,sm,self"
+  },
+  "mandatory_remaining_gates": [
+    "Actual complete common P128/P256 certificate, mapped manifest and frozen declaration/plan",
+    "Actual finalized corresponding-P mesh capacity; P128 does not supply P256 capacity",
+    "Independent concrete preparation and exact public/native command review",
+    "Fresh same-job SDK004 probe, login observer, expected CPU class, libraries and main CPU coverage"
+  ],
+  "hand_policy": "First attempt may use the same controlled 3GiB budget; source shows full-communicator MUMPS, but fill/front imbalance and actual coarse DOF remain unmeasured. Retain any failure. No automatic resource, ordering, solver or tolerance change.",
+  "transient_budget_status": "14400/15600/16800 child/public/native remains a candidate only; review actual corresponding linear before approving the three-step request.",
+  "new_native_submissions": 0,
+  "actual_large_solver_success": false,
+  "scope": "Finite first-attempt ceilings and source-based review, not an ETA, convergence guarantee or solver-memory sufficiency proof."
+}

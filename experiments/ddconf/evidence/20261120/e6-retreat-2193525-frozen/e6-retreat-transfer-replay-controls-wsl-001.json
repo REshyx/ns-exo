@@ -1,0 +1,203 @@
+{
+  "kind": "ns_exo_e6_retreat_transfer_replay_controls",
+  "passed": true,
+  "checks": [
+    "Actual CSR/Vec row and column permutations preserve physical E",
+    "CSR and all ten coordinate/component/solution Vec fingerprints retained",
+    "Independent column support counts exact nonzeros including cancellation and explicit zero",
+    "One changed nonzero with identical support is detected",
+    "Missing explicit zero is numeric equality but recorded graph inequality",
+    "missing physical fine row",
+    "missing physical coarse column",
+    "nonfinite coefficient in in-memory physical E",
+    "NaN CSR",
+    "duplicate CSR column",
+    "rounded physical DOF collision",
+    "unknown physical stored column",
+    "missing actual free component of an interior point",
+    "wrong interior budget",
+    "prescribed point physical-key collision",
+    "Recorded support exact replay",
+    "wrong recorded empty_columns",
+    "wrong recorded actual_coarse_dofs",
+    "wrong recorded fully_empty_interior_points",
+    "wrong recorded per-point component count",
+    "wrong recorded per-point norm"
+  ],
+  "actual_new_retreat_result": false,
+  "PDE_or_performance_qualified": false,
+  "actual_baseline": {
+    "native_job_id": "23295499",
+    "original_native_state": "FAILED",
+    "original_failure_scope": "V P1 true residual;not the separately captured P transfer",
+    "original_promoted": false,
+    "archive_files": 1274,
+    "archive_bytes": 70155257,
+    "full_P_E_self_comparison": {
+      "kind": "ns_exo_e6_retreat_physical_E_comparison",
+      "passed": true,
+      "actual_fine_dofs": 5705,
+      "actual_coarse_dofs": 2145,
+      "compared_union_entries": 15302,
+      "failing_entries": 0,
+      "storage_pattern_changed_rows": 0,
+      "same_physical_stored_graph": true,
+      "max_entry_difference": 0.0,
+      "rtol": 1e-11,
+      "atol": 1e-12,
+      "coordinate_decimals": 12,
+      "reference_stored_entries": 15302,
+      "actual_stored_entries": 15302,
+      "reference_files": [
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-P.bin",
+          "bytes": 206460,
+          "sha256": "8c5b57902802dea5ce2c44518317bb36e300fbd6df637d98d5bb1ef899f97b22"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-solution.bin",
+          "bytes": 45648,
+          "sha256": "83dd187fc7e31a071093907cd1c87e40dcfce596ddc33bbe8968aacb32efe301"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-x.bin",
+          "bytes": 45648,
+          "sha256": "15ceb188f9a85394d4440d32af9b6b62ccfa84a9a839c2fd4a5a93c6a1f20a41"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-y.bin",
+          "bytes": 45648,
+          "sha256": "78a9401ce5b317f57f81536b38a7f796c68abeb2fb22d0c22841ba3c6e2b68dd"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-z.bin",
+          "bytes": 45648,
+          "sha256": "29265ea9474cd0c5b69eaf4f6f77eac3d6511681e8b5067e96e1cf019402282e"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-component.bin",
+          "bytes": 45648,
+          "sha256": "8b94f12eb5443d28e9ab8dcf4af271e53db3243d862ca8ab6814faa87dd62607"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-solution.bin",
+          "bytes": 17168,
+          "sha256": "7cc667c01b8dd70125157284446bc909ade3018b2d7012174ea53870fb87ac53"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-x.bin",
+          "bytes": 17168,
+          "sha256": "8acc233d83fe415cd68121c8431023c0050a4f01e76930ac67693e4ee36f2987"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-y.bin",
+          "bytes": 17168,
+          "sha256": "868e1e0f02e88bc103003784a4fdee9e6fe4c8abd1fcb928ec34e0ec697d9ab7"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-z.bin",
+          "bytes": 17168,
+          "sha256": "008630f5415dfde2076123bdd32ac5992bb207f689f426a3cc2db9cbe2614ecc"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-component.bin",
+          "bytes": 17168,
+          "sha256": "9cd72a2b6517bc425a02c5c7ac620faf9d6e6a17ac98f80fa6ab45c582a78d2a"
+        }
+      ],
+      "actual_files": [
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-P.bin",
+          "bytes": 206460,
+          "sha256": "8c5b57902802dea5ce2c44518317bb36e300fbd6df637d98d5bb1ef899f97b22"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-solution.bin",
+          "bytes": 45648,
+          "sha256": "83dd187fc7e31a071093907cd1c87e40dcfce596ddc33bbe8968aacb32efe301"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-x.bin",
+          "bytes": 45648,
+          "sha256": "15ceb188f9a85394d4440d32af9b6b62ccfa84a9a839c2fd4a5a93c6a1f20a41"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-y.bin",
+          "bytes": 45648,
+          "sha256": "78a9401ce5b317f57f81536b38a7f796c68abeb2fb22d0c22841ba3c6e2b68dd"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-z.bin",
+          "bytes": 45648,
+          "sha256": "29265ea9474cd0c5b69eaf4f6f77eac3d6511681e8b5067e96e1cf019402282e"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-nonaffine-component.bin",
+          "bytes": 45648,
+          "sha256": "8b94f12eb5443d28e9ab8dcf4af271e53db3243d862ca8ab6814faa87dd62607"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-solution.bin",
+          "bytes": 17168,
+          "sha256": "7cc667c01b8dd70125157284446bc909ade3018b2d7012174ea53870fb87ac53"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-x.bin",
+          "bytes": 17168,
+          "sha256": "8acc233d83fe415cd68121c8431023c0050a4f01e76930ac67693e4ee36f2987"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-y.bin",
+          "bytes": 17168,
+          "sha256": "868e1e0f02e88bc103003784a4fdee9e6fe4c8abd1fcb928ec34e0ec697d9ab7"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-z.bin",
+          "bytes": 17168,
+          "sha256": "008630f5415dfde2076123bdd32ac5992bb207f689f426a3cc2db9cbe2614ecc"
+        },
+        {
+          "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/e6-small-fe-y65-dawn-001/closed-originals-001/execution-001/transfer-P-p1/transfer-coarse-sample-component.bin",
+          "bytes": 17168,
+          "sha256": "9cd72a2b6517bc425a02c5c7ac620faf9d6e6a17ac98f80fa6ab45c582a78d2a"
+        }
+      ],
+      "scope": "Every captured E entry compared by physical row/column;not a PDE or performance test"
+    },
+    "support_at_original_empty_point": {
+      "ordered_point_index": 1773,
+      "xyz_cm": [
+        -2.395,
+        0.0,
+        0.0
+      ],
+      "source": "interior",
+      "components": {
+        "0": {
+          "nonzero_rows": 0,
+          "coefficient_l1": 0.0,
+          "coefficient_l2": 0.0
+        },
+        "1": {
+          "nonzero_rows": 0,
+          "coefficient_l1": 0.0,
+          "coefficient_l2": 0.0
+        },
+        "3": {
+          "nonzero_rows": 0,
+          "coefficient_l1": 0.0,
+          "coefficient_l2": 0.0
+        },
+        "2": {
+          "nonzero_rows": 0,
+          "coefficient_l1": 0.0,
+          "coefficient_l2": 0.0
+        }
+      }
+    },
+    "empty_columns": 4,
+    "fully_empty_interior_points": [
+      22
+    ]
+  }
+}

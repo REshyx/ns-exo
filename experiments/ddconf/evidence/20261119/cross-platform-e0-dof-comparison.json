@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "kind": "cross-platform-fresh-mms-dof-comparison",
+  "scope": "Same discrete nonzero-pressure P2-P1 steady MMS, compared by coordinates and component",
+  "passed": true,
+  "rtol": 1e-10,
+  "atol": 1e-12,
+  "numerical_source_collection_sha256": "8556fbb369670f55e8cc2e02b5261d9ce728aeae058129c8b7e44eb2db1d928d",
+  "coordinate_decimals": 12,
+  "platforms": {
+    "dawn": {
+      "source_commit": "a6a73fc4126f30a6cd961aa674e707013c406530",
+      "binary_sha256": "29616ca4dabc7fa068da907a1b7e917788d6d201767cd8c8e656bc10eab0424b",
+      "role": "formal",
+      "parent_metadata": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\run.json",
+        "sha256": "2798d2e12f8c17c80c6192358bf4964857efcbc51ad74ad922d2a46e3008afbb",
+        "bytes": 36235
+      }
+    },
+    "szcs": {
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "role": "formal",
+      "parent_metadata": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\run.json",
+        "sha256": "e737f589921c90791d19ae1341a00aa9c6f819992dc54256956c3c379fd39f06",
+        "bytes": 34288
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "n": 3,
+      "missing_dofs": 0,
+      "extra_dofs": 0,
+      "components": [
+        {
+          "field_component": 0,
+          "dofs": 150,
+          "max_error": 2.185751579730777e-16,
+          "reference_max": 0.06271465025200108,
+          "passed": true
+        },
+        {
+          "field_component": 1,
+          "dofs": 150,
+          "max_error": 2.687804948227346e-16,
+          "reference_max": 0.0003317086088068255,
+          "passed": true
+        },
+        {
+          "field_component": 2,
+          "dofs": 150,
+          "max_error": 1.7290314145712582e-16,
+          "reference_max": 0.00033170860880682993,
+          "passed": true
+        },
+        {
+          "field_component": 3,
+          "dofs": 64,
+          "max_error": 1.5543122344752192e-15,
+          "reference_max": 1.0010149519569733,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "inputs": [
+        {
+          "platform": "dawn",
+          "prefix": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n3",
+          "physical_dofs": 514,
+          "files": [
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n3-solution.bin",
+              "sha256": "f5e1824a845f6889d66d957d8ea6abdd162ab5b1cfde40a44744b8eb9ea94288"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n3-x.bin",
+              "sha256": "2bee220c5de9d6cbbb08ea22c2fb47d33c806f9da30637afc6aba833cab1270f"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n3-y.bin",
+              "sha256": "17e32c9fd113966cc2f4b03f5dc7550a0bca9811dd1a01c18a2da2814d91f671"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n3-z.bin",
+              "sha256": "4e34b733eadc2597198c9511050217d4647a8f5f3a9513a004d07677d7b94417"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n3-component.bin",
+              "sha256": "39bc470104597ea5521e75c09c37660d9fbe8fe269ffabc298090018ab5eab2a"
+            }
+          ]
+        },
+        {
+          "platform": "szcs",
+          "prefix": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n3",
+          "physical_dofs": 514,
+          "files": [
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n3-solution.bin",
+              "sha256": "d1a781ff460dacf04f479b0e546c776d7554b2b6c831409c040bd8f92315901e"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n3-x.bin",
+              "sha256": "bd85ec15730952cc52b12c1342cc219aa7e78b109e6c8d2e9e95ebe81083a87b"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n3-y.bin",
+              "sha256": "0ea8aa15d81739c2b489e5920845a93b4a673581bb8c6ccd186e0ba89a4eabd8"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n3-z.bin",
+              "sha256": "aca27479c506962fca8c11eee43c5b243ed743670d07fbb82666c9612644c68c"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n3-component.bin",
+              "sha256": "39bc470104597ea5521e75c09c37660d9fbe8fe269ffabc298090018ab5eab2a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "missing_dofs": 0,
+      "extra_dofs": 0,
+      "components": [
+        {
+          "field_component": 0,
+          "dofs": 810,
+          "max_error": 2.0122792321330962e-16,
+          "reference_max": 0.0625349273498065,
+          "passed": true
+        },
+        {
+          "field_component": 1,
+          "dofs": 810,
+          "max_error": 2.0450932885097278e-16,
+          "reference_max": 8.016968847289782e-05,
+          "passed": true
+        },
+        {
+          "field_component": 2,
+          "dofs": 810,
+          "max_error": 1.5461061792822195e-16,
+          "reference_max": 8.016968847289233e-05,
+          "passed": true
+        },
+        {
+          "field_component": 3,
+          "dofs": 216,
+          "max_error": 2.220446049250313e-15,
+          "reference_max": 1.000217781671352,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "inputs": [
+        {
+          "platform": "dawn",
+          "prefix": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n5",
+          "physical_dofs": 2646,
+          "files": [
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n5-solution.bin",
+              "sha256": "c73cc69affd48413159d84a8f8c780a3873786552f65ba1606bcd272ac0fdc2f"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n5-x.bin",
+              "sha256": "87b216c316ef81856bdd8992126a6b4e112556062d4e8dd2a5c184321c6c01a7"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n5-y.bin",
+              "sha256": "ec4614ae09946991e92d82b824e2064908c1e056753c545f5429ed98b4cc107f"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n5-z.bin",
+              "sha256": "6911c597570531e5fc40d53c7944128b40afcc4641e58e4e2679d57085386b9d"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\dawn\\e0-mms-np4\\products\\mms-n5-component.bin",
+              "sha256": "fe88be0fea4d97cc4b53e6c333a80b1220a6d534e73d21e20c730cd5f8045bf8"
+            }
+          ]
+        },
+        {
+          "platform": "szcs",
+          "prefix": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n5",
+          "physical_dofs": 2646,
+          "files": [
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n5-solution.bin",
+              "sha256": "3706bfbc475d65659e189fad146d0c3c36aef71ffbc005d03d69e50bbf204642"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n5-x.bin",
+              "sha256": "699d6732bf18c95b572839d6cfeb91173e0ac7a9cd2856e7372e4264df990315"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n5-y.bin",
+              "sha256": "bf51b8d6b2bdca37f44a361c270429e3d5c67a543131da1e56d416bb5f0bdb99"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n5-z.bin",
+              "sha256": "db131e7fb42ef75f438f87d59e5f8536033529c68484b032619feeef8f5da958"
+            },
+            {
+              "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\extracted\\szcs\\e0-mms-np4\\products\\mms-n5-component.bin",
+              "sha256": "fe88be0fea4d97cc4b53e6c333a80b1220a6d534e73d21e20c730cd5f8045bf8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\dawn-foundation-v4-evidence-20261119.tar.gz",
+      "sha256": "ea8e51077a0e0eee09fb9b1912410c5c2952460f4c7f2b5d17d255b3233d41a4",
+      "bytes": 287464
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\platform-foundation-evidence\\szcs-v3-e0-dof-exports.tar.gz",
+      "sha256": "64b5daaf4e5edfc17651d49abe2c1f9f5c9ed1c0806b7b0b783b37128063b6a0",
+      "bytes": 41276
+    }
+  ],
+  "reader": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\numerics\\compare_dofs.py",
+    "sha256": "66ff783b6a7981ef21a5c77a5bda0f4148c746d28b5d4665f3578fc878c6a685",
+    "bytes": 5081
+  },
+  "collector": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\compare_foundation_dofs.py",
+    "sha256": "6cace95e99a0cdde6c012f34f5d0e0618cadbcd746a4e8d8ec0d6b2343f0024f",
+    "bytes": 4362
+  },
+  "limitations": [
+    "This compares fresh core correctness runs; it is not a performance comparison.",
+    "Different architecture binaries and PETSc libraries are expected; numerical source hashes match.",
+    "No claim about transient BDF order, RC/RCR ODE accuracy or arbitrary patient geometry."
+  ]
+}

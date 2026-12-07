@@ -1,0 +1,183 @@
+{
+  "kind": "ns_exo_independent_accepted_solver_record",
+  "job": "2192708",
+  "run": "linear-p128-centerline-002",
+  "scope": "linear",
+  "accepted": true,
+  "ranks": 128,
+  "hosts": [
+    "cn12153"
+  ],
+  "app": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "plan": {
+    "bytes": 66034,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p128-time-budget-001/final-audit-plan.json",
+    "sha256": "c633c9c0fe18f65c53ba6680e06ad3cb19904a75c677ada786300d52a5cc7c1f"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192708/formal-final.json",
+    "bytes": 32306,
+    "sha256": "60a20ea1b944fe1e5cf0c996a460ab24c75a4d27da157bdedb82fe4fa0ec8907"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192708/native-20261120T150855916877Z.stdout",
+    "bytes": 4296,
+    "sha256": "310ea686dc6b5329a7b4726456ca004a2702012a3231aa412137e8706a73db19"
+  },
+  "full_batch": {
+    "bytes": 1032352,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-002/independent-observation-2192708/formal-final-batch.json",
+    "sha256": "5d4a3ed36f383c6c58774018bd0fef5d383b4ae1691da208816ae63ad73aa6e2"
+  },
+  "physical_mesh": {
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "fine_layout": "40dbe21c9f9b220a"
+  },
+  "coarse_space": {
+    "counts_kind": "graph_segments_and_1d_dofs",
+    "cells": 3772,
+    "dofs": 7665
+  },
+  "elapsed": {
+    "complete_phase_seconds": 315.182934965,
+    "monitor_window_sum_seconds_diagnostic_only": 253.416273063,
+    "process_seconds_diagnostic_only": 7993.229308787966,
+    "scope": "frozen KSPSolve including PC/setup-on-blocks"
+  },
+  "ready_seconds": 765.383188859,
+  "system": {
+    "assembly_s": "6840.255623395",
+    "jacobian_probe_norm": "11.855541142874991",
+    "rhs_norm": "0.4058848352590062",
+    "shift": "2000",
+    "t": "0.00050000000000000001"
+  },
+  "complete_rank_memory": {
+    "stage": "complete",
+    "available": "1",
+    "min_rank_hwm_bytes": "2165891072",
+    "max_rank_hwm_bytes": "2461122560",
+    "sum_rank_hwm_bytes": "295321358336"
+  },
+  "linear_iterations": [
+    48
+  ],
+  "true_residual_checks": [
+    {
+      "displayed_target": 4.0588483525900625e-05,
+      "errors": [],
+      "independent_target": 4.0588483525900625e-05,
+      "passed": true,
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": 0.4058848352590062,
+      "solve": 1,
+      "true_residual": 3.6914537920387764e-05
+    }
+  ],
+  "transient": null,
+  "original_public": "solver_linear",
+  "original_inputs_outputs": [
+    {
+      "bytes": 49390,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-002/run.json",
+      "sha256": "eb5d8c54ae53cbd67b1a3a6875f339440f642b97016c7e4df8c3a02fa3a57aa2"
+    },
+    {
+      "bytes": 1404110,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-002/result.json",
+      "sha256": "9582140cd3d78bd11d9111c24f1990fb78eece96aa8a41f278859a172c8e692c"
+    },
+    {
+      "bytes": 59620,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-002/solve.log",
+      "sha256": "9e2b67a09bef1ed076202b39424aa86a4371a28c2a69976e39c4b166ed2c3dc4"
+    },
+    {
+      "bytes": 3627,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-002/options.txt",
+      "sha256": "120ddf076188c5f8e23573e8aa65a14a2d7bb28671d1e05554b3cdb4676a3e8a"
+    },
+    {
+      "bytes": 1235104,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-002/launch-evidence.json",
+      "sha256": "5f1c08a042ef1079940e6d294ef0496d77b70a5ef0061c41dfc3bcde5ffe7545"
+    }
+  ],
+  "all_originals": {
+    "files": 1031,
+    "bytes": 14513358,
+    "archive_sha256": "8ceb7b582d0f2509abcac94fd5b95409e94e1f77ef4fd922f7266f7f77630cd9",
+    "index_sha256": "ccd31299dd2513e2d99354aaa5be510eb6f042e41ccd28ac8f208776ff33607c"
+  },
+  "observed_scaling": {
+    "case": "fine1-red1-cache",
+    "profile": "controlled",
+    "method": "centerline",
+    "phase": "linear",
+    "runtime_observation_seconds": 2,
+    "complete_phase_distributions": {
+      "128": {
+        "n": 2,
+        "median_seconds": 300.423105287,
+        "min_seconds": 285.663275609,
+        "max_seconds": 315.182934965
+      },
+      "256": {
+        "n": 2,
+        "median_seconds": 159.735772568,
+        "min_seconds": 140.492350844,
+        "max_seconds": 178.979194292
+      }
+    },
+    "pairwise": [
+      {
+        "P128_run": "linear-p128-centerline-002",
+        "P256_run": "linear-p256-centerline-002",
+        "policy_time_ratio": 2.243417047772039,
+        "same_geometry_and_counts_time_ratio": 2.243417047772039,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-002",
+        "P256_run": "linear-p256-centerline-005",
+        "policy_time_ratio": 1.7610032060530292,
+        "same_geometry_and_counts_time_ratio": 1.7610032060530292,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-004",
+        "P256_run": "linear-p256-centerline-002",
+        "policy_time_ratio": 2.033301271513315,
+        "same_geometry_and_counts_time_ratio": 2.033301271513315,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      },
+      {
+        "P128_run": "linear-p128-centerline-004",
+        "P256_run": "linear-p256-centerline-005",
+        "policy_time_ratio": 1.5960697372620174,
+        "same_geometry_and_counts_time_ratio": 1.5960697372620174,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      }
+    ],
+    "P128_to_P256_time_ratio": 1.8807503194634063,
+    "parallel_efficiency": 0.9403751597317032,
+    "planned_repeats_reached": false
+  }
+}

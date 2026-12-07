@@ -1,0 +1,94 @@
+{
+  "kind": "ns_exo_szcs_frozen_ras_iteration_limit",
+  "job": "2192632",
+  "run": "linear-p256-ras-001",
+  "accepted": false,
+  "native_state": "FAILED",
+  "native_exits": [
+    10001,
+    1
+  ],
+  "actual_main_exit": 255,
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-observation-2192632/native-20261120T125401398122Z.stdout",
+    "bytes": 4791,
+    "sha256": "a5210769885609b7bdf66b31d8ca53205d97075c08d138e06cd8948a4540bd59"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-observation-2192632/formal-final.json",
+    "bytes": 366,
+    "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+  },
+  "original_prepare": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/preparation.json",
+    "bytes": 58185,
+    "sha256": "28c63705e02099671740b11878400aeb314bd82324f5f74aa0b112e411a0f0f2"
+  },
+  "original_run": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-ras-001/run.json",
+    "bytes": 51839,
+    "sha256": "62877cb963b76e14eb36a417e12d4f686db413ff2a8103ac856491562bccabe0"
+  },
+  "original_result": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-ras-001/result.json",
+    "bytes": 2771348,
+    "sha256": "7b45bcf188ab29a38199f5949b8da8936ef74d8d22c791280e531b5b0656da78"
+  },
+  "original_launch": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-ras-001/launch-evidence.json",
+    "bytes": 2446379,
+    "sha256": "883ee26ac4ba88cc9fcc2ccc6eb65eb573dce92fd99fdee1a1da33d005484eb3"
+  },
+  "public_numerical_errors": [
+    "process exit 255",
+    "a linear solve failed the explicit residual acceptance"
+  ],
+  "frozen_mesh": {
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_layout": "807af72d70e48512"
+  },
+  "frozen_system": {
+    "t": "0.00050000000000000001",
+    "shift": "2000",
+    "rhs_norm": "0.4058848352590062",
+    "jacobian_probe_norm": "11.855368265105138",
+    "assembly_s": "57.889666833"
+  },
+  "reason": "DIVERGED_ITS",
+  "iterations": 600,
+  "rtol": 0.0001,
+  "atol": 1e-06,
+  "independent_target": 4.0588483525900625e-05,
+  "estimated_residual": 0.023071223871247035,
+  "true_residual": 0.023071223871246358,
+  "complete_frozen_seconds": 446.013096796,
+  "monitor_seconds": 408.01766585,
+  "ready_seconds": 1391.93390816,
+  "memory_at_complete": {
+    "stage": "complete",
+    "available": "1",
+    "min_rank_hwm_bytes": "1457106944",
+    "max_rank_hwm_bytes": "1662935040",
+    "sum_rank_hwm_bytes": "403203919872"
+  },
+  "hosts": [
+    "cn12153",
+    "cn12155"
+  ],
+  "actual_ranks": 256,
+  "ranks_per_host": {
+    "cn12153": 128,
+    "cn12155": 128
+  },
+  "observed_runtime_rank_count": 256,
+  "all_originals": {
+    "files": 1066,
+    "bytes": 23455570,
+    "archive_sha256": "0d4e8021118c79d1c48ab610af891b9a838e670cad4f36f95631ff690c619f1e",
+    "index_sha256": "ae7926f55aceb594b8de2d4a9e51b8322cdedb9d88e2dedd4f5b2c6b1b635995"
+  },
+  "scope": "Failed frozen solve; its time is excluded from time-to-target ratios."
+}

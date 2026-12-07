@@ -1,0 +1,149 @@
+{
+  "schema_version": 2,
+  "kind": "ns_exo_runtime_probe_bootstrap003_actual_failure_independent_audit",
+  "audit_completed": true,
+  "attempt_passed": false,
+  "scope": "Bootstrap checked the explicitly named login CLI on the compute image and refused to continue. No SDK call, launcher, worker, native query, CPU/7-library witness or PDE execution.",
+  "intended_sdk_source_commit": "cfd8b7b1ad3d393d47fdd8d8370ccca97147c8fb",
+  "native": {
+    "jobId": "2186237",
+    "state": "FAILED",
+    "exitCode": 10001,
+    "jobExitCode": 1,
+    "startTime": "2026-11-19T23:20:03Z",
+    "endTime": "2026-11-19T23:20:16Z",
+    "exclusive": true,
+    "jobWallClockLimit": 360,
+    "resGroups": [
+      {
+        "taskGroupName": "rg0",
+        "minReplica": 4,
+        "replica": 4,
+        "nnodes": "1",
+        "ntasksPerNode": 4,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=1]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 1024,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 1,
+          "mem": 1024,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn12060",
+            "resIndex": "0/4",
+            "userCpuTime": 0,
+            "systemCpuTime": 0,
+            "memswMax": 6,
+            "memMax": 6,
+            "memAvg": 0,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 0,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 10,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 2,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 84,
+            "cpuUtilRecent": 0,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-3",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ]
+  },
+  "bootstrap_actual": {
+    "host": "cn12060",
+    "job_id": "2186237",
+    "PATH": "/opt/batch/cli/bin:/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/bin:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hucx/bin:/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/xucg/bin:/work_ssd/software/HPCKit/25.2.1/compiler/gcc/bin:/opt/batch/agent/tools:/usr/share/Modules/bin:/opt/batch/cli/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/home/share/software/donau/donautoolkit/cli/tools:/opt/batch/agent/tools",
+    "which_djob": null,
+    "CLI_environment": {
+      "CCSCHEDULER_CLI_HOME": "/opt/batch/cli",
+      "CCS_CLI_HOME": "/opt/batch/cli",
+      "DONAU_CLI_SHELL": "/bin/bash",
+      "DONAU_UI_VERSION": "2"
+    },
+    "CLI_file": {
+      "path": "/opt/batch/cli/bin/djob",
+      "exists": false,
+      "bytes": null,
+      "sha256": null
+    }
+  },
+  "classification": "native_cli_not_installed_on_compute_image",
+  "path_only_hypothesis_refuted": true,
+  "probe_output_exists": false,
+  "sdk_calls": 0,
+  "launcher_count": 0,
+  "worker_count": 0,
+  "pde_count": 0,
+  "hardware_observed": false,
+  "cpu_class_status": "not_observed",
+  "kernel_cpuset_status": "not_observed",
+  "library_witness_count": 0,
+  "hardware_qualification_passed": false,
+  "no_cli_or_configuration_copied": true,
+  "no_source_or_system_modification": true,
+  "notes": [
+    "The public UI environment key captured here is DONAU_UI_VERSION=2, not UI_VERSION.",
+    "The checked absolute file /opt/batch/cli/bin/djob is absent despite the explicit PATH prefix. This is a compute-image installation difference, not a mere search-path issue.",
+    "The outer terminal is retained as FAILED; it cannot be promoted into an in-probe successful native observation.",
+    "No numerical, CPU heterogeneity, transport payload or library mismatch conclusion follows."
+  ],
+  "raw_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-003/bootstrap-cli-observation.json",
+      "relative_path": "runs/ddconf/controls/runtime-hardware-p4-003/bootstrap-cli-observation.json",
+      "bytes": 885,
+      "sha256": "6e6c578f5ab22b2f74a36fdcc18a6ef539f5ab234482ce9de3de07238e6b3b8c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-003/root-observation-001/native.stdout",
+      "relative_path": "runs/ddconf/controls/runtime-hardware-p4-003/root-observation-001/native.stdout",
+      "bytes": 4223,
+      "sha256": "bd485fa04597c0d1225ac4191526685387bcc9be62cffcabc5fefc0d2ec6ea7b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-003/root-observation-001/native.stderr",
+      "relative_path": "runs/ddconf/controls/runtime-hardware-p4-003/root-observation-001/native.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

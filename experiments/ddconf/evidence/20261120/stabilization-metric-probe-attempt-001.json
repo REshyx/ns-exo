@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabilization_metric_probe_attempt",
+  "attempt": 1,
+  "passed": false,
+  "scope": "actual small PETSc metric helper gate; no nine-production-callback, BC, PDE, TS or large-success claim",
+  "source": {
+    "commit": "42255911ea697fd4618ba7b76c8c456643500c42",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "numerical_source_sha256": "e7c5123d95cb0d1276f502027f0fd82045e17fe6a4ab18e5170408a79b129bd6",
+  "application_binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/ns_fem",
+    "bytes": 577808,
+    "sha256": "06646a6997c62610b7c94f2a03acb239252782e13d41e600f06668e2977c72fd"
+  },
+  "probe_binaries": {
+    "new": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+      "bytes": 578024,
+      "sha256": "757658972f1dcb2a47c8a74b3c95b715fd3a792a97df3e8155e0d4b196fc9e30"
+    },
+    "legacy": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-legacy",
+      "bytes": 578576,
+      "sha256": "bca26accd5559e0cd649b310a4db33cb82d00a51833fbf714adfeb60971fe2cc"
+    }
+  },
+  "build_receipt": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\build\\metric-probes-001\\build.json",
+    "bytes": 23438,
+    "sha256": "2feca51d589a17cae02e8b52c8cc49f32b668ad8aa3d84d7f138dbcec62ae68b"
+  },
+  "new_fem_accepted": false,
+  "main": {
+    "job_id": "2185461",
+    "native": {
+      "state": "FAILED",
+      "startTime": "2026-11-19T20:53:27Z",
+      "endTime": "2026-11-19T20:56:21Z",
+      "taskExecNodes": "cn12055",
+      "exitCode": 10001,
+      "jobExitCode": 1,
+      "exitMessage": "Job command execution failed, errCode: 1",
+      "currentOperation": "EMPTY"
+    },
+    "native_raw": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\native-main-001\\terminal-djob-001.json",
+      "bytes": 4228,
+      "sha256": "ecc7a5c695900d7c9c8014e0236e6be81b9654296b9f25dc6fd0bcd1547eb2ca"
+    },
+    "gate": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\result.json",
+      "bytes": 63788,
+      "sha256": "decb744caf0ccc6ecdb66934eee01814c77473870b6d8e90c0f96de04ff33f3d"
+    },
+    "original_gate_passed": false,
+    "rows": [
+      {
+        "id": "positive-p1",
+        "scope": "positive",
+        "passed": true,
+        "exit_code": 0,
+        "error": null,
+        "errors": [],
+        "runtime": {
+          "status": "known",
+          "process_manager": "drun-pmix",
+          "actual_ranks": 1,
+          "actual_hosts_count": 1,
+          "ranks_per_host_shape": [
+            1
+          ],
+          "fingerprint_sha256": "e44982fcffecc5170919b7cfe9f20cab09e735ff1770d1c07afe9f517c39f24a",
+          "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063",
+          "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity"
+        },
+        "metric_callback_records": [
+          {
+            "phase": "pair-forward",
+            "legacy": "0",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "other-DM-reverse-copy-disc",
+            "legacy": "0",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "other-DM-no-boundary-copy",
+            "legacy": "0",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "first-DM-after-other-destroy",
+            "legacy": "0",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "cube-overlap",
+            "legacy": "0",
+            "ranks": "1",
+            "owned_cells": "6",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "84",
+            "max_error": "0",
+            "seen": "14,14,14,14,14,14"
+          },
+          {
+            "phase": "stretched-cube-overlap-reverse",
+            "legacy": "0",
+            "ranks": "1",
+            "owned_cells": "6",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "84",
+            "max_error": "0",
+            "seen": "14,14,14,14,14,14"
+          }
+        ],
+        "wall_seconds": 12.844604865880683,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 27,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p1\\result.json",
+          "bytes": 8061,
+          "sha256": "16ed8e4938df2aaa17bcc9dd4109cb05953177a31f406a51b78b69aa1f0dd024"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p1\\solve.log",
+          "bytes": 4612,
+          "sha256": "2401bcc1143bf3787787f17ee262582a4a79bf38a83d97ac99651d0f0a9e8fe1"
+        },
+        "raw_launch": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p1\\launch\\launch-evidence.json",
+          "bytes": 25387,
+          "sha256": "261decf3ed0caef0ba17d472d557b777af46998bcef4a7d8bf7b9f1d95fb3fbc"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.06083953310735524
+        }
+      },
+      {
+        "id": "positive-p2",
+        "scope": "positive",
+        "passed": true,
+        "exit_code": 0,
+        "error": null,
+        "errors": [],
+        "runtime": {
+          "status": "known",
+          "process_manager": "drun-pmix",
+          "actual_ranks": 2,
+          "actual_hosts_count": 1,
+          "ranks_per_host_shape": [
+            2
+          ],
+          "fingerprint_sha256": "25df36e63d98ae04636ea5695e0e0b6a9b341ee91804504438b806edef6bfd9b",
+          "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063",
+          "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity"
+        },
+        "metric_callback_records": [
+          {
+            "phase": "pair-forward",
+            "legacy": "0",
+            "ranks": "2",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "other-DM-reverse-copy-disc",
+            "legacy": "0",
+            "ranks": "2",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "other-DM-no-boundary-copy",
+            "legacy": "0",
+            "ranks": "2",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "first-DM-after-other-destroy",
+            "legacy": "0",
+            "ranks": "2",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "0",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "cube-overlap",
+            "legacy": "0",
+            "ranks": "2",
+            "owned_cells": "6",
+            "ghost_cells": "6",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "168",
+            "max_error": "0",
+            "seen": "28,28,28,28,28,28"
+          },
+          {
+            "phase": "stretched-cube-overlap-reverse",
+            "legacy": "0",
+            "ranks": "2",
+            "owned_cells": "6",
+            "ghost_cells": "6",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "168",
+            "max_error": "0",
+            "seen": "28,28,28,28,28,28"
+          }
+        ],
+        "wall_seconds": 9.269167333142832,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 24,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p2\\result.json",
+          "bytes": 7555,
+          "sha256": "4966e73244d78ee9207a8158bd112fe3975c502ff6c8b8efda49f8b8f1073b12"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p2\\solve.log",
+          "bytes": 4661,
+          "sha256": "d8d696e1e727e2ae2c479c490ac65e8f172d6b8eecd03e5516846fa2e85a679f"
+        },
+        "raw_launch": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p2\\launch\\launch-evidence.json",
+          "bytes": 33617,
+          "sha256": "023d2f3b17d81a6a3b1fc1ff6871dbf3940fe8eabda2b412f258f27743da2dd6"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.052888158010318875
+        }
+      },
+      {
+        "id": "positive-p4",
+        "scope": "positive",
+        "passed": false,
+        "exit_code": -15,
+        "error": "child_deadline",
+        "errors": [
+          "actual rank/binary/runtime/library evidence differs",
+          "child_deadline",
+          "missing complete actual metric callback phases",
+          "positive probe did not finish normally"
+        ],
+        "runtime": {
+          "status": "unknown",
+          "reason": "incomplete actual PM/rank records"
+        },
+        "metric_callback_records": [],
+        "wall_seconds": 95.30550648598,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 31,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p4\\result.json",
+          "bytes": 7426,
+          "sha256": "d2a20610bb25d68aaa462fefd182cb874983bf7600386f5db1a93c5286907f1e"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p4\\solve.log",
+          "bytes": 12494,
+          "sha256": "539238066a002d793e526696ab871458bf838720eca30b13308a169823e5c384"
+        },
+        "raw_launch": null,
+        "actual_libpetsc": null
+      },
+      {
+        "id": "legacy-equal-volume",
+        "scope": "legacy_counterexample",
+        "passed": true,
+        "exit_code": 255,
+        "error": null,
+        "errors": [],
+        "runtime": {
+          "status": "known",
+          "process_manager": "drun-pmix",
+          "actual_ranks": 1,
+          "actual_hosts_count": 1,
+          "ranks_per_host_shape": [
+            1
+          ],
+          "fingerprint_sha256": "e44982fcffecc5170919b7cfe9f20cab09e735ff1770d1c07afe9f517c39f24a",
+          "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063",
+          "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity"
+        },
+        "metric_callback_records": [
+          {
+            "phase": "pair-forward",
+            "legacy": "1",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "6",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "other-DM-reverse-copy-disc",
+            "legacy": "1",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "6",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "other-DM-no-boundary-copy",
+            "legacy": "1",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "6",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "first-DM-after-other-destroy",
+            "legacy": "1",
+            "ranks": "1",
+            "owned_cells": "2",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "28",
+            "max_error": "6",
+            "seen": "14,14,0,0,0,0"
+          },
+          {
+            "phase": "cube-overlap",
+            "legacy": "1",
+            "ranks": "1",
+            "owned_cells": "6",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "84",
+            "max_error": "2",
+            "seen": "14,14,14,14,14,14"
+          },
+          {
+            "phase": "stretched-cube-overlap-reverse",
+            "legacy": "1",
+            "ranks": "1",
+            "owned_cells": "6",
+            "ghost_cells": "0",
+            "empty_ranks": "0",
+            "primary_dofs": "24",
+            "callbacks": "84",
+            "max_error": "6",
+            "seen": "14,14,14,14,14,14"
+          }
+        ],
+        "wall_seconds": 9.594403241062537,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 31,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\legacy-equal-volume\\result.json",
+          "bytes": 8778,
+          "sha256": "9eac4b6471f1da120ce018ba4e74e0e8a556b79d75c7f3c51f150bca2276d1d5"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\legacy-equal-volume\\solve.log",
+          "bytes": 4596,
+          "sha256": "5481080fe2367b7652d1bc517d03c4df3dff0497a7309615e9e52409e41d2999"
+        },
+        "raw_launch": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\legacy-equal-volume\\launch\\launch-evidence.json",
+          "bytes": 25162,
+          "sha256": "0e23b8ed4b56364ac8dcc0ca0de202d7fe9b638e4914c3cc56553cd67dda3e63"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.05296415486373007
+        }
+      },
+      {
+        "id": "existing-aux",
+        "scope": "api_existing",
+        "passed": true,
+        "exit_code": 255,
+        "error": null,
+        "errors": [],
+        "runtime": {
+          "status": "known",
+          "process_manager": "drun-pmix",
+          "actual_ranks": 1,
+          "actual_hosts_count": 1,
+          "ranks_per_host_shape": [
+            1
+          ],
+          "fingerprint_sha256": "e44982fcffecc5170919b7cfe9f20cab09e735ff1770d1c07afe9f517c39f24a",
+          "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063",
+          "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity"
+        },
+        "metric_callback_records": [],
+        "wall_seconds": 9.738984944997355,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 30,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\existing-aux\\result.json",
+          "bytes": 6919,
+          "sha256": "c94e82f8d72f7c7107aa61d635d3ee52ac148a7839b28be96a9cc34a1bfe1d00"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\existing-aux\\solve.log",
+          "bytes": 7046,
+          "sha256": "e54617441356c4328e30fa176c942709f8b411aabe696246b5a4e6824985a137"
+        },
+        "raw_launch": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\existing-aux\\launch\\launch-evidence.json",
+          "bytes": 25430,
+          "sha256": "78e458de09bbdc9cd92c1bce92d62542c7dfd0df55581758dcfd3739c460955c"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.05245420499704778
+        }
+      },
+      {
+        "id": "replaced-aux",
+        "scope": "api_replaced",
+        "passed": true,
+        "exit_code": 255,
+        "error": null,
+        "errors": [],
+        "runtime": {
+          "status": "known",
+          "process_manager": "drun-pmix",
+          "actual_ranks": 1,
+          "actual_hosts_count": 1,
+          "ranks_per_host_shape": [
+            1
+          ],
+          "fingerprint_sha256": "e44982fcffecc5170919b7cfe9f20cab09e735ff1770d1c07afe9f517c39f24a",
+          "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063",
+          "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity"
+        },
+        "metric_callback_records": [],
+        "wall_seconds": 10.922736342996359,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 30,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\replaced-aux\\result.json",
+          "bytes": 6919,
+          "sha256": "b5119aced3f1322dc0b1d8e1eed609c4860895e80227a373d5795e55fc53e998"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\replaced-aux\\solve.log",
+          "bytes": 7119,
+          "sha256": "91c5958b5b7a28ea24db91e610099a214b1ebdc388de0002785685f5a5664af7"
+        },
+        "raw_launch": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\replaced-aux\\launch\\launch-evidence.json",
+          "bytes": 24930,
+          "sha256": "666214dfd8bdf643c60e9c7cdf9c6385e0be9db3bdb082a3e062357932ca7048"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.057023108936846256
+        }
+      },
+      {
+        "id": "unsupported-degree",
+        "scope": "api_degree",
+        "passed": true,
+        "exit_code": 255,
+        "error": null,
+        "errors": [],
+        "runtime": {
+          "status": "known",
+          "process_manager": "drun-pmix",
+          "actual_ranks": 1,
+          "actual_hosts_count": 1,
+          "ranks_per_host_shape": [
+            1
+          ],
+          "fingerprint_sha256": "e44982fcffecc5170919b7cfe9f20cab09e735ff1770d1c07afe9f517c39f24a",
+          "transport_sha256": "260d17ec1bafc9ce1b83654f8685905c232cd45515e6c37a6c3a381b4ddc8063",
+          "scope": "wrapper process environment and layout shape, not UCX final wire selection or hardware identity"
+        },
+        "metric_callback_records": [],
+        "wall_seconds": 10.58890205109492,
+        "process_cleanup": {
+          "passed": true,
+          "known_process_count": 37,
+          "remaining_running": [],
+          "tracking_errors": [],
+          "full_detail": "retained in the original per-child result and immutable archive"
+        },
+        "result": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\unsupported-degree\\result.json",
+          "bytes": 8121,
+          "sha256": "00d376f07c2f54b58aa1192b5a00525c2189cc174e8d8d9549f600c227296875"
+        },
+        "raw_log": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\unsupported-degree\\solve.log",
+          "bytes": 7131,
+          "sha256": "ce8db876dbdc916d4fe01b323a952fecfa3639dcfb3d3d2c1e08294a97e8da3f"
+        },
+        "raw_launch": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-main-001\\unsupported-degree\\launch\\launch-evidence.json",
+          "bytes": 25438,
+          "sha256": "1315935d64908d00a904f9a48bfa182cad3a7508c4490be087443058b4a3e2af"
+        },
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.05269485991448164
+        }
+      }
+    ],
+    "blocking_row": "positive-p4",
+    "classification": "unexpected_coordinate_field_collective_error_then_child_deadline",
+    "source_diagnosis": "Empty cell ranks exit plexfem.c5297 before lazy DMGetCoordinateField at5333; nonempty ranks enter DMFieldCreateDSWithDG1189 collective before empty ranks enter probe reduction. Preserve failure; do not relabel as an analytic G error or network timeout.",
+    "owned_local_process_cleanup_all_rows_passed": true,
+    "remote_rank_exit_scope": "native terminal/EMPTY operation and launcher/scheduler cleanup; no independent post-allocation per-node PID scan"
+  },
+  "fatal_expected_failure": {
+    "job_id": "2185462",
+    "native": {
+      "state": "FAILED",
+      "startTime": "2026-11-19T20:53:27Z",
+      "endTime": "2026-11-19T20:53:57Z",
+      "taskExecNodes": "cn12172",
+      "exitCode": 10001,
+      "jobExitCode": 1,
+      "exitMessage": "Job command execution failed, errCode: task crashed unexpectedly",
+      "currentOperation": "EMPTY"
+    },
+    "native_raw": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\native-fatal-001\\terminal-djob-001.json",
+      "bytes": 4241,
+      "sha256": "41c80ef29a267846d548b2c85beb11dcb6d1ad57a42c3d69326246b3104cefc2"
+    },
+    "exact_callback_error_observed": true,
+    "MPI_ABORT_observed": true,
+    "raw_log": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-fatal-001\\missing-aux-fatal\\solve.log",
+      "bytes": 7598,
+      "sha256": "394d49c1c3c2983d4692d2df654afc2e4b7b199b3aa8836d5c0c51224d77ef65"
+    },
+    "rank_placement": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\project\\runs\\ddconf-stab-metric-probe\\metric-fatal-001\\missing-aux-fatal\\launch\\rank-placement\\rank-000000.json",
+      "bytes": 3234,
+      "sha256": "711ae6b995015014488e6a689caf1af91095e854b709620dab3a7a3276f6d784"
+    },
+    "rank": 0,
+    "host": "cn12172",
+    "cpus": [
+      0
+    ],
+    "transport_environment": {
+      "recorded_keys": [
+        "OMPI_MCA_btl",
+        "OMPI_MCA_coll",
+        "OMPI_MCA_coll_hcoll_enable",
+        "OMPI_MCA_coll_ucc_enable",
+        "OMPI_MCA_coll_ucg_enable",
+        "OMPI_MCA_pml",
+        "UCX_IB_ADDR_TYPE",
+        "UCX_IB_GID_INDEX",
+        "UCX_MAX_RNDV_RAILS",
+        "UCX_MEMTYPE_CACHE",
+        "UCX_NET_DEVICES",
+        "UCX_RNDV_THRESH",
+        "UCX_SELF_DEVICES",
+        "UCX_SHM_DEVICES",
+        "UCX_TLS",
+        "UCX_UNIFIED_MODE"
+      ],
+      "schema_version": 1,
+      "stage": "after_launcher_before_exec",
+      "values": {
+        "OMPI_MCA_btl": null,
+        "OMPI_MCA_coll": null,
+        "OMPI_MCA_coll_hcoll_enable": null,
+        "OMPI_MCA_coll_ucc_enable": null,
+        "OMPI_MCA_coll_ucg_enable": null,
+        "OMPI_MCA_pml": null,
+        "UCX_IB_ADDR_TYPE": null,
+        "UCX_IB_GID_INDEX": null,
+        "UCX_MAX_RNDV_RAILS": null,
+        "UCX_MEMTYPE_CACHE": null,
+        "UCX_NET_DEVICES": null,
+        "UCX_RNDV_THRESH": null,
+        "UCX_SELF_DEVICES": null,
+        "UCX_SHM_DEVICES": null,
+        "UCX_TLS": "tcp,sm,self",
+        "UCX_UNIFIED_MODE": null
+      }
+    },
+    "final_launcher_receipt_present": false,
+    "final_controller_receipt_present": false,
+    "actual_loader_capture": "unavailable_after_abort; build/prelaunch ldd identity retained separately, never forged as final runtime observation",
+    "scope": "expected missing-aux failure only, not a PDE or positive metric gate result"
+  },
+  "archive": {
+    "root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462",
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\hash-index.json",
+      "bytes": 63898,
+      "sha256": "f25805fbba93f1786eb634cc6519a0f308e3fe25dd855338d3aa84ff0ee76b4b"
+    },
+    "files": 125,
+    "payload_bytes": 3161661,
+    "tar": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\raw-002.tar.gz",
+      "bytes": 1008970,
+      "sha256": "b7dfef8cf61c225dfd27db53fc84f083fd481a9587485f30dad7d35cdee3cd07"
+    },
+    "initial_local_transfer_failure_empty_tar_preserved": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185461-2185462\\raw.tar.gz"
+  },
+  "limitations": [
+    "P1/P2 helper callback observations passed; P4 helper gate did not pass.",
+    "Analytic negative and API refusals are unit scope, not nonlinear/linear solver convergence.",
+    "The old 422 source/compiled SDK and every raw receipt remain unchanged; follow-up setup fix requires a fresh source/build/gate."
+  ]
+}

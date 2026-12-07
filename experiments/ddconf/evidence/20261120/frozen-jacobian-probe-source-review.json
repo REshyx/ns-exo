@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_frozen_jacobian_probe_source_review",
+  "scope": "Exact APP4c FEM source and currently configured matching PETSc candidate source only; no immutable full historical PETSc build inventory or actual random-object introspection is claimed. No MPI or scheduler query.",
+  "files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 238205,
+      "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+      "archive_member": "app-fem.cxx"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/sys/classes/random/interface/randomc.c",
+      "bytes": 14114,
+      "sha256": "46fa6a8b90e42033a93221e9396f4d3d70c326e5d1075a123fbc52ee61b168a0",
+      "archive_member": "petsc-randomc.c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/sys/classes/random/interface/randreg.c",
+      "bytes": 4996,
+      "sha256": "16daa4c9e183b9a12876b71422ec0946d786b41c35cfc347c8e2f741a84b725c",
+      "archive_member": "petsc-randreg.c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/sys/classes/random/impls/rander48/rander48.c",
+      "bytes": 5160,
+      "sha256": "a9e2afb36e0e84dce44ba32342a84ee5a4aee2d360eabd3c1e43e180298d42ce",
+      "archive_member": "petsc-rander48.c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/vec/interface/vector.c",
+      "bytes": 91319,
+      "sha256": "d0fce78ed798e0507503dcd5b4a39e56879423427664e239feb3817a1473eda7",
+      "archive_member": "petsc-vector.c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/vec/impls/mpi/pbvec.c",
+      "bytes": 44040,
+      "sha256": "5b7587850b06ea2c71810d48012dcd791712a2262a3212e4983702d499309442",
+      "archive_member": "petsc-pbvec.c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/vec/impls/seq/bvec2.c",
+      "bytes": 35120,
+      "sha256": "e13a0daa22d9daae770a1b89f096e2b28089afe380efe4c68f72367ce28e82b4",
+      "archive_member": "petsc-bvec2.c"
+    }
+  ],
+  "source_findings": [
+    {
+      "source": "app-fem.cxx",
+      "lines": [
+        4578,
+        4614
+      ],
+      "finding": "Explicit PetscRandom context, no seed/options/coordinate projection or normalization; reported scalar is Euclidean norm of J times that random vector."
+    },
+    {
+      "source": "petsc-randomc.c",
+      "lines": [
+        406,
+        424
+      ],
+      "finding": "Candidate PetscRandomCreate defaults to rank-dependent seed 0x12345678+76543*rank and rander48."
+    },
+    {
+      "source": "petsc-vector.c",
+      "lines": [
+        1398,
+        1422
+      ],
+      "finding": "Supplied nonnull context bypasses the internal create/SetFromOptions branch."
+    },
+    {
+      "source": "petsc-pbvec.c",
+      "lines": [
+        480,
+        484
+      ],
+      "finding": "Candidate MPI vector setrandom dispatches to VecSetRandom_Seq."
+    },
+    {
+      "source": "petsc-bvec2.c",
+      "lines": [
+        111,
+        118
+      ],
+      "finding": "Random values are written in local vector storage order using local length."
+    }
+  ],
+  "crossP_equality_requirement": false,
+  "norm_difference_proves_different_J": false,
+  "norm_equality_proves_same_J": false,
+  "rhs_norm_equality_proves_same_rhs_or_J": false,
+  "actual_random_object_type_or_seed_observed": false,
+  "reported_example": {
+    "origin": "ROOT message, not independently fetched solver logs in this source-only task",
+    "P128_RAS_probe_norm": 11.85554114287499,
+    "P256_RAS_probe_norm": 11.855368265105138,
+    "rhs_norm_approx": 0.405884835259,
+    "raw_log_fingerprints_bound_here": false
+  },
+  "design_only": {
+    "coordinate_modes": 6,
+    "new_mode_definition_frozen": false,
+    "CPP_implemented": false,
+    "actual_MatMult_executed": false,
+    "matrix_equivalence_proof": false,
+    "large_vector_or_matrix_exports_requested": false
+  },
+  "archive": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/physical-jacobian-probe-source-review-001/raw.tar.gz",
+    "bytes": 93886,
+    "sha256": "ff78f1503a5680cb4b6fe14c0235b19a2c98a41994d4a28e11966bfe8ebee2d1"
+  },
+  "archive_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/physical-jacobian-probe-source-review-001/index.json",
+    "bytes": 2639,
+    "sha256": "2e414a8e7ac668676770b92a971df7a772bb8ffe4ed42010a143b1114e21906f"
+  },
+  "raw_files_SHA_rechecked": 7,
+  "new_MPI": 0,
+  "new_native_queries": 0
+}

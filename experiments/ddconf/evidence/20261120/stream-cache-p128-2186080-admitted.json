@@ -1,0 +1,749 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_P128_cache_admission_audit",
+  "observed_utc": "2026-11-20T00:07:15.318341+00:00",
+  "audit_utc": "2026-11-20T00:09:17.773298+00:00",
+  "job_id": "2186080",
+  "passed": true,
+  "scope": "P128 exhaustive physical input equivalence only",
+  "fourfold_closure": {
+    "native_SUCCEEDED_0_0": true,
+    "module_result_passed": true,
+    "bootstrap_result_passed": true,
+    "strict_P128_admission_passed": true
+  },
+  "source_guard": {
+    "application": {
+      "application_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+      "git": {
+        "commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "scope": "Frozen application identity guard only; no FEM or numerical-source execution."
+    },
+    "controller_git": {
+      "commit": "d4f65063c4e53b08d65b252d7a35453183e66a91",
+      "branch": "codex/ddconf-stream-reader-resume",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "independent_git_after": {
+      "application": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+        "head": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+        "status_porcelain": ""
+      },
+      "controller": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-resume-d4f6506-20261120/ns-exo",
+        "head": "d4f65063c4e53b08d65b252d7a35453183e66a91",
+        "status_porcelain": ""
+      }
+    },
+    "application_source_unchanged": true,
+    "validator_unchanged": true,
+    "cache_producer_unchanged": true,
+    "large_source_and_cache_hashes_unchanged": true,
+    "small_metadata_proofs_unchanged": true
+  },
+  "native": {
+    "jobId": "2186080",
+    "jobName": "stream-resort-p128-buffered-001",
+    "user": "nsls_chenrl",
+    "state": "SUCCEEDED",
+    "currentOperation": "EMPTY",
+    "startTime": "2026-11-19T22:44:17Z",
+    "endTime": "2026-11-20T00:05:59Z",
+    "jobExitCode": 0,
+    "exitCode": 0,
+    "exitMessage": "Job execution succeeded",
+    "jobWallClockLimit": 7800,
+    "taskExecNodes": "cn12091",
+    "taskExecNodesCount": 1,
+    "exclusive": true,
+    "resGroups": [
+      {
+        "taskGroupName": "rg0",
+        "minReplica": 1,
+        "replica": 1,
+        "nnodes": "1",
+        "ntasksPerNode": 1,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=16]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 65536,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 16,
+          "mem": 65536,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn12091",
+            "resIndex": "0/1",
+            "userCpuTime": 2957,
+            "systemCpuTime": 1321,
+            "memswMax": 201142,
+            "memMax": 201142,
+            "memAvg": 82882,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 99247,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 10,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 4891,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 87,
+            "cpuUtilRecent": 78,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-15",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ],
+    "totalResUsage": {
+      "userCpuTimeTotal": 2957,
+      "systemCpuTimeTotal": 1321,
+      "memswMaxTotal": 196061,
+      "memMaxTotal": 196061,
+      "wallclockDurationTotal": 4891,
+      "sstoppedTimeTotal": 0,
+      "preHookRunTime": 0,
+      "postHookRunTime": 0,
+      "hostPreHookRunTime": 10,
+      "hostPostHookRunTime": 0,
+      "coreHours": 2973728
+    }
+  },
+  "native_accounting_scope": "totalResUsage and node memory statistics are raw scheduler accounting, including cache effects; not per-process RSS or a PDE memory admission.",
+  "serial_resources": {
+    "passed": true,
+    "scheduler_job_id": "2186080",
+    "host": "cn12091",
+    "parent_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "requested_memory_bytes": 68719476736,
+    "memory_snapshot": {
+      "MemTotal": 606664720384,
+      "MemAvailable": 555913904128
+    },
+    "filesystem_available_bytes": 325571358621696,
+    "personal_quota_status": "unknown",
+    "cgroup_memory_limit_status": "unknown",
+    "aggregate_budget_bytes": 1099511627776,
+    "aggregate_before": {
+      "bytes": 413494005296,
+      "files": 2151
+    }
+  },
+  "budgets": {
+    "scheduler_seconds": 7800,
+    "controller_seconds": 7200,
+    "sort_seconds": 4500,
+    "comparison_seconds": 1800,
+    "admission_seconds": 120,
+    "finite_caps_not_completion_predictions": true
+  },
+  "new_MPI_launches": 0,
+  "new_source_DMPlex_loads": 0,
+  "new_cache_MPI_reads": 0,
+  "reused_reader": {
+    "stream": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/stream.json",
+      "bytes": 209018,
+      "sha256": "a9ed4ea43ae64befe4407dc1499b52f6b506c5b2eac17101e88fce07ba65ff0b"
+    },
+    "outer_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-execution.json",
+      "bytes": 4511,
+      "sha256": "baebeb89760474bcd972e4c12dc87879c88d084194117bf4ee5a6ba46ea5ff36"
+    },
+    "execution_kind": "completed-allocation-reader-stage",
+    "launch": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/launch/launch-evidence.json",
+      "bytes": 880536,
+      "sha256": "64fc904707b18ce259c9d2c5d8add948883420f8e0245e1017ab27e9ce12c8da"
+    },
+    "actual_ranks": 128,
+    "actual_hosts": [
+      "cn12060"
+    ],
+    "producer": {
+      "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+      "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+      "sha256_backend": "openssl-evp",
+      "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+      "actual_libcrypto": {
+        "exists": true,
+        "path": "/usr/lib64/libcrypto.so.1.1",
+        "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+        "bytes": 2832848,
+        "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+        "source": "dladdr",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+      },
+      "actual_libpetsc": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.1034334609284997
+      },
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+        "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c",
+        "bytes": 24259
+      }
+    },
+    "records": {
+      "E": 168359060,
+      "I": 150255840,
+      "L": 381752560
+    },
+    "owned_tets_checked": 37563960,
+    "new_MPI_launches": 0
+  },
+  "closed_reader_wall_seconds": 763.5437602479942,
+  "reused_reader_attempt_overall_status": "2185618 remains failed at its original sort deadline; only its completed reader stage is reused.",
+  "source_exodus": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "cache": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "bytes": 5650099066
+  },
+  "prepared": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prepared.json",
+    "bytes": 22223,
+    "sha256": "77e04a4f59cb6a885b91aac09c7d3ac2957241567e2b144eae17d30be0f66672"
+  },
+  "current_validator_small_gate": {
+    "gate": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/stream-y30-buffered-p4-pilot-006/backend-gate.json",
+      "bytes": 19831,
+      "sha256": "fba3eff5b6c40b7f32126af18036e59c8bffe7ebbf852e8d57c03045aea15245"
+    },
+    "validator_identity": {
+      "source_commit": "ac46f9d5b678bb1098dd32e017b6700344cc7fd7",
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool",
+        "bytes": 246416,
+        "sha256": "895c373836f0e0049a374b6ccfa06e7c3d8e32af8b5d6164435f9302f30a665f"
+      },
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/build.json",
+        "bytes": 15721,
+        "sha256": "2bccd01b4d1ccf5d21354c499d238312e96baacd1e0bc4f2c6339434df420ec1"
+      },
+      "actual_libnetcdf": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+        "bytes": 1564448,
+        "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6",
+        "source": "ldd"
+      },
+      "crypto": {
+        "sha256_backend": "openssl-evp",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+        "actual_libcrypto": {
+          "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+          "bytes": 2832848,
+          "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+          "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+        }
+      }
+    },
+    "small_sorted_controls": 5,
+    "negative_controls": [
+      "bad-facet",
+      "changed-coordinate",
+      "ghost-duplicate",
+      "missing-label",
+      "wrong-filehash"
+    ],
+    "scope": "Current utility small correctness gate only; no large admission."
+  },
+  "current_validator": {
+    "source_commit": "ac46f9d5b678bb1098dd32e017b6700344cc7fd7",
+    "binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool",
+      "bytes": 246416,
+      "sha256": "895c373836f0e0049a374b6ccfa06e7c3d8e32af8b5d6164435f9302f30a665f"
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/build.json",
+      "bytes": 15721,
+      "sha256": "2bccd01b4d1ccf5d21354c499d238312e96baacd1e0bc4f2c6339434df420ec1"
+    },
+    "dependencies": {
+      "ldd": {
+        "argv": [
+          "ldd",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool"
+        ],
+        "returncode": 0,
+        "output": "\tlinux-vdso.so.1 (0x000040003498f000)\n\tlibnetcdf.so.19 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19 (0x00004000349b0000)\n\tlibcrypto.so.1.1 => /usr/lib64/libcrypto.so.1.1 (0x0000400034bc0000)\n\tlibstdc++.so.6 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6 (0x0000400034e90000)\n\tlibm.so.6 => /usr/lib64/libm.so.6 (0x00004000350d0000)\n\tlibgcc_s.so.1 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1 (0x0000400035180000)\n\tlibc.so.6 => /usr/lib64/libc.so.6 (0x00004000351c0000)\n\tlibbz2.so.1 => /usr/lib64/libbz2.so.1 (0x0000400035380000)\n\tlibzstd.so.1 => /usr/lib64/libzstd.so.1 (0x00004000353b0000)\n\tlibpnetcdf.so.7 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7 (0x00004000354c0000)\n\tlibhdf5_hl.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310 (0x0000400035c90000)\n\tlibhdf5.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310 (0x0000400035cd0000)\n\tlibmpi_usempif08.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40 (0x0000400036270000)\n\tlibmpi_usempi_ignore_tkr.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40 (0x00004000362e0000)\n\tlibmpi_mpifh.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40 (0x0000400036310000)\n\tlibmpi.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40 (0x0000400036390000)\n\tlibgfortran.so.5 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5 (0x00004000364e0000)\n\tlibz.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1 (0x0000400036670000)\n\t/lib/ld-linux-aarch64.so.1 (0x0000400034965000)\n\tlibopen-rte.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40 (0x00004000366b0000)\n\tlibopen-pal.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40 (0x0000400036780000)\n"
+      },
+      "actual_libnetcdf": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+        "bytes": 1564448,
+        "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6",
+        "source": "ldd"
+      },
+      "no_petsc_linked": true
+    },
+    "build_source_clean": true,
+    "sha256_backend": "openssl-evp",
+    "crypto": {
+      "sha256_backend": "openssl-evp",
+      "actual_libcrypto": {
+        "exists": true,
+        "path": "/usr/lib64/libcrypto.so.1.1",
+        "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+        "bytes": 2832848,
+        "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+        "source": "ldd",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+      },
+      "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+      "ldd": {
+        "argv": [
+          "ldd",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool"
+        ],
+        "returncode": 0,
+        "stdout": "\tlinux-vdso.so.1 (0x000040001d158000)\n\tlibnetcdf.so.19 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19 (0x000040001d170000)\n\tlibcrypto.so.1.1 => /usr/lib64/libcrypto.so.1.1 (0x000040001d390000)\n\tlibstdc++.so.6 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6 (0x000040001d660000)\n\tlibm.so.6 => /usr/lib64/libm.so.6 (0x000040001d890000)\n\tlibgcc_s.so.1 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1 (0x000040001d940000)\n\tlibc.so.6 => /usr/lib64/libc.so.6 (0x000040001d990000)\n\tlibbz2.so.1 => /usr/lib64/libbz2.so.1 (0x000040001db40000)\n\tlibzstd.so.1 => /usr/lib64/libzstd.so.1 (0x000040001db80000)\n\tlibpnetcdf.so.7 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7 (0x000040001dc90000)\n\tlibhdf5_hl.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310 (0x000040001e450000)\n\tlibhdf5.so.310 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310 (0x000040001e490000)\n\tlibmpi_usempif08.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40 (0x000040001ea40000)\n\tlibmpi_usempi_ignore_tkr.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40 (0x000040001eaa0000)\n\tlibmpi_mpifh.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40 (0x000040001ead0000)\n\tlibmpi.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40 (0x000040001eb50000)\n\tlibgfortran.so.5 => /work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5 (0x000040001eca0000)\n\tlibz.so.1 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1 (0x000040001ee30000)\n\t/lib/ld-linux-aarch64.so.1 (0x000040001d12e000)\n\tlibopen-rte.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40 (0x000040001ee70000)\n\tlibopen-pal.so.40 => /work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40 (0x000040001ef50000)\n"
+      }
+    },
+    "actual_driver_crypto": {
+      "schema_version": 1,
+      "kind": "ns_exo_mesh_stream_driver_identity",
+      "sha256_backend": "openssl-evp",
+      "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+      "actual_libcrypto": {
+        "exists": true,
+        "path": "/usr/lib64/libcrypto.so.1.1",
+        "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+        "bytes": 2832848,
+        "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+        "source": "dladdr",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+      }
+    },
+    "optimization_level": "O2"
+  },
+  "producer_identity_stable": {
+    "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+    "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+      "bytes": 24259,
+      "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c"
+    },
+    "actual_libpetsc": {
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "source": "ldd"
+    },
+    "sha256_backend": "openssl-evp",
+    "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+    "actual_libcrypto": {
+      "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+      "bytes": 2832848,
+      "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+      "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+    }
+  },
+  "physical": {
+    "counts": {
+      "vertices": 7183990,
+      "edges": 46615570,
+      "faces": 76995540,
+      "tetrahedra": 37563960,
+      "boundary_faces": 3735240
+    },
+    "records": {
+      "E": 168359060,
+      "I": 150255840,
+      "L": 381752560
+    },
+    "canonical_bytes": 82552396960,
+    "labels_registry_count": 65,
+    "labels_registry_sha256": "fb57ca7adda3f2619b446bed1108a86a2f7b3b1bdf3ae6aad7c1b6ca537b3ed1",
+    "geometry": {
+      "passed": true,
+      "face_incidence_1_or_2": true,
+      "boundary_covered_once": true,
+      "positive_volumes": true,
+      "finite_positive_boundary_area": true,
+      "absolute_volume": 10.158914367482149,
+      "min_absolute_cell_volume": 8.924527857243232e-10
+    },
+    "observed_euler_characteristic": 0,
+    "topology_limitation": "Euler characteristic zero alone does not establish component count, handle topology, or anatomical novelty."
+  },
+  "comparison": {
+    "method": "exhaustive-bytewise",
+    "verification_policy": "streaming-exhaustive-v1",
+    "checks": {
+      "raw_oracle_independent": true,
+      "exhaustive_record_comparison": true,
+      "geometry_passed": true
+    },
+    "expected_reader_ranks": [
+      128
+    ],
+    "actual_reader_ranks": [
+      128
+    ],
+    "pairs": 2,
+    "bytes_counted": 165104793920,
+    "actual_payload_bytes_read": 330209587840,
+    "oracle": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/oracle/sorted.json",
+      "bytes": 95192,
+      "sha256": "55746a55cef46be431773dfe723a1bc11ff5695c9328f2f8fc067e3fb6cabfe4"
+    },
+    "prewrite": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-sorted/sorted.json",
+      "bytes": 96994,
+      "sha256": "3c8a2057556aec51adc1e3e520b9fbc23ad57c77e08892592e1f100e50cd59ca"
+    },
+    "readers": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/reader-sorted/sorted.json",
+        "bytes": 102982,
+        "sha256": "26543df03d70247e2b399e15544ef28a0e276e1a240faac2c9182b79d395bfc3",
+        "ranks": 128
+      }
+    ]
+  },
+  "admission": {
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/admission.json",
+      "bytes": 22780,
+      "sha256": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2"
+    },
+    "schema_version": 2,
+    "verification_policy": "streaming-exhaustive-v1",
+    "scope": "topology_coordinates_labels_equivalence",
+    "checks": {
+      "source_unchanged": true,
+      "cache_unchanged": true,
+      "physical_topology_coordinates_labels_equal": true,
+      "expected_reader_ranks_complete": true,
+      "producer_and_runtime_match": true,
+      "raw_oracle_independent": true,
+      "exhaustive_record_comparison": true,
+      "geometry_passed": true
+    },
+    "actual_reader_ranks": [
+      128
+    ],
+    "P256_admitted": false
+  },
+  "timing": {
+    "module_wall_seconds": 4888.625761842122,
+    "bootstrap_wall_seconds": 4888.943142985925,
+    "steps": [
+      {
+        "name": "sort-reader",
+        "passed": true,
+        "exit_code": 0,
+        "wall_seconds": 3771.2709855961148,
+        "stage_deadline_seconds": 4500,
+        "allocation_remaining_seconds": 3405.455989847891,
+        "aggregate_before": {
+          "bytes": 413494175233,
+          "files": 2155
+        },
+        "aggregate_after": {
+          "bytes": 505941730490,
+          "files": 2384
+        },
+        "process_cleanup": {
+          "passed": true,
+          "known": [
+            {
+              "pid": 3776027,
+              "ppid": 3773630,
+              "session": 3776027,
+              "start_ticks": 128235837,
+              "state": "S",
+              "depth": 0
+            },
+            {
+              "pid": 3776188,
+              "ppid": 3776027,
+              "session": 3776188,
+              "start_ticks": 128236059,
+              "state": "R",
+              "depth": 1
+            },
+            {
+              "pid": 4143310,
+              "ppid": 3776027,
+              "session": 3776027,
+              "start_ticks": 128612863,
+              "state": "R",
+              "depth": 1
+            }
+          ],
+          "tracking_errors": [],
+          "remaining_running": [],
+          "remote_process_exit_independently_verified": false
+        }
+      },
+      {
+        "name": "comparison",
+        "passed": true,
+        "exit_code": 0,
+        "wall_seconds": 1049.6057203980163,
+        "stage_deadline_seconds": 1800,
+        "allocation_remaining_seconds": 2355.4382863310166,
+        "aggregate_before": {
+          "bytes": 505941732520,
+          "files": 2385
+        },
+        "aggregate_after": {
+          "bytes": 505941759852,
+          "files": 2388
+        },
+        "process_cleanup": {
+          "passed": true,
+          "known": [
+            {
+              "pid": 4143423,
+              "ppid": 3773630,
+              "session": 4143423,
+              "start_ticks": 128613005,
+              "state": "R",
+              "depth": 0
+            }
+          ],
+          "tracking_errors": [],
+          "remaining_running": [],
+          "remote_process_exit_independently_verified": false
+        }
+      },
+      {
+        "name": "admission",
+        "passed": true,
+        "exit_code": 0,
+        "wall_seconds": 22.370509614003822,
+        "stage_deadline_seconds": 120,
+        "allocation_remaining_seconds": 2332.6396807599813,
+        "aggregate_before": {
+          "bytes": 505941761571,
+          "files": 2389
+        },
+        "aggregate_after": {
+          "bytes": 505941785564,
+          "files": 2392
+        },
+        "process_cleanup": {
+          "passed": true,
+          "known": [
+            {
+              "pid": 56921,
+              "ppid": 3773630,
+              "session": 56921,
+              "start_ticks": 128718008,
+              "state": "R",
+              "depth": 0
+            }
+          ],
+          "tracking_errors": [],
+          "remaining_running": [],
+          "remote_process_exit_independently_verified": false
+        }
+      }
+    ],
+    "sort_native": {
+      "passed": true,
+      "wall_seconds": 3767.53,
+      "maxrss_native_KiB": 284296,
+      "user_seconds": 2380.44,
+      "system_seconds": 680.345,
+      "progress_seconds": 30,
+      "sha256_backend": "openssl-evp",
+      "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+      "actual_libcrypto": {
+        "exists": true,
+        "path": "/usr/lib64/libcrypto.so.1.1",
+        "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+        "bytes": 2832848,
+        "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+        "source": "dladdr",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+      }
+    },
+    "scaling_limitation": "2186080 and 2185618 shared DTFS for about 1073 seconds on different nodes; no isolated buffer speedup or common reader scaling cohort is inferred."
+  },
+  "disk": {
+    "budget_bytes": 1099511627776,
+    "scope": "Aggregate monitoring, not filesystem quota; failed attempts retained.",
+    "sort_tool_peak_generated_bytes": 247657190880,
+    "last_stage_aggregate_bytes": 505941785564,
+    "validated_private_cleanup_journal_rows": 640,
+    "cleanup_plan": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/reader-sorted/cleanup-plan.json",
+      "bytes": 202446,
+      "sha256": "4dcf7ecf20dd0c9e2434b230a9fe3f76efb84d05421f51eabaaa325f39a0bf0b"
+    },
+    "cleanup_journal": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/reader-sorted/cleanup-applied.jsonl",
+      "bytes": 120768,
+      "sha256": "83c8e39ae4ffd387b36673f9444e5d94bbb6024e5db19c4604130b5ba1221936"
+    },
+    "failed_2185618_partial_payload_retained_bytes": 86517817432,
+    "failed_partial_retention_scope": "Original terminal stat inventory; no payload was rehashed or deleted by this audit."
+  },
+  "receipts": {
+    "module_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/result.json",
+      "bytes": 125748,
+      "sha256": "28ce911810cc9ea7f1ffaafe1920acc326b5246e7d6f81136e6a3bf9ea373047"
+    },
+    "bootstrap_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/resort-p128-buffered-001/bootstrap-result.json",
+      "bytes": 8551,
+      "sha256": "97eb06e322ce0431e07d8984a03c5ccb0afe736a9c646480ce3ab884cf3e1999"
+    },
+    "plan": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/plan.json",
+      "bytes": 132341,
+      "sha256": "a240e0991ae0c1fdf5be207c1b12aa29003c9756a2ebff006d3633b0acaafbcd"
+    },
+    "sorted": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/reader-sorted/sorted.json",
+      "bytes": 102982,
+      "sha256": "26543df03d70247e2b399e15544ef28a0e276e1a240faac2c9182b79d395bfc3"
+    },
+    "comparison": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/comparison.json",
+      "bytes": 16369,
+      "sha256": "4fd629f760affaf1d7cd72c2099374d1eaf9bcc7f0bc41897b5c5b40d02c38ca"
+    },
+    "admission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/admission.json",
+      "bytes": 22780,
+      "sha256": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2"
+    },
+    "admission_candidate": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/admission-candidate.json",
+      "bytes": 22780,
+      "sha256": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2"
+    },
+    "native": {
+      "archive_path": "native/native-final.json",
+      "bytes": 4261,
+      "sha256": "1652021131c393d5a26075783bb72b59b7858194ec64b341c1a2fade504d30ca"
+    }
+  },
+  "independent_review": {
+    "passed": true,
+    "archive_files": 402,
+    "archive_bytes": 6693371,
+    "plan_proof_files_checked": 358,
+    "bootstrap_identity_files_checked": 9,
+    "bootstrap_before_equals_after": true,
+    "supplemental_files_archived": 4,
+    "supplemental_bytes": 261233,
+    "archive_manifest": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2186080-terminal\\archive-manifest.json",
+      "bytes": 346107,
+      "sha256": "07b4614242bf843b61d2a8b3aef257c1f1396ac4c12568ca2a56b0aab12c41ab"
+    },
+    "closure_review": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2186080-terminal\\independent-review.json",
+      "bytes": 3147,
+      "sha256": "cac5173cc2bb6c498449c6f33f00cfc1518762f858ab35b5c7ec5a8856cab2ad"
+    },
+    "bootstrap_review": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2186080-terminal\\bootstrap-independent-review.json",
+      "bytes": 4510,
+      "sha256": "fe144fffa62335fb86242b79a73765a413fab17ba9994a127054d1809306f766"
+    },
+    "large_payload_rehashed_by_auditor": false
+  },
+  "preserved_failures": [
+    {
+      "job_id": "2185517",
+      "classification": "site_host_prehook_missing_script",
+      "input_or_PDE_failure": false
+    },
+    {
+      "job_id": "2185557",
+      "classification": "operator_cancelled_while_pending_hard_node_preference",
+      "input_or_PDE_failure": false
+    },
+    {
+      "job_id": "2185618",
+      "classification": "original_4500_second_external_sort_deadline_after_closed_reader",
+      "overall_failed_unchanged": true
+    }
+  ],
+  "limitations": [
+    "No PDE was executed by this job.",
+    "PETSc assembled free DOF remains unmeasured.",
+    "A geometric cache proof is not a solver memory-capacity or numerical-convergence admission.",
+    "P256 requires its own closed reader, complete canonical validation, all three bytewise comparison pairs, and a fresh union admission.",
+    "The auditor rehashed only small receipts/source and current validator binary metadata; canonical payloads were validated exhaustively by the recorded tools."
+  ]
+}

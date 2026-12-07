@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_P256_reader_prepared_request_audit",
+  "observed_utc": "2026-11-20T00:15:01.661854+00:00",
+  "status_at_preparation": "metadata_preflight_passed_awaiting_root_review_and_unique_submission",
+  "prepared_only": true,
+  "job_id": null,
+  "actual_MPI_launches": 0,
+  "prospective_output_created": false,
+  "submission_directory_created": false,
+  "application": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+    "head": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+    "status_porcelain": ""
+  },
+  "utility_source_guards": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo",
+      "head": "ac46f9d5b678bb1098dd32e017b6700344cc7fd7",
+      "status_porcelain": ""
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo",
+      "head": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+      "status_porcelain": ""
+    }
+  ],
+  "source_DMPlex_loads_requested": 0,
+  "new_raw_oracle_requested": 0,
+  "new_MPI_reader_launches_requested": 1,
+  "expected_reader_ranks": [
+    128,
+    256
+  ],
+  "accepted_P128_admission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/admission.json",
+    "bytes": 22780,
+    "sha256": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2"
+  },
+  "previous_reader_sorted": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/resort-p128-buffered-001/reader-sorted/sorted.json",
+    "bytes": 102982,
+    "sha256": "26543df03d70247e2b399e15544ef28a0e276e1a240faac2c9182b79d395bfc3"
+  },
+  "current_validator_gate": {
+    "gate": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/stream-y30-buffered-p4-pilot-006/backend-gate.json",
+      "bytes": 19831,
+      "sha256": "fba3eff5b6c40b7f32126af18036e59c8bffe7ebbf852e8d57c03045aea15245"
+    },
+    "validator_identity": {
+      "source_commit": "ac46f9d5b678bb1098dd32e017b6700344cc7fd7",
+      "binary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/mesh_stream_tool",
+        "bytes": 246416,
+        "sha256": "895c373836f0e0049a374b6ccfa06e7c3d8e32af8b5d6164435f9302f30a665f"
+      },
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-buffered-project-dev-20261120/ns-exo/build/validator-buffered-evp-o2-001/build.json",
+        "bytes": 15721,
+        "sha256": "2bccd01b4d1ccf5d21354c499d238312e96baacd1e0bc4f2c6339434df420ec1"
+      },
+      "actual_libnetcdf": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+        "bytes": 1564448,
+        "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6",
+        "source": "ldd"
+      },
+      "crypto": {
+        "sha256_backend": "openssl-evp",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+        "actual_libcrypto": {
+          "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+          "bytes": 2832848,
+          "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+          "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+        }
+      }
+    },
+    "small_sorted_controls": 5,
+    "negative_controls": [
+      "bad-facet",
+      "changed-coordinate",
+      "ghost-duplicate",
+      "missing-label",
+      "wrong-filehash"
+    ],
+    "scope": "Current utility small correctness gate only; no large admission."
+  },
+  "metadata_plan": {
+    "passed": true,
+    "large_payload_hashes_rechecked": false,
+    "selected_cache_stable_identity": {
+      "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+      "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+      "build_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+        "bytes": 24259,
+        "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c"
+      },
+      "actual_libpetsc": {
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "bytes": 33054712,
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd"
+      },
+      "sha256_backend": "openssl-evp",
+      "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+      "actual_libcrypto": {
+        "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+        "bytes": 2832848,
+        "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+        "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+      }
+    },
+    "stages": [
+      {
+        "name": "reader",
+        "stage_max_seconds": 3600
+      },
+      {
+        "name": "sort-reader",
+        "stage_max_seconds": 5400
+      },
+      {
+        "name": "comparison",
+        "stage_max_seconds": 2400
+      },
+      {
+        "name": "admission",
+        "stage_max_seconds": 120
+      }
+    ],
+    "scope": "Plan only. Four stages: P256 reader, canonical validation, all3 exhaustive pairs, union admission. No PDE or automatic submission."
+  },
+  "budget": {
+    "status": "agent_review_proposal_root_final_review_required",
+    "finite_caps_not_ETA": true,
+    "reader_seconds": 3600,
+    "sort_seconds": 5400,
+    "comparison_seconds": 2400,
+    "admission_seconds": 120,
+    "preflight_allowance_seconds": 600,
+    "closing_allowance_seconds": 60,
+    "controller_seconds": 12600,
+    "native_seconds": 13200,
+    "measured_P128_sort_seconds": 3771.2709855961148,
+    "measured_P128_2pair_comparison_seconds": 1049.6057203980163,
+    "P256_3pair_linear_read_model_seconds": 1574.4085805970244,
+    "canonical_bytes_R": 82552396960,
+    "comparison_pairs": 3,
+    "comparison_bytes_counted": 247657190880,
+    "comparison_actual_payload_reads": 495314381760,
+    "last_closed_aggregate_bytes": 505941785564,
+    "measured_sort_tool_peak_generated_bytes": 247657190880,
+    "P256_peak_planning_model_bytes": 836151373404,
+    "aggregate_cap_bytes": 1099511627776,
+    "space_model_is_not_actual_P256_peak": true,
+    "CPU_or_library_probe_is_optional_diagnostic": true,
+    "timing_scope": "Old P128 reader profile and new NEON P256 are separate runtime cohorts; geometry equivalence may be reused."
+  },
+  "native_preview": {
+    "status": "dry_run",
+    "requested_ranks": 256,
+    "requested_nodes": 2,
+    "ranks_per_node": 128,
+    "reserved_cores_per_rank": 1,
+    "memory_mb_per_rank": 3072,
+    "max_requested_memory_mb_per_node": 393216,
+    "configured_node_memory_ceiling_mb": 450000,
+    "configured_physical_cores_per_node": 592,
+    "exclusive": true,
+    "node_list": "!cn12062",
+    "timeout_seconds": 13200,
+    "submission_command": [
+      "dsub",
+      "-n",
+      "stream-reader-p256-tcp-002",
+      "-q",
+      "q_hpcapp",
+      "--mpi",
+      "hmpi",
+      "-N",
+      "256",
+      "-R",
+      "core=1,mem=3072MB",
+      "-nn",
+      "2",
+      "-rpn",
+      "128",
+      "-T",
+      "13200",
+      "--cwd",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+      "-oo",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p256-tcp-002/scheduler.log",
+      "--exclusive",
+      "job",
+      "-nl",
+      "!cn12062",
+      "bash",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p256-tcp-002/job.sh"
+    ]
+  },
+  "runtime": {
+    "platform_env": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "UCX_TLS": "tcp,sm,self",
+    "threads": 1,
+    "producer_stream_buffer_bytes_per_file": 8388608,
+    "reader_per_rank_binary_cap_bytes": 8589934592,
+    "aggregate_cap_bytes": 1099511627776,
+    "per_rank_actual_binding_PETSc_crypto_and_complete_exit_required": true,
+    "additional_CPU_7library_probe_required_for_geometry": false,
+    "scope": "Geometry proof only. The old P128 reader profile and new NEON P256 are separate timing cohorts."
+  },
+  "bootstrap_review": {
+    "same_allocation_leader_imports_original_GAPP551_reader_main": true,
+    "no_nested_wrapper_Popen": true,
+    "immutable_before_after_files": 18,
+    "git_clean_source_before_after_repositories": 3,
+    "own_scheduler_receipt_and_native_margin_checked": true,
+    "union_128_256_admission_required": true,
+    "AST_parse_passed": true,
+    "WSL_bash_n_passed": true,
+    "scope": "Static/metadata checks only. Bootstrap execution has not occurred."
+  },
+  "controls": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/budget-review.json",
+      "bytes": 1098,
+      "sha256": "f03cef8fccc4d0c17d8492848f6d57f2108254004a6c79b1313f8ab66f113f4e"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/job.sh",
+      "bytes": 705,
+      "sha256": "3cc7b2c7f0947e2bb5edf3e2191f8bdb32f789b1f581cbbd00f927f836e48704"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/metadata-reader-plan.json",
+      "bytes": 9691,
+      "sha256": "763cd1e9d3c33dca5efe9da15d07ab65a89a000cddf699978ac4f4b8a074f5d6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/native-preview.json",
+      "bytes": 2706,
+      "sha256": "1c14f3fe0c58a7cc8046dc3a27baa5bf30960fd9fb5792f3e5ff691d6dec805a"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/reader-argv.json",
+      "bytes": 2031,
+      "sha256": "4d2e743e9726f74c98a92fc3edc7df15173d17ae90048e88a4d6f49cd468eef5"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/reader_bootstrap.py",
+      "bytes": 3780,
+      "sha256": "7d9688c156cc0f3175cc082af754ecd46bf2fadc0721a499bdad15997d2dd954"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/root-request.json",
+      "bytes": 9374,
+      "sha256": "80a665ffebf1f3ba7e3296f6a7e9d9e15badb9a18547e5d7dac4f510d8ddd179"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p256-tcp-002/submit-command.json",
+      "bytes": 1113,
+      "sha256": "7da0eee81a9015c4fa7315d31ecdc791fdcbae0c69bce9a3748ca0f6eaaef11d"
+    }
+  ],
+  "local_archive": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\p256-reader002-prepared",
+  "generator": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\prepare-reader-p256-002.py",
+    "bytes": 16953,
+    "sha256": "54e3baa0d851ae54d47a6cad9f295d7e8ef0a62c2420f8abb656078b8f71192a"
+  },
+  "limitations": [
+    "Root alone reviews and submits. This audit does not claim scheduler admission or MPI/P256 success.",
+    "All three oracle-vs-prewrite/P128/P256 pairs remain mandatory;6R actual payload reads.",
+    "The3600/5400/2400/120stage and12600/13200total limits are finite review proposals, not ETAs.",
+    "Old static P256001 controls and all earlier failures are retained.",
+    "Neither PDE accuracy, assembled freeDOF nor solver memory capacity is implied."
+  ]
+}

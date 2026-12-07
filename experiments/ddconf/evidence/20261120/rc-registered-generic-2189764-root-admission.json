@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_registered_generic_admission",
+  "passed": true,
+  "scope": "Matched-reference standalone direct CPU-AIJ PC lifecycle with one deduplicated ASM; actual P1/P2/P4, not FEM/coarse/PDE/performance qualification",
+  "executed_ranks": [
+    1,
+    2,
+    4
+  ],
+  "native_passed": true,
+  "job_id": "2189764",
+  "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+  "platform_profile_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+  "candidate_headers": {
+    "src/fem/wk_rc_graph_preallocation.hxx": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-single-asm-4527d45-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+    },
+    "src/fem/fine_pattern_pc.hxx": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-single-asm-4527d45-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+      "bytes": 13452,
+      "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+    }
+  },
+  "driver_build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/ns-exo/build/rc-registered-001/build.json",
+    "bytes": 86586,
+    "sha256": "938153ed70e0d2f69dda26b50c663b353bfaf46ca872a2633ab9671c032da1b1"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/source-index.json",
+    "bytes": 12529,
+    "sha256": "987c4567dbff0fcf20fc38701afa7839b1117726763aeda2f752e8e47e4f5867"
+  },
+  "original_native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/terminal-json-001/native.stdout",
+    "bytes": 4229,
+    "sha256": "e9f941bfac16cec0385c27b88e24649edce3b8fa80c9d9da10339ecee0253e37"
+  },
+  "root_independent_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/root-independent-terminal-002/audit.json",
+    "bytes": 11077,
+    "sha256": "a4525697684afee07e910dbf1ec3597995929ad3104f774c17444d48272c169d"
+  },
+  "pde_qualified": false,
+  "performance_qualified": false
+}

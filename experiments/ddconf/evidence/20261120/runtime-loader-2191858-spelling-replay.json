@@ -1,0 +1,125 @@
+{
+  "PDE_qualification": false,
+  "actual_host": "cn12115",
+  "changed_source_scope": [
+    "numerics/large_runtime_audit.py",
+    "verify/check-large-runtime-audit.py"
+  ],
+  "external_originals": {
+    "bytes": 7027,
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-loader-2191858-replay-001\\external-index.json",
+    "sha256": "8e7aa8a0b73c0d6ae4c3f1c3e563593cb6495cee6d7ea087a36544c25e5ff327"
+  },
+  "kind": "ns_exo_runtime_loader_spelling_fix_evidence",
+  "new_MPI_or_PDE_executions": 0,
+  "new_native_queries": 0,
+  "new_policy": "only interior duplicate POSIX separators; no symlink resolution, dot/parent/relative/root aliases",
+  "old_probe_originals_index": {
+    "bytes": 209618,
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-linear-p128-hand-2191858-failed-001\\originals\\proof-resolution-index-windows.json",
+    "sha256": "d45e0aca0356c8b5ef6c982726060ce5993be296c6a21c2463c5415e77b9499d"
+  },
+  "operations_kept": [
+    "runtime-loader-2191858-replay-001 (resolver wrapper precheck failure)",
+    "runtime-loader-2191858-replay-002 (first narrow spelling policy)",
+    "runtime-loader-2191858-replay-003 (final positive real-file fields policy)"
+  ],
+  "original_config_petsc_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+  "original_job": "2191858",
+  "original_status": "premain_failed_preserved",
+  "performance_qualification": false,
+  "proof_resolution_index": {
+    "bytes": 213747,
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-loader-2191858-replay-003\\proof-resolution-index.json",
+    "sha256": "940b771910a9c21342f0b8022a881866e98fdf8f4db4dac458441152dabae40d"
+  },
+  "raw_observed_path": [
+    "\tlibpetsc.so.3.025 => /home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt//lib/libpetsc.so.3.025 (0x0000400001900000)"
+  ],
+  "raw_probe_replay": {
+    "actual_hosts": [
+      "cn12115"
+    ],
+    "build_actual_libpetsc": {
+      "bytes": 33054712,
+      "exists": true,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "source": "ldd"
+    },
+    "derived_negative_controls": [
+      {
+        "error": "Host PETSc loader path differs",
+        "name": "wrong-petsc-prefix",
+        "rejected": true
+      },
+      {
+        "error": "Host PETSc loader path differs",
+        "name": "wrong-petsc-soname",
+        "rejected": true
+      },
+      {
+        "error": "Actual per-host KML current file contents differ",
+        "name": "wrong-kml-content",
+        "rejected": true
+      },
+      {
+        "error": "Actual per-host KML current file contents differ",
+        "name": "wrong-kml-resolved-path",
+        "rejected": true
+      },
+      {
+        "error": "Actual per-host KML current file contents differ",
+        "name": "wrong-kml-bytes",
+        "rejected": true
+      }
+    ],
+    "expected_cpu_class_matches": true,
+    "originals_unchanged": true,
+    "petsc_scope": "Original immutable build/review content identity and original host ldd path spelling equivalence; no new per-host PETSc hash invented. Main launcher actual-library check remains mandatory.",
+    "ranks": 128,
+    "raw_probe_recomputed": true,
+    "review_actual_libpetsc": {
+      "bytes": 33054712,
+      "exists": true,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "source": "ldd"
+    },
+    "small_bytes_read": 3112099,
+    "small_files_read": 153
+  },
+  "replay": {
+    "bytes": 7735,
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-loader-2191858-replay-003\\result.json",
+    "sha256": "47881518d7d7d6bbfac7d808923c354fa00566dc7534632df3a17d1220aeb35f"
+  },
+  "schema_version": 1,
+  "source": {
+    "bytes": 52302,
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\entry\\experiments\\ddconf\\numerics\\large_runtime_audit.py",
+    "sha256": "1704f3adfe1d38d156ba575607c40c6ad9895658fb6abe19ec973028b1d32e53"
+  },
+  "tests": [
+    {
+      "checks": 59,
+      "passed": true,
+      "reference": {
+        "bytes": 14306,
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-loader-paths-win-002.json",
+        "sha256": "a46a2ced25ab72d5746c03d54e454135e3c045df561e0b0d07ac47f8b81c8634"
+      }
+    },
+    {
+      "checks": 59,
+      "passed": true,
+      "reference": {
+        "bytes": 14284,
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-loader-paths-wsl-002.json",
+        "sha256": "42e4b76ee702a8cdc03a972a1f81924a695c9fb5e928a9d86861d537fb996c6c"
+      }
+    }
+  ]
+}

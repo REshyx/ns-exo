@@ -1,0 +1,90 @@
+Basic Details:
+    jobId                               	2183445                                           	
+    name                                	ddconfy30p256                                     	
+    state                               	SUCCEEDED                                         	
+    user                                	nsls_chenrl                                       	
+    queue                               	q_hpcapp                                          	
+    account                             	common                                            	
+    cmd                                 	bash /home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/submissions/p256-001/job.sh	
+    submitNode                          	login05                                           	
+    createTime                          	2026/11/20 02:08:48                               	
+    startTime                           	2026/11/20 02:08:52                               	
+    lastModifiedTime                    	-                                                 	
+    endTime                             	2026/11/20 02:10:27                               	
+    currentOperation                    	EMPTY                                             	
+    jobRequeueMaxCnt                    	0                                                 	
+    jobRequeueCurrentCnt                	0                                                 	
+    mpiType                             	HMPI                                              	
+    interactionMode                     	DEFAULT                                           	
+    assistJob                           	DEFAULT                                           	
+    x11ForwardEnabled                   	false                                             	
+    description                         	-                                                 	
+    transferType                        	LOCAL                                             	
+    forwardTime                         	-                                                 	
+    recallTime                          	-                                                 	
+    autoResize                          	false                                             	
+Scheduling Details:
+    exclusive                           	true                                              	
+    priority                            	1                                                 	
+    adminPriority                       	-1                                                	
+    expectSchedTime                     	-                                                 	
+    startTimeEstimated                  	-                                                 	
+    reserveRes                          	-                                                 	
+    backfillRes                         	-                                                 	
+    backfilledRes                       	-                                                 	
+Resource Details:
+    reqJobLicense                       	-
+    allocJobLicense                     	-
+    resGroup[0]:
+        replica                         	256                                               	
+        ntasksPerNode                   	128                                               	
+        nnodes                          	2                                                 	
+        labels                          	queue_q_hpcapp aarch64                            	
+        preferNodes                     	-                                                 	
+        reqNodeSelectPolicy             	-                                                 	
+        effNodeSelectPolicy             	SEQUENCE                                          	
+        reqMem                          	1024                                              	
+        reqGPU                          	gpu:0
+        reqNPU                          	0
+        allocCPU                        	1                                                 	
+        allocMem                        	1024                                              	
+        allocGPU                        	gpu:0
+        allocNPU                        	0
+        reqTaskLicense                  	-
+        allocTaskLicense                	-
+        reqAffinity                     	core[count=1]                                     	
+Runtime Details:
+    execNodes                           	cn[12099-12100]                                   	
+    execNodeCnt                         	2                                                 	
+    execPath                            	/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo	
+    resizeCmd                           	-                                                 	
+    timeout                             	900                                               	
+    stderrRedirectPath                  	-                                                 	
+    stderrRedirectType                  	append                                            	
+    stdoutRedirectPath                  	/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/submissions/p256-001/scheduler.log	
+    stdoutRedirectType                  	override                                          	
+    hostPreHookFilePath                 	/home/share/software/donau/hook/hosthook/no_exclusive/hostPreHook.sh	
+    hostPreHookTimeout                  	300                                               	
+    totalUtime                          	1280                                              	
+    totalStime                          	1792                                              	
+    totalMaxMemSwp                      	0                                                 	
+    totalMaxMem                         	0                                                 	
+    hostPreHookRunTime                  	11                                                	
+    preHookRunTime                      	0                                                 	
+    jobWallclockDuration                	83                                                	
+    postHookRunTime                     	0                                                 	
+    hostPostHookRunTime                 	0                                                 	
+    jobSstoppedTime                     	0                                                 	
+    coreHours                           	100928                                            	
+    jobExitCode                         	0                                                 	
+    systemExitCode                      	0                                                 	
+    exitMessage                         	Job execution succeeded                           	
+    stderrRedirectOutputPath            	-                                                 	
+    stdoutRedirectOutputPath            	/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/submissions/p256-001/scheduler.log	
+    traceMessages                       	2026/11/20 02:08:48    :    [JOB_ADD] Job 2183445 is submitted by nsls_chenrl, job state is PENDING.	
+                                        	2026/11/20 02:08:51    :    [JOB_START] Job 2183445 start message has been sent.	
+                                        	2026/11/20 02:08:51    :    [JOB_START_ACK] Job 2183445 start message has been received by agent cn12099.	
+                                        	2026/11/20 02:08:52    :    [JOB_EXECUTION] Job 2183445 state is from PENDING to RUNNING.	
+                                        	2026/11/20 02:08:53    :    [HOST_PRE-HOOK_START] Job 2183445 host-pre-hook started at 2026/11/20 02:08:53 .	
+                                        	2026/11/20 02:09:04    :    [HOST_PRE-HOOK_END] Job 2183445 host-pre-hook is finished successfully at 2026/11/20 02:09:04 , cost time: 11404 ms.	
+                                        	2026/11/20 02:10:27    :    [JOB_FINISH] Job 2183445 state is from RUNNING to SUCCEEDED.	

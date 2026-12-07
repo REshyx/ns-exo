@@ -1,0 +1,174 @@
+{
+  "kind": "ns_exo_closed_patient_transient_physical_and_step_readback",
+  "cohort": "rc-v4",
+  "jobs": [
+    "2192669"
+  ],
+  "scope": "Independent derived readback of accepted PDE trajectories. Inlet is the prescribed P1 trace; outlet evidence is printed to six significant figures.",
+  "sources": {
+    "physical_outlet_trajectories": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\evidence\\20261120\\rc-v4-poststep-56-outlets-including-2192669.json",
+      "bytes": 46458,
+      "sha256": "90e9e3afbe0eedb68bbc6cb26ed1e55e686927dd56701613b717c92ef9b3f381"
+    },
+    "mass_balance_tool": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\numerics\\patient_mass_balance.py",
+      "bytes": 41916,
+      "sha256": "d05290aba08fc9481304b898531be1986824e6af4658472321922df0c683fab5"
+    },
+    "closed_BDF2_tool": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\numerics\\closed_bdf2_work_by_step.py",
+      "bytes": 29498,
+      "sha256": "43198220bc272073d9828a6c34471f98e07a91b971a6ed4890ce4e696ac33981"
+    },
+    "mass_report": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192669-attempt-003\\mass.json",
+      "bytes": 86578,
+      "sha256": "a3e36fe92a72caf066b4e938831dbf6890538549bcf7b331b36d7f914393de9a"
+    },
+    "per_inlet_point": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192669-attempt-003\\points.jsonl.gz",
+      "bytes": 261967,
+      "sha256": "6bbf6f2a56d5ae735a805895a41933c7fafa80bcae6d5afcb485fa769d6aea32"
+    },
+    "configuration": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192669-attempt-003\\mass-config.json",
+      "bytes": 3664,
+      "sha256": "d7da9e98cbea6e6b86adad0f54fbe58dfd0374220fe974bc9238cdbdc71fc1ce"
+    },
+    "BDF2_report": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192669-attempt-003\\bdf\\report.json",
+      "bytes": 90085,
+      "sha256": "b147706a2c00bacef6b56ae2651a5b1e62ba29c5c97160dd6dda6d012ce0b455"
+    },
+    "BDF2_configuration": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192669-attempt-003\\bdf-config.json",
+      "bytes": 861,
+      "sha256": "1e747af4f6949eb351b7ed70670b33b134bae4ba1b068c9010ed30f455e0dffc"
+    },
+    "separate_70_digit_quadrature_and_printed_Q": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192669-attempt-003\\decimal.json",
+      "bytes": 2507,
+      "sha256": "5a8ec30dac620b3782ed5a89f32efff1a56f4a6e14cc825e2eaa6161bc4ce4b4"
+    }
+  },
+  "inlet_job": "2193320",
+  "inlet_points": 1634,
+  "runs": [
+    {
+      "job": "2192669",
+      "method": "centerline",
+      "ranks": 128,
+      "TSSolve_seconds": 4283.090000563,
+      "steps": [
+        {
+          "step": 1,
+          "time": 0.001,
+          "prescribed_inflow": [
+            2.493445920363403,
+            2.4934459203634036
+          ],
+          "outflow": 2.493453122,
+          "outflow_print_interval": [
+            2.4934476264999996,
+            2.4934586175000004
+          ],
+          "signed_relative_balance": [
+            6.842484862666831e-07,
+            5.092204524229654e-06
+          ],
+          "includes_zero": false,
+          "newton": 6,
+          "krylov": 195,
+          "step_monitor_seconds": 2117.856
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "prescribed_inflow": [
+            2.9977503470819293,
+            2.99775034708193
+          ],
+          "outflow": 2.997750376,
+          "outflow_print_interval": [
+            2.9977430354999997,
+            2.9977577165000002
+          ],
+          "signed_relative_balance": [
+            -2.439022961527786e-06,
+            2.4583161428745477e-06
+          ],
+          "includes_zero": true,
+          "newton": 5,
+          "krylov": 112,
+          "step_monitor_seconds": 1311.69
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "prescribed_inflow": [
+            3.502054773800455,
+            3.5020547738004555
+          ],
+          "outflow": 3.502054894,
+          "outflow_print_interval": [
+            3.5020456185,
+            3.5020641695
+          ],
+          "signed_relative_balance": [
+            -2.6142653518375215e-06,
+            2.682910505828554e-06
+          ],
+          "includes_zero": true,
+          "newton": 3,
+          "krylov": 77,
+          "step_monitor_seconds": 853.532
+        }
+      ],
+      "originals": {
+        "receipt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p128-centerline001-2192669-closed-001\\terminal-result.json",
+          "bytes": 63829,
+          "sha256": "e1367415308e2ef10a0ab7b4fc4791d3272bd133eeeb586caca0fb003ab832d4"
+        },
+        "indices": [
+          {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p128-centerline001-2192669-closed-001\\originals\\proof-resolution-index-windows.json",
+            "bytes": 498663,
+            "sha256": "513d3916c0d356ba92fb2ab7b072fc40e9472b93e3414b207f5db256dc850a48"
+          }
+        ],
+        "native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/native-20261120T140519680743Z.stdout",
+          "bytes": 4314,
+          "sha256": "1fc00528a002c742972ab05c6bdfcadf4d59bcfadfb4acfc9194bccb0311cb73"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/formal-final.json",
+          "bytes": 38034,
+          "sha256": "6e41486ffe3eed0adecd805389a6722afc308ddcb1cd00da062d3ce1f83a8cf2"
+        },
+        "native_job": "2192669"
+      },
+      "solver_log": {
+        "bytes": 94377,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001/solve.log",
+        "sha256": "44156ad88df0ac2342cda7a5f0c24edb9cde47a4305536f6318bd768a421a0cc"
+      },
+      "topology_caches": {
+        "inlet_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        },
+        "solver_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        }
+      }
+    }
+  ],
+  "cross_layout_comparisons": [],
+  "max_relative_abs_defect_upper_bound": 5.092204524229654e-06
+}

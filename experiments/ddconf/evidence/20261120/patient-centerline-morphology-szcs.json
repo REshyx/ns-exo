@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "coordinate_and_radius_unit": "cm",
+  "graph": {
+    "vertices": 3773,
+    "edges": 3772,
+    "degree_counts": {
+      "1": 60,
+      "2": 3655,
+      "3": 58
+    },
+    "inlets": 4,
+    "outlets": 56
+  },
+  "branch_length": {
+    "n": 117,
+    "min": 0.04249802745330239,
+    "q25": 0.9901027949744469,
+    "median": 2.0055002164882985,
+    "q75": 3.381097838451955,
+    "max": 10.699018884633508
+  },
+  "branch_tortuosity": {
+    "n": 117,
+    "min": 1.0,
+    "q25": 1.0672517326183464,
+    "median": 1.1554184569497217,
+    "q75": 1.4401589404300439,
+    "max": 2.51692718565558
+  },
+  "sampled_radius": {
+    "n": 3773,
+    "min": 0.021487199,
+    "q25": 0.049592016,
+    "median": 0.065438356,
+    "q75": 0.09400234,
+    "max": 0.28533482
+  },
+  "terminal_sample_diameter": {
+    "inlet": {
+      "n": 4,
+      "min": 0.36625736,
+      "q25": 0.410809415,
+      "median": 0.43365648,
+      "q75": 0.451691115,
+      "max": 0.48180588
+    },
+    "outlet": {
+      "n": 56,
+      "min": 0.059521294,
+      "q25": 0.0770336525,
+      "median": 0.094817796,
+      "q75": 0.11506574,
+      "max": 0.19454279
+    }
+  },
+  "paired_min_angle_change_two_radii_minus_one_deg": {
+    "n": 52,
+    "min": -1.5394088965682666,
+    "q25": 9.703539639552394,
+    "median": 13.969355169341561,
+    "q75": 19.368823468470325,
+    "max": 28.740517307130176
+  },
+  "definitions": {
+    "branch": "Maximal path with degree-two interior, counted once.",
+    "tortuosity": "Polyline arclength divided by Euclidean endpoint distance.",
+    "angles": "Three undirected outward rays, ending at 1 or 2 junction radii along each polyline. All three must exist.",
+    "radius": "Stored centerline sample radius. Endpoint diameters equal twice the stored radius.",
+    "distribution": "Unweighted across the indicated records, with linearly interpolated sample quantiles."
+  },
+  "kind": "ns_exo_patient_centerline_morphology_independent_check",
+  "passed": true,
+  "junction_angles_by_radius_offset": {
+    "1": {
+      "complete_junctions": 53,
+      "unmeasurable_vertices": [
+        125,
+        234,
+        286,
+        1185,
+        1247
+      ],
+      "smallest_pair_angle_deg": {
+        "n": 53,
+        "min": 3.935731817426475,
+        "q25": 10.379569304393973,
+        "median": 16.836978429406386,
+        "q75": 26.358731665581963,
+        "max": 50.7950095248047
+      }
+    },
+    "2": {
+      "complete_junctions": 52,
+      "unmeasurable_vertices": [
+        125,
+        234,
+        286,
+        712,
+        1185,
+        1247
+      ],
+      "smallest_pair_angle_deg": {
+        "n": 52,
+        "min": 3.1279297274441342,
+        "q25": 22.6297508001866,
+        "median": 30.166854534967804,
+        "q75": 44.75528477459693,
+        "max": 76.45752324559477
+      }
+    }
+  },
+  "szcs": {
+    "result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/result.json",
+      "bytes": 3400,
+      "sha256": "6ea2fefcab070dd81d3cbd9e1f552755277ca2c8b83540cae7db6cd1e0454b48"
+    },
+    "passed": true,
+    "kind": "ns_exo_patient_centerline_morphology_execution",
+    "program": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/centerline_morphology.py",
+      "bytes": 7755,
+      "sha256": "1d54ca512a98fd3d4274163cda05352d9497b979c11952f69d88c126cf2b4814"
+    },
+    "inputs_and_outputs": {
+      "baseline": {
+        "application": "4c6568e0f26e07753e51864671a60892e298b376",
+        "manifest": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/manifest-large-v4.json",
+          "bytes": 3347,
+          "sha256": "64c9fa4989401b4d407cb03757a65044bb5217077d3bd3035e8b62f310c55593"
+        },
+        "input": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "bytes": 203482,
+          "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+        },
+        "output": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/baseline.json",
+          "bytes": 53692,
+          "sha256": "ab35561561bad2befdab10d96a4d45ec59f4b1f7b8f08a80a06bb5d95ace75b0"
+        },
+        "argv": [
+          "/usr/bin/python3.9",
+          "-B",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/centerline_morphology.py",
+          "--graph",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "--length-unit",
+          "cm",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/baseline.json"
+        ]
+      },
+      "candidate": {
+        "application": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+        "manifest": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/manifest-large-v4.json",
+          "bytes": 7201,
+          "sha256": "02b81b87be802a266f0118dc3d72f2369e81dfa715d185b40ba7fa843349ddea"
+        },
+        "input": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "bytes": 203482,
+          "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+        },
+        "output": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/candidate.json",
+          "bytes": 53694,
+          "sha256": "b5bb4df68a959995d13a32e60d66a5e1edd66c17d4e1439e3f435db0d98206db"
+        },
+        "argv": [
+          "/usr/bin/python3.9",
+          "-B",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/centerline_morphology.py",
+          "--graph",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "--length-unit",
+          "cm",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-centerline-morphology-20261120/analysis-001/candidate.json"
+        ]
+      }
+    },
+    "identical_geometry_metrics": true
+  },
+  "archive_index_sha256": "079e13f491afab6e8b4069c8d75f326ccb4eff28cc20129cfbf18d6598bc9f1c",
+  "independent_check": {
+    "branch_method": "NetworkX degree-two induced components and boundary shortest paths",
+    "vertices": 3773,
+    "edges": 3772,
+    "matched_branches": 117,
+    "angle_method": "NumPy interpolation at cumulative lengths for every eligible junction and both offsets",
+    "NetworkX": "3.6.1",
+    "NumPy": "2.4.4"
+  }
+}

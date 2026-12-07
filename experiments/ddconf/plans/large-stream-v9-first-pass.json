@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_prospective_experiment_plan",
+  "status": "held_for_stabilization_metric_review",
+  "hold_reason": "Before any declared large PDE run, independent source review established that stabilization identifies an element tensor by volume alone and caches it without DM identity. Equal-volume elements can have different tensors. Keep all unexecuted rows and frozen 551 identities; use a separately validated repaired numerical cohort for future formal PDE runs.",
+  "geometry_proof_continuation": "The independent A37/B61 raw/prewrite/cache and exact-P reader campaign is unaffected and can continue with frozen 551 controls. Its input-equivalence proof is not PDE validation.",
+  "scope": "Prospective first-pass matrix and fixed identities, not a valid executable audit plan or any execution result",
+  "frozen_application": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo",
+    "source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+    "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+    "binary_sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "source_exodus_sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "pending_measured_identities": {
+    "cache_sha256": null,
+    "final_P128_P256_admission_sha256": null,
+    "final_manifest_sha256": null,
+    "actual_free_dofs": null
+  },
+  "runtime_design": {
+    "platform": "szcs",
+    "scaling_layouts": [
+      "128:1x128",
+      "256:2x128"
+    ],
+    "UCX_TLS": "tcp,sm,self",
+    "threads_per_rank": 1,
+    "transport_scope": "requested and actual delivered environment; not a final-wire transport claim"
+  },
+  "capacity_gates": [
+    {
+      "id": "mesh-p128-ras-001",
+      "ranks": 128,
+      "phase": "mesh",
+      "admission_scope": "actual [128] is sufficient; preserve this early independent certificate and do not mix it into final solver cohort"
+    },
+    {
+      "id": "mesh-p256-ras-001",
+      "ranks": 256,
+      "phase": "mesh",
+      "admission_scope": "actual P256 required; prefer the new [128,256] final admission"
+    }
+  ],
+  "planned_first_pass": [
+    {
+      "id": "linear-p128-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/linear-p128-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p128-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/transient-p128-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p128-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/linear-p128-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p128-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/transient-p128-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p128-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/linear-p128-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p128-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/transient-p128-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p256-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/linear-p256-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p256-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/transient-p256-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p256-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/linear-p256-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p256-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/transient-p256-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p256-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/linear-p256-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "linear",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p256-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/large-v9-tcp-001/transient-p256-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "transient",
+        "profile": "controlled",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "same_file_actual_P_reader_admission",
+        "actual_P_mesh_capacity_passed",
+        "common_final_P128_P256_manifest_and_admission",
+        "same_P_method_controlled_linear_passed"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "memory_review_status": "pending actual large FEM/PC evidence",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    }
+  ],
+  "timing_repeat_rule": {
+    "accepted_linear_runs_per_P_method_target": 3,
+    "first_pass_success_required_for_additional_repeats": true,
+    "additional_repeat_ids": [
+      "002",
+      "003"
+    ],
+    "failed_runs_retained": true,
+    "do_not_pool_changed_profile_source_layout_or_transport": true
+  },
+  "acceptance": {
+    "frozen_linear": "independent original-profile true residual and legal KSP reason; exactly one frozen solve; complete provenance and actual layout",
+    "transient": "exactly three accepted steps, zero rejected, time=.003, normal TS, all original KSP targets and all actual SNES reasons/cumulative counters",
+    "method_scope": "centerline is the current 1D graph coarse space; hand is the supplied 3D independent coarse mesh, not new Steiner ablation",
+    "failed_precondition": "not executed is distinct from numerical failure; retain the planned row and the blocking gate",
+    "performance": "complete frozen KSPSolve and full phase costs; failed times never speedup denominators; coarse geometry/count equality is distinct from transfer/RAP identity"
+  },
+  "next_steps": [
+    "Complete the v9 raw/prewrite/cache baseline before any large reader",
+    "Set reader budgets from measured large sort and one-pair baseline throughput; P128 comparison reads 4R and P256 reads 6R",
+    "Create fresh case manifests through cache_case.py",
+    "Use fresh concrete controls and submission receipts; do not overwrite this declaration with results",
+    "Materialize a separate strict audit plan with actual final admission SHA and all declared expected run rows after that evidence exists"
+  ]
+}

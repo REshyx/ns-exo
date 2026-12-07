@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_coarse_cache_original_failed_attempt",
+  "job_id": "2190314",
+  "passed": false,
+  "native_outcome": "FAILED",
+  "classification": "fixture_missing_DMPlex_metadata_at_first_Ensure_before_handler",
+  "numerical_outcome": "two_P1_cold_observations_only_full_warm_protocol_not_evaluated",
+  "api_qualified": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "expected_negative_accepted": false,
+  "source_commit": "f725390be408e25713f8f376e90b418b6f5d9475",
+  "production_source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+  "production_numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+  "original_native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/preparation-002/independent-observation-001/native-001.stdout",
+    "bytes": 4301,
+    "sha256": "2cdedb25e25c6c4faa8d865b7643c083e11c1d5dc23cad6e25c459a55a51da02"
+  },
+  "original_process_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p1/process.log",
+    "bytes": 9149,
+    "sha256": "6dcd54f22799dab20a2e0a6e1f8fe3d0e7c84a30e13ed515312dbe5d273e3c48"
+  },
+  "original_error": {
+    "petsc_code": 75,
+    "message": "RC graph preallocation requires square DMPlex matrices and valid owned-row/global-column stencils",
+    "location": "unchanged production wk header line344, before registered handler preflight",
+    "source_cause": "synthetic AIJ fine matrix had no MatDM; factory did not meet the reviewed caller metadata contract",
+    "not_a_supported_negative_token": true
+  },
+  "partial_independent_observation": {
+    "schema_version": 1,
+    "kind": "ns_exo_coarse_cache_failed_partial_observation",
+    "scope": "P1 cold shell/coarse solves and initial numeric-only refresh only; first Ensure failed metadata guard before registered handler; not full warm/API/PDE qualification",
+    "passed": false,
+    "partial_observation_checks_passed": true,
+    "cold": [
+      {
+        "independent_true_residual": 2.175583928816829e-15,
+        "target": 1.4072096725435056e-11,
+        "reason": "CONVERGED_ATOL"
+      },
+      {
+        "independent_true_residual": 0.0,
+        "target": 1.9916377918060303e-11,
+        "reason": "CONVERGED_ITS"
+      }
+    ],
+    "cold_numeric": [
+      {
+        "independent_true_residual": 8.881784197001252e-16,
+        "target": 1.445665936515072e-11,
+        "reason": "CONVERGED_ATOL"
+      },
+      {
+        "independent_true_residual": 4.440892098500626e-16,
+        "target": 2.044429598399637e-11,
+        "reason": "CONVERGED_ITS"
+      }
+    ],
+    "numeric_refresh": {
+      "total_lu_numeric_event_delta": 2,
+      "fine_factor_state_advances": [
+        2
+      ],
+      "coarse_factor_state_advance": 1,
+      "scope": "per-rank current-stage MatLUFactorNum includes fine ILU and coarse LU; not an MPI sum or independent per-owner event count"
+    },
+    "original_checker": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/verify/check-coarse-cache-lifecycle.py",
+      "bytes": 19134,
+      "sha256": "13dcdc2c97618804dcb2616e1362bca25606e75a3a113803ff167c1acf0edd31"
+    },
+    "original_checkpoint_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p1/products/rank-000000-ptap_shared-cold.json",
+        "bytes": 2077,
+        "sha256": "48288904e85f6f42c82d9797b6d7d74cf66eefa8b0d86d6ae8b334e444fdb9b5"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p1/products/rank-000000-ptap_shared-cold_numeric.json",
+        "bytes": 2120,
+        "sha256": "d9f2e44b8994aa3b5239897926e5f5b19c704cebcf3b17bef496b67f3b528b45"
+      }
+    ],
+    "native_passed": false,
+    "api_qualified": false,
+    "pde_qualified": false,
+    "performance_qualified": false
+  },
+  "original_final_presence": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/preparation-002/execution/native-execution.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/preparation-002/execution/batch/validation.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p1/result.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p1/independent-check.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p1/launch/launch-evidence.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p2/result.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p2/independent-check.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p2/launch/launch-evidence.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p4/result.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p4/independent-check.json",
+      "exists": false
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-002/ns-exo/runs/ddconf/coarse-cache-lifecycle-002/p4/launch/launch-evidence.json",
+      "exists": false
+    }
+  ],
+  "compute_wrapper_cleanup_and_post_closure": "unknown_missing_after_MPI_abort; not synthesized",
+  "readonly_login_post_source": {
+    "source_build_dependency_files_unchanged_now": false,
+    "does_not_replace_aborted_compute_closure": true
+  },
+  "new_fixture_plan": "full WK/shared/CL eligibility review against successful generic metadata factory before any fresh source/build/native preview; no production guard removal",
+  "archive": {
+    "local_directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\coarse-cache-2190314-failed-001",
+    "remote_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-evidence-20261120/native-failed-2190314-001",
+    "files": 510,
+    "file_bytes": 8392075,
+    "all_510_local_hashes_verified": true,
+    "index_bytes": 206505,
+    "index_sha256": "3bd5e81b20e9a15d4c39f33768ff6020c47307d96eb1ca946534d7b29ab7e96f",
+    "tar_bytes": 1982383,
+    "tar_sha256": "c042d4182168516d13e416a4278796a93fd416862c7c5829b1c819be5edde913"
+  },
+  "original_attempt_unmodified": true,
+  "new_submissions": 0,
+  "new_cancellations": 0,
+  "automatic_retry": false
+}

@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "scope": "read-only retrospective comparison of newly rerun formal MMS attempts; timeout gates unchanged",
+  "status": "performance_difference_observed_cause_unresolved",
+  "comparison": [
+    {
+      "cohort": "v3",
+      "source_commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_method": "fresh_make",
+      "requested_threads_per_rank": 1,
+      "actual_threads_per_rank": null,
+      "children": [
+        {
+          "resolution": 3,
+          "exit": 0,
+          "passed": true,
+          "suite_child_wall_seconds": 42.67321853293106,
+          "native_launcher_wall_seconds": 40.020485479,
+          "hosts_from_completed_launch": [
+            "cn12038",
+            "cn12039"
+          ],
+          "startup_cpu_binding_from_completed_launch": [
+            {
+              "rank": 0,
+              "host": "cn12038",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 1,
+              "host": "cn12038",
+              "cpus": [
+                2
+              ],
+              "topology": [
+                {
+                  "core": 2,
+                  "cpu": 2,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "host": "cn12039",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "host": "cn12039",
+              "cpus": [
+                2
+              ],
+              "topology": [
+                {
+                  "core": 2,
+                  "cpu": 2,
+                  "socket": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resolution": 5,
+          "exit": 0,
+          "passed": true,
+          "suite_child_wall_seconds": 89.65513935894705,
+          "native_launcher_wall_seconds": 87.080906348,
+          "hosts_from_completed_launch": [
+            "cn12038",
+            "cn12039"
+          ],
+          "startup_cpu_binding_from_completed_launch": [
+            {
+              "rank": 0,
+              "host": "cn12038",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 1,
+              "host": "cn12038",
+              "cpus": [
+                2
+              ],
+              "topology": [
+                {
+                  "core": 2,
+                  "cpu": 2,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "host": "cn12039",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "host": "cn12039",
+              "cpus": [
+                2
+              ],
+              "topology": [
+                {
+                  "core": 2,
+                  "cpu": 2,
+                  "socket": 0
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-formal-v3/e0-mms-np4"
+    },
+    {
+      "cohort": "v5",
+      "source_commit": "875ec1a448ee8c8a589f06f644b7e54221f4d910",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "build_method": "fresh_make",
+      "requested_threads_per_rank": 1,
+      "actual_threads_per_rank": null,
+      "children": [
+        {
+          "resolution": 3,
+          "exit": 0,
+          "passed": true,
+          "suite_child_wall_seconds": 153.88358922000043,
+          "native_launcher_wall_seconds": 136.198488211,
+          "hosts_from_completed_launch": [
+            "cn12038",
+            "cn12039"
+          ],
+          "startup_cpu_binding_from_completed_launch": [
+            {
+              "rank": 0,
+              "host": "cn12038",
+              "cpus": [
+                0
+              ],
+              "topology": [
+                {
+                  "core": 0,
+                  "cpu": 0,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 1,
+              "host": "cn12038",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "host": "cn12039",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "host": "cn12039",
+              "cpus": [
+                2
+              ],
+              "topology": [
+                {
+                  "core": 2,
+                  "cpu": 2,
+                  "socket": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resolution": 5,
+          "exit": 124,
+          "passed": false,
+          "suite_child_wall_seconds": 300.32114929007366,
+          "native_launcher_wall_seconds": null,
+          "hosts_from_completed_launch": null,
+          "startup_cpu_binding_from_completed_launch": [],
+          "deadline_seconds_original": 300,
+          "deadline_extended": false,
+          "last_solver_progress": "Outlet pressure BC: traction (-p n) on velocity field",
+          "subphase_at_timeout": null
+        }
+      ],
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v5-20261119/ns-exo/runs/ddconf/large-v5-regression-20261119/e0-mms-p4-n2"
+    },
+    {
+      "cohort": "v6",
+      "source_commit": "875ec1a448ee8c8a589f06f644b7e54221f4d910",
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "build_method": "verified_binary_reuse",
+      "requested_threads_per_rank": 1,
+      "actual_threads_per_rank": null,
+      "children": [
+        {
+          "resolution": 3,
+          "exit": 0,
+          "passed": true,
+          "suite_child_wall_seconds": 117.47263045492582,
+          "native_launcher_wall_seconds": 108.959952432,
+          "hosts_from_completed_launch": [
+            "cn12038"
+          ],
+          "startup_cpu_binding_from_completed_launch": [
+            {
+              "rank": 0,
+              "host": "cn12038",
+              "cpus": [
+                0
+              ],
+              "topology": [
+                {
+                  "core": 0,
+                  "cpu": 0,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 1,
+              "host": "cn12038",
+              "cpus": [
+                1
+              ],
+              "topology": [
+                {
+                  "core": 1,
+                  "cpu": 1,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 2,
+              "host": "cn12038",
+              "cpus": [
+                2
+              ],
+              "topology": [
+                {
+                  "core": 2,
+                  "cpu": 2,
+                  "socket": 0
+                }
+              ]
+            },
+            {
+              "rank": 3,
+              "host": "cn12038",
+              "cpus": [
+                3
+              ],
+              "topology": [
+                {
+                  "core": 3,
+                  "cpu": 3,
+                  "socket": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "resolution": 5,
+          "exit": 124,
+          "passed": false,
+          "suite_child_wall_seconds": 300.2307546439115,
+          "native_launcher_wall_seconds": null,
+          "hosts_from_completed_launch": null,
+          "startup_cpu_binding_from_completed_launch": [],
+          "deadline_seconds_original": 300,
+          "deadline_extended": false,
+          "last_solver_progress": "Outlet pressure BC: traction (-p n) on velocity field",
+          "subphase_at_timeout": null
+        }
+      ],
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-regression-20261119/e0-mms-p4-n1-smself"
+    }
+  ],
+  "shared_checks": {
+    "actual_fem_compile_commands_identical": true,
+    "compile_command": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/bin/mpicxx  -Wall -Wwrite-strings -Wno-strict-aliasing -Wno-unknown-pragmas -Wno-psabi -Wno-lto-type-mismatch -fstack-protector -fvisibility=hidden -O3 -mcpu=tsv110  -std=gnu++20 -fPIC -MMD -MP -I/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include -I/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/include  -Isrc/common -c src/fem/ns_exo_overlap_test.cxx -o build/fem/ns_exo_overlap_test.o",
+    "actual_PETSc_SO_sha256_identical": true,
+    "actual_PETSc_SO_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "normalized_n3_solver_argv_identical": true,
+    "normalized_n3_solver_argv": [
+      "-skip_petscrc",
+      "-mesh",
+      "{PATH}/mms-n3.e",
+      "-bc_config",
+      "{PATH}/boundary.json",
+      "-physics",
+      "steady_ns",
+      "-nu",
+      "0.1",
+      "-ddconf_mms",
+      "-ddconf_mms_pressure_drop",
+      "1.0",
+      "-ddconf_mms_export_prefix",
+      "{PATH}/mms-n3",
+      "-vel_petscspace_degree",
+      "2",
+      "-pres_petscspace_degree",
+      "1",
+      "-vel_petscfe_default_quadrature_order",
+      "8",
+      "-stabilization",
+      "false",
+      "-outlet_bc",
+      "traction",
+      "-mesh_fine_overlap",
+      "1",
+      "-petscpartitioner_type",
+      "parmetis",
+      "-snes_rtol",
+      "1e-10",
+      "-snes_atol",
+      "1e-12",
+      "-snes_max_it",
+      "12",
+      "-snes_converged_reason",
+      "-ksp_type",
+      "preonly",
+      "-pc_type",
+      "lu",
+      "-pc_factor_mat_solver_type",
+      "mumps",
+      "-options_view"
+    ],
+    "n3_fixture_mesh_sha256_identical": true,
+    "n3_fixture_mesh_sha256": "b9595cb41c29060a6cef9366e2927658d906f29e2153d749491d58ab570b7342",
+    "exclusive_requested_and_reported_false_for_all_three": true
+  },
+  "interpretation": [
+    "The former 4-rank formal n5 run completed comfortably inside the same 300-second child gate.",
+    "New 4-rank n3 runs were already slower; both new n5 children reached the original 300-second deadline.",
+    "Optimization flags, compiler commands, PETSc binary identity, normalized n3 solver arguments, fixture bytes, and exclusive policy do not explain the difference.",
+    "The last n5 output is the outlet-traction boundary setup line. It does not isolate assembly, factorization, communication, or another later subphase.",
+    "No per-process CPU ticks, actual thread counts, or historical co-tenant CPU observations were acquired. Requested threads_per_rank=1 is not an actual thread-count measurement.",
+    "The available evidence does not establish a network cause or a mathematical regression. Failed attempts remain failed; do not extend the gate or merge their timings with passing cohorts."
+  ],
+  "evidence_archive": {
+    "local_root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\large-v6-evidence\\pre-mesh-audit",
+    "hash_index_sha256": "55bd4c87cf723571808053c9b494df2365ffd9ffa232bc2d9cfe419767e84619",
+    "files": [
+      {
+        "archive_relative_path": "readonly-audit/mms-runtime-readonly-audit.json",
+        "sha256": "e7c488353327fa89c018b2e8065d57dd69e6cc408e497cf25fd06c6c3fd615aa",
+        "bytes": 41332
+      },
+      {
+        "archive_relative_path": "readonly-audit/mms-argv-input-readonly.json",
+        "sha256": "fd15702cddd22e36defba81cd66ea1980204446560efbb3e8eec335b6cf56d66",
+        "bytes": 4106
+      },
+      {
+        "archive_relative_path": "readonly-audit/mms-exclusivity-readonly.json",
+        "sha256": "6ab508a098ff30fb4e02ac6ffa806d629d0db1a42d0a49273182babcd28e2b6b",
+        "bytes": 3050
+      },
+      {
+        "archive_relative_path": "readonly-audit/readonly-proc-probe.json",
+        "sha256": "ea9130a9ec9bccd195e068ad99743c8afebae545b8d71cf86cc4481e8152b3a1",
+        "bytes": 1481
+      }
+    ]
+  }
+}

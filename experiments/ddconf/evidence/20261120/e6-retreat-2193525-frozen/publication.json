@@ -1,0 +1,93 @@
+{
+  "kind": "ns_exo_e6_retreat_source_publication",
+  "schema_version": 1,
+  "passed": true,
+  "source_commit": "4f18036cc1955b043644ca983165100fc8d0e36c",
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/source-index.json",
+    "bytes": 3349,
+    "sha256": "a5590db3f7a65e59b7613c7f6cd3788c7807ea9fbb52bf720d04a72d70583033"
+  },
+  "controls": [
+    {
+      "name": "math",
+      "checks": 35,
+      "execution": {
+        "command": [
+          "/usr/bin/python3.9",
+          "-B",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/ns-exo/verify/check-e6-terminal-retreat.py",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/math-controls-001.json"
+        ],
+        "exit_code": 0,
+        "started_ns": 1795182980821613023,
+        "finished_ns": 1795182980919329228
+      }
+    },
+    {
+      "name": "execution",
+      "checks": 60,
+      "execution": {
+        "command": [
+          "/usr/bin/python3.9",
+          "-B",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/ns-exo/verify/check-e6-retreat-execution.py",
+          "--output",
+          "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/execution-controls-001.json"
+        ],
+        "exit_code": 0,
+        "started_ns": 1795182980922578869,
+        "finished_ns": 1795182981161854326
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/execution-controls-001.json",
+      "bytes": 2436,
+      "sha256": "dae259652ee6ec03e9c8a350fe7d76a379c244c30408b190e7376017e960162b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/execution-controls-001.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/execution-controls-001.stdout",
+      "bytes": 31,
+      "sha256": "b2c01b0ea630ebaac3eab24301537e458b70038a63dc272c7331c854c5e069e4"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/execution-execution-001.json",
+      "bytes": 440,
+      "sha256": "55acb013662d1e8b625d9b51b8d39cfbcee93b1feb998ec4a17f63d035cc2298"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/math-controls-001.json",
+      "bytes": 1650,
+      "sha256": "f6b9be87d4635526042aa22e16f9d8a82540e94be6752b94e2012a4ff3cff2af"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/math-controls-001.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/math-controls-001.stdout",
+      "bytes": 31,
+      "sha256": "3c040c30dde5a422e9ef2c4abe1a788f94919332273fe558c9b180baefc60120"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/controls/math-execution-001.json",
+      "bytes": 434,
+      "sha256": "d95a3a13c6df0cb3b76a69409bcf9904c6595678568671010b5a1cd099093c01"
+    }
+  ],
+  "actual_MPI": false,
+  "actual_TetGen": false,
+  "previous_actual_failed_job_id": "2193307",
+  "budget_and_physics_unchanged": true,
+  "changes": "Separate bounded streaming runtime-library capture;save raw ldd refusal;capture in original 780s controller/result boundary",
+  "source_input_32MiB_cap_unchanged": true
+}

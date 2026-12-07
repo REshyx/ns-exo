@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_p256_benchmark_process_clocks",
+  "scope": "One accepted execution per method and phase. Wall clock around the public-entry launcher subprocess, including MPI startup, solver setup and solve. Excludes preceding input hashing, hardware probe, queue and subsequent postprocessing.",
+  "rows": [
+    {
+      "job": "2188216",
+      "run": "linear-p256-centerline-005",
+      "phase": "linear",
+      "method": "centerline",
+      "complete_phase_seconds": 178.979194292,
+      "launcher_wall_seconds": 3184.097341295099,
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-005/independent-monitor-2188216/finalize-001.json",
+        "bytes": 32317,
+        "sha256": "6f5fd91f65143ee435b19d99e2c33d35213d8b0267ea3ee39d29a64c74aed511"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-005/result.json",
+        "bytes": 1954850,
+        "sha256": "7c2d20a817469afda9eb61a88b72e2ac3e99ae25645907d521d5ec5ac145498e"
+      }
+    },
+    {
+      "job": "2187828",
+      "run": "linear-p256-hand-004",
+      "phase": "linear",
+      "method": "hand",
+      "complete_phase_seconds": 132.891922998,
+      "launcher_wall_seconds": 3639.9369510181714,
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/independent-monitor-2187828/finalize-001.json",
+        "bytes": 32879,
+        "sha256": "f2af00ca339bee9836252b67162264918933dc78c4c49fded2e483ee0a448c58"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/result.json",
+        "bytes": 1954753,
+        "sha256": "24ebef95ed07aa6d90bebb0ecee3082b250e9578fd4fde850393dac73b85b37a"
+      }
+    },
+    {
+      "job": "2189132",
+      "run": "transient-p256-centerline-001",
+      "phase": "transient",
+      "method": "centerline",
+      "complete_phase_seconds": 4062.121685062,
+      "launcher_wall_seconds": 5540.81929172622,
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-centerline-001/independent-observation-002/transient-final-001.json",
+        "bytes": 37750,
+        "sha256": "7447e26fae7af028b6abfe8a57dd73ea4ce862e71c02e2cd849c37f7498a9ce4"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001/result.json",
+        "bytes": 2010590,
+        "sha256": "4c8df1a16ad4f8297ba26ef162478da49ab251ab81b87e9a8e7e30df69ed314e"
+      }
+    },
+    {
+      "job": "2188282",
+      "run": "transient-p256-hand-001",
+      "phase": "transient",
+      "method": "hand",
+      "complete_phase_seconds": 2869.562233678,
+      "launcher_wall_seconds": 4403.551465787925,
+      "final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-hand-001/independent-observation-001/transient-final-001.json",
+        "bytes": 39039,
+        "sha256": "cb0652dc1c6b49d004932cd52bbf8a3c1671d108a32f398afa9579429d9d3358"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001/result.json",
+        "bytes": 2357004,
+        "sha256": "5f55d2d899a0dd43dce7e49a3cf1f49b49bbd4305b1ea7c9149adfbebbbf2133"
+      }
+    }
+  ],
+  "hand_minus_centerline_seconds": {
+    "linear": 455.8396097230725,
+    "transient": -1137.2678259382956
+  },
+  "formal_timing_metric": "complete frozen KSPSolve / complete TSSolve; process clocks are separate diagnostic observations",
+  "original_run_source_sha256": "69e4c85a0d316001c2cb4e94f48b7afad7e5f1804680b15ca6372c94fd2c74df",
+  "archive_index_sha256": "05745c14a9b135dd6a9352b9d69a45b8e0d0600b67f81941bbcf8d2dbd84f573"
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_p128_actual_retry_plan_closed_metadata",
+  "passed": true,
+  "scope": "One append-only actual26-row metadata plan only; no new solver execution accepted",
+  "generator_commit": "05da66e3ce3233f37731b8d99723ee7d0828e3f6",
+  "parent_plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/final-audit-plan.json",
+    "bytes": 42041,
+    "sha256": "d4e344f0a6c179397f016eab7bbd9312d76e86395050f22be79c128b0ec6d40b"
+  },
+  "output_plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+    "bytes": 52095,
+    "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+  },
+  "revision_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/revision-receipt.json",
+    "bytes": 4627,
+    "sha256": "e602d841497fb87ef0f0710811d58f8a73d10780813a678d2fbf3be5a7964f04"
+  },
+  "new_rows": [
+    "linear-p128-hand-004",
+    "linear-p128-centerline-004"
+  ],
+  "preserved_rows": 24,
+  "all_original_plan_fields_preserved": true,
+  "software": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/source-index.json",
+    "bytes": 305099,
+    "sha256": "f509ee108a595550535b8be2c6f582b8870cc9995aabdddc3f65bd0ac95c35da"
+  },
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-004/publication.json",
+    "bytes": 61868,
+    "sha256": "0c454ebde8b35e58f0e5a94b8501e6843f74406cd675ef5237333b13191160c3"
+  },
+  "original_failures": [
+    {
+      "method": "hand",
+      "original_attempt_id": "linear-p128-hand-001",
+      "original_job_id": "2191858",
+      "original_native_state": "FAILED",
+      "original_main_attempted": false,
+      "original_hardware_command_succeeded": true,
+      "original_PDE_passed": null,
+      "retry_attempt_id": "linear-p128-hand-004",
+      "retry_PDE_passed": null,
+      "retry_performance_qualified": false
+    },
+    {
+      "method": "centerline",
+      "original_attempt_id": "linear-p128-centerline-001",
+      "original_job_id": "2191876",
+      "original_native_state": "FAILED",
+      "original_main_attempted": false,
+      "original_hardware_command_succeeded": true,
+      "original_PDE_passed": null,
+      "retry_attempt_id": "linear-p128-centerline-004",
+      "retry_PDE_passed": null,
+      "retry_performance_qualified": false
+    }
+  ],
+  "tests": {
+    "checks_each": 48,
+    "proofs": {
+      "win": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\work\\rc-p128-retry-controls-win-001.json",
+        "bytes": 4463,
+        "sha256": "9ca3b79298ae3e437ba17cf515a33a81c9327e56301fd6a8eb9e8a938f6c7dfc"
+      },
+      "wsl": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\work\\rc-p128-retry-controls-wsl-001.json",
+        "bytes": 4453,
+        "sha256": "37a3563cf5289e7c6d2ffdc538e879876ce4b69adec9e508ac95664351a798d8"
+      },
+      "arm": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-p128-retry-sdk-20261120/sdk-001/controls-arm-001.json",
+        "bytes": 4443,
+        "sha256": "5da8739c2ebd1438e28470857bcb9478c5cde94c2a9edc20fc8773808a75f414"
+      }
+    }
+  },
+  "local_archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-p128-loader-retry-plan-001\\index.json",
+      "bytes": 8342,
+      "sha256": "96f517cbe236db16b51e2b640d277ab3a90f722eb6d85ec6cb9081edda6d6e53"
+    },
+    "compressed": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-p128-loader-retry-plan-001\\raw.tar.gz",
+      "bytes": 121384,
+      "sha256": "d0d7573fcd4cb9a552a390f8dc0baefa423830ea92ccfed602ee8de2b0d2076f"
+    },
+    "paths": 25,
+    "bytes": 745625
+  },
+  "actual_retry_passed": null,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0
+}

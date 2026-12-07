@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_external_login_observer_readiness",
+  "passed": true,
+  "scope": "Synthetic job/CLI output and actual local subprocess/filesystem checks only. No Donau query, submission, MPI, CPU/library observation, PDE or performance qualification.",
+  "native_handshake_executed": false,
+  "PDE_executed": false,
+  "checks": [
+    {
+      "name": "complete-source-bound-request",
+      "passed": true
+    },
+    {
+      "name": "foreign-job",
+      "passed": true
+    },
+    {
+      "name": "foreign-P",
+      "passed": true
+    },
+    {
+      "name": "foreign-original-submission",
+      "passed": true
+    },
+    {
+      "name": "incomplete-SDK",
+      "passed": true
+    },
+    {
+      "name": "different-application",
+      "passed": true
+    },
+    {
+      "name": "changed-source",
+      "passed": true
+    },
+    {
+      "name": "changed-input",
+      "passed": true
+    },
+    {
+      "name": "foreign-allocation-snapshot",
+      "passed": true
+    },
+    {
+      "name": "real-local-mock-CLI-query-cleanup-and-last-atomic-publication",
+      "passed": true
+    },
+    {
+      "name": "duplicate-observer-cannot-overwrite-response-or-query-again",
+      "passed": true
+    },
+    {
+      "name": "mock-query-exit-zero-does-not-accept-foreign-owner",
+      "passed": true
+    },
+    {
+      "name": "atomic-publish-never-replaces-closed-file",
+      "passed": true
+    }
+  ],
+  "local_result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-login-observer-root-verify-001\\result.json",
+    "bytes": 1364,
+    "sha256": "cf08da1d83f1cf6cb1cdac10f39ce4816db406a57e6c138aa299b5c236c9c624"
+  },
+  "sources": {
+    "experiments/ddconf/runtime_probe_observer.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\runtime_probe_observer.py",
+      "bytes": 15263,
+      "sha256": "5337d382f7ca3dcbda5d9347640e22e72dfc57db1b97819650b807dbf08b3a10"
+    },
+    "verify/check-runtime-login-observer.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\verify\\check-runtime-login-observer.py",
+      "bytes": 8660,
+      "sha256": "de2a05231d76cae6cd3eef35988f1dff78886281788314a3b6aba485f69f5fec"
+    },
+    "doc/ddconf-runtime-login-observer.md": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\doc\\ddconf-runtime-login-observer.md",
+      "bytes": 2924,
+      "sha256": "48af21934a7f8c9a150aff5f216f57df279a2feccfd20fad72e0029639c305c7"
+    }
+  },
+  "capture_mode": "external_login_observer_v1",
+  "explicit_native_resource_policy_not_relaxed": true,
+  "kernel_unknown_remains_unknown": true,
+  "SDK003_actual_small_qualification_required": true
+}

@@ -1,2 +1,6 @@
 # Preserve existing source bytes and frozen input hashes across platforms.
 * -text
+# These source fixtures are checked against the immutable SDK002 byte hashes.
+verify/fixtures/runtime-probe-sdk002/*.txt -text
+verify/fixtures/runtime-probe-sdk003/*.txt -text
+verify/fixtures/runtime-probe-sdk004/*.txt -text

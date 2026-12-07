@@ -1,0 +1,1469 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabilization_aux_422_independent_actual_audit",
+  "status": "P1_P2_helper_passed_P4_gate_failed",
+  "numerical_gate_passed": false,
+  "independent_evidence_reconciliation_passed": true,
+  "scope": "Read-only reconciliation of final original source/build/launch/native/log evidence; no new jobs. Helper callback gate, not nine production stabilization callbacks/BC/Jacobian/PDE validation.",
+  "sdk_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo",
+  "source_commit": "42255911ea697fd4618ba7b76c8c456643500c42",
+  "source_clean_at_collection": true,
+  "FEM_sha256": "68e22da1ef455c6891a9b7919e6628223f44ec595cb6634301a8d86a3fd51bea",
+  "numerical_source_sha256": "e7c5123d95cb0d1276f502027f0fd82045e17fe6a4ab18e5170408a79b129bd6",
+  "probe_binaries": {
+    "new": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+      "bytes": 578024,
+      "sha256": "757658972f1dcb2a47c8a74b3c95b715fd3a792a97df3e8155e0d4b196fc9e30"
+    },
+    "legacy": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-legacy",
+      "bytes": 578576,
+      "sha256": "bca26accd5559e0cd649b310a4db33cb82d00a51833fbf714adfeb60971fe2cc"
+    }
+  },
+  "compiled_dependency_ldd": {
+    "new": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "bytes": 33054712,
+      "source": "ldd"
+    },
+    "legacy": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "bytes": 33054712,
+      "source": "ldd"
+    }
+  },
+  "all_current_build_inputs_match": true,
+  "top_controller_passed": false,
+  "top_inputs_unchanged": true,
+  "top_source_unchanged": true,
+  "rows": [
+    {
+      "id": "positive-p1",
+      "controller_passed": true,
+      "exit_code": 0,
+      "error": null,
+      "independent_conclusion": "All six helper phases and physical shapes observed; metric error zero and primary DOFs 24.",
+      "raw_metric_phase_records": [
+        {
+          "phase": "pair-forward",
+          "legacy": 0,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "other-DM-reverse-copy-disc",
+          "legacy": 0,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "other-DM-no-boundary-copy",
+          "legacy": 0,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first-DM-after-other-destroy",
+          "legacy": 0,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "cube-overlap",
+          "legacy": 0,
+          "ranks": 1,
+          "owned_cells": 6,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 84,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14
+          ]
+        },
+        {
+          "phase": "stretched-cube-overlap-reverse",
+          "legacy": 0,
+          "ranks": 1,
+          "owned_cells": 6,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 84,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14
+          ]
+        }
+      ],
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 1,
+        "hosts": [
+          "cn12055"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "final_launch_passed": true
+      },
+      "actual_libpetsc_from_final_launch": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.06083953310735524
+      },
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/solve.log",
+        "bytes": 4612,
+        "sha256": "2401bcc1143bf3787787f17ee262582a4a79bf38a83d97ac99651d0f0a9e8fe1"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/launch/launch-evidence.json",
+        "bytes": 25387,
+        "sha256": "261decf3ed0caef0ba17d472d557b777af46998bcef4a7d8bf7b9f1d95fb3fbc"
+      }
+    },
+    {
+      "id": "positive-p2",
+      "controller_passed": true,
+      "exit_code": 0,
+      "error": null,
+      "independent_conclusion": "All six helper phases and physical shapes observed; metric error zero and primary DOFs 24.",
+      "raw_metric_phase_records": [
+        {
+          "phase": "pair-forward",
+          "legacy": 0,
+          "ranks": 2,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "other-DM-reverse-copy-disc",
+          "legacy": 0,
+          "ranks": 2,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "other-DM-no-boundary-copy",
+          "legacy": 0,
+          "ranks": 2,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first-DM-after-other-destroy",
+          "legacy": 0,
+          "ranks": 2,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 0.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "cube-overlap",
+          "legacy": 0,
+          "ranks": 2,
+          "owned_cells": 6,
+          "ghost_cells": 6,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 168,
+          "max_error": 0.0,
+          "seen": [
+            28,
+            28,
+            28,
+            28,
+            28,
+            28
+          ]
+        },
+        {
+          "phase": "stretched-cube-overlap-reverse",
+          "legacy": 0,
+          "ranks": 2,
+          "owned_cells": 6,
+          "ghost_cells": 6,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 168,
+          "max_error": 0.0,
+          "seen": [
+            28,
+            28,
+            28,
+            28,
+            28,
+            28
+          ]
+        }
+      ],
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 2,
+        "hosts": [
+          "cn12055"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ],
+          "1": [
+            1
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "final_launch_passed": true
+      },
+      "actual_libpetsc_from_final_launch": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.052888158010318875
+      },
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/solve.log",
+        "bytes": 4661,
+        "sha256": "d8d696e1e727e2ae2c479c490ac65e8f172d6b8eecd03e5516846fa2e85a679f"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/launch/launch-evidence.json",
+        "bytes": 33617,
+        "sha256": "023d2f3b17d81a6a3b1fc1ff6871dbf3940fe8eabda2b412f258f27743da2dd6"
+      }
+    },
+    {
+      "id": "positive-p4",
+      "controller_passed": false,
+      "exit_code": -15,
+      "error": "child_deadline",
+      "independent_conclusion": "No completed phase. Coordinate-field MPI error before callback; deadline then TERM. P4 geometry/empty-rank/24DOF acceptance remains unproved.",
+      "raw_metric_phase_records": [],
+      "runtime": null,
+      "actual_libpetsc_from_final_launch": null,
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/solve.log",
+        "bytes": 12494,
+        "sha256": "539238066a002d793e526696ab871458bf838720eca30b13308a169823e5c384"
+      },
+      "launch": null
+    },
+    {
+      "id": "legacy-equal-volume",
+      "controller_passed": true,
+      "exit_code": 255,
+      "error": null,
+      "independent_conclusion": "Actual frozen legacy Lookup selects wrong metrics for the independently known equal-volume shapes.",
+      "raw_metric_phase_records": [
+        {
+          "phase": "pair-forward",
+          "legacy": 1,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 6.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "other-DM-reverse-copy-disc",
+          "legacy": 1,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 6.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "other-DM-no-boundary-copy",
+          "legacy": 1,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 6.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "first-DM-after-other-destroy",
+          "legacy": 1,
+          "ranks": 1,
+          "owned_cells": 2,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 28,
+          "max_error": 6.0,
+          "seen": [
+            14,
+            14,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": "cube-overlap",
+          "legacy": 1,
+          "ranks": 1,
+          "owned_cells": 6,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 84,
+          "max_error": 2.0,
+          "seen": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14
+          ]
+        },
+        {
+          "phase": "stretched-cube-overlap-reverse",
+          "legacy": 1,
+          "ranks": 1,
+          "owned_cells": 6,
+          "ghost_cells": 0,
+          "empty_ranks": 0,
+          "primary_dofs": 24,
+          "callbacks": 84,
+          "max_error": 6.0,
+          "seen": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14
+          ]
+        }
+      ],
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 1,
+        "hosts": [
+          "cn12055"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "final_launch_passed": false
+      },
+      "actual_libpetsc_from_final_launch": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.05296415486373007
+      },
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/solve.log",
+        "bytes": 4596,
+        "sha256": "5481080fe2367b7652d1bc517d03c4df3dff0497a7309615e9e52409e41d2999"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/launch/launch-evidence.json",
+        "bytes": 25162,
+        "sha256": "0e23b8ed4b56364ac8dcc0ca0de202d7fe9b638e4914c3cc56553cd67dda3e63"
+      }
+    },
+    {
+      "id": "existing-aux",
+      "controller_passed": true,
+      "exit_code": 255,
+      "error": null,
+      "independent_conclusion": "Exact API rejection 73, graceful api_exit marker; native drun aggregate status 255 retained.",
+      "raw_metric_phase_records": [],
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 1,
+        "hosts": [
+          "cn12055"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "final_launch_passed": false
+      },
+      "actual_libpetsc_from_final_launch": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.05245420499704778
+      },
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/solve.log",
+        "bytes": 7046,
+        "sha256": "e54617441356c4328e30fa176c942709f8b411aabe696246b5a4e6824985a137"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/launch/launch-evidence.json",
+        "bytes": 25430,
+        "sha256": "78e458de09bbdc9cd92c1bce92d62542c7dfd0df55581758dcfd3739c460955c"
+      }
+    },
+    {
+      "id": "replaced-aux",
+      "controller_passed": true,
+      "exit_code": 255,
+      "error": null,
+      "independent_conclusion": "Exact API rejection 73, graceful api_exit marker; native drun aggregate status 255 retained.",
+      "raw_metric_phase_records": [],
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 1,
+        "hosts": [
+          "cn12055"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "final_launch_passed": false
+      },
+      "actual_libpetsc_from_final_launch": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.057023108936846256
+      },
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/solve.log",
+        "bytes": 7119,
+        "sha256": "91c5958b5b7a28ea24db91e610099a214b1ebdc388de0002785685f5a5664af7"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/launch/launch-evidence.json",
+        "bytes": 24930,
+        "sha256": "666214dfd8bdf643c60e9c7cdf9c6385e0be9db3bdb082a3e062357932ca7048"
+      }
+    },
+    {
+      "id": "unsupported-degree",
+      "controller_passed": true,
+      "exit_code": 255,
+      "error": null,
+      "independent_conclusion": "Exact API rejection 56, graceful api_exit marker; native drun aggregate status 255 retained.",
+      "raw_metric_phase_records": [],
+      "runtime": {
+        "process_manager": "drun-pmix",
+        "actual_ranks": 1,
+        "hosts": [
+          "cn12055"
+        ],
+        "cpus_by_rank": {
+          "0": [
+            0
+          ]
+        },
+        "actual_recorded_UCX_TLS": "tcp,sm,self",
+        "final_launch_passed": false
+      },
+      "actual_libpetsc_from_final_launch": {
+        "bytes": 33054712,
+        "exists": true,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+        "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+        "source": "ldd",
+        "wall_seconds": 0.05269485991448164
+      },
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/solve.log",
+        "bytes": 7131,
+        "sha256": "ce8db876dbdc916d4fe01b323a952fecfa3639dcfb3d3d2c1e08294a97e8da3f"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/launch/launch-evidence.json",
+        "bytes": 25438,
+        "sha256": "1315935d64908d00a904f9a48bfa182cad3a7508c4490be087443058b4a3e2af"
+      }
+    }
+  ],
+  "native_terminal": [
+    {
+      "job_id": "2185461",
+      "mode": "main",
+      "state": "FAILED",
+      "exitCode": 10001,
+      "jobExitCode": 1,
+      "endTime": "2026-11-19T20:56:21Z",
+      "exclusive": true,
+      "actual_exec_nodes": "cn12055",
+      "replicas": 4,
+      "typed_affinity": [
+        "core[count=1]"
+      ],
+      "memory_mb_per_replica": 2048
+    },
+    {
+      "job_id": "2185462",
+      "mode": "fatal",
+      "state": "FAILED",
+      "exitCode": 10001,
+      "jobExitCode": 1,
+      "endTime": "2026-11-19T20:53:57Z",
+      "exclusive": true,
+      "actual_exec_nodes": "cn12172",
+      "replicas": 1,
+      "typed_affinity": [
+        "core[count=1]"
+      ],
+      "memory_mb_per_replica": 2048
+    }
+  ],
+  "fatal_negative": {
+    "exact_missing_aux_marker": true,
+    "actual_StabLookupMetric_stack": true,
+    "MPI_ABORT_reported": true,
+    "MPI_errorcode": 73,
+    "native_failed_confirmed": true,
+    "final_launch_or_gate_receipt_available": false,
+    "actual_libpetsc_final_available": false,
+    "verdict": "Exact fatal rejection observed. Build identity and partial pre-exec/runtime records remain separate layers; no final loaded-library evidence fabricated."
+  },
+  "partial_failed_child_identity": [
+    {
+      "child": "metric-main-001/positive-p4",
+      "pre_exec_rank_records": [
+        {
+          "rank": 0,
+          "host": "cn12055",
+          "cpus": [
+            0
+          ],
+          "executable": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+          "transport_environment": {
+            "recorded_keys": [
+              "OMPI_MCA_btl",
+              "OMPI_MCA_coll",
+              "OMPI_MCA_coll_hcoll_enable",
+              "OMPI_MCA_coll_ucc_enable",
+              "OMPI_MCA_coll_ucg_enable",
+              "OMPI_MCA_pml",
+              "UCX_IB_ADDR_TYPE",
+              "UCX_IB_GID_INDEX",
+              "UCX_MAX_RNDV_RAILS",
+              "UCX_MEMTYPE_CACHE",
+              "UCX_NET_DEVICES",
+              "UCX_RNDV_THRESH",
+              "UCX_SELF_DEVICES",
+              "UCX_SHM_DEVICES",
+              "UCX_TLS",
+              "UCX_UNIFIED_MODE"
+            ],
+            "schema_version": 1,
+            "stage": "after_launcher_before_exec",
+            "values": {
+              "OMPI_MCA_btl": null,
+              "OMPI_MCA_coll": null,
+              "OMPI_MCA_coll_hcoll_enable": null,
+              "OMPI_MCA_coll_ucc_enable": null,
+              "OMPI_MCA_coll_ucg_enable": null,
+              "OMPI_MCA_pml": null,
+              "UCX_IB_ADDR_TYPE": null,
+              "UCX_IB_GID_INDEX": null,
+              "UCX_MAX_RNDV_RAILS": null,
+              "UCX_MEMTYPE_CACHE": null,
+              "UCX_NET_DEVICES": null,
+              "UCX_RNDV_THRESH": null,
+              "UCX_SELF_DEVICES": null,
+              "UCX_SHM_DEVICES": null,
+              "UCX_TLS": "tcp,sm,self",
+              "UCX_UNIFIED_MODE": null
+            }
+          }
+        },
+        {
+          "rank": 1,
+          "host": "cn12055",
+          "cpus": [
+            1
+          ],
+          "executable": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+          "transport_environment": {
+            "recorded_keys": [
+              "OMPI_MCA_btl",
+              "OMPI_MCA_coll",
+              "OMPI_MCA_coll_hcoll_enable",
+              "OMPI_MCA_coll_ucc_enable",
+              "OMPI_MCA_coll_ucg_enable",
+              "OMPI_MCA_pml",
+              "UCX_IB_ADDR_TYPE",
+              "UCX_IB_GID_INDEX",
+              "UCX_MAX_RNDV_RAILS",
+              "UCX_MEMTYPE_CACHE",
+              "UCX_NET_DEVICES",
+              "UCX_RNDV_THRESH",
+              "UCX_SELF_DEVICES",
+              "UCX_SHM_DEVICES",
+              "UCX_TLS",
+              "UCX_UNIFIED_MODE"
+            ],
+            "schema_version": 1,
+            "stage": "after_launcher_before_exec",
+            "values": {
+              "OMPI_MCA_btl": null,
+              "OMPI_MCA_coll": null,
+              "OMPI_MCA_coll_hcoll_enable": null,
+              "OMPI_MCA_coll_ucc_enable": null,
+              "OMPI_MCA_coll_ucg_enable": null,
+              "OMPI_MCA_pml": null,
+              "UCX_IB_ADDR_TYPE": null,
+              "UCX_IB_GID_INDEX": null,
+              "UCX_MAX_RNDV_RAILS": null,
+              "UCX_MEMTYPE_CACHE": null,
+              "UCX_NET_DEVICES": null,
+              "UCX_RNDV_THRESH": null,
+              "UCX_SELF_DEVICES": null,
+              "UCX_SHM_DEVICES": null,
+              "UCX_TLS": "tcp,sm,self",
+              "UCX_UNIFIED_MODE": null
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "host": "cn12055",
+          "cpus": [
+            2
+          ],
+          "executable": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+          "transport_environment": {
+            "recorded_keys": [
+              "OMPI_MCA_btl",
+              "OMPI_MCA_coll",
+              "OMPI_MCA_coll_hcoll_enable",
+              "OMPI_MCA_coll_ucc_enable",
+              "OMPI_MCA_coll_ucg_enable",
+              "OMPI_MCA_pml",
+              "UCX_IB_ADDR_TYPE",
+              "UCX_IB_GID_INDEX",
+              "UCX_MAX_RNDV_RAILS",
+              "UCX_MEMTYPE_CACHE",
+              "UCX_NET_DEVICES",
+              "UCX_RNDV_THRESH",
+              "UCX_SELF_DEVICES",
+              "UCX_SHM_DEVICES",
+              "UCX_TLS",
+              "UCX_UNIFIED_MODE"
+            ],
+            "schema_version": 1,
+            "stage": "after_launcher_before_exec",
+            "values": {
+              "OMPI_MCA_btl": null,
+              "OMPI_MCA_coll": null,
+              "OMPI_MCA_coll_hcoll_enable": null,
+              "OMPI_MCA_coll_ucc_enable": null,
+              "OMPI_MCA_coll_ucg_enable": null,
+              "OMPI_MCA_pml": null,
+              "UCX_IB_ADDR_TYPE": null,
+              "UCX_IB_GID_INDEX": null,
+              "UCX_MAX_RNDV_RAILS": null,
+              "UCX_MEMTYPE_CACHE": null,
+              "UCX_NET_DEVICES": null,
+              "UCX_RNDV_THRESH": null,
+              "UCX_SELF_DEVICES": null,
+              "UCX_SHM_DEVICES": null,
+              "UCX_TLS": "tcp,sm,self",
+              "UCX_UNIFIED_MODE": null
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "host": "cn12055",
+          "cpus": [
+            3
+          ],
+          "executable": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+          "transport_environment": {
+            "recorded_keys": [
+              "OMPI_MCA_btl",
+              "OMPI_MCA_coll",
+              "OMPI_MCA_coll_hcoll_enable",
+              "OMPI_MCA_coll_ucc_enable",
+              "OMPI_MCA_coll_ucg_enable",
+              "OMPI_MCA_pml",
+              "UCX_IB_ADDR_TYPE",
+              "UCX_IB_GID_INDEX",
+              "UCX_MAX_RNDV_RAILS",
+              "UCX_MEMTYPE_CACHE",
+              "UCX_NET_DEVICES",
+              "UCX_RNDV_THRESH",
+              "UCX_SELF_DEVICES",
+              "UCX_SHM_DEVICES",
+              "UCX_TLS",
+              "UCX_UNIFIED_MODE"
+            ],
+            "schema_version": 1,
+            "stage": "after_launcher_before_exec",
+            "values": {
+              "OMPI_MCA_btl": null,
+              "OMPI_MCA_coll": null,
+              "OMPI_MCA_coll_hcoll_enable": null,
+              "OMPI_MCA_coll_ucc_enable": null,
+              "OMPI_MCA_coll_ucg_enable": null,
+              "OMPI_MCA_pml": null,
+              "UCX_IB_ADDR_TYPE": null,
+              "UCX_IB_GID_INDEX": null,
+              "UCX_MAX_RNDV_RAILS": null,
+              "UCX_MEMTYPE_CACHE": null,
+              "UCX_NET_DEVICES": null,
+              "UCX_RNDV_THRESH": null,
+              "UCX_SELF_DEVICES": null,
+              "UCX_SHM_DEVICES": null,
+              "UCX_TLS": "tcp,sm,self",
+              "UCX_UNIFIED_MODE": null
+            }
+          }
+        }
+      ],
+      "runtime_affinity_files": [
+        "runs\\ddconf-stab-metric-probe\\metric-main-001\\positive-p4\\launch\\runtime-affinity-cn12055-897560823.json"
+      ],
+      "final_launch_present": false,
+      "actual_libpetsc_final_available": false
+    },
+    {
+      "child": "metric-fatal-001/missing-aux-fatal",
+      "pre_exec_rank_records": [
+        {
+          "rank": 0,
+          "host": "cn12172",
+          "cpus": [
+            0
+          ],
+          "executable": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+          "transport_environment": {
+            "recorded_keys": [
+              "OMPI_MCA_btl",
+              "OMPI_MCA_coll",
+              "OMPI_MCA_coll_hcoll_enable",
+              "OMPI_MCA_coll_ucc_enable",
+              "OMPI_MCA_coll_ucg_enable",
+              "OMPI_MCA_pml",
+              "UCX_IB_ADDR_TYPE",
+              "UCX_IB_GID_INDEX",
+              "UCX_MAX_RNDV_RAILS",
+              "UCX_MEMTYPE_CACHE",
+              "UCX_NET_DEVICES",
+              "UCX_RNDV_THRESH",
+              "UCX_SELF_DEVICES",
+              "UCX_SHM_DEVICES",
+              "UCX_TLS",
+              "UCX_UNIFIED_MODE"
+            ],
+            "schema_version": 1,
+            "stage": "after_launcher_before_exec",
+            "values": {
+              "OMPI_MCA_btl": null,
+              "OMPI_MCA_coll": null,
+              "OMPI_MCA_coll_hcoll_enable": null,
+              "OMPI_MCA_coll_ucc_enable": null,
+              "OMPI_MCA_coll_ucg_enable": null,
+              "OMPI_MCA_pml": null,
+              "UCX_IB_ADDR_TYPE": null,
+              "UCX_IB_GID_INDEX": null,
+              "UCX_MAX_RNDV_RAILS": null,
+              "UCX_MEMTYPE_CACHE": null,
+              "UCX_NET_DEVICES": null,
+              "UCX_RNDV_THRESH": null,
+              "UCX_SELF_DEVICES": null,
+              "UCX_SHM_DEVICES": null,
+              "UCX_TLS": "tcp,sm,self",
+              "UCX_UNIFIED_MODE": null
+            }
+          }
+        }
+      ],
+      "runtime_affinity_files": [
+        "runs\\ddconf-stab-metric-probe\\metric-fatal-001\\missing-aux-fatal\\launch\\runtime-affinity-cn12172-897560812.json"
+      ],
+      "final_launch_present": false,
+      "actual_libpetsc_final_available": false
+    }
+  ],
+  "P4_failure_analysis": {
+    "status": "source_supported_collective_order_diagnosis_requires_fresh_fix_probe",
+    "source_chain": [
+      "plexfem.c5295-5297 skips empty local cell IS",
+      "nonempty rank plexfem.c5333 invokes lazy DMGetCoordinateField",
+      "dmcoordinates.c853 lazily creates coordinate field",
+      "dmfieldds.c1189 performs 1xMPI_INT/MIN",
+      "empty rank already enters MetricProbeEvaluate 9xMPIU_INT/SUM"
+    ],
+    "suggested_fix": "Collectively create coordinate field during setup before rank-local empty-cell early return. No datatype change or PETSc hot patch; fresh source and run identity required.",
+    "source_evidence": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/field/impls/ds/dmfieldds.c",
+        "bytes": 49182,
+        "sha256": "ea5115dd269360ee8ccbe0f592f3eeb56b873752658be9fcf93e50b94725918b",
+        "excerpts": [
+          {
+            "start": 1156,
+            "end": 1193,
+            "lines": [
+              "PetscErrorCode DMFieldCreateDSWithDG(DM dm, DM dmDG, PetscInt fieldNum, Vec vec, Vec vecDG, DMField *field)",
+              "{",
+              "  DMField      b;",
+              "  DMField_DS  *dsfield;",
+              "  PetscObject  disc = NULL, discDG = NULL;",
+              "  PetscSection section;",
+              "  PetscBool    isContainer   = PETSC_FALSE;",
+              "  PetscClassId id            = -1;",
+              "  PetscInt     numComponents = -1, dsNumFields;",
+              "",
+              "  PetscFunctionBegin;",
+              "  PetscCall(DMGetLocalSection(dm, &section));",
+              "  PetscCall(PetscSectionGetFieldComponents(section, fieldNum, &numComponents));",
+              "  PetscCall(DMGetNumFields(dm, &dsNumFields));",
+              "  if (dsNumFields) PetscCall(DMGetField(dm, fieldNum, NULL, &disc));",
+              "  if (dsNumFields && dmDG) {",
+              "    PetscCall(DMGetField(dmDG, fieldNum, NULL, &discDG));",
+              "    PetscCall(PetscObjectReference(discDG));",
+              "  }",
+              "  if (disc) {",
+              "    PetscCall(PetscObjectGetClassId(disc, &id));",
+              "    isContainer = (id == PETSC_CONTAINER_CLASSID) ? PETSC_TRUE : PETSC_FALSE;",
+              "  }",
+              "  if (!disc || isContainer) {",
+              "    MPI_Comm       comm = PetscObjectComm((PetscObject)dm);",
+              "    PetscFE        fe;",
+              "    DMPolytopeType ct, locct = DM_POLYTOPE_UNKNOWN;",
+              "    PetscInt       dim, cStart, cEnd, cellHeight;",
+              "",
+              "    PetscCall(DMPlexGetVTKCellHeight(dm, &cellHeight));",
+              "    PetscCall(DMGetDimension(dm, &dim));",
+              "    PetscCall(DMPlexGetHeightStratum(dm, cellHeight, &cStart, &cEnd));",
+              "    if (cEnd > cStart) PetscCall(DMPlexGetCellType(dm, cStart, &locct));",
+              "    PetscCallMPI(MPIU_Allreduce(&locct, &ct, 1, MPI_INT, MPI_MIN, comm));",
+              "    PetscCall(PetscFECreateLagrangeByCell(PETSC_COMM_SELF, dim, numComponents, ct, 1, PETSC_DETERMINE, &fe));",
+              "    PetscCall(PetscFEViewFromOptions(fe, NULL, \"-field_fe_view\"));",
+              "    disc = (PetscObject)fe;",
+              "  } else PetscCall(PetscObjectReference(disc));"
+            ]
+          }
+        ]
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/interface/dmcoordinates.c",
+        "bytes": 44928,
+        "sha256": "fb424a88596479bc04bc7f363e1469c0817fa58b630a5d74c1ce9f735f63dc39",
+        "excerpts": [
+          {
+            "start": 848,
+            "end": 855,
+            "lines": [
+              "PetscErrorCode DMGetCoordinateField(DM dm, DMField *field)",
+              "{",
+              "  PetscFunctionBegin;",
+              "  PetscValidHeaderSpecific(dm, DM_CLASSID, 1);",
+              "  PetscAssertPointer(field, 2);",
+              "  if (!dm->coordinates[0].field) PetscTryTypeMethod(dm, createcoordinatefield, &dm->coordinates[0].field);",
+              "  *field = dm->coordinates[0].field;",
+              "  PetscFunctionReturn(PETSC_SUCCESS);"
+            ]
+          }
+        ]
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/plexfem.c",
+        "bytes": 333658,
+        "sha256": "82b5766af523f8c86ae28dc50851e9f4c6e10350b8eae3c1072f1aa36984acd5",
+        "excerpts": [
+          {
+            "start": 5293,
+            "end": 5315,
+            "lines": [
+              "  PetscFunctionBegin;",
+              "  PetscCall(PetscLogEventBegin(DMPLEX_ResidualFEM, dm, 0, 0, 0));",
+              "  if (!cellIS) goto end;",
+              "  PetscCall(ISGetPointRange(cellIS, &cStart, &cEnd, &cells));",
+              "  if (cStart >= cEnd) goto end;",
+              "  /* TODO The places where we have to use isFE are probably the member functions for the PetscDisc class */",
+              "  /* TODO The FVM geometry is over-manipulated. Make the precalc functions return exactly what we need */",
+              "  /* FEM+FVM */",
+              "  PetscCall(DMPlexGetHeightStratum(dm, 1, &fStart, &fEnd));",
+              "  /* 1: Get sizes from dm and dmAux */",
+              "  PetscCall(DMGetLocalSection(dm, &section));",
+              "  PetscCall(DMGetLabel(dm, \"ghost\", &ghostLabel));",
+              "  PetscCall(DMGetCellDS(dm, cells ? cells[cStart] : cStart, &ds, NULL));",
+              "  PetscCall(PetscDSGetNumFields(ds, &Nf));",
+              "  PetscCall(PetscDSGetTotalDimension(ds, &totDim));",
+              "  PetscCall(DMGetAuxiliaryVec(dm, key.label, key.value, key.part, &locA));",
+              "  if (locA) {",
+              "    PetscInt subcell;",
+              "    PetscCall(VecGetDM(locA, &dmAux));",
+              "    PetscCall(DMGetEnclosurePoint(dmAux, dm, DM_ENC_UNKNOWN, cells ? cells[cStart] : cStart, &subcell));",
+              "    PetscCall(DMGetCellDS(dmAux, subcell, &dsAux, NULL));",
+              "    PetscCall(PetscDSGetTotalDimension(dsAux, &totDimAux));",
+              "  }"
+            ]
+          },
+          {
+            "start": 5332,
+            "end": 5335,
+            "lines": [
+              "  if (useFEM) {",
+              "    PetscCall(DMGetCoordinateField(dm, &coordField));",
+              "    PetscCall(DMFieldGetDegree(coordField, cellIS, NULL, &maxDegree));",
+              "    if (maxDegree <= 1) {"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "raw_original_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/ddconf-build.json",
+      "relative_path": "build/ddconf-build.json",
+      "bytes": 20791,
+      "sha256": "baa0bfd6e25db279ce475d6c6b3b180b507d30db4336e37f8dcb80a2ff82bfc6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/build.json",
+      "relative_path": "build/metric-probes-001/build.json",
+      "bytes": 23438,
+      "sha256": "2feca51d589a17cae02e8b52c8cc49f32b668ad8aa3d84d7f138dbcec62ae68b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/command.json",
+      "bytes": 943,
+      "sha256": "bcc23410ddfab3b65304c1e8510ae8606cdcf4c1edcd49852ee0b31882143a28"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/launch/runtime-affinity-cn12172-897560812.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/launch/runtime-affinity-cn12172-897560812.json",
+      "bytes": 2958,
+      "sha256": "d95a4dc5ba8b74915ec5c82d22c18ca76739c1f39ef3f66d190269a202adf62a"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/solve.log",
+      "bytes": 7598,
+      "sha256": "394d49c1c3c2983d4692d2df654afc2e4b7b199b3aa8836d5c0c51224d77ef65"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/command.json",
+      "bytes": 935,
+      "sha256": "5f2f682269ae763a57e578148fb024f24f6d4c69f535c1fb11d47657743b14f8"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/launch/launch-evidence.json",
+      "bytes": 25430,
+      "sha256": "78e458de09bbdc9cd92c1bce92d62542c7dfd0df55581758dcfd3739c460955c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/result.json",
+      "bytes": 6919,
+      "sha256": "c94e82f8d72f7c7107aa61d635d3ee52ac148a7839b28be96a9cc34a1bfe1d00"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/existing-aux/solve.log",
+      "bytes": 7046,
+      "sha256": "e54617441356c4328e30fa176c942709f8b411aabe696246b5a4e6824985a137"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/command.json",
+      "bytes": 930,
+      "sha256": "fa34a2ea59b8340ea0d10e8bfd51f28fdc75b43915a9203b336025e76574d797"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/launch/launch-evidence.json",
+      "bytes": 25162,
+      "sha256": "0e23b8ed4b56364ac8dcc0ca0de202d7fe9b638e4914c3cc56553cd67dda3e63"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/result.json",
+      "bytes": 8778,
+      "sha256": "9eac4b6471f1da120ce018ba4e74e0e8a556b79d75c7f3c51f150bca2276d1d5"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/legacy-equal-volume/solve.log",
+      "bytes": 4596,
+      "sha256": "5481080fe2367b7652d1bc517d03c4df3dff0497a7309615e9e52409e41d2999"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/command.json",
+      "bytes": 895,
+      "sha256": "892545b356b575ba9568927bc74afff684dac6b382df1f1c9d670136f247deef"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/launch/launch-evidence.json",
+      "bytes": 25387,
+      "sha256": "261decf3ed0caef0ba17d472d557b777af46998bcef4a7d8bf7b9f1d95fb3fbc"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/result.json",
+      "bytes": 8061,
+      "sha256": "16ed8e4938df2aaa17bcc9dd4109cb05953177a31f406a51b78b69aa1f0dd024"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p1/solve.log",
+      "bytes": 4612,
+      "sha256": "2401bcc1143bf3787787f17ee262582a4a79bf38a83d97ac99651d0f0a9e8fe1"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/command.json",
+      "bytes": 895,
+      "sha256": "f40fab7789bcfd52e823e461cc6dd76c2bcb14e89603d08c91ccd29a1c905dda"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/launch/launch-evidence.json",
+      "bytes": 33617,
+      "sha256": "023d2f3b17d81a6a3b1fc1ff6871dbf3940fe8eabda2b412f258f27743da2dd6"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/result.json",
+      "bytes": 7555,
+      "sha256": "4966e73244d78ee9207a8158bd112fe3975c502ff6c8b8efda49f8b8f1073b12"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p2/solve.log",
+      "bytes": 4661,
+      "sha256": "d8d696e1e727e2ae2c479c490ac65e8f172d6b8eecd03e5516846fa2e85a679f"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/command.json",
+      "bytes": 895,
+      "sha256": "d8d8c07476e2eca09c5b7b9b76b7bc1a2e8b2ee866ca5348fbd3045c63e05ca1"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/runtime-affinity-cn12055-897560823.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/runtime-affinity-cn12055-897560823.json",
+      "bytes": 11288,
+      "sha256": "a5b59caf4df616d4ab7d2295f8cf22d14782befd48d8ac353522ec4f6a4d0511"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/result.json",
+      "bytes": 7426,
+      "sha256": "d2a20610bb25d68aaa462fefd182cb874983bf7600386f5db1a93c5286907f1e"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/solve.log",
+      "bytes": 12494,
+      "sha256": "539238066a002d793e526696ab871458bf838720eca30b13308a169823e5c384"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/command.json",
+      "bytes": 934,
+      "sha256": "b4b6d67b3078e7cd8d4a8643f34e9dbbd5852421193f794fdf3ba16039139f37"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/launch/launch-evidence.json",
+      "bytes": 24930,
+      "sha256": "666214dfd8bdf643c60e9c7cdf9c6385e0be9db3bdb082a3e062357932ca7048"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/result.json",
+      "bytes": 6919,
+      "sha256": "b5119aced3f1322dc0b1d8e1eed609c4860895e80227a373d5795e55fc53e998"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/replaced-aux/solve.log",
+      "bytes": 7119,
+      "sha256": "91c5958b5b7a28ea24db91e610099a214b1ebdc388de0002785685f5a5664af7"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/result.json",
+      "bytes": 63788,
+      "sha256": "decb744caf0ccc6ecdb66934eee01814c77473870b6d8e90c0f96de04ff33f3d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/command.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/command.json",
+      "bytes": 948,
+      "sha256": "31ca7eb66a55fc8d7040e07251a9f5e593fa9ccc3f85120f71d69435a6ba3510"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/launch/launch-evidence.json",
+      "bytes": 25438,
+      "sha256": "1315935d64908d00a904f9a48bfa182cad3a7508c4490be087443058b4a3e2af"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/result.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/result.json",
+      "bytes": 8121,
+      "sha256": "00d376f07c2f54b58aa1192b5a00525c2189cc174e8d8d9549f600c227296875"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/solve.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/unsupported-degree/solve.log",
+      "bytes": 7131,
+      "sha256": "ce8db876dbdc916d4fe01b323a952fecfa3639dcfb3d3d2c1e08294a97e8da3f"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-fatal-001/job.sh",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-fatal-001/job.sh",
+      "bytes": 1275,
+      "sha256": "efb97055337a13f5b772be05cfbd0d0226ae698b699002bd086bd01f755f579c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-fatal-001/scheduler.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-fatal-001/scheduler.log",
+      "bytes": 751,
+      "sha256": "dace6210f8451dfc17d54374f71919655def380d1cd83bc5153d7a410c6309da"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-fatal-001/submission.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-fatal-001/submission.json",
+      "bytes": 3909,
+      "sha256": "83e7808b223ca7115772f489ef577047f326d2e5eb2a8c95d4d3e357bedb6650"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-fatal-001/terminal-djob-001.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-fatal-001/terminal-djob-001.json",
+      "bytes": 4241,
+      "sha256": "41c80ef29a267846d548b2c85beb11dcb6d1ad57a42c3d69326246b3104cefc2"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-main-001/job.sh",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-main-001/job.sh",
+      "bytes": 1272,
+      "sha256": "0c9aa154a1fdf5e7914fd5f0100a1d77e02104bb308a89d0a8b89fbea9beb701"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-main-001/scheduler.log",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-main-001/scheduler.log",
+      "bytes": 573,
+      "sha256": "32b3069a6a95879a8cf908b28ec7a65e633ec1bfc5e7672c0a47ad65cfcb2c42"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-main-001/submission.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-main-001/submission.json",
+      "bytes": 3901,
+      "sha256": "19481df94e6cb41c5a6232f4642cfcf3b1e875fa045a24d816913942a240bf40"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-main-001/terminal-djob-001.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-main-001/terminal-djob-001.json",
+      "bytes": 4228,
+      "sha256": "ecc7a5c695900d7c9c8014e0236e6be81b9654296b9f25dc6fd0bcd1547eb2ca"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/prepare-fatal-001/plan.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/prepare-fatal-001/plan.json",
+      "bytes": 5777,
+      "sha256": "2765ec8fea7ec9babf695ec349204a57433e059b3d601bc4e29c0d553307dd77"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/prepare-main-001/plan.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/prepare-main-001/plan.json",
+      "bytes": 11762,
+      "sha256": "94800ebcdac4c2c45465355b8413737072b20ed584f1a3b50618d4c25517053d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000000.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000000.json",
+      "bytes": 3234,
+      "sha256": "20d4f9f5228809e2969458acd7c9c3fe2e36cce921856c112578c98ef1322322"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000001.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000001.json",
+      "bytes": 3234,
+      "sha256": "77922a0dde887da39a8908b8a4c50bfaec4c93dd2f7edfd39b488da898133c87"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000002.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000002.json",
+      "bytes": 3234,
+      "sha256": "6ad74ae3c80bc86a9074c8cfdec15d204d10cd8645ffedcbfece563fb34fd8ba"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000003.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-main-001/positive-p4/launch/rank-placement/rank-000003.json",
+      "bytes": 3234,
+      "sha256": "09817a36cae5acdb35dc67a769436008dc981208a12d87c065308df230086a24"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/launch/rank-placement/rank-000000.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/metric-fatal-001/missing-aux-fatal/launch/rank-placement/rank-000000.json",
+      "bytes": 3234,
+      "sha256": "711ae6b995015014488e6a689caf1af91095e854b709620dab3a7a3276f6d784"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-main-001/allocation-entry/cn12055-3566100.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-main-001/allocation-entry/cn12055-3566100.json",
+      "bytes": 2525,
+      "sha256": "4a6010532ca0cd85997a7e62ef7fd60724f56cc13077919e8e196b1daf1eec2d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/runs/ddconf-stab-metric-probe/native-fatal-001/allocation-entry/cn12172-2891126.json",
+      "relative_path": "runs/ddconf-stab-metric-probe/native-fatal-001/allocation-entry/cn12172-2891126.json",
+      "bytes": 2502,
+      "sha256": "bec3110ff7a9d55b4588bb3e405f9b7b351a8f907dae80d4a9b1044704bd2b3a"
+    }
+  ],
+  "current_files_compared_to_build": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 237797,
+      "sha256": "68e22da1ef455c6891a9b7919e6628223f44ec595cb6634301a8d86a3fd51bea",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/verify/stab-metric-probe.cxx",
+      "bytes": 15426,
+      "sha256": "98ce0ca824cf1fe4b59bee6c4c9b6094351a14b349dd3f5d877de00bc4b00d21",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/verify/stab-metric-probe.mk",
+      "bytes": 637,
+      "sha256": "1ce6cd00722a8f3a5c109cf702f436c320d69a9ffca5c88ea1bd19ab514ba9a3",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-new",
+      "bytes": 578024,
+      "sha256": "757658972f1dcb2a47c8a74b3c95b715fd3a792a97df3e8155e0d4b196fc9e30",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/metric-probe-legacy",
+      "bytes": 578576,
+      "sha256": "bca26accd5559e0cd649b310a4db33cb82d00a51833fbf714adfeb60971fe2cc",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/metric-probes-001/legacy-551559f.cxx",
+      "bytes": 234106,
+      "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/ns_fem",
+      "bytes": 577808,
+      "sha256": "06646a6997c62610b7c94f2a03acb239252782e13d41e600f06668e2977c72fd",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 20791,
+      "sha256": "baa0bfd6e25db279ce475d6c6b3b180b507d30db4336e37f8dcb80a2ff82bfc6",
+      "matches_build": true
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stab-metric-gate-review-dev-20261120/ns-exo/experiments/ddconf/numerics/stab_metric_probe_gate.py",
+      "bytes": 17841,
+      "sha256": "91ab5011245a2b71dd3d8cbabd9832c083721a55cedcdeb69d70ad39ebb60deb",
+      "matches_build": true
+    }
+  ],
+  "local_raw_archive_root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\stab-metric-422-independent-001",
+  "independent_audit_script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-previews\\audit-stab-422-independent.py",
+    "sha256": "836096f6fe1e384190d5f6f4e0410e84a61c8fd7f96c4cb2a47d4d6fb89e5286"
+  },
+  "limits": [
+    "P4 phase/owned/empty-rank/primary-DOF acceptance is unproved; planned counts were not substituted.",
+    "P4 and fatal have no finalized launch dependency evidence.",
+    "P1/P2 helper callbacks do not replace production BC/Jacobian/three-step TS gates.",
+    "No formal PDE/scalability or future candidate success is claimed."
+  ]
+}

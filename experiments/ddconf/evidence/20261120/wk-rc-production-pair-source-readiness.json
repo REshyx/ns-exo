@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_wk_rc_production_pair_source_readiness",
+  "passed": true,
+  "scope": "Closed ef3 software tuple plus bounded protocol/complete-CSR/final-native counterexamples only; no actual production pair preparation or MPI is accepted here.",
+  "candidate_project": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-prealloc-ef3bd4f-dev-20261120/ns-exo",
+  "candidate_source_commit": "ef3bd4f71ba9c39ba867e142e498f72605ee55a2",
+  "candidate_numerical_source_sha256": "842446a3659af1b5abe13cd9362367ea12ca3817955a277c4a3a0de73694e30d",
+  "candidate_binary_sha256": "6909d57f85a004b8cfeb4a0d6648156cd419e7adada50d6e96ed176ff10dcf4b",
+  "candidate_build_receipt_sha256": "fbb0bdaf18709956a70e1542122669445d0c3b7dfb2406a5152f6c17a0fea858",
+  "candidate_compile_provenance": "Actual fresh DEV002 tuple supplied by B and independently recorded by ROOT; the pair guard will recheck every software/source field before actual preparation.",
+  "controller": {
+    "path": "experiments/ddconf/numerics/wk_rc_production_pair.py",
+    "bytes": 30726,
+    "sha256": "85db5d94b2e55dd069ef4621948b957656a49b5ac5f4b3ad3fe2afc9ac50bc32"
+  },
+  "fixture": {
+    "path": "verify/check-wk-rc-production-pair.py",
+    "bytes": 10798,
+    "sha256": "3119cbc5553093a728e1d25c4d3ac443535e08c38cf73393bc84d68361eaee97"
+  },
+  "generic_engine": {
+    "bytes": 5907,
+    "sha256": "ddab85408a7e7347580071e6b2475cba477c3b2d5ed4d59993c8c2c36c58a2fd",
+    "source": "A ba5eaed Git blob ijacobian_stage_pair_bootstrap.py; engine only, old13 checker never reused"
+  },
+  "controls": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\wk-rc-production-pair-controls-004.json",
+      "bytes": 3597,
+      "sha256": "37bdaa1edbe15009a04383d268bc146a42f07c879b8148dfaaf40ac8ec4dd53b",
+      "platform": "Windows",
+      "checks": 37
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\wk-rc-production-pair-controls-wsl-002.json",
+      "bytes": 3437,
+      "sha256": "03cdfba33be7a3d526d233b8945723c09713a8cef13680d4c7678d0f37071ea0",
+      "platform": "WSL",
+      "checks": 37
+    }
+  ],
+  "important_counterexamples": [
+    "Union-with-missing-as-zero numeric comparison accepts missing explicit0; stored CSR graph gate rejects.",
+    "Changed matrix value or wrong step fails original own/cross residual tests.",
+    "Old13 record set, missing new graph activation/window, duplicate callback, nonfinite times and inconsistent HWM/counts rejected.",
+    "Synthetic isolated terminal protocol rejects FAILED/foreign job/wrong prep/changed argv/incomplete pins/failed cleanup/old generic checker."
+  ],
+  "actual_production_pair_qualified": false,
+  "actual_MatMult_or_solver_runs": 0,
+  "actual_native_queries": 0,
+  "actual_submissions": 0,
+  "performance_qualified": false
+}

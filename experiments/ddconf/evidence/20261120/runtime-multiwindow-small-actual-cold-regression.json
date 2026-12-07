@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_multiwindow_actual_small_cold_regression",
+  "passed": true,
+  "scope": "Offline re-audit of preserved actual P4 validation2186592 under exact SDK002 consumer source. No new MPI/timing or large PDE acceptance.",
+  "original_job": "2186592",
+  "role": "validation",
+  "ranks": 4,
+  "replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-multiwindow-P4-actual-replay-wsl-003.json",
+    "bytes": 37783,
+    "sha256": "e537cbf08f1dda967524cfaf8c99a2c4c42f70e78914815d477c689bff95eb51"
+  },
+  "fully_accepted": 1,
+  "independent_numerical_original_evidence_passed": true,
+  "runtime_passed": true,
+  "original_small_runtime_performance_qualified": true,
+  "auditor_sources": [
+    {
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-17/dan/ns-exo/experiments/ddconf/numerics/large_batch_audit.py",
+      "bytes": 12184,
+      "sha256": "405c4729b7a875c4c8b657b08e03217347aed739ddd67f3865dd696603f8f436"
+    },
+    {
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-17/dan/ns-exo/experiments/ddconf/numerics/large_run_audit.py",
+      "bytes": 64748,
+      "sha256": "46046cada2bdad803dca5d96b5ba4291d4a20125836e3afee6864bb0829e9e5c"
+    },
+    {
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-17/dan/ns-exo/experiments/ddconf/numerics/large_runtime_audit.py",
+      "bytes": 48322,
+      "sha256": "33187b6bcb0f68e69d81648c5a1a9069b9f8142481da82297049fdde26fa0854"
+    },
+    {
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-17/dan/ns-exo/experiments/ddconf/numerics/large_external_native_audit.py",
+      "bytes": 10488,
+      "sha256": "795f8ea171946423912f578ac132757dced5a2fec9c3e94a875eb35dd09269b9"
+    }
+  ],
+  "initial_windows_posix_path_refusal_preserved": {
+    "record": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-multiwindow-P4-actual-replay-002.json",
+      "bytes": 33780,
+      "sha256": "ca21e3aa710a28ee13c4b22c2fa5dec7b23fb1e62a871c3ecd5facc15affc665"
+    },
+    "error": "A predeclared absolute runtime execution path is required",
+    "classification": "Linux plan audited on Windows Path semantics; unchanged Linux/WSL plan replay succeeded."
+  },
+  "operations": {
+    "new_MPI": 0,
+    "native_queries": 0,
+    "submissions": 0,
+    "large_payload_scans": 0
+  },
+  "new_large_PDE_success": false
+}

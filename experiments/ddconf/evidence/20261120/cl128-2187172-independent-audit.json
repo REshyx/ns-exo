@@ -1,0 +1,306 @@
+{
+  "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001",
+  "passed": false,
+  "classification": "runtime_deadline",
+  "errors": [
+    "saved options missing original -ksp_rtol",
+    "saved options missing original -ksp_atol",
+    "saved options missing original -dt",
+    "actual launch binary/option tail differs from recorded argv",
+    "missing independently checkable linear solves",
+    "requires exactly one completed frozen system, not replay/composition comparison",
+    "actual active composition differs from this method/request",
+    "frozen startup t/shift differ from dt/2 and 2/dt",
+    "build/runtime petscconf content identity differs",
+    "build/runtime petscvariables content identity differs",
+    "build/runtime libpetsc content identity differs",
+    "build/runtime actual_libpetsc content identity differs",
+    "actual loader-selected PETSc library was not captured",
+    "actual runtime dynamic-library resolution differs from the build/prelaunch capture",
+    "public evidence did not preserve passed",
+    "actual launch/rank acceptance did not pass",
+    "raw launch evidence differs from the embedded result",
+    "process did not complete normally",
+    "original overall run is not accepted",
+    "complete phase timing is unavailable or invalid"
+  ],
+  "run_id": "linear-p128-centerline-001",
+  "recorded_run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001",
+  "case": "fine1-red1-cache",
+  "role": "formal",
+  "method": "centerline",
+  "phase": "linear",
+  "requested": {
+    "platform": "szcs",
+    "ranks": 128,
+    "threads_per_rank": 1
+  },
+  "reported_passed": false,
+  "levels": {
+    "construction_completed": true,
+    "linear_applicable": true,
+    "linear_passed": false,
+    "three_step_transient_passed": null
+  },
+  "linear_checks": [],
+  "transient": null,
+  "mesh": {
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_layout": "40dbe21c9f9b220a"
+  },
+  "system": {},
+  "solver_observations": {
+    "errors": [
+      "actual active composition differs from this method/request",
+      "frozen startup t/shift differ from dt/2 and 2/dt"
+    ],
+    "actual_observed": {
+      "active_compositions": [],
+      "printed_dt": [
+        0.001
+      ],
+      "asm": [],
+      "smoothers": [],
+      "coarse_setup_windows": [],
+      "coarse_setup_window_count": 0,
+      "coarse_setup_window_sum_seconds": 0
+    },
+    "options_intent": {},
+    "source_inferred": {
+      "status": "reviewed_source",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "matched_files": {
+        "src/fem/ns_exo_overlap_test.cxx": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf",
+        "src/fem/centerline_pc.cxx": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+      },
+      "local_applies_per_pc_apply": 2,
+      "coarse_defaults": {
+        "ksp_type": "preonly",
+        "pc_type": "lu",
+        "factor_solver": "mumps",
+        "prefix": "coarse_"
+      },
+      "post_factor_policy": "reuse_inner",
+      "scope": "source defaults and control flow; options can override defaults; not actual child KSP/factor introspection"
+    },
+    "frozen_startup": {
+      "applicable": true,
+      "reviewed_source_contract": true,
+      "rhs_definition": "-IFunction(dt/2, initial zero free vector, zero udot)",
+      "no_time_step_accepted": true,
+      "expected_time": 0.0005,
+      "expected_shift": 2000.0,
+      "actual_time": null,
+      "actual_shift": null
+    },
+    "view_limitations": [
+      "options.txt records options database entries, not every runtime object default.",
+      "Outer shell has no custom view; ksp_view does not introspect its inner ASM.",
+      "coarse_ksp_view prints after every coarse KSPSolve; default ASCII ASM view shows rank-0 first block, not every rank/block.",
+      "Setup-window count is not an independently measured numeric-factorization count."
+    ]
+  },
+  "transfer_diagnostics": {
+    "applicable": false,
+    "complete": true,
+    "scope": "no 3D nonnested transfer in this method/phase"
+  },
+  "snes_checks": {
+    "applicable": false,
+    "passed": null,
+    "scope": "frozen linear does not execute SNESSolve"
+  },
+  "frozen_profile_controls": {
+    "-ksp_type": "gmres",
+    "-ksp_pc_side": "right",
+    "-ksp_rtol": "1e-4",
+    "-ksp_atol": "1e-6",
+    "-ksp_max_it": "600",
+    "-dt": "0.001",
+    "-ts_type": "bdf",
+    "-ts_bdf_order": "2",
+    "-ts_adapt_type": "none",
+    "-ts_max_snes_failures": "1",
+    "-ts_max_step_rejections": "0",
+    "-snes_type": "newtonls",
+    "-snes_rtol": "1e-4",
+    "-snes_atol": "1e-6",
+    "-snes_stol": "0",
+    "-snes_max_it": "20"
+  },
+  "bc_coordinate_sample": {
+    "observed": true,
+    "records": [
+      {
+        "checked": 20,
+        "mismatches": 0,
+        "rank": 0,
+        "raw": "BcDataVerifyMeshCoords: checked 20 vertices, mismatches 0 (rank 0)"
+      }
+    ],
+    "errors": [],
+    "no_observed_mismatch": true,
+    "global_bc_coverage_proved": false,
+    "scope": "optional rank0 sample of at most20 local vertices; zero mismatches does not prove global BC sampling or inlet coverage"
+  },
+  "actual_launch": {
+    "ranks": null,
+    "hosts": null,
+    "process_manager": null
+  },
+  "provenance": {
+    "passed": false,
+    "errors": [
+      "build/runtime petscconf content identity differs",
+      "build/runtime petscvariables content identity differs",
+      "build/runtime libpetsc content identity differs",
+      "build/runtime actual_libpetsc content identity differs",
+      "actual loader-selected PETSc library was not captured",
+      "actual runtime dynamic-library resolution differs from the build/prelaunch capture",
+      "public evidence did not preserve passed",
+      "actual launch/rank acceptance did not pass",
+      "raw launch evidence differs from the embedded result"
+    ],
+    "identity": {
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+      "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+      "libraries": {},
+      "linked_library_paths": {},
+      "mesh_format": "petsc_hdf5",
+      "fine_mesh": {
+        "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+        "bytes": 5650099066
+      },
+      "bc_source": {
+        "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+        "bytes": 975748264
+      },
+      "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+      "boundary_inputs": [
+        [
+          "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+          203482
+        ],
+        [
+          "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72",
+          3694
+        ],
+        [
+          "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f",
+          834
+        ],
+        [
+          "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+          2069
+        ],
+        [
+          "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+          2069
+        ],
+        [
+          "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+          3613
+        ],
+        [
+          "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+          3613
+        ]
+      ],
+      "physics_options": {}
+    },
+    "selected_reader_proof": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/stream.json",
+      "bytes": 209018,
+      "sha256": "a9ed4ea43ae64befe4407dc1499b52f6b506c5b2eac17101e88fce07ba65ff0b",
+      "ranks": 128,
+      "format": "hdf5"
+    },
+    "scope": "raw small proof fingerprints and recorded pre/post source/build/input/runtime identities; PETSc/config content fingerprints plus other ldd paths; no full mesh/all-library rehash or matrix-equality proof"
+  },
+  "runtime": {
+    "status": "unknown",
+    "reason": "incomplete actual PM/rank records"
+  },
+  "configuration": {
+    "method": "centerline",
+    "composition": "multiplicative",
+    "coarse_weight": 1.0,
+    "profile": "controlled",
+    "shared_configuration_sha256": "6ccd07f24be3c98ba0837aa01d1993ecf9772d4752d4b4ec97247fd9afc19ab6",
+    "threads_per_rank": 1,
+    "method_input_fingerprints": {
+      "-centerline": {
+        "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+        "bytes": 203482
+      }
+    },
+    "actual_policy_options": {}
+  },
+  "timing": {
+    "complete_phase_seconds": null,
+    "scope": "frozen KSPSolve including PC/setup-on-blocks",
+    "monitor_window_sum_seconds_diagnostic_only": 0,
+    "process_seconds_diagnostic_only": 7200.032730412902
+  },
+  "inputs": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001/run.json",
+      "bytes": 46706,
+      "sha256": "862d2b7a84e2da7197b05bdbfbaf1236e359dcd7e2d3591a4376f06ad59f692b"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001/result.json",
+      "bytes": 14272,
+      "sha256": "5f3ba3615027ec811044b972205660f18142a836c5d42198d19290468b145f90"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001/solve.log",
+      "bytes": 58664,
+      "sha256": "5174be77e608f0cd40c26e617424aadf4ad7a5d942e7f77b9418214a14efd1a1"
+    }
+  ],
+  "coarse_workload": {
+    "cells": 3772,
+    "dofs": 7665,
+    "counts_kind": "graph_segments_and_1d_dofs",
+    "count_source": "actual graph and BENCH transfer prints",
+    "geometry": {
+      "status": "known_input_graph_basis",
+      "identity": "e1fb5c42cce9f4bc42424495903543c4dfd289a19208274890b5a848d1c53b6a",
+      "definition": {
+        "kind": "graph_1d_coarse_space",
+        "graph": {
+          "bytes": 203482,
+          "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+        },
+        "actual_modes": {
+          "search": "bvh",
+          "velocity_basis": "nodal",
+          "operator": "1D Stokes beta=0",
+          "pressure_support": "lumen",
+          "gamma_printed": "0x1.0000000000000p+0"
+        },
+        "effective_parameters": {},
+        "actual_graph_counts": {
+          "nodes": 3773,
+          "segments": 3772,
+          "terminals": 60,
+          "inlets": 4,
+          "outlets": 56,
+          "dofs": 7665
+        }
+      },
+      "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation"
+    },
+    "mesh_record_counts_diagnostic": {
+      "coarse_cells": 0,
+      "coarse_dofs": 0
+    }
+  }
+}

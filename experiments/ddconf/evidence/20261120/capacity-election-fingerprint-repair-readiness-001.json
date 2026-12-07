@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_capacity_election_fingerprint_repair_readiness",
+  "passed": true,
+  "source_commit": "17afc722368c06499d05a2e3bfb60b339969db18",
+  "scope": "one-line envelope repair with actual closed metadata cold replay; no amendment to original2186437, no new main capacity/PDE success",
+  "controller": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\mesh_capacity_gate.py",
+    "bytes": 68929,
+    "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+  },
+  "diff_scope": "Only election envelope uses the already-pinned frozen SDK002 common.fingerprint including resolved_path. No schema, input, physical, tolerance or budget change.",
+  "actual_closed_replay_proof": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-mesh-capacity-election-dev-20261120/prototype-001/closed-replay-001.json",
+    "bytes": 12132,
+    "sha256": "6de424b85e2cb5849b528a200dc80ebe484aaf75cc15f1956d877e6cb524b0c2"
+  },
+  "actual_closed_replay": {
+    "cases": [
+      {
+        "actual_probe_passed": true,
+        "artifact_files_reverified": 20,
+        "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004",
+        "election_fingerprints": [
+          {
+            "bytes": 301,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/worker-records/election-cn12093.json",
+            "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/worker-records/election-cn12093.json",
+            "sha256": "ec1b82640f76d62e18a959547e6220054411c3a55f4a08c46f068987a5df7435"
+          }
+        ],
+        "fixed_replay_passed": true,
+        "hardware_qualification_passed": false,
+        "kernel_cpuset_status": "unknown_unreadable",
+        "negatives": [
+          {
+            "library_errors": [
+              "cn12093: witness election/config identity"
+            ],
+            "name": "missing-resolved_path",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12093: witness election/config identity"
+            ],
+            "name": "null-resolved_path",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12093: witness election/config identity"
+            ],
+            "name": "different-resolved_path",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12093: witness election/config identity"
+            ],
+            "name": "different-bytes",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12093: witness election/config identity"
+            ],
+            "name": "different-sha256",
+            "passed": true
+          }
+        ],
+        "old_replay_error": "probe replay differs: passed",
+        "original_capacity_job_passed": null,
+        "original_probe_job_id": "2186251",
+        "original_proofs": {
+          "config": {
+            "bytes": 10569,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/config.json",
+            "sha256": "7a1d088d5c69fbe872980ebca287573f0d11695d35fa3195a4e7fa591d732478"
+          },
+          "launch": {
+            "bytes": 44401,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/launch/launch-evidence.json",
+            "sha256": "174f5f05c96b6bb4580b3cda79b11678ce896049f226bbcb50944d8d5bac8136"
+          },
+          "result": {
+            "bytes": 35429,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/result.json",
+            "sha256": "3135ce7e346b140ace2b5b8a51316abbc149a0dad5ac611e5e5839c09036db67"
+          }
+        },
+        "performance_qualified": false,
+        "ranks": 4,
+        "source_unchanged": true
+      },
+      {
+        "actual_probe_passed": true,
+        "artifact_files_reverified": 270,
+        "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe",
+        "election_fingerprints": [
+          {
+            "bytes": 303,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/worker-records/election-cn12040.json",
+            "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/worker-records/election-cn12040.json",
+            "sha256": "7c509da05bc20fdeecf2d4e8c024fa548b8444c384487a545333f3b1f144d443"
+          }
+        ],
+        "fixed_replay_passed": true,
+        "hardware_qualification_passed": false,
+        "kernel_cpuset_status": "unknown_unreadable",
+        "negatives": [
+          {
+            "library_errors": [
+              "cn12040: witness election/config identity"
+            ],
+            "name": "missing-resolved_path",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12040: witness election/config identity"
+            ],
+            "name": "null-resolved_path",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12040: witness election/config identity"
+            ],
+            "name": "different-resolved_path",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12040: witness election/config identity"
+            ],
+            "name": "different-bytes",
+            "passed": true
+          },
+          {
+            "library_errors": [
+              "cn12040: witness election/config identity"
+            ],
+            "name": "different-sha256",
+            "passed": true
+          }
+        ],
+        "old_replay_error": "probe replay differs: passed",
+        "original_capacity_job_passed": false,
+        "original_probe_job_id": "2186437",
+        "original_proofs": {
+          "config": {
+            "bytes": 10587,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/config.json",
+            "sha256": "67ca1c62181ac8ded2940a40667e867ad0ddfd8060e42c3bbfce4d56c1b8076c"
+          },
+          "launch": {
+            "bytes": 1271770,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/launch/launch-evidence.json",
+            "sha256": "f7315160f4eb4d6f1a55018c5c3a677536729b7deec99752e588ecece622b303"
+          },
+          "result": {
+            "bytes": 381825,
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe/result.json",
+            "sha256": "20ebb3321b9a6543ecfa2e98d012a5b9e80fcde387ab51607ddef4aaeeee8986"
+          }
+        },
+        "performance_qualified": false,
+        "ranks": 128,
+        "source_unchanged": true
+      }
+    ],
+    "checks": [
+      {
+        "name": "old immutable source is exact failed SDK001",
+        "passed": true
+      },
+      {
+        "name": "actual P4 own closed source/identity",
+        "passed": true
+      },
+      {
+        "name": "fixed actual API fully replays original P4 with unknown kernel retained",
+        "passed": true
+      },
+      {
+        "name": "original SDK001 exactly reproduces P4 envelope failure",
+        "passed": true
+      },
+      {
+        "name": "P4 strict frozen validator rejects missing-resolved_path",
+        "passed": true
+      },
+      {
+        "name": "P4 strict frozen validator rejects null-resolved_path",
+        "passed": true
+      },
+      {
+        "name": "P4 strict frozen validator rejects different-resolved_path",
+        "passed": true
+      },
+      {
+        "name": "P4 strict frozen validator rejects different-bytes",
+        "passed": true
+      },
+      {
+        "name": "P4 strict frozen validator rejects different-sha256",
+        "passed": true
+      },
+      {
+        "name": "P4 negative cases do not mutate original envelope or result",
+        "passed": true
+      },
+      {
+        "name": "P4 original files remain byte-identical",
+        "passed": true
+      },
+      {
+        "name": "actual P128 own closed source/identity",
+        "passed": true
+      },
+      {
+        "name": "fixed actual API fully replays original P128 with unknown kernel retained",
+        "passed": true
+      },
+      {
+        "name": "original SDK001 exactly reproduces P128 envelope failure",
+        "passed": true
+      },
+      {
+        "name": "P128 strict frozen validator rejects missing-resolved_path",
+        "passed": true
+      },
+      {
+        "name": "P128 strict frozen validator rejects null-resolved_path",
+        "passed": true
+      },
+      {
+        "name": "P128 strict frozen validator rejects different-resolved_path",
+        "passed": true
+      },
+      {
+        "name": "P128 strict frozen validator rejects different-bytes",
+        "passed": true
+      },
+      {
+        "name": "P128 strict frozen validator rejects different-sha256",
+        "passed": true
+      },
+      {
+        "name": "P128 negative cases do not mutate original envelope or result",
+        "passed": true
+      },
+      {
+        "name": "P128 original files remain byte-identical",
+        "passed": true
+      },
+      {
+        "name": "candidate controller remains unchanged",
+        "passed": true
+      }
+    ],
+    "checks_count": 22,
+    "controller": {
+      "bytes": 68929,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-mesh-capacity-election-dev-20261120/prototype-001/experiments/ddconf/mesh_capacity_gate.py",
+      "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+    },
+    "hardware_dependency_sources": [
+      {
+        "bytes": 1375,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/source-index.json",
+        "sha256": "eabec3821c3153a66a73c977682c477b86b1669b8219011e59beeda5acaffbfd"
+      },
+      {
+        "bytes": 18603,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe.py",
+        "sha256": "8dd473df95c86dfc04eb30e548f1dfe5836733fcdce669f86d35e6747ec092e7"
+      },
+      {
+        "bytes": 22432,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe_common.py",
+        "sha256": "ff27582f928a9daaf1e3fbd065c3bc284b9837c9695db11859bc44fd0834f1b6"
+      },
+      {
+        "bytes": 7738,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe_worker.py",
+        "sha256": "229bae0b522b9eb9eab727830be6a3f201e0e9223c2043a3bf02ff2d8511d6fe"
+      },
+      {
+        "bytes": 5230,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe_processes.py",
+        "sha256": "c8783666f3f634b9b59bcbeb78e7a5443a912518f4ee1ef994b083ca52bef391"
+      },
+      {
+        "bytes": 10635,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/experiments/ddconf/runtime_probe_policy.py",
+        "sha256": "bc3a422faf7d6316a5464c181172fbd186b4544f08e52fde1e316ca32202c1e8"
+      },
+      {
+        "bytes": 19789,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/verify/check-runtime-hardware-probe.py",
+        "sha256": "bd5da5c657f32338b0f3a56977b7a06dae6f9e9ef163fed82c00ec490fa513f0"
+      },
+      {
+        "bytes": 6341,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002/doc/ddconf-runtime-hardware-probe.md",
+        "sha256": "6dd442ec81cd4b85cb5dcbf06ca4109bbd31d5e95ec40a72c48de52000aecfb2"
+      }
+    ],
+    "kind": "ns_exo_capacity_closed_probe_cold_replay",
+    "large_pde_success": null,
+    "linear_success": null,
+    "new_MPI": 0,
+    "new_large_input_reads": 0,
+    "new_native_queries": 0,
+    "new_submissions": 0,
+    "old_controller": {
+      "bytes": 68884,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-001/experiments/ddconf/mesh_capacity_gate.py",
+      "sha256": "bac28b64a889adb67ee5be7cc0248ec65f6852c98004c6e8b07219ab559d8985"
+    },
+    "original_capacity_job2186437_passed": false,
+    "passed": true,
+    "performance_qualified": false,
+    "schema_version": 1,
+    "scope": "Actual closed metadata only; no amendment to old failed capacity job, no main/PDE/performance admission.",
+    "timeout_seconds": 60,
+    "transient_success": null,
+    "wall_seconds": 1.0775593291036785
+  },
+  "existing_suite": {
+    "windows_checks": 85,
+    "wsl_checks": 90,
+    "wsl_real_owned_cleanup": true,
+    "windows_source": {
+      "bytes": 68929,
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\mesh_capacity_gate.py",
+      "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+    },
+    "wsl_source": {
+      "bytes": 68929,
+      "path": "/mnt/c/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/szcs/experiments/ddconf/mesh_capacity_gate.py",
+      "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+    }
+  },
+  "new_MPI": 0,
+  "new_submissions": 0,
+  "new_native_queries": 0,
+  "new_large_input_reads": 0,
+  "actual_new_preparation": false,
+  "actual_native_preview": false,
+  "original_capacity_job2186437_passed": false,
+  "capacity_gate_passed": null,
+  "performance_qualified": false,
+  "linear_success": null,
+  "transient_success": null,
+  "large_pde_success": null
+}

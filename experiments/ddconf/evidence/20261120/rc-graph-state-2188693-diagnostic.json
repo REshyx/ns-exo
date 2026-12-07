@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "kind": "rc_graph_state_diagnostic_2188693_terminal_audit",
+  "audit_completed": true,
+  "original_run_passed": false,
+  "diagnostic_evidence_complete": true,
+  "expected_original_failure_observed": true,
+  "native": {
+    "job_id": 2188693,
+    "state": "FAILED",
+    "job_exit_code": 1,
+    "system_exit_code": 10001,
+    "host": "cn12053",
+    "end_time_utc": "2026-11-20T05:40:52Z",
+    "command_wallclock_seconds_raw": 18,
+    "timeout_seconds": 360,
+    "terminal_original": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/controls-state-diagnostic-001/agent-observations-001/native-20261120T054053Z.stdout",
+      "bytes": 8448,
+      "sha256": "f216dd8e43fb1cd68ff73868ae7fd0de95162ba3c3b87bff01272d2e4f1441e6"
+    },
+    "deadline_was_hit": false
+  },
+  "controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/controls-state-diagnostic-001/controller-result.json",
+    "bytes": 1763,
+    "sha256": "d14ce6406d64784421041c85d1a68f19c108dd64dd641f64a2c33201f8229d65"
+  },
+  "controller_passed": false,
+  "child_result": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/result.json",
+    "bytes": 11347,
+    "sha256": "317274cdafb8d782a99bcef3cd550b850397f05a8a06ecd1f8d37d4f6f78883c"
+  },
+  "child_exit": 255,
+  "child_wall_seconds": 10.27520534209907,
+  "child_timeout_seconds": 180,
+  "local_cleanup": {
+    "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+    "before": [],
+    "signals": [],
+    "remaining_running": [],
+    "known": [
+      {
+        "pid": 2204580,
+        "ppid": 2203830,
+        "session": 2204580,
+        "start_ticks": 130718764,
+        "state": "S",
+        "depth": 0
+      },
+      {
+        "pid": 2204585,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130718772,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 2204597,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130718782,
+        "state": "S",
+        "depth": 1
+      },
+      {
+        "pid": 2204598,
+        "ppid": 2204597,
+        "session": 2204580,
+        "start_ticks": 130718782,
+        "state": "S",
+        "depth": 2
+      },
+      {
+        "pid": 2204605,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718789,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204609,
+        "ppid": 2204605,
+        "session": 2204580,
+        "start_ticks": 130718793,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204610,
+        "ppid": 2204605,
+        "session": 2204580,
+        "start_ticks": 130718793,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204611,
+        "ppid": 2204605,
+        "session": 2204580,
+        "start_ticks": 130718793,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204618,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718803,
+        "state": "R",
+        "depth": 3
+      },
+      {
+        "pid": 2204625,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718817,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204629,
+        "ppid": 2204625,
+        "session": 2204580,
+        "start_ticks": 130718821,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204630,
+        "ppid": 2204625,
+        "session": 2204580,
+        "start_ticks": 130718821,
+        "state": "S",
+        "depth": 4
+      },
+      {
+        "pid": 2204631,
+        "ppid": 2204625,
+        "session": 2204580,
+        "start_ticks": 130718821,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204633,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718831,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204634,
+        "ppid": 2204633,
+        "session": 2204580,
+        "start_ticks": 130718834,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204635,
+        "ppid": 2204633,
+        "session": 2204580,
+        "start_ticks": 130718834,
+        "state": "S",
+        "depth": 4
+      },
+      {
+        "pid": 2204636,
+        "ppid": 2204633,
+        "session": 2204580,
+        "start_ticks": 130718834,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204637,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718845,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204640,
+        "ppid": 2204637,
+        "session": 2204580,
+        "start_ticks": 130718849,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204638,
+        "ppid": 2204637,
+        "session": 2204580,
+        "start_ticks": 130718849,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204639,
+        "ppid": 2204637,
+        "session": 2204580,
+        "start_ticks": 130718849,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204653,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718859,
+        "state": "R",
+        "depth": 3
+      },
+      {
+        "pid": 2204679,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718873,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204680,
+        "ppid": 2204679,
+        "session": 2204580,
+        "start_ticks": 130718877,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204681,
+        "ppid": 2204679,
+        "session": 2204580,
+        "start_ticks": 130718877,
+        "state": "S",
+        "depth": 4
+      },
+      {
+        "pid": 2204682,
+        "ppid": 2204679,
+        "session": 2204580,
+        "start_ticks": 130718877,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204683,
+        "ppid": 2204598,
+        "session": 2204580,
+        "start_ticks": 130718886,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204684,
+        "ppid": 2204683,
+        "session": 2204580,
+        "start_ticks": 130718889,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204685,
+        "ppid": 2204683,
+        "session": 2204580,
+        "start_ticks": 130718889,
+        "state": "S",
+        "depth": 4
+      },
+      {
+        "pid": 2204686,
+        "ppid": 2204683,
+        "session": 2204580,
+        "start_ticks": 130718889,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204690,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130718905,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 2204691,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130718914,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 2204695,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130718930,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 2204704,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130718967,
+        "state": "R",
+        "depth": 1
+      },
+      {
+        "pid": 2204739,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130719012,
+        "state": "S",
+        "depth": 1
+      },
+      {
+        "pid": 2204741,
+        "ppid": 2204739,
+        "session": 2204580,
+        "start_ticks": 130719017,
+        "state": "S",
+        "depth": 2
+      },
+      {
+        "pid": 2204742,
+        "ppid": 2204741,
+        "session": 2204580,
+        "start_ticks": 130719017,
+        "state": "S",
+        "depth": 3
+      },
+      {
+        "pid": 2204743,
+        "ppid": 2204742,
+        "session": 2204580,
+        "start_ticks": 130719017,
+        "state": "R",
+        "depth": 4
+      },
+      {
+        "pid": 2204745,
+        "ppid": 2204580,
+        "session": 2204580,
+        "start_ticks": 130719043,
+        "state": "S",
+        "depth": 1
+      }
+    ],
+    "tracking_errors": [],
+    "passed": true,
+    "remote_process_exit_independently_verified": false
+  },
+  "partial_check": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/partial-check.json",
+    "bytes": 7092,
+    "sha256": "aa520835773ed424bc6369df1a1ab660f26def8f94eafbf678972b26eb2c1ca6"
+  },
+  "process_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/process.log",
+    "bytes": 4231,
+    "sha256": "b7b9efec6990d5a139aae8e47e40c602855a63dbbc06b47de0dd09f579447ecb"
+  },
+  "actual_refusal": {
+    "callback": 2,
+    "before_nz_min": 2,
+    "before_nz_max": 2,
+    "replacement_nz_min": 2,
+    "replacement_nz_max": 2,
+    "history_max_min": 2,
+    "history_max_max": 2,
+    "guard_unchanged": 1,
+    "numeric_insert_started": 0,
+    "raw_line": "BENCH rc_graph_state_refusal callback=2 matrix=candidate reason=RC_GRAPH_STATE_NOT_NEWER before_nz_min=2 before_nz_max=2 replacement_nz_min=2 replacement_nz_max=2 history_max_min=2 history_max_max=2 guard_unchanged=1 numeric_insert_started=0",
+    "matrix": "candidate",
+    "reason": "RC_GRAPH_STATE_NOT_NEWER"
+  },
+  "public_history": {
+    "owner_object_id": 79,
+    "last_nonzero_state": 2,
+    "maximum_nonzero_state": 2
+  },
+  "callback1_complete_numeric_and_factor_evidence": {
+    "stored_entries": 16,
+    "explicit_zero_entries": 0,
+    "factor_event_deltas_per_rank": {
+      "reference": [
+        [
+          1,
+          1
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "four_true_residuals": {
+      "reference_matrix_reference_solution": 4.550560269027492e-15,
+      "reference_matrix_candidate_solution": 4.550560269027492e-15,
+      "candidate_matrix_reference_solution": 4.550560269027492e-15,
+      "candidate_matrix_candidate_solution": 4.550560269027492e-15
+    },
+    "true_target": 1.3760400895776982e-10
+  },
+  "refusal_unchanged_matrix_metadata_refs_and_values": true,
+  "factor_events_during_refusal": [
+    0,
+    0
+  ],
+  "private_pc_cached_state": null,
+  "public_operator_observation_only": true,
+  "checkpoints": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/products/checkpoint-r000000-c001-after-ensure.json",
+      "bytes": 926,
+      "sha256": "424517b6235dcda57eb5dba4f84bc156dbbed7e4d2939d1d44b71d9e75fd20f3"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/products/checkpoint-r000000-c001-before-ensure.json",
+      "bytes": 1091,
+      "sha256": "79e01bd650deed8caa2c0ddea47ea69b72c36bf6623a15d35b876223ebc75e6d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/products/checkpoint-r000000-c001-case-completed.json",
+      "bytes": 4755,
+      "sha256": "61ef85ec7bd955b7a84ce61cfa7df45711f2f9ad1c47c8d61eae537850eb86a9"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/products/checkpoint-r000000-c002-before-ensure.json",
+      "bytes": 1855,
+      "sha256": "b0f49223a831c9c9c55ed8659c54ff184875f71bccb2024280cecdf68ff1dd3e"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/runs/ddconf/rc-state-p1-001/products/checkpoint-r000000-c002-ensure-failed.json",
+      "bytes": 2757,
+      "sha256": "920d2196dc1e19ad9a5f5d315a18c24526dd6a5d93d95fb98ba59f08419c8881"
+    }
+  ],
+  "p2_p4_requested_or_executed": false,
+  "post_terminal_identity": {
+    "probe_source": {
+      "commit": "cbe41b5ee7f5939ea3bd07b5e7fdf91c4a0e6d56",
+      "branch": "",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "candidate_source": {
+      "commit": "6cfb05f128d18ec12875039075b62781fbba1465",
+      "branch": "codex/ddconf-rc-state-diagnostic",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "source_unchanged": true,
+    "all_planned_pins_unchanged": true,
+    "build": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/ns-exo/build/rc-lifecycle-001/build.json",
+      "bytes": 81807,
+      "sha256": "f686bd42cd64b9412820e82ef157d9d1a0719348499054ed5e5d16a76c336785"
+    },
+    "actual_libpetsc_ldd": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "exists": true,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "bytes": 33054712,
+      "source": "ldd"
+    },
+    "candidate_header": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-graph-state-diagnostic-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 22502,
+      "sha256": "897e4e40cf67aa163ea538a3fd4621217ae8ed5b3018ac30828bdcdcb07a3fe1"
+    },
+    "candidate_ns_fem_exists": false,
+    "source_only_candidate_fem_compiled_for_this_test": false,
+    "scope": "Read-only login integrity recheck after terminal; original compute-node launch remains execution proof"
+  },
+  "old_2188562_sdk004_values_not_backfilled": true,
+  "no_retry_or_guard_budget_or_tolerance_change": true,
+  "generic_lifecycle_qualified": false,
+  "pde_or_constraint_qualified": false,
+  "performance_qualified": false,
+  "original_remote_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-005/controls-state-diagnostic-001/agent-terminal-001/terminal-audit.json",
+    "bytes": 14136,
+    "sha256": "ef649f6a959f011166551d55d83d7a711d7ee3943692e767941238c04c7d8d2e"
+  },
+  "local_originals": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-state-2188693-terminal",
+    "files": 53,
+    "original_bytes": 654646,
+    "all_original_bytes_sha_reproduced": true,
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-state-2188693-terminal\\archive-index.json",
+      "bytes": 17818,
+      "sha256": "f0ea0d7d46117b93642876ef62f2d4191a7348aaa0e245b82402faa71e5a7f36"
+    },
+    "native_owner_name_id_exit_budget_independently_parsed": true
+  },
+  "independent_archived_code_replay": {
+    "passed": true,
+    "scope": "Fresh Python process importing exact archived deployed modules and five original checkpoint bytes; no solver or MPI execution",
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-state-2188693-replay-001\\replay-result.json",
+      "bytes": 6947,
+      "sha256": "3a56d59077d879d06872512b3d6e636512cdd073de4c5eb72ce7d51af0969960"
+    },
+    "all_non_path_diagnostic_numeric_event_state_fields_equal_to_worker": true,
+    "stdout": "PASS exact archived checkpoint/code independent replay; no MPI/query\n",
+    "stderr": ""
+  }
+}

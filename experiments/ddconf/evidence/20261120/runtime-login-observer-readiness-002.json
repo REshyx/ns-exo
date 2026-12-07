@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_external_login_observer_nonce_readiness",
+  "passed": true,
+  "scope": "Synthetic job/CLI output and actual local subprocess/filesystem checks only. No Donau query, submission, MPI, CPU/library observation, PDE or performance qualification.",
+  "native_handshake_executed": false,
+  "PDE_executed": false,
+  "count": 15,
+  "checks": [
+    {
+      "name": "complete-source-bound-request",
+      "passed": true
+    },
+    {
+      "name": "foreign-job",
+      "passed": true
+    },
+    {
+      "name": "foreign-P",
+      "passed": true
+    },
+    {
+      "name": "invalid-request-nonce",
+      "passed": true
+    },
+    {
+      "name": "missing-request-event",
+      "passed": true
+    },
+    {
+      "name": "foreign-original-submission",
+      "passed": true
+    },
+    {
+      "name": "incomplete-SDK",
+      "passed": true
+    },
+    {
+      "name": "different-application",
+      "passed": true
+    },
+    {
+      "name": "changed-source",
+      "passed": true
+    },
+    {
+      "name": "changed-input",
+      "passed": true
+    },
+    {
+      "name": "foreign-allocation-snapshot",
+      "passed": true
+    },
+    {
+      "name": "real-local-mock-CLI-query-cleanup-and-last-atomic-publication",
+      "passed": true
+    },
+    {
+      "name": "duplicate-observer-cannot-overwrite-response-or-query-again",
+      "passed": true
+    },
+    {
+      "name": "mock-query-exit-zero-does-not-accept-foreign-owner",
+      "passed": true
+    },
+    {
+      "name": "atomic-publish-never-replaces-closed-file",
+      "passed": true
+    }
+  ],
+  "local_result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\runtime-login-observer-root-verify-002\\result.json",
+    "bytes": 1510,
+    "sha256": "4079f8408817623b460e3425aaa0a8a7660de53ea261a963b864c5d84e66ca0d"
+  },
+  "sources": {
+    "experiments/ddconf/runtime_probe_observer.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\runtime_probe_observer.py",
+      "bytes": 15902,
+      "sha256": "766f6f7fe6405a89433aad509e0a34a5ad9147cf8d3bf6472f77021cbc5679a5"
+    },
+    "verify/check-runtime-login-observer.py": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\verify\\check-runtime-login-observer.py",
+      "bytes": 9191,
+      "sha256": "633225f66881143bd712f55650ba8813734cab4bc132cb0e5f5a4ba2a44c28c0"
+    },
+    "doc/ddconf-runtime-login-observer.md": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\doc\\ddconf-runtime-login-observer.md",
+      "bytes": 3177,
+      "sha256": "7ecc104a678c4cd25ce1f56e72d24342e137a0833e93b17598158dea874f5d74"
+    }
+  },
+  "request_nonce": "32 lowercase hex, mirrored in response/query execution",
+  "request_created_ns": "positive integer; mirrored without assuming equal host clocks",
+  "capture_mode": "external_login_observer_v1",
+  "isolation_policy": "native_exclusive_allocation_v1",
+  "SDK003_actual_small_qualification_required": true,
+  "earlier_fixture_evidence_preserved": "runtime-login-observer-readiness-001.json"
+}

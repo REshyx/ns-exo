@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_real_two_node_launch_publication_validation",
+  "passed": true,
+  "job_id": "2192661",
+  "source_commit": "5e13630e85abe8806760816a43b10ecd50187549",
+  "resources": {
+    "ranks": 2,
+    "nodes": 2,
+    "ranks_per_node": 1,
+    "shared_physical_cores_per_node": 1,
+    "memory_mib_per_rank": 512,
+    "exclusive": false,
+    "native_seconds": 900,
+    "child_seconds": 180
+  },
+  "actual_hosts": [
+    "cn12038",
+    "cn12039"
+  ],
+  "native_terminal": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v3-dev-20261120/controls/native-monitor-2192661/native-000045.stdout",
+    "bytes": 4636,
+    "sha256": "8dac6207f5bbb6fe48e0ec57dc6e8bf611bc47889e54c8f734cde8a06ff67c84"
+  },
+  "binding": {
+    "passed": true,
+    "errors": [],
+    "observed_hosts": [
+      "cn12038",
+      "cn12039"
+    ],
+    "physical_cores_unique": true,
+    "runtime_observed_ranks": [
+      0,
+      1
+    ]
+  },
+  "transport": {
+    "passed": true,
+    "errors": [],
+    "scope": "Actual rank process environment before exec; not proof of internally selected UCX wire transport."
+  },
+  "references": {
+    "probe": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v3-dev-20261120/ns-exo/runs/ddconf/launch-publication-p2n2-002/probe-result.json",
+      "bytes": 12126,
+      "sha256": "be8fc1ebc8208e55b0d29bc688d026c02a9a8d88578bf143501957a0e0fcfb7d"
+    },
+    "launch": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v3-dev-20261120/ns-exo/runs/ddconf/launch-publication-p2n2-002/launch/launch-evidence.json",
+      "bytes": 23962,
+      "sha256": "94642229ce9bab276fc5c72ff43d396bb2505c9da8447492464e7767ca82e5c6"
+    },
+    "submission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v3-dev-20261120/ns-exo/runs/ddconf/submissions/launch-publication-p2n2-002/submission.json",
+      "bytes": 2710,
+      "sha256": "95ce64a6bb26b1e8917c77b923b5c9b904521bff4cf6da00cc05673a4cf09dc2"
+    },
+    "source_index": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v3-dev-20261120/controls/source-index.json",
+      "bytes": 4187,
+      "sha256": "7b882911dbd40989052c27440d3720cfd80584b73c1b8d7fcac062cf03fe6141"
+    },
+    "agent_review": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-launch-records-v3-dev-20261120/controls/agent-reviewed-submit.json",
+      "bytes": 2351,
+      "sha256": "9bd4a9fda8e2a0fff4728360ff1596955c9f990b888047c400ee1a0a396a9e94"
+    }
+  },
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\launch-publication-p2n2-2192661-closed-001\\proof-resolution-index.json",
+      "bytes": 93967,
+      "sha256": "0edd1dc2a4dc9efbd5b73ed8ff064a4ae6bddd008814e61949fc7d49dac720a8"
+    },
+    "independent_replay": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\launch-publication-p2n2-2192661-closed-001\\independent-replay.json",
+      "bytes": 1488,
+      "sha256": "940b0bd9438665830de161162e967e29109bffa2768e51e80b55b2eb4da432c0"
+    },
+    "files": 163,
+    "bytes": 263521,
+    "all_SHA_verified": true,
+    "all_Git_source_bytes_matched": 14
+  },
+  "runtime_envelopes": 2,
+  "all_reported_binding_transport_checks_reproduced": true,
+  "scope": "Actual two-host launcher/publication/runtime binding and environment-delivery protocol only; Python child does not initialize MPI or test collective data transfer",
+  "PDE_qualification": false,
+  "performance_qualification": false,
+  "original2191715_visibility_race_reproduced": false,
+  "original2192228_failure_retained": true,
+  "additional_native_queries_during_closed_archive_or_replay": 0
+}

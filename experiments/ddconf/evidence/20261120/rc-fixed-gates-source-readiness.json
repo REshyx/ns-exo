@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_fixed_gate_source_readiness",
+  "scope": "external controller implementation and bounded synthetic/legacy regression checks only",
+  "passed": true,
+  "base_commit": "b1987ac63241c3da84bef9999139cfc85e21d170",
+  "branch": "codex/ddconf-rc-fixed-gates",
+  "created_utc": "2026-11-20T06:54:40.067436+00:00",
+  "policy_id": "rc_registered_cpu_aij_v1",
+  "protected_profile": "controlled_rc_graph",
+  "production_registration": null,
+  "ready_to_execute": false,
+  "actual_new_cohort_qualified": false,
+  "actual_new_capacity_passed": false,
+  "actual_new_PDE_passed": false,
+  "new_actual_preparations": 0,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "large_payload_reads": 0,
+  "legacy_capacity_finalizer_sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624",
+  "external_capacity_helper": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\mesh_capacity_gate.py",
+    "bytes": 71300,
+    "sha256": "c1498b238180bc5bb30144513603e10f26c5111bc2ee86f9be5c1009188f9b98"
+  },
+  "source_files": [
+    {
+      "relative_path": "experiments/ddconf/rc_gate_policy.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\rc_gate_policy.py",
+      "bytes": 10723,
+      "sha256": "5d4c8a56d41d62e979cbfe5ac6367665ca75087885117ffc1292f644c402486a"
+    },
+    {
+      "relative_path": "experiments/ddconf/mesh_capacity_gate.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\mesh_capacity_gate.py",
+      "bytes": 71300,
+      "sha256": "c1498b238180bc5bb30144513603e10f26c5111bc2ee86f9be5c1009188f9b98"
+    },
+    {
+      "relative_path": "experiments/ddconf/final_solver_gate.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\final_solver_gate.py",
+      "bytes": 50665,
+      "sha256": "b9732db49bf5b623ace7570e578d432f37baeb1301712a9e341bf124620f3100"
+    },
+    {
+      "relative_path": "experiments/ddconf/numerics/large_final_audit_plan.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\numerics\\large_final_audit_plan.py",
+      "bytes": 27754,
+      "sha256": "dbe11fca7418939aa4b855e80837136c32faaea94c6681139483216a9cfff641"
+    },
+    {
+      "relative_path": "verify/check-rc-fixed-gates.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\verify\\check-rc-fixed-gates.py",
+      "bytes": 23193,
+      "sha256": "c9fb9d8c4ce38f464142aa18356871b2626f37c6f595c2fb173a7a961335eed9"
+    },
+    {
+      "relative_path": "verify/check-final-solver-gate.py",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\verify\\check-final-solver-gate.py",
+      "bytes": 20190,
+      "sha256": "3366f7e3432b56d3eded8966834aaab30bc4ba48968bb1b24f1457c863ce7c92"
+    },
+    {
+      "relative_path": "doc/ddconf-rc-fixed-gates.md",
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-rc-fixed-gates.md",
+      "bytes": 5197,
+      "sha256": "f6a816cab9ccb303bcc53f5d3605a493dd8f09cb6230fa8438d6e081a23327e2"
+    }
+  ],
+  "checks": [
+    {
+      "environment": "windows",
+      "kind": "ns_exo_mesh_capacity_controller_fixture",
+      "checks": 85,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-win-final-001\\capacity.json",
+        "bytes": 8459,
+        "sha256": "6e3180f6facc056aa0db94ca0b4ff856e81afa2cd5450d85a6490db30365a6e6"
+      },
+      "linux_cleanup_executed": false
+    },
+    {
+      "environment": "windows",
+      "kind": "ns_exo_final_solver_controller_protocol_checks",
+      "checks": 54,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-win-final-001\\formal.json",
+        "bytes": 5952,
+        "sha256": "28e5e9cc8adc9295293f87d51076974678ade56e170854859035b821f31fbb79"
+      },
+      "linux_cleanup_executed": false
+    },
+    {
+      "environment": "windows",
+      "kind": "ns_exo_final_audit_plan_fixture",
+      "checks": 30,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-win-final-001\\materializer.json",
+        "bytes": 3907,
+        "sha256": "98e1a3dce8b56492d63fd0ea93e0d1da34868ca9720804c5a61ccb21c4d7d16c"
+      },
+      "linux_cleanup_executed": false
+    },
+    {
+      "environment": "windows",
+      "kind": "ns_exo_rc_fixed_gate_synthetic_checks",
+      "checks": 77,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-win-final-001\\RC.json",
+        "bytes": 9246,
+        "sha256": "ba45988a088f652bd25014c5737376a47740c1cc6b55729d5f9d5490c6825b5d"
+      },
+      "linux_cleanup_executed": false
+    },
+    {
+      "environment": "wsl-linux",
+      "kind": "ns_exo_mesh_capacity_controller_fixture",
+      "checks": 90,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-wsl-001\\capacity.json",
+        "bytes": 9264,
+        "sha256": "efd60268b40bdd2eebf1f2a0177c2b06861fa576d314945775462a7eb61523b4"
+      },
+      "linux_cleanup_executed": true
+    },
+    {
+      "environment": "wsl-linux",
+      "kind": "ns_exo_final_solver_controller_protocol_checks",
+      "checks": 54,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-wsl-001\\formal.json",
+        "bytes": 5938,
+        "sha256": "1a87b3e2841f9e1993c5110d794b9eb5fea0ffedb11ce45bfc226619ed5549a8"
+      },
+      "linux_cleanup_executed": false
+    },
+    {
+      "environment": "wsl-linux",
+      "kind": "ns_exo_final_audit_plan_fixture",
+      "checks": 30,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-wsl-001\\materializer.json",
+        "bytes": 3877,
+        "sha256": "f602be1d1ed26279912543fe1092231b9cd7bf57c8d7c5934341138391756699"
+      },
+      "linux_cleanup_executed": false
+    },
+    {
+      "environment": "wsl-linux",
+      "kind": "ns_exo_rc_fixed_gate_synthetic_checks",
+      "checks": 77,
+      "report": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-fixed-gates-wsl-001\\rc-policy.json",
+        "bytes": 9211,
+        "sha256": "15de7be5bd8bbb8f44ffc823544e7ef8e0eb2d78fad93d61b979bcf1509c9f65"
+      },
+      "linux_cleanup_executed": false
+    }
+  ],
+  "limitations": [
+    "New application tuple and ROOT small qualification bundle remain unregistered None; every new actual prepare hard-refuses before output/process/payload work.",
+    "Test registry substitutions exist only in temporary in-memory fixtures and are removed afterward; no synthetic gate is available to production.",
+    "WSL cleanup evidence is bounded local non-MPI descendants, not SZ allocation or PDE evidence.",
+    "New same-P capacity and every strict formal runtime/linear/transient gate remain required after future reviewed registration.",
+    "Old frozen SDKs, original failures, main FEM and active qualified applications are unchanged."
+  ]
+}

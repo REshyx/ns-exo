@@ -1,0 +1,139 @@
+{
+  "kind": "ns_exo_coarse_correction_readback_inputs",
+  "schema_version": 1,
+  "input_scope": "archived_replay",
+  "coordinate_unit": "cm",
+  "expected": {
+    "step": 2,
+    "layout": "211bf4a4a3dbf023",
+    "dt": 0.001,
+    "time": 0.003,
+    "shift": 1500.0
+  },
+  "files": {
+    "mesh": {
+      "path": "ns-exo/geometry/y30/fine.e",
+      "bytes": 265480,
+      "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+    },
+    "boundary": {
+      "path": "ns-exo/cases/boundary/y30/boundary.json",
+      "bytes": 421,
+      "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+    },
+    "graph": {
+      "path": "ns-exo/geometry/y30/graph.txt",
+      "bytes": 3233,
+      "sha256": "f7b9e24ab76c330d71331c7ae99e9df9649c23b232284afbbc1cbbe5bf87e959"
+    },
+    "snapshot": {
+      "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/snapshots/step_2.bin",
+      "bytes": 2293309,
+      "sha256": "095b2875dedc75f9c74a052ff8cd19046554257f98e777b69b7504815e82fe77"
+    },
+    "shared": {
+      "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/reference/step_2.bin",
+      "bytes": 106392,
+      "sha256": "37debf7f3155647dcc8de95bcf4cdfd36521699b09543f8f11505ef542e449a4"
+    },
+    "capture_log": {
+      "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/capture/solver.log",
+      "bytes": 28660,
+      "sha256": "cd5b819481b0ce67699ccd47a70df748fb21c7aedd8158a0455d753f2e8b8aae"
+    }
+  },
+  "corrections": [
+    {
+      "method": "centerline",
+      "files": {
+        "solution": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_2-solution.bin",
+          "bytes": 35464,
+          "sha256": "218ba62ac9502da89ca812272663e93d26d9f71d13392a82d60ed4729f96ad63"
+        },
+        "x": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_2-x.bin",
+          "bytes": 35464,
+          "sha256": "86263a900dc1c784e80e51ff81e5ef19386b4f62badda422539282f84c5504fd"
+        },
+        "y": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_2-y.bin",
+          "bytes": 35464,
+          "sha256": "b347ec89937b9d4400dfa7690b3923227a867a2b3bdf74e3aa17190f7f446e1e"
+        },
+        "z": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_2-z.bin",
+          "bytes": 35464,
+          "sha256": "1c174aa031456817ef07b0fd03f1968cd498e586bcc02a88b90791fd2cb0929f"
+        },
+        "component": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/step_2-component.bin",
+          "bytes": 35464,
+          "sha256": "426f23f8d2ace1bab9be5e3f21cbc6d3829b53cf76f457e8e058ff1e9c22871a"
+        },
+        "solver_log": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/centerline/solver.log",
+          "bytes": 17697,
+          "sha256": "ae0b724dec9105a10fc6d7ec3ef200b6cb9f2a51471427f67e348e0d96dcd86b"
+        }
+      }
+    },
+    {
+      "method": "hand",
+      "files": {
+        "solution": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_2-solution.bin",
+          "bytes": 35464,
+          "sha256": "9635f3c646400c3d99b31bedccd16212d368d2cad3ebc05bdc9ba73873b8b392"
+        },
+        "x": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_2-x.bin",
+          "bytes": 35464,
+          "sha256": "86263a900dc1c784e80e51ff81e5ef19386b4f62badda422539282f84c5504fd"
+        },
+        "y": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_2-y.bin",
+          "bytes": 35464,
+          "sha256": "b347ec89937b9d4400dfa7690b3923227a867a2b3bdf74e3aa17190f7f446e1e"
+        },
+        "z": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_2-z.bin",
+          "bytes": 35464,
+          "sha256": "1c174aa031456817ef07b0fd03f1968cd498e586bcc02a88b90791fd2cb0929f"
+        },
+        "component": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/step_2-component.bin",
+          "bytes": 35464,
+          "sha256": "426f23f8d2ace1bab9be5e3f21cbc6d3829b53cf76f457e8e058ff1e9c22871a"
+        },
+        "solver_log": {
+          "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/y30/hand/solver.log",
+          "bytes": 19036,
+          "sha256": "e85075c7a2887964fc83ec4aa17cf4d62b50892b6c376bbccb2dcbfbfb5b34a1"
+        }
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/run.json",
+      "bytes": 40141,
+      "sha256": "d87ef2df57e1cf67f702c3a7a55f927040ed968ebeefa27ffd919f393a91dccc"
+    },
+    {
+      "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/result.json",
+      "bytes": 109702,
+      "sha256": "4e003a95b238ed07093eedce2a7304e45dd6b593215d31d1c3c605251de4dd13"
+    },
+    {
+      "path": "ns-exo/build/ddconf-build.json",
+      "bytes": 22101,
+      "sha256": "e39f824b2454d7ab5bbfca43d320a05f3850a0fd8a017776c76a25a6575d1288"
+    },
+    {
+      "path": "ns-exo/runs/ddconf/modal-coarse-error-001/p4-y30-y65/products/result.json",
+      "bytes": 61361,
+      "sha256": "b992965f39bec5f50da9dba809c1b55d5b71778d221945497062eb6ea0255dcc"
+    }
+  ]
+}

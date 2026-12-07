@@ -1,0 +1,137 @@
+{
+  "kind": "ns_exo_nonnested_fine_cell_section",
+  "job": "2192519",
+  "case": "y30",
+  "budget": 32,
+  "method": "P",
+  "coarse_mesh": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P/coarse.e",
+    "bytes": 159072,
+    "sha256": "f7e35c7640f9fa00f076e22e4945d1d30d82d443b6edbe167d354831aa48d45c"
+  },
+  "fine_mesh": {
+    "bytes": 265480,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/geometry/y30/fine.e",
+    "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+  },
+  "construction": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/K32/P/construction.json",
+    "bytes": 47693,
+    "sha256": "e2a7531633488c8867a62518d5ed72b2966a9ab0db7ccb3f31376897af5ad55f"
+  },
+  "source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-plc-vpe-v4-dev-20261120/ns-exo/runs/ddconf/e6/formal-plan-indexed-001/products/y30/source.json",
+    "bytes": 15756,
+    "sha256": "44e57f3034d4d06fd1155d8cc8f76bd41711a7fedd89fba64917af8d439f5364"
+  },
+  "saved_witness": {
+    "center": [
+      0.29514347443299316,
+      0.25692175244515253,
+      -0.3019005585388581
+    ],
+    "coarse_cells": [
+      973,
+      3266
+    ],
+    "coarse_face": [
+      2,
+      39,
+      87
+    ],
+    "coarse_hat_vertex": 680,
+    "faces_examined": 9,
+    "fine_barycentric_left": [
+      0.03459129308852016,
+      0.16566269802744196,
+      0.6442655446259556,
+      0.1554804642580823
+    ],
+    "fine_barycentric_right": [
+      0.034939745609333106,
+      0.1504685748582283,
+      0.6527156390350932,
+      0.1618760404973454
+    ],
+    "fine_cell": 4751,
+    "found": true,
+    "hat_values_left_center_right": [
+      0.010782503866488055,
+      0.0,
+      0.0
+    ],
+    "left": [
+      0.29498620265702885,
+      0.25696935931574455,
+      -0.3024433732476857
+    ],
+    "midpoint_affinity_defect": 0.005391251933244028,
+    "right": [
+      0.29530074620895747,
+      0.2568741455745605,
+      -0.3013577438300305
+    ],
+    "scope": "scalar unconstrained P1 coarse basis not affine on one fine tetrahedron; not a PDE/transfer gate"
+  },
+  "samples": 101,
+  "min_fine_barycentric_weight": 0.03459129308852016,
+  "segment_half_length_um": 5.671407530429602,
+  "coarse_hat_midpoint": 2.7893856387719314e-16,
+  "endpoint_chord_midpoint": 0.00539125193324403,
+  "midpoint_gap": 0.005391251933243751,
+  "clipped_coarse_face_vertices_cm": [
+    [
+      0.33,
+      0.28375942471599447,
+      -0.3096459088779438
+    ],
+    [
+      0.33,
+      0.28375942471599447,
+      -0.3096459088779438
+    ],
+    [
+      0.22543042329897955,
+      0.3161373484644604,
+      -0.27650890213693985
+    ],
+    [
+      0.28059178155092124,
+      0.2395067631658542,
+      -0.2992118004449194
+    ]
+  ],
+  "actual_pressure_space": {
+    "archive": {
+      "job": "23295228",
+      "files": 1275,
+      "bytes": 55379095,
+      "index_sha256": "f55bf7b0164d3eb5c2b9f5993f75c682d7b33e3158cd113c5581e1885bea58d1"
+    },
+    "coarse_pressure_coordinate_cm": [
+      0.2553718043773735,
+      0.23643396583914678,
+      -0.3471296296739493
+    ],
+    "rows": [
+      {
+        "ranks": 1,
+        "zero_based_coarse_column": 680,
+        "supported_fine_pressure_rows": 1,
+        "matrix_sha256": "41551af36696faa1aacae0c2a4643372fd1f647bbd349e6102ee1809ff14d1e7"
+      },
+      {
+        "ranks": 2,
+        "zero_based_coarse_column": 829,
+        "supported_fine_pressure_rows": 1,
+        "matrix_sha256": "8fa636c319516989b5148e79c7502f5dd757042f301349e8fc98517eb06bd785"
+      },
+      {
+        "ranks": 4,
+        "zero_based_coarse_column": 784,
+        "supported_fine_pressure_rows": 1,
+        "matrix_sha256": "b59c8a8db8dfc23348f6161a544b30e58d7929c120e3d73a24395f7c9d946c7a"
+      }
+    ]
+  }
+}

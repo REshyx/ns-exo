@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_mesh_stream_small_cost_audit",
+  "job_id": "2182963",
+  "scope": "single-observation producer timing and exhaustive physical record equivalence; not whole backend gate or large speedup",
+  "variants": [
+    {
+      "generation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/builtin-baseline-generated/generation.json",
+        "bytes": 4738,
+        "sha256": "f644c13d07d66991903b468ba85bf90fcdcffd1c366cedbae2a84523bc150e01"
+      },
+      "source_exodus": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/geometry/y30/fine.e",
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+        "bytes": 265480
+      },
+      "source_exodus_after": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/geometry/y30/fine.e",
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+        "bytes": 265480
+      },
+      "cache": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/builtin-baseline-generated/topology.h5",
+        "sha256": "5f6f39c8f2051983686d43efc245c06e5de530f163b2066eec618305fe787419",
+        "bytes": 1487636
+      },
+      "producer": {
+        "source_commit": "afb4954a1ecd01f2957ea89963d41ff9aed464b1",
+        "probe_binary_sha256": "4dd69959598dd18d9d68b2e0442e869e020fb80c4dfb1828102c611ebea17819",
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.05485755600966513
+        },
+        "build_receipt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-reuse-cap-dev-20261120/ns-exo/build/cache-reuse-002/build.json",
+          "sha256": "a4b959138def51ad386e95a9fbf16e842f82ba951b5bfabf49f662b18164c446",
+          "bytes": 11807
+        }
+      },
+      "reader_backend": "indexed",
+      "stream_builtin_key_reuse": false,
+      "passed": true,
+      "driver": {
+        "schema_version": 1,
+        "passed": true,
+        "mode": "write",
+        "rank": 0,
+        "ranks": 1,
+        "reader_backend": "indexed",
+        "indexed_work_max_bytes": 1073741824,
+        "indexed_chunk_entries": 65536,
+        "stream_builtin_key_reuse": false,
+        "dm_name": "ns_exo_topology",
+        "storage_version": "3.0.0",
+        "distribution_name": null,
+        "fully_interpolated": true,
+        "load_seconds": 0.122809189,
+        "write_or_probe_seconds": 4.392192505,
+        "streaming": true,
+        "stream_seconds": 1.857493979,
+        "hdf5_write_seconds": 2.534698526,
+        "load_hwm_bytes": 109744128,
+        "complete_hwm_bytes": 113590272
+      },
+      "preflight_and_stream_metadata_seconds": 0.019884258000000044,
+      "rank_manifest": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/builtin-baseline-payload/rank-000000/manifest.json",
+        "sha256": "6e8c7849ff054b838275cb392c5173fde85b50ae1ee6f1b26fa8bb3ac9fef525",
+        "bytes": 2319
+      },
+      "rank_timing": {
+        "entities_incidence_seconds": 1.036864353,
+        "labels_close_seconds": 0.8007453680000001
+      },
+      "builtin_key_reuse": {
+        "enabled": false,
+        "verified_owned_points": 0,
+        "depth_actual_owned_memberships": 0,
+        "celltype_actual_owned_memberships": 0,
+        "reused_physical_keys": 0,
+        "entities_phase_includes_builtin_L": false
+      },
+      "payload_records": {
+        "E": 41195,
+        "I": 33908,
+        "L": 96739
+      },
+      "payload_bytes": 20233184,
+      "rank_hwm_bytes": 109744128,
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/builtin-baseline-generated/launch/launch-evidence.json",
+        "sha256": "ff0e8ba838b2d0fccc7bfe7cd24f0de338ac082005e1f41476ff0bccf8dd2212",
+        "bytes": 26090
+      },
+      "actual_ranks": 1,
+      "actual_hosts": [
+        "cn12057"
+      ],
+      "process_manager": "drun-pmix"
+    },
+    {
+      "generation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/generated/generation.json",
+        "bytes": 4664,
+        "sha256": "0af511291d25ee6cdcb4e7377d9252e3baf471367f872d2ebb48de58e398fd7a"
+      },
+      "source_exodus": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/geometry/y30/fine.e",
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+        "bytes": 265480
+      },
+      "source_exodus_after": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/geometry/y30/fine.e",
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+        "bytes": 265480
+      },
+      "cache": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/generated/topology.h5",
+        "sha256": "b774a9034ca7861ea47b7edac11a641cdbe9bca3d06ec0d817aa94a2fa1eb9af",
+        "bytes": 1487636
+      },
+      "producer": {
+        "source_commit": "afb4954a1ecd01f2957ea89963d41ff9aed464b1",
+        "probe_binary_sha256": "4dd69959598dd18d9d68b2e0442e869e020fb80c4dfb1828102c611ebea17819",
+        "actual_libpetsc": {
+          "bytes": 33054712,
+          "exists": true,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+          "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+          "source": "ldd",
+          "wall_seconds": 0.05289212497882545
+        },
+        "build_receipt": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-reuse-cap-dev-20261120/ns-exo/build/cache-reuse-002/build.json",
+          "sha256": "a4b959138def51ad386e95a9fbf16e842f82ba951b5bfabf49f662b18164c446",
+          "bytes": 11807
+        }
+      },
+      "reader_backend": "indexed",
+      "stream_builtin_key_reuse": true,
+      "passed": true,
+      "driver": {
+        "schema_version": 1,
+        "passed": true,
+        "mode": "write",
+        "rank": 0,
+        "ranks": 1,
+        "reader_backend": "indexed",
+        "indexed_work_max_bytes": 1073741824,
+        "indexed_chunk_entries": 65536,
+        "stream_builtin_key_reuse": true,
+        "dm_name": "ns_exo_topology",
+        "storage_version": "3.0.0",
+        "distribution_name": null,
+        "fully_interpolated": true,
+        "load_seconds": 0.123566146,
+        "write_or_probe_seconds": 2.8763936599999997,
+        "streaming": true,
+        "stream_seconds": 1.608944625,
+        "hdf5_write_seconds": 1.2674490349999998,
+        "load_hwm_bytes": 109412352,
+        "complete_hwm_bytes": 113254400
+      },
+      "preflight_and_stream_metadata_seconds": 0.03549593899999981,
+      "rank_manifest": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/prewrite-payload/rank-000000/manifest.json",
+        "sha256": "5c2ca1e67d76d1f171607f47b671200529b0ade4e0aaf1e8d2d207eabfc5cb2a",
+        "bytes": 2291
+      },
+      "rank_timing": {
+        "entities_incidence_seconds": 1.434442283,
+        "labels_close_seconds": 0.139006403
+      },
+      "builtin_key_reuse": {
+        "enabled": true,
+        "verified_owned_points": 41195,
+        "depth_actual_owned_memberships": 41195,
+        "celltype_actual_owned_memberships": 41195,
+        "reused_physical_keys": 82390,
+        "entities_phase_includes_builtin_L": true
+      },
+      "payload_records": {
+        "E": 41195,
+        "I": 33908,
+        "L": 96739
+      },
+      "payload_bytes": 20233184,
+      "rank_hwm_bytes": 109412352,
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/generated/launch/launch-evidence.json",
+        "sha256": "ccfbcb38a7f063687b5945ec8273e815d975ffedff9dfc84363560889f6341e2",
+        "bytes": 26049
+      },
+      "actual_ranks": 1,
+      "actual_hosts": [
+        "cn12057"
+      ],
+      "process_manager": "drun-pmix"
+    }
+  ],
+  "comparisons": [
+    {
+      "file": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/builtin-baseline-comparison.json",
+        "bytes": 3700,
+        "sha256": "ec7e6b8cdb70e55909104a7e31c13527811ca602b1fbb8fc5efa8d7bea039599"
+      },
+      "passed": true,
+      "method": "exhaustive-bytewise",
+      "bytes_compared": 80932736,
+      "reader_ranks": [
+        1,
+        2,
+        4
+      ],
+      "physical_sha256": "6aee29f91ff7d0a6a648cd7ec8cc758725c27015e050c7abc1458f4e6c950155"
+    },
+    {
+      "file": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/native-reference-comparison.json",
+        "bytes": 3690,
+        "sha256": "26664318871202d4ca3746ff06bd54129c2f16785b0000684de95d50c56b6ed6"
+      },
+      "passed": true,
+      "method": "exhaustive-bytewise",
+      "bytes_compared": 80932736,
+      "reader_ranks": [
+        1,
+        2,
+        4
+      ],
+      "physical_sha256": "6aee29f91ff7d0a6a648cd7ec8cc758725c27015e050c7abc1458f4e6c950155"
+    },
+    {
+      "file": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/comparison.json",
+        "bytes": 3692,
+        "sha256": "2dc6a5c1f495355186e51e30d486b3e6799e8cbd2a4f3d97cd6e87c4eee9fd6e"
+      },
+      "passed": true,
+      "method": "exhaustive-bytewise",
+      "bytes_compared": 80932736,
+      "reader_ranks": [
+        1,
+        2,
+        4
+      ],
+      "physical_sha256": "6aee29f91ff7d0a6a648cd7ec8cc758725c27015e050c7abc1458f4e6c950155"
+    }
+  ],
+  "pilot_overall_validation": {
+    "file": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-indexed-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-003/validation.json",
+      "bytes": 48679,
+      "sha256": "29f65c19e1c8ad7f269c544e7d97c20732978e736590f844d739a4bae61dec8d"
+    },
+    "passed": false,
+    "error": "Invalid: Negative control failed for an unexpected reason: bad-facet"
+  },
+  "limitations": [
+    "One sequential false/true observation on one tiny y30 fixture, fixed method order; no statistical significance or large completion guarantee.",
+    "Optimized entity phase includes 2E builtin L records; compare entire stream time.",
+    "HDF5 write is a separate filesystem/metadata stage; its difference is not attributed to builtin key reuse.",
+    "Original pilot failure is retained; whole negative/FEM backend gate is separate."
+  ]
+}

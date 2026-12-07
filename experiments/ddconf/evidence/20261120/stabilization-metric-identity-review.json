@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabilization_metric_identity_counterexample",
+  "passed": true,
+  "scope": "independent exact P1 geometry and source-bound legacy lookup model; no PETSc/MPI/PDE execution",
+  "legacy_source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\build\\stab-legacy-551559f.cxx",
+    "bytes": 234106,
+    "sha256": "9761085c96fca198570cab585da2eef75d57bf53fe558f8c2adf0962c84551a8"
+  },
+  "legacy_function_sha256": "7a2f6a400fea8594ea8053fa4b75b3d6827371a8fa303119f72a10d61786ca8d",
+  "script": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\public-smoke\\verify\\check-stab-metric-identity.py",
+    "bytes": 8354,
+    "sha256": "5a33b790045c8dd5621e950d360386e667e839ffdf0c75cf6576e16c05e328b8"
+  },
+  "legacy_source_git_origin": {
+    "commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+    "path": "src/fem/ns_exo_overlap_test.cxx"
+  },
+  "cells": [
+    {
+      "name": "A-unit",
+      "vertices_exact": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "physical_volume_exact": "1/6",
+      "reference_detJ_exact": "1/8",
+      "legacy_cell_key_exact": "1",
+      "G_exact": [
+        [
+          "2",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "2"
+        ]
+      ],
+      "tau": {
+        "velocity": [
+          1,
+          2,
+          3
+        ],
+        "nu": 0.03,
+        "dt": 0.001,
+        "trace_G": "6",
+        "G_colon_G": "18",
+        "u_G_u": "50",
+        "tau_m": 0.0004999968385799839,
+        "tau_c": 41.66693012000045
+      }
+    },
+    {
+      "name": "B-stretched",
+      "vertices_exact": [
+        [
+          "3",
+          "0",
+          "0"
+        ],
+        [
+          "5",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "1/2",
+          "0"
+        ],
+        [
+          "3",
+          "0",
+          "1"
+        ]
+      ],
+      "physical_volume_exact": "1/6",
+      "reference_detJ_exact": "1/8",
+      "legacy_cell_key_exact": "1",
+      "G_exact": [
+        [
+          "1/2",
+          "1",
+          "1/2"
+        ],
+        [
+          "1",
+          "8",
+          "2"
+        ],
+        [
+          "1/2",
+          "2",
+          "2"
+        ]
+      ],
+      "tau": {
+        "velocity": [
+          1,
+          2,
+          3
+        ],
+        "nu": 0.03,
+        "dt": 0.001,
+        "trace_G": "21/2",
+        "G_colon_G": "315/4",
+        "u_G_u": "163/2",
+        "tau_m": 0.0004999947468640374,
+        "tau_c": 23.809773961483526
+      }
+    },
+    {
+      "name": "C-rotated-B",
+      "vertices_exact": [
+        [
+          "6",
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "2",
+          "0"
+        ],
+        [
+          "11/2",
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "0",
+          "1"
+        ]
+      ],
+      "physical_volume_exact": "1/6",
+      "reference_detJ_exact": "1/8",
+      "legacy_cell_key_exact": "1",
+      "G_exact": [
+        [
+          "8",
+          "-1",
+          "-2"
+        ],
+        [
+          "-1",
+          "1/2",
+          "1/2"
+        ],
+        [
+          "-2",
+          "1/2",
+          "2"
+        ]
+      ],
+      "tau": {
+        "velocity": [
+          1,
+          2,
+          3
+        ],
+        "nu": 0.03,
+        "dt": 0.001,
+        "trace_G": "21/2",
+        "G_colon_G": "315/4",
+        "u_G_u": "18",
+        "tau_m": 0.0004999987155361995,
+        "tau_c": 23.80958497462382
+      }
+    }
+  ],
+  "controls": [
+    {
+      "case": "same-DM-equal-volume-cold-query-B",
+      "wrong_metric_proved": true,
+      "mechanism": "first-volume-match",
+      "scanned_cells": 1
+    },
+    {
+      "case": "same-DM-equal-volume-cache-query-B",
+      "wrong_metric_proved": true,
+      "mechanism": "lastVol",
+      "scanned_cells": 0
+    },
+    {
+      "case": "cell-order-changes-selected-metric",
+      "wrong_metric_proved": true,
+      "mechanism": "first-volume-match"
+    },
+    {
+      "case": "different-DM-same-volume-cache-contamination",
+      "wrong_metric_proved": true,
+      "mechanism": "lastVol"
+    },
+    {
+      "case": "distinct-volume-within-absolute-tolerance",
+      "wrong_metric_proved": true,
+      "mechanism": "first-volume-match"
+    },
+    {
+      "case": "bounded-worst-case-linear-scan",
+      "scanned_cells": 10000,
+      "local_cells": 10000,
+      "scope": "control-flow count, not a performance measurement"
+    }
+  ],
+  "limits": [
+    "This proves the lookup key is not a cell identity; it does not measure the amount of error in any existing PDE run.",
+    "The current PETSc source explicitly allocates three function constants and writes cell size at n+2; no out-of-bounds claim is made.",
+    "The proposed P0 auxiliary tensor route is not implemented or validated by this analytic check."
+  ]
+}

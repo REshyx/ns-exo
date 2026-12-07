@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "kind": "new-source-MMS-regression-and-isolation-audit",
+  "rows": [
+    {
+      "label": "v5-four-ranks-default",
+      "job_id": "2180997",
+      "role": "formal",
+      "source": {
+        "commit": "875ec1a448ee8c8a589f06f644b7e54221f4d910",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "numerical_source_collection_sha256": "7d4a1cabd626806087b176bb4b60fe6e4dd016d4f279887f5180124f2c8b3bcf",
+      "passed": false,
+      "evidence_passed": false,
+      "execution": {
+        "exit_code": 1,
+        "error": null,
+        "wall_seconds": 477.643941384973
+      },
+      "runtime_identity": null,
+      "children": [
+        {
+          "n": 3,
+          "passed": true,
+          "exit": 0,
+          "wall_seconds": 153.88358922000043,
+          "checks": [
+            {
+              "passed": 1,
+              "snes_reason": 2,
+              "snes_iterations": 3,
+              "velocity_l2": 0.0005614332975501006,
+              "velocity_relative": 0.016842998926503018,
+              "pressure_l2": 0.0003633580692405906,
+              "inlet_flux": -0.027692043895747604,
+              "outlet_flux": 0.027692043895747608,
+              "wall_flux": 0,
+              "exact_flux": 0.027777777777777776,
+              "flux_balance_relative": 1.2528677785630633e-16,
+              "jacobian_relative": 5.298322103737867e-08,
+              "pressure_drop": 1,
+              "outlet_flux_relative_error": 0.0030864197530860726,
+              "pressure_scaled_error": 0.058137291078494496
+            }
+          ],
+          "actual_ranks": 4,
+          "hosts": [
+            "cn12038",
+            "cn12039"
+          ],
+          "launch_passed": true,
+          "launch_file": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v5-20261119/ns-exo/runs/ddconf/large-v5-regression-20261119/e0-mms-p4-n2/products/launch/mms-n3/launch-evidence.json",
+            "sha256": "236990e307d5f29e6832f4f61c639cc9eae8368be01dd8fe2f4cefeac7561d6c",
+            "bytes": 49451
+          }
+        },
+        {
+          "n": 5,
+          "passed": false,
+          "exit": 124,
+          "wall_seconds": 300.32114929007366,
+          "checks": [],
+          "actual_ranks": null,
+          "hosts": null,
+          "launch_passed": null,
+          "launch_file": null
+        }
+      ],
+      "refinement": [],
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v5-20261119/ns-exo/runs/ddconf/large-v5-regression-20261119/e0-mms-p4-n2/run.json",
+        "sha256": "b3517141f6d7875a64f51b8a4ccc049f36f77e4035b2607de941005305a049f9",
+        "bytes": 34081
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v5-20261119/ns-exo/runs/ddconf/large-v5-regression-20261119/e0-mms-p4-n2/result.json",
+        "sha256": "718f00b0c11dc383f4c245bc8ffdaaf694b13690956c59a9e941ea2dbcd70867",
+        "bytes": 74676
+      }
+    },
+    {
+      "label": "v6-four-ranks-shared",
+      "job_id": "2181271",
+      "role": "formal",
+      "source": {
+        "commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "numerical_source_collection_sha256": "7d4a1cabd626806087b176bb4b60fe6e4dd016d4f279887f5180124f2c8b3bcf",
+      "passed": false,
+      "evidence_passed": false,
+      "execution": {
+        "exit_code": 1,
+        "error": null,
+        "wall_seconds": 432.6982951189857
+      },
+      "runtime_identity": {
+        "schema_version": 1,
+        "status": "known",
+        "fingerprint_sha256": "9773c3e5bdedb3f5def855a9f221dde653066ca2a2e44fda036f6e12eb3eb688",
+        "process_manager": "drun-pmix",
+        "transport_environment_status": "recorded_override",
+        "actual_hosts_count": 1,
+        "ranks_per_host_shape": [
+          4
+        ],
+        "canonical": {
+          "schema_version": 1,
+          "process_manager": "drun-pmix",
+          "node_layout": {
+            "actual_ranks": 4,
+            "actual_hosts_count": 1,
+            "ranks_per_host_shape": [
+              4
+            ]
+          },
+          "transport_configurations": [
+            {
+              "recorded_keys": [
+                "OMPI_MCA_btl",
+                "OMPI_MCA_coll",
+                "OMPI_MCA_coll_hcoll_enable",
+                "OMPI_MCA_coll_ucc_enable",
+                "OMPI_MCA_coll_ucg_enable",
+                "OMPI_MCA_pml",
+                "UCX_IB_ADDR_TYPE",
+                "UCX_IB_GID_INDEX",
+                "UCX_MAX_RNDV_RAILS",
+                "UCX_MEMTYPE_CACHE",
+                "UCX_NET_DEVICES",
+                "UCX_RNDV_THRESH",
+                "UCX_SELF_DEVICES",
+                "UCX_SHM_DEVICES",
+                "UCX_TLS",
+                "UCX_UNIFIED_MODE"
+              ],
+              "values": {
+                "OMPI_MCA_btl": null,
+                "OMPI_MCA_coll": null,
+                "OMPI_MCA_coll_hcoll_enable": null,
+                "OMPI_MCA_coll_ucc_enable": null,
+                "OMPI_MCA_coll_ucg_enable": null,
+                "OMPI_MCA_pml": null,
+                "UCX_IB_ADDR_TYPE": null,
+                "UCX_IB_GID_INDEX": null,
+                "UCX_MAX_RNDV_RAILS": null,
+                "UCX_MEMTYPE_CACHE": null,
+                "UCX_NET_DEVICES": null,
+                "UCX_RNDV_THRESH": null,
+                "UCX_SELF_DEVICES": null,
+                "UCX_SHM_DEVICES": null,
+                "UCX_TLS": "sm,self",
+                "UCX_UNIFIED_MODE": null
+              },
+              "ranks": 4
+            }
+          ],
+          "node_environment_shapes": [
+            {
+              "ranks": 4,
+              "transport_configurations": [
+                {
+                  "recorded_keys": [
+                    "OMPI_MCA_btl",
+                    "OMPI_MCA_coll",
+                    "OMPI_MCA_coll_hcoll_enable",
+                    "OMPI_MCA_coll_ucc_enable",
+                    "OMPI_MCA_coll_ucg_enable",
+                    "OMPI_MCA_pml",
+                    "UCX_IB_ADDR_TYPE",
+                    "UCX_IB_GID_INDEX",
+                    "UCX_MAX_RNDV_RAILS",
+                    "UCX_MEMTYPE_CACHE",
+                    "UCX_NET_DEVICES",
+                    "UCX_RNDV_THRESH",
+                    "UCX_SELF_DEVICES",
+                    "UCX_SHM_DEVICES",
+                    "UCX_TLS",
+                    "UCX_UNIFIED_MODE"
+                  ],
+                  "values": {
+                    "OMPI_MCA_btl": null,
+                    "OMPI_MCA_coll": null,
+                    "OMPI_MCA_coll_hcoll_enable": null,
+                    "OMPI_MCA_coll_ucc_enable": null,
+                    "OMPI_MCA_coll_ucg_enable": null,
+                    "OMPI_MCA_pml": null,
+                    "UCX_IB_ADDR_TYPE": null,
+                    "UCX_IB_GID_INDEX": null,
+                    "UCX_MAX_RNDV_RAILS": null,
+                    "UCX_MEMTYPE_CACHE": null,
+                    "UCX_NET_DEVICES": null,
+                    "UCX_RNDV_THRESH": null,
+                    "UCX_SELF_DEVICES": null,
+                    "UCX_SHM_DEVICES": null,
+                    "UCX_TLS": "sm,self",
+                    "UCX_UNIFIED_MODE": null
+                  },
+                  "ranks": 4
+                }
+              ]
+            }
+          ]
+        },
+        "notes": [],
+        "scope": "Observed process environment and node-layout shape; not final UCX wire transport or host hardware identity.",
+        "launch_count": 1
+      },
+      "children": [
+        {
+          "n": 3,
+          "passed": true,
+          "exit": 0,
+          "wall_seconds": 117.47263045492582,
+          "checks": [
+            {
+              "passed": 1,
+              "snes_reason": 2,
+              "snes_iterations": 3,
+              "velocity_l2": 0.0005614332975501013,
+              "velocity_relative": 0.01684299892650304,
+              "pressure_l2": 0.0003633580692405662,
+              "inlet_flux": -0.027692043895747604,
+              "outlet_flux": 0.027692043895747604,
+              "wall_flux": 0,
+              "exact_flux": 0.027777777777777776,
+              "flux_balance_relative": 0,
+              "jacobian_relative": 5.298377807313775e-08,
+              "pressure_drop": 1,
+              "outlet_flux_relative_error": 0.0030864197530861975,
+              "pressure_scaled_error": 0.05813729107849058
+            }
+          ],
+          "actual_ranks": 4,
+          "hosts": [
+            "cn12038"
+          ],
+          "launch_passed": true,
+          "launch_file": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-regression-20261119/e0-mms-p4-n1-smself/products/launch/mms-n3/launch-evidence.json",
+            "sha256": "e1e014e259ee5709234ad776a700fce655dbddba21f162009b8fd0cf1bc1694f",
+            "bytes": 51140
+          }
+        },
+        {
+          "n": 5,
+          "passed": false,
+          "exit": 124,
+          "wall_seconds": 300.2307546439115,
+          "checks": [],
+          "actual_ranks": null,
+          "hosts": null,
+          "launch_passed": null,
+          "launch_file": null
+        }
+      ],
+      "refinement": [],
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-regression-20261119/e0-mms-p4-n1-smself/run.json",
+        "sha256": "69f92c8a8a2a55369258c4e0eab82fca83d254f061a897b4370df5347b781adc",
+        "bytes": 40365
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/large-v6-regression-20261119/e0-mms-p4-n1-smself/result.json",
+        "sha256": "e88c4639601f396bf62162785e62bda2fa0450ec763114dc8b1d4895c15d5a64",
+        "bytes": 85796
+      }
+    },
+    {
+      "label": "v6-one-rank-shared",
+      "job_id": "2181442",
+      "role": "formal",
+      "source": {
+        "commit": "ac1b9875d6f0697d6f706abc9c97a7ea791a97e5",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "225cb6b2f95aa4d99a7f760ed4a9fe3f0ff7468b7c8d4f2ea01e20ef41ccb379",
+      "numerical_source_collection_sha256": "7d4a1cabd626806087b176bb4b60fe6e4dd016d4f279887f5180124f2c8b3bcf",
+      "passed": true,
+      "evidence_passed": true,
+      "execution": {
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 110.32658765092492
+      },
+      "runtime_identity": {
+        "schema_version": 1,
+        "status": "known",
+        "fingerprint_sha256": "1bcc44aef4d920823866fb056b01fe2cf398e89f27ae529d1ba1e740af5e9921",
+        "process_manager": "drun-pmix",
+        "transport_environment_status": "recorded_override",
+        "actual_hosts_count": 1,
+        "ranks_per_host_shape": [
+          1
+        ],
+        "canonical": {
+          "schema_version": 1,
+          "process_manager": "drun-pmix",
+          "node_layout": {
+            "actual_ranks": 1,
+            "actual_hosts_count": 1,
+            "ranks_per_host_shape": [
+              1
+            ]
+          },
+          "transport_configurations": [
+            {
+              "recorded_keys": [
+                "OMPI_MCA_btl",
+                "OMPI_MCA_coll",
+                "OMPI_MCA_coll_hcoll_enable",
+                "OMPI_MCA_coll_ucc_enable",
+                "OMPI_MCA_coll_ucg_enable",
+                "OMPI_MCA_pml",
+                "UCX_IB_ADDR_TYPE",
+                "UCX_IB_GID_INDEX",
+                "UCX_MAX_RNDV_RAILS",
+                "UCX_MEMTYPE_CACHE",
+                "UCX_NET_DEVICES",
+                "UCX_RNDV_THRESH",
+                "UCX_SELF_DEVICES",
+                "UCX_SHM_DEVICES",
+                "UCX_TLS",
+                "UCX_UNIFIED_MODE"
+              ],
+              "values": {
+                "OMPI_MCA_btl": null,
+                "OMPI_MCA_coll": null,
+                "OMPI_MCA_coll_hcoll_enable": null,
+                "OMPI_MCA_coll_ucc_enable": null,
+                "OMPI_MCA_coll_ucg_enable": null,
+                "OMPI_MCA_pml": null,
+                "UCX_IB_ADDR_TYPE": null,
+                "UCX_IB_GID_INDEX": null,
+                "UCX_MAX_RNDV_RAILS": null,
+                "UCX_MEMTYPE_CACHE": null,
+                "UCX_NET_DEVICES": null,
+                "UCX_RNDV_THRESH": null,
+                "UCX_SELF_DEVICES": null,
+                "UCX_SHM_DEVICES": null,
+                "UCX_TLS": "sm,self",
+                "UCX_UNIFIED_MODE": null
+              },
+              "ranks": 1
+            }
+          ],
+          "node_environment_shapes": [
+            {
+              "ranks": 1,
+              "transport_configurations": [
+                {
+                  "recorded_keys": [
+                    "OMPI_MCA_btl",
+                    "OMPI_MCA_coll",
+                    "OMPI_MCA_coll_hcoll_enable",
+                    "OMPI_MCA_coll_ucc_enable",
+                    "OMPI_MCA_coll_ucg_enable",
+                    "OMPI_MCA_pml",
+                    "UCX_IB_ADDR_TYPE",
+                    "UCX_IB_GID_INDEX",
+                    "UCX_MAX_RNDV_RAILS",
+                    "UCX_MEMTYPE_CACHE",
+                    "UCX_NET_DEVICES",
+                    "UCX_RNDV_THRESH",
+                    "UCX_SELF_DEVICES",
+                    "UCX_SHM_DEVICES",
+                    "UCX_TLS",
+                    "UCX_UNIFIED_MODE"
+                  ],
+                  "values": {
+                    "OMPI_MCA_btl": null,
+                    "OMPI_MCA_coll": null,
+                    "OMPI_MCA_coll_hcoll_enable": null,
+                    "OMPI_MCA_coll_ucc_enable": null,
+                    "OMPI_MCA_coll_ucg_enable": null,
+                    "OMPI_MCA_pml": null,
+                    "UCX_IB_ADDR_TYPE": null,
+                    "UCX_IB_GID_INDEX": null,
+                    "UCX_MAX_RNDV_RAILS": null,
+                    "UCX_MEMTYPE_CACHE": null,
+                    "UCX_NET_DEVICES": null,
+                    "UCX_RNDV_THRESH": null,
+                    "UCX_SELF_DEVICES": null,
+                    "UCX_SHM_DEVICES": null,
+                    "UCX_TLS": "sm,self",
+                    "UCX_UNIFIED_MODE": null
+                  },
+                  "ranks": 1
+                }
+              ]
+            }
+          ]
+        },
+        "notes": [],
+        "scope": "Observed process environment and node-layout shape; not final UCX wire transport or host hardware identity.",
+        "launch_count": 2
+      },
+      "children": [
+        {
+          "n": 3,
+          "passed": true,
+          "exit": 0,
+          "wall_seconds": 35.78440604102798,
+          "checks": [
+            {
+              "passed": 1,
+              "snes_reason": 2,
+              "snes_iterations": 3,
+              "velocity_l2": 0.0005614332975500939,
+              "velocity_relative": 0.016842998926502817,
+              "pressure_l2": 0.00036335806924056775,
+              "inlet_flux": -0.027692043895747604,
+              "outlet_flux": 0.027692043895747608,
+              "wall_flux": 0,
+              "exact_flux": 0.027777777777777776,
+              "flux_balance_relative": 1.2528677785630633e-16,
+              "jacobian_relative": 4.626498886048241e-08,
+              "pressure_drop": 1,
+              "outlet_flux_relative_error": 0.0030864197530860726,
+              "pressure_scaled_error": 0.05813729107849084
+            }
+          ],
+          "actual_ranks": 1,
+          "hosts": [
+            "cn12067"
+          ],
+          "launch_passed": true,
+          "launch_file": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-sm-mms-np1-isolation/e0-mms-np1/products/launch/mms-n3/launch-evidence.json",
+            "sha256": "90153887139f31115f619f6177d60d613bff7bf9261ec03d91f1ef9db258ca40",
+            "bytes": 25202
+          }
+        },
+        {
+          "n": 5,
+          "passed": true,
+          "exit": 0,
+          "wall_seconds": 71.61136111500673,
+          "checks": [
+            {
+              "passed": 1,
+              "snes_reason": 2,
+              "snes_iterations": 3,
+              "velocity_l2": 0.0001258785109811213,
+              "velocity_relative": 0.0037763553294336387,
+              "pressure_l2": 5.8740043038870214e-05,
+              "inlet_flux": -0.02776666666666668,
+              "outlet_flux": 0.02776666666666667,
+              "wall_flux": 0,
+              "exact_flux": 0.027777777777777776,
+              "flux_balance_relative": 3.748502108953483e-16,
+              "jacobian_relative": 2.1256567333583476e-08,
+              "pressure_drop": 1,
+              "outlet_flux_relative_error": 0.0003999999999998727,
+              "pressure_scaled_error": 0.009398406886219233
+            }
+          ],
+          "actual_ranks": 1,
+          "hosts": [
+            "cn12067"
+          ],
+          "launch_passed": true,
+          "launch_file": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-sm-mms-np1-isolation/e0-mms-np1/products/launch/mms-n5/launch-evidence.json",
+            "sha256": "21d1a1fbd38a85503e63af62b0f57cadb3c86fb9b5094e0f6d103b2a51dc56d3",
+            "bytes": 26200
+          }
+        }
+      ],
+      "refinement": [
+        {
+          "coarse_n": 3,
+          "fine_n": 5,
+          "velocity_l2_order": 2.926978720306246,
+          "pressure_l2_decreases": true,
+          "outlet_flux_error_decreases": true,
+          "passed": true
+        }
+      ],
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-sm-mms-np1-isolation/e0-mms-np1/run.json",
+        "sha256": "c205ac726cc368583e19f87cbc27da952957e9ceac7f82240dbc0ab3652f6bf7",
+        "bytes": 40426
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/runs/ddconf/foundation-v6-sm-mms-np1-isolation/e0-mms-np1/result.json",
+        "sha256": "92a9460da7244235eea3ba6306eae14541f27b582147fd0a8aad651f5a78d554",
+        "bytes": 91295
+      }
+    }
+  ],
+  "limitations": [
+    "Four-rank n5 deadline failures contain no n5 numerical verdict; cause remains unclassified.",
+    "New v6 one-rank results confirm that binary's scoped MMS checks, not four-rank performance.",
+    "Different source, layout, exclusivity and environment are not pooled timing repetitions."
+  ],
+  "final_one_rank_passed": true
+}

@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_mesh_capacity_p256_wiring_draft",
+  "scope": "Local wiring draft only; common certificate descriptor not observed; no remote output creation, actual prepare, MPI, native query or submission.",
+  "ready_to_execute": false,
+  "actual_admission_observed": false,
+  "actual_preparation_passed": null,
+  "actual_public_preview_passed": null,
+  "actual_native_preview_passed": null,
+  "scheduler_submitted": false,
+  "capacity_gate_passed": null,
+  "independent_cross_P_capacity_comparison_passed": null,
+  "performance_qualified": false,
+  "linear_success": null,
+  "transient_success": null,
+  "large_pde_success": null,
+  "request_template": {
+    "base_manifest": "experiments/ddconf/manifest-large-v4.json",
+    "cache": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "campaign": "large-stabmetric-v1-capacity-p256-001",
+    "case": "fine1-red1-cache",
+    "cohort": {
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+    },
+    "deadlines": {
+      "hardware_child": 120,
+      "hardware_postprocess": 90,
+      "hardware_wrapper": 270,
+      "main_launcher": 3600,
+      "native": 5400,
+      "postprocess": 120,
+      "prepare": 1800,
+      "public_cli": 4800
+    },
+    "experiment": "E5",
+    "files": {
+      "admission": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+        "bytes": null,
+        "sha256": null
+      },
+      "auditor": {
+        "bytes": 11999,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/numerics/large_batch_audit.py",
+        "sha256": "818df15b402289fd8c0d74a8b78cc5fe9390e843e1040a39a42727345392f66a"
+      },
+      "consumer": {
+        "bytes": 69683,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/prepare-004/execution/consumer-gate.json",
+        "sha256": "8689d8b617684ac036e057afa8286bcc4cf8fcd1aa4882502658da4e484377aa"
+      },
+      "consumer_native": {
+        "bytes": 4232,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/native-consumer-004/terminal-djob-detailed-001.json",
+        "sha256": "376b27e24cdb568ffeb0abb3fac3d75c8fee0c02ca37c40fa350b551d507adc0"
+      },
+      "consumer_profile": {
+        "bytes": 1716,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/native-consumer-004/bootstrap-profile-closure.json",
+        "sha256": "19383caa7ee43d2120ba89c159e3a5fa9886758e25d0ad3794b0e09149c239b5"
+      },
+      "hardware_pilot_config": {
+        "bytes": 10569,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/config.json",
+        "sha256": "7a1d088d5c69fbe872980ebca287573f0d11695d35fa3195a4e7fa591d732478"
+      },
+      "hardware_pilot_launch": {
+        "bytes": 44401,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/launch/launch-evidence.json",
+        "sha256": "174f5f05c96b6bb4580b3cda79b11678ce896049f226bbcb50944d8d5bac8136"
+      },
+      "hardware_pilot_native": {
+        "bytes": 4198,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-004/root-observation-001/native.stdout",
+        "sha256": "7bfeea29811866a8e7ccc4d268113771711d967416961bb6f5e90bdcdd0d5261"
+      },
+      "hardware_pilot_result": {
+        "bytes": 35429,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004/result.json",
+        "sha256": "3135ce7e346b140ace2b5b8a51316abbc149a0dad5ac611e5e5839c09036db67"
+      },
+      "profile": {
+        "bytes": 3602,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+      },
+      "profile_review": {
+        "bytes": 8414,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/loader-review.json",
+        "sha256": "d172aac1013d8ef78f77c43dee2442478cfc21adc895c35d1679b79e8db1444d"
+      },
+      "six_ts": {
+        "bytes": 167421,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-small-ts/stabmetric-validation-001/transient-gate.json",
+        "sha256": "2ebb90549bee4b21329e7d5a91e6e55b1500d59ad9a3eccc96b9675a2517bdfa"
+      },
+      "submit_tool": {
+        "bytes": 8684,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-submit-nodelist-sdk-20261120/sdk-001/experiments/ddconf/platforms/submit.py",
+        "sha256": "211c23e8d6be473ebfca4fc5ac0a92e07ae1655fa09b29180804f83ca78c3025"
+      }
+    },
+    "hardware_observation": {
+      "isolation_policy": "kernel_effective_cpuset_v1",
+      "observation_only": true,
+      "performance_qualified": false,
+      "schema_version": 2,
+      "witness_protocol": "host-exclusive-election-v1"
+    },
+    "hardware_sdk": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002",
+    "kind": "ns_exo_mesh_capacity_request",
+    "method": "ras",
+    "node_list": "!cn12062",
+    "nodes": 2,
+    "original_case": "fine1-red1",
+    "phase": "mesh",
+    "profile_name": "controlled",
+    "project": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+    "python": "/usr/bin/python3.9",
+    "ranks": 256,
+    "resources": {
+      "cores_per_rank": 1,
+      "exclusive": true,
+      "memory_mib_per_rank": 3072,
+      "ranks_per_node": 128,
+      "ucx_tls": "tcp,sm,self"
+    },
+    "role": "formal",
+    "run_id": "ras-mesh",
+    "schema_version": 1,
+    "submission_dir": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/capacity-p256-001"
+  },
+  "paths": {
+    "request": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001.request.json",
+    "control": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001",
+    "public_run": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-capacity-p256-001/ras-mesh",
+    "submission": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/capacity-p256-001",
+    "expected_common_admission": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json"
+  },
+  "immutable_capacity_sdk": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002",
+    "controller": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/mesh_capacity_gate.py",
+      "bytes": 68929,
+      "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+    },
+    "source_index": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/source-index.json",
+      "bytes": 4190,
+      "sha256": "d9338aeec86990e64d2ec5d75918699169db3ac09235951600feb55e5ab70007"
+    },
+    "qualification": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/qualification-receipt-002.json",
+      "bytes": 5988,
+      "sha256": "c558526e3432d2569132501f53ab22a6a406b9139f275139e26c99e71c6e060f"
+    },
+    "initial_publication_receipt_used_as_qualification": false,
+    "frozen_auditors": "SDK002 base5e three leaves; no active SDK3/SDK4 auditor import"
+  },
+  "official_prepare_after_root_certificate_pin": {
+    "status": "not_executed; blocked on root-provided actual common certificate descriptor and review",
+    "argv": [
+      "bash",
+      "-c",
+      "set -euo pipefail\nprintf \"%s  %s\\n\" \"$2\" \"$1\" | sha256sum --check --status -\nexport NS_EXO_PLATFORM_ENV=\"$1\"\nsource \"$1\"\nshift 2\nunset PETSC_OPTIONS PETSC_OPTIONS_YAML\nexport BENCH_PYTHON=\"$1\" UCX_TLS=tcp,sm,self OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1\nexport BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nexec \"$@\"",
+      "ddconf-capacity-profile",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+      "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+      "/usr/bin/python3.9",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/mesh_capacity_gate.py",
+      "prepare",
+      "--request",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001.request.json",
+      "--output",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001"
+    ],
+    "outputs_expected_only_after_actual_success": [
+      "preparation.json",
+      "manifest.json",
+      "manifest.json.provenance.json",
+      "public-preview.json",
+      "native-preview.json",
+      "mesh-audit-plan.json",
+      "review-bundle.json"
+    ],
+    "submit_argv": null,
+    "submission_authority": "root only after independent review of actual review-bundle; never infer submit argv before generated preparation fingerprint",
+    "direct_controller_argv": [
+      "/usr/bin/python3.9",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/mesh_capacity_gate.py",
+      "prepare",
+      "--request",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001.request.json",
+      "--output",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001"
+    ],
+    "environment_contract": "exact existing capacity SDK002 profiled() wrapper: hash profile, source full NEON environment, unset PETSC_OPTIONS/PETSC_OPTIONS_YAML, explicit Python/TCP and single-thread variables before prepare; not executed"
+  },
+  "certificate_activation_contract": {
+    "expected_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+    "bytes": null,
+    "sha256": null,
+    "expected_reader_ranks": [
+      128,
+      256
+    ],
+    "both_expected_and_actual_reader_rank_arrays_must_equal": [
+      128,
+      256
+    ],
+    "schema_version": 2,
+    "kind": "ns_exo_mesh_cache_admission",
+    "passed_required": true,
+    "verification_policy": "streaming-exhaustive-v1",
+    "root_actual_descriptor_required": true,
+    "closed_reader_or_early_P128_certificate_is_substitute": false,
+    "activation_steps": [
+      "Root supplies actual common admission bytes and SHA after its reader/sort/compare/admit/native closure.",
+      "Pin exact root-provided bytes/SHA at this exact expected path; inspect actual schema2 reader arrays [128,256] and all checks before invoking official prepare.",
+      "Write a fresh plain ns_exo_mesh_capacity_request from request_template, filling only files.admission.bytes/sha256 with reviewed actual values.",
+      "Reject any existing request/control/public/submission target; preserve it and stop instead of overwriting.",
+      "Official immutable prepare owns cache_case.py materialization, protected physics comparison, actual public dry-run and native --dry-run.",
+      "Actual generated review-bundle and all fingerprints go to root; no job is submitted by this draft."
+    ]
+  },
+  "same_P_reader_selection": {
+    "ranks": 256,
+    "nodes": 2,
+    "ranks_per_host": [
+      128,
+      128
+    ],
+    "ucx_tls": "tcp,sm,self",
+    "required_phase": "reader",
+    "required_format": "hdf5",
+    "proof_source": "actual same-P proof selected by official prepare from common [128,256] admission; not a guessed reader path"
+  },
+  "independent_after_actual_run": {
+    "status": "future mandatory independent comparison; not implemented by unchanged SDK002 and not yet performed",
+    "P128_reference_final": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/independent-observation-001/capacity-final-001.json",
+      "bytes": 210927,
+      "sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4"
+    },
+    "P128_job_id": "2186480",
+    "P128_free_dofs": 23151328,
+    "P128_fine_cells": 37563960,
+    "P256_final": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/independent-observation-001/capacity-final-001.json",
+      "bytes": null,
+      "sha256": null
+    },
+    "required_conditions": [
+      "actual P256 native/public/independent audit/controller/fresh finalize all pass and original files retain their fingerprints",
+      "same source4c/numericalf623/binary923/PETSc48, physical input bytes, controls and source/cache identities",
+      "actual_capacity.free_dofs is typed int and equals 23151328",
+      "actual_capacity.fine_cells is typed int and equals 37563960",
+      "cross-check BENCH mesh record fine_dofs/fine_cells against actual_capacity and public result",
+      "a separate cross-P report pins both actual final/raw receipts; retain original finals without modifying either certificate"
+    ],
+    "on_difference": "Fail independent cross-P capacity consistency, preserve all original output and stop solver admission; do not waive equality, infer DOF from reader, or rerun automatically.",
+    "solver_ready_after_capacity_only": false,
+    "note": "P128 early certificate and passed final remain immutable. Later formal solvers use final common certificate, with their own strict runtime gate."
+  },
+  "budgets_and_scopes": {
+    "prepare_seconds": 1800,
+    "main_launcher_seconds": 3600,
+    "public_cli_seconds": 4800,
+    "native_seconds": 5400,
+    "hardware_child_seconds": 120,
+    "hardware_postprocess_seconds": 90,
+    "hardware_wrapper_seconds": 270,
+    "memory_mib_per_rank": 3072,
+    "memory_mib_per_node": 393216,
+    "total_requested_memory_mib": 786432,
+    "cores_per_node": 128,
+    "nodes": 2,
+    "extra_preparation_logical_S_H_passes": 5,
+    "extra_preparation_logical_S_H_bytes": 33129236650,
+    "public_logical_S_H_passes": 3,
+    "public_logical_S_H_bytes": 19877541990,
+    "logical_read_model_source": "same already observed cache/source byte identities; physical disk reads not measured; actual common certificate still pending",
+    "kernel_cpuset_unknown_not_upgraded": true,
+    "CPU_homogeneity_is_performance_qualification": false,
+    "mesh_is_PDE": false
+  },
+  "derivation": {
+    "source_P128_request": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002.request.json",
+      "bytes": 6131,
+      "sha256": "bd16f72e75549830372d92ac1071b3ccb22b9df7d08c992108fb4f892191a161"
+    },
+    "changes_from_original_request": [
+      {
+        "path": "/campaign",
+        "previous": "large-stabmetric-v1-capacity-p128-002",
+        "draft": "large-stabmetric-v1-capacity-p256-001"
+      },
+      {
+        "path": "/deadlines/hardware_postprocess",
+        "previous": 60,
+        "draft": 90
+      },
+      {
+        "path": "/deadlines/hardware_wrapper",
+        "previous": 240,
+        "draft": 270
+      },
+      {
+        "path": "/files/admission/bytes",
+        "previous": 22780,
+        "draft": null
+      },
+      {
+        "path": "/files/admission/path",
+        "previous": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-admitted-p128-001/admission.json",
+        "draft": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json"
+      },
+      {
+        "path": "/files/admission/sha256",
+        "previous": "4e19138b22a62cc7a95bbaadccc85ced3bbb3fa5aa836026848c8f1dfa1bd6d2",
+        "draft": null
+      },
+      {
+        "path": "/nodes",
+        "previous": 1,
+        "draft": 2
+      },
+      {
+        "path": "/ranks",
+        "previous": 128,
+        "draft": 256
+      },
+      {
+        "path": "/submission_dir",
+        "previous": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/capacity-p128-002",
+        "draft": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/capacity-p256-001"
+      }
+    ],
+    "only_small_local_metadata_read": true,
+    "large_payload_read": false,
+    "remote_native_query": false,
+    "remote_directories_created": false
+  },
+  "static_contract_checks": {
+    "layout_2x128": true,
+    "budget_matches_unchanged_SDK002_P256": true,
+    "observational_hardware_contract_unchanged": true,
+    "profile_consumer_TS_pilot_submit_auditor_descriptors_unchanged": true,
+    "common_admission_descriptor_intentionally_incomplete": true,
+    "capacity_and_PDE_success_not_claimed": true,
+    "official_prepare_profile_wrapper_matches_pinned_controller": true
+  }
+}

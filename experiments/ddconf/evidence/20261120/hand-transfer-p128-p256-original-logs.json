@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_hand_transfer_partition_comparison",
+  "passed": true,
+  "evidence": [
+    {
+      "run_id": "linear-p128-hand-004",
+      "job_id": "2187523",
+      "ranks": 128,
+      "phase": "linear",
+      "outcome": "deadline_before_frozen_KSP",
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-004/solve.log",
+        "bytes": 92674,
+        "sha256": "0a78b09d8246279d4372f19b89bb05c289382ad27764805bce4a532a91bbaf36"
+      },
+      "audit_evidence": {
+        "path": "experiments/ddconf/evidence/20261120/hand128-linear-deadline-2187523.json",
+        "bytes": 14351,
+        "sha256": "23a153c5ef548967006c2b5b9eb31527d75843608c551cb31882435194a54f1d"
+      },
+      "mesh": {
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_layout": "40dbe21c9f9b220a"
+      },
+      "coarse_geometry": {
+        "status": "known_input_geometry",
+        "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "scope": "provided manual coarse mesh bytes"
+      },
+      "owned_vertices": 7183990,
+      "projected_vertices": 1953267,
+      "projected_percent": 27.189166465988954,
+      "exact_remote_repairs": 868,
+      "remote_queries": 2277189,
+      "request_response_payload_bytes": 309697704,
+      "maximum_projection_coordinate_units": 0.21091888430858333,
+      "fine_algebraic_zero_rows": 362970,
+      "fine_zero_row_percent": 1.567815029876472,
+      "transfer_build_seconds": 21.750948546,
+      "wrap_centroid": {
+        "exact": 156656,
+        "total": 156679,
+        "remaining": 23
+      }
+    },
+    {
+      "run_id": "linear-p256-hand-004",
+      "job_id": "2187828",
+      "ranks": 256,
+      "phase": "linear",
+      "outcome": "accepted",
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/solve.log",
+        "bytes": 158565,
+        "sha256": "c649d3bbbc124606f4e0825916ad0859f0e0c32d0ed07ec57ace6ef097da1fce"
+      },
+      "audit_evidence": {
+        "path": "experiments/ddconf/evidence/20261120/root-linear-p256-hand-004-accepted.json",
+        "bytes": 52482,
+        "sha256": "b6e692546a621a8b0adea56f23d6de829094662c9909da86258c86b755276d61"
+      },
+      "mesh": {
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_layout": "807af72d70e48512"
+      },
+      "coarse_geometry": {
+        "status": "known_input_geometry",
+        "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "scope": "provided manual coarse mesh bytes"
+      },
+      "owned_vertices": 7183990,
+      "projected_vertices": 1953267,
+      "projected_percent": 27.189166465988954,
+      "exact_remote_repairs": 1536,
+      "remote_queries": 1848299,
+      "request_response_payload_bytes": 251368664,
+      "maximum_projection_coordinate_units": 0.16746102929098955,
+      "fine_algebraic_zero_rows": 362964,
+      "fine_zero_row_percent": 1.5677891134366029,
+      "transfer_build_seconds": 19.253371457,
+      "wrap_centroid": {
+        "exact": 156656,
+        "total": 156679,
+        "remaining": 23
+      }
+    },
+    {
+      "run_id": "transient-p256-hand-001",
+      "job_id": "2188282",
+      "ranks": 256,
+      "phase": "transient",
+      "outcome": "accepted",
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001/solve.log",
+        "bytes": 185102,
+        "sha256": "8ed5a3cd920ecb170edd382025dcbe2f793d820582dc3f2067f06d743cee9b90"
+      },
+      "audit_evidence": {
+        "path": "experiments/ddconf/evidence/20261120/formal-p256-hand-ts3-result.json",
+        "bytes": 34762,
+        "sha256": "bf9efe8ca497728c5e19dcb2f4eadea6f1cd315d270b6ddd0b5aaad1849c361f"
+      },
+      "mesh": {
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_layout": "807af72d70e48512"
+      },
+      "coarse_geometry": {
+        "status": "known_input_geometry",
+        "identity": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "scope": "provided manual coarse mesh bytes"
+      },
+      "owned_vertices": 7183990,
+      "projected_vertices": 1953267,
+      "projected_percent": 27.189166465988954,
+      "exact_remote_repairs": 1536,
+      "remote_queries": 1848299,
+      "request_response_payload_bytes": 251368664,
+      "maximum_projection_coordinate_units": 0.16746102929098955,
+      "fine_algebraic_zero_rows": 362964,
+      "fine_zero_row_percent": 1.5677891134366029,
+      "transfer_build_seconds": 12.997364129,
+      "wrap_centroid": {
+        "exact": 156656,
+        "total": 156679,
+        "remaining": 23
+      }
+    }
+  ],
+  "P128_minus_P256_fine_zero_rows": 6,
+  "same_P256_diagnostics_in_frozen_and_TS3": true,
+  "exact_transfer_equality_up_to_row_column_permutation_ruled_out": true,
+  "inference": "MatFindZeroRows counts are invariant under row and column permutations. Their observed difference rules out identical interpolation operators up to renumbering in these two builds.",
+  "limitations": [
+    "The matched count of projected vertices does not identify them or establish global domain containment.",
+    "The observed rows do not identify which fine DOFs differ or quantify the action error or convergence effect.",
+    "The P128 run reached its child wall limit before any frozen solve. No PDE timing ratio follows from this comparison."
+  ]
+}

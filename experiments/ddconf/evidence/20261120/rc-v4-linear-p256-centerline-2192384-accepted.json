@@ -1,0 +1,156 @@
+{
+  "kind": "ns_exo_independent_accepted_solver_record",
+  "job": "2192384",
+  "run": "linear-p256-centerline-001",
+  "scope": "linear",
+  "accepted": true,
+  "ranks": 256,
+  "hosts": [
+    "cn19568",
+    "cn19569"
+  ],
+  "app": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+  },
+  "plan": {
+    "bytes": 52095,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-p128004-001/final-audit-plan.json",
+    "sha256": "145674f436f7bf399869ab5e1904dc4f33c8a3d3889f04c43109c1487fb2886f"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-observation-2192384/formal-final.json",
+    "bytes": 32717,
+    "sha256": "60a04908b9ff03be8458c93dd092f52b8bf53c0eae95e045d119d7e6f8766a31"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-observation-2192384/native-20261120T121904050938Z.stdout",
+    "bytes": 4782,
+    "sha256": "849a7a0482a35ebe90d5b16b190cabeee5287a7086f9205bb74ade922d8fdd8c"
+  },
+  "full_batch": {
+    "bytes": 441926,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-001/independent-observation-2192384/formal-final-batch.json",
+    "sha256": "e7ccc8185a47491f14c282649a6fdb454eb3d87b88e54f2bfe52ac26bb486187"
+  },
+  "physical_mesh": {
+    "coarse_cells": "0",
+    "coarse_dofs": "0",
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "fine_layout": "807af72d70e48512"
+  },
+  "coarse_space": {
+    "counts_kind": "graph_segments_and_1d_dofs",
+    "cells": 3772,
+    "dofs": 7665
+  },
+  "elapsed": {
+    "complete_phase_seconds": 142.113041684,
+    "monitor_window_sum_seconds_diagnostic_only": 97.190040926,
+    "process_seconds_diagnostic_only": 1768.5711096331943,
+    "scope": "frozen KSPSolve including PC/setup-on-blocks"
+  },
+  "ready_seconds": 1422.273261925,
+  "system": {
+    "assembly_s": "59.487742293",
+    "jacobian_probe_norm": "11.855368265105138",
+    "rhs_norm": "0.4058848352590062",
+    "shift": "2000",
+    "t": "0.00050000000000000001"
+  },
+  "complete_rank_memory": {
+    "stage": "complete",
+    "available": "1",
+    "min_rank_hwm_bytes": "1450852352",
+    "max_rank_hwm_bytes": "1692430336",
+    "sum_rank_hwm_bytes": "406759673856"
+  },
+  "linear_iterations": [
+    48
+  ],
+  "true_residual_checks": [
+    {
+      "displayed_target": 4.0588483525900625e-05,
+      "errors": [],
+      "independent_target": 4.0588483525900625e-05,
+      "passed": true,
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": 0.4058848352590062,
+      "solve": 1,
+      "true_residual": 3.741032385424516e-05
+    }
+  ],
+  "transient": null,
+  "original_public": "solver_linear",
+  "original_inputs_outputs": [
+    {
+      "bytes": 52555,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/run.json",
+      "sha256": "77be473fc70d34cd979e6183feb22a7b11842f34c5bcfd761d7712fd5dc72a00"
+    },
+    {
+      "bytes": 2651028,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/result.json",
+      "sha256": "ed08313f8b034dd9f70f51060ed7b180f031369383908d86b20c9a10e85cc9a7"
+    },
+    {
+      "bytes": 89922,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/solve.log",
+      "sha256": "824bf7254383fae63e17878ab3646eb66a6b2237ea5ca2f4e3f10400ad558925"
+    },
+    {
+      "bytes": 3682,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/options.txt",
+      "sha256": "1e82e4e12814f18a46ebb6cb349ec3e3d0ab73502f5ed4c793eb62e974c7c34c"
+    },
+    {
+      "bytes": 2354868,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001/launch-evidence.json",
+      "sha256": "1d644662524dd73dd167211dc1f07338c5a8905ee051eb905c4b69fcce21c661"
+    }
+  ],
+  "all_originals": {
+    "files": 1029,
+    "bytes": 24123306,
+    "archive_sha256": "5ba292b1c4a7798a1e7c327b94a11f1470ace0e7faa6262945535e94cc28dd7c",
+    "index_sha256": "6a9efbe04d727f5a5933824fbcbb446a4d7f1ae3f670f1af00867d713bd535fd"
+  },
+  "observed_scaling": {
+    "case": "fine1-red1-cache",
+    "profile": "controlled_rc_graph",
+    "method": "centerline",
+    "phase": "linear",
+    "complete_phase_distributions": {
+      "128": {
+        "n": 1,
+        "median_seconds": 257.247860852,
+        "min_seconds": 257.247860852,
+        "max_seconds": 257.247860852
+      },
+      "256": {
+        "n": 1,
+        "median_seconds": 142.113041684,
+        "min_seconds": 142.113041684,
+        "max_seconds": 142.113041684
+      }
+    },
+    "pairwise": [
+      {
+        "P128_run": "linear-p128-centerline-004",
+        "P256_run": "linear-p256-centerline-001",
+        "policy_time_ratio": 1.810163640181678,
+        "same_geometry_and_counts_time_ratio": 1.810163640181678,
+        "transfer_equality_up_to_renumbering": "unmeasured",
+        "coarse_work_differences": [],
+        "comparison_errors": []
+      }
+    ],
+    "P128_to_P256_time_ratio": 1.810163640181678,
+    "parallel_efficiency": 0.905081820090839,
+    "planned_repeats_reached": false
+  }
+}

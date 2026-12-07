@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "mesh_length_unit": "cm",
+  "fields": {
+    "normal": [
+      "BoundaryRadialValueNormal_x",
+      "BoundaryRadialValueNormal_y",
+      "BoundaryRadialValueNormal_z"
+    ]
+  },
+  "inlet_scale": 1.346,
+  "inlets": [
+    {
+      "side_set": "inlet1",
+      "id": 720,
+      "number": 1,
+      "scale_file": "inlet_1.dat"
+    }
+  ],
+  "walls": [
+    {
+      "side_set": "wall",
+      "id": 719
+    }
+  ],
+  "outlet": {
+    "model": "rcr",
+    "parameters": "outlets.csv",
+    "pv": 0.0
+  }
+}

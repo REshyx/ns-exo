@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "kind": "mpi_transport_correctness_audit",
+  "scope": "Diagnostic communication gate only; not a PDE solve or application scaling measurement.",
+  "observed_utc": "2026-11-19T14:18:15.052586+00:00",
+  "profile": "sm-self",
+  "job_id": "2181149",
+  "state": "SUCCEEDED",
+  "job_exit": "0",
+  "passed": true,
+  "failure_class": null,
+  "first_fatal": null,
+  "actual_rank_records": 128,
+  "actual_hosts": [
+    "cn12128"
+  ],
+  "ranks_per_host": {
+    "cn12128": 128
+  },
+  "requested_memory_mb_per_rank": 1024,
+  "exclusive_requested": true,
+  "process_manager": "drun-pmix",
+  "binding_check": {
+    "errors": [],
+    "observed_hosts": [
+      "cn12128"
+    ],
+    "passed": true,
+    "physical_cores_unique": true,
+    "runtime_observed_ranks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ]
+  },
+  "environment_delivery_check": {
+    "errors": [],
+    "passed": true,
+    "scope": "Actual rank process environment before exec; not proof of internally selected UCX wire transport."
+  },
+  "actual_environment_groups": [
+    {
+      "ranks": 128,
+      "snapshot": {
+        "recorded_keys": [
+          "OMPI_MCA_btl",
+          "OMPI_MCA_coll",
+          "OMPI_MCA_coll_hcoll_enable",
+          "OMPI_MCA_coll_ucc_enable",
+          "OMPI_MCA_coll_ucg_enable",
+          "OMPI_MCA_pml",
+          "UCX_IB_ADDR_TYPE",
+          "UCX_IB_GID_INDEX",
+          "UCX_MAX_RNDV_RAILS",
+          "UCX_MEMTYPE_CACHE",
+          "UCX_NET_DEVICES",
+          "UCX_RNDV_THRESH",
+          "UCX_SELF_DEVICES",
+          "UCX_SHM_DEVICES",
+          "UCX_TLS",
+          "UCX_UNIFIED_MODE"
+        ],
+        "schema_version": 1,
+        "stage": "after_launcher_before_exec",
+        "values": {
+          "OMPI_MCA_btl": null,
+          "OMPI_MCA_coll": null,
+          "OMPI_MCA_coll_hcoll_enable": null,
+          "OMPI_MCA_coll_ucc_enable": null,
+          "OMPI_MCA_coll_ucg_enable": null,
+          "OMPI_MCA_pml": null,
+          "UCX_IB_ADDR_TYPE": null,
+          "UCX_IB_GID_INDEX": null,
+          "UCX_MAX_RNDV_RAILS": null,
+          "UCX_MEMTYPE_CACHE": null,
+          "UCX_NET_DEVICES": null,
+          "UCX_RNDV_THRESH": null,
+          "UCX_SELF_DEVICES": null,
+          "UCX_SHM_DEVICES": null,
+          "UCX_TLS": "sm,self",
+          "UCX_UNIFIED_MODE": null
+        }
+      }
+    }
+  ],
+  "controller": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/controller.sh",
+    "bytes": 1540,
+    "sha256": "70ee6a7f037c14e44c88c5e674de0ac35ed5893bae11121ec8f4222e5970d188"
+  },
+  "probe_plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/probe-plan.json",
+    "bytes": 529,
+    "sha256": "183c25aeed101a2ab720f3f4deda769ca5a330e6c2125d8bfdc3735fa1f4063a"
+  },
+  "program_sha256_at_submission": "23f64afa18bb6e72db7cdcf17d23be99cb4e6c51c1077e3b6ba0fd9094c8c9f1",
+  "submission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/submission/submission.json",
+    "bytes": 2478,
+    "sha256": "d8493a855307b70ffd75e08a916ae75cdd6996b7490f484c5be5fd76b04a1f20"
+  },
+  "launcher_evidence": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/launch/launch-evidence.json",
+    "bytes": 872240,
+    "sha256": "2b9b52b64712b4c918f2f12bece4573760e03ae5a7d8bfdb30e44ec819c5eb35"
+  },
+  "scheduler_log": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/submission/scheduler.log",
+    "bytes": 10300,
+    "sha256": "49c1a6802ae627fb7ad50c516272028489cf94a9275ab583d0b17f3f4701b0d5"
+  },
+  "installed_ucx": {
+    "version": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/ucx-version.txt",
+      "bytes": 548,
+      "sha256": "b552f1294f8aa9669439dc473b07d3114ef2f2669b2c124358b6bb0e3c606f37"
+    },
+    "config": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/ucx-config.txt",
+      "bytes": 144238,
+      "sha256": "58781e3afc7bf93d02279d62e6b631343b467ad56ae7c4c5ac80ab4e782bb0de"
+    },
+    "devices": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/sm-self/ucx-devices.txt",
+      "bytes": 39583,
+      "sha256": "8c9c64f5c96a4de1220c06779537b200f7057ed8b1f1384dd982925e05986be9"
+    }
+  },
+  "payload_receipts": 384,
+  "payload_manifest_sha256": "a1fd193934e47599e88299e6f39d7d6c9b750bcf2a612bb2b13a58492415e9ed",
+  "payload_manifest_recipe": "Sorted relative file names and sha256, canonical JSON sort_keys=True separators=(comma,colon).",
+  "started_payloads": [
+    "BCAST_BEGIN stage=0 bytes=1048576 count_double=131072 ranks=128",
+    "BCAST_BEGIN stage=1 bytes=24259080 count_double=3032385 ranks=128",
+    "BCAST_BEGIN stage=2 bytes=172415760 count_double=21551970 ranks=128"
+  ],
+  "completed_stages": [
+    {
+      "stage": 0,
+      "bytes": 1048576,
+      "rank_receipts": 128,
+      "distinct_ranks": 128,
+      "all_values_checked": true,
+      "mismatched_values": 0,
+      "affinity_counts": [
+        1
+      ],
+      "max_bcast_seconds": 0.040386873,
+      "max_rank_hwm_bytes": 24387584
+    },
+    {
+      "stage": 1,
+      "bytes": 24259080,
+      "rank_receipts": 128,
+      "distinct_ranks": 128,
+      "all_values_checked": true,
+      "mismatched_values": 0,
+      "affinity_counts": [
+        1
+      ],
+      "max_bcast_seconds": 0.246998267,
+      "max_rank_hwm_bytes": 47456256
+    },
+    {
+      "stage": 2,
+      "bytes": 172415760,
+      "rank_receipts": 128,
+      "distinct_ranks": 128,
+      "all_values_checked": true,
+      "mismatched_values": 0,
+      "affinity_counts": [
+        1
+      ],
+      "max_bcast_seconds": 1.13544509,
+      "max_rank_hwm_bytes": 194793472
+    }
+  ],
+  "limitations": [
+    "Actual process environment is observed before exec; this does not assert UCX internal wire selection.",
+    "Profiles, actual host shapes and runtime identity must remain separate; TCP diagnostics are not RoCE performance measurements."
+  ],
+  "validation_checks": {
+    "controller_hash_matches_submission": true,
+    "rank_ids_exact_0_to_127": true,
+    "requested_tls_is_actual": true,
+    "each_stage_exact_128_rank_ids": true,
+    "payload_bytes_exact": true,
+    "all_received_values_match": true,
+    "all_post_mpi_affinities_one_cpu": true,
+    "collective_completion_marker": true,
+    "all_collective_stage_markers": true
+  },
+  "controller_sha256_at_submission": "70ee6a7f037c14e44c88c5e674de0ac35ed5893bae11121ec8f4222e5970d188",
+  "audit_generator": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/ns-exo/runs/ddconf-platform/bcast-transport-20261119-220503/audit_bcast.py",
+    "sha256": "e4ed2de85d77eb3b944c2a05d81c82d4c1f7e4af006e66b8caddf3326ac2dfbc"
+  }
+}

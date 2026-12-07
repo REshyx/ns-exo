@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_containment_boundary_lumped_volume_closed_result",
+  "passed": true,
+  "job_id": "2192018",
+  "scope": "Original SideSet node classification and P1 lumped-volume indicator for fixed2191760 membership; not PDE or exact domain-difference volume",
+  "native_state": "SUCCEEDED",
+  "native_exit_code": 0,
+  "native_job_exit_code": 0,
+  "source": {
+    "commit": "9b8a4ccc7ab3992180fb1d4c01124370167cab74",
+    "tracked_clean": true,
+    "status": ""
+  },
+  "driver": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/containment_postprocess",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/containment_postprocess",
+    "exists": true,
+    "bytes": 154920,
+    "sha256": "614d316f4722e72aefb6b7cd9eae1c102cf0f5c79207d03cd2dd6a1d102aa566"
+  },
+  "build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/build.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/ns-exo/build/postprocess-001/build.json",
+    "exists": true,
+    "bytes": 97180,
+    "sha256": "d83bb18ed1b27d5176822c6b51d0a1d874b94c13675b0ea62a5b08a747646243"
+  },
+  "host": "cn12038",
+  "resources": {
+    "nodes": 1,
+    "ranks": 1,
+    "cores_per_rank": 1,
+    "memory_mb_per_rank": 2048,
+    "exclusive": false,
+    "child_seconds": 900,
+    "outer_alarm_seconds": 1500,
+    "native_seconds": 1800
+  },
+  "fine_nodes": 7183990,
+  "fine_tetrahedra": 37563960,
+  "side_set_count": 61,
+  "side_face_records_consumed": 3735240,
+  "all_cell_records_consumed": true,
+  "role_bits": {
+    "inlet": 1,
+    "wall": 2,
+    "outlet": 4
+  },
+  "exclusive_categories": [
+    {
+      "role_mask": 0,
+      "statistics": {
+        "nodes": 5316370,
+        "lumped_volume_cm3": 9.38095389923615,
+        "lumped_volume_fraction": 0.923420905019518,
+        "outside": [
+          {
+            "nodes": 107556,
+            "lumped_volume_cm3": 0.056586174209915296,
+            "lumped_volume_fraction_of_domain": 0.005570100520882723
+          },
+          {
+            "nodes": 107556,
+            "lumped_volume_cm3": 0.056586174209915296,
+            "lumped_volume_fraction_of_domain": 0.005570100520882723
+          },
+          {
+            "nodes": 107551,
+            "lumped_volume_cm3": 0.05658024750840347,
+            "lumped_volume_fraction_of_domain": 0.005569517121781458
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 1,
+      "statistics": {
+        "nodes": 1286,
+        "lumped_volume_cm3": 0.005220556853754738,
+        "lumped_volume_fraction": 0.0005138892469125748,
+        "outside": [
+          {
+            "nodes": 699,
+            "lumped_volume_cm3": 0.0028600318104203843,
+            "lumped_volume_fraction_of_domain": 0.00028152927635408673
+          },
+          {
+            "nodes": 697,
+            "lumped_volume_cm3": 0.002856406631903176,
+            "lumped_volume_fraction_of_domain": 0.0002811724293145239
+          },
+          {
+            "nodes": 500,
+            "lumped_volume_cm3": 0.0019447027513253676,
+            "lumped_volume_fraction_of_domain": 0.0001914282059065486
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 2,
+      "statistics": {
+        "nodes": 1857438,
+        "lumped_volume_cm3": 0.7705594048003092,
+        "lumped_volume_fraction": 0.07585056600799851,
+        "outside": [
+          {
+            "nodes": 1839506,
+            "lumped_volume_cm3": 0.7583850826325813,
+            "lumped_volume_fraction_of_domain": 0.07465217790004311
+          },
+          {
+            "nodes": 1839506,
+            "lumped_volume_cm3": 0.7583850826325813,
+            "lumped_volume_fraction_of_domain": 0.07465217790004311
+          },
+          {
+            "nodes": 1839506,
+            "lumped_volume_cm3": 0.7583850826325813,
+            "lumped_volume_fraction_of_domain": 0.07465217790004311
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 3,
+      "statistics": {
+        "nodes": 348,
+        "lumped_volume_cm3": 0.0002521393597094505,
+        "lumped_volume_fraction": 2.4819518167859343e-05,
+        "outside": [
+          {
+            "nodes": 296,
+            "lumped_volume_cm3": 0.00021754492001597637,
+            "lumped_volume_fraction_of_domain": 2.1414189759519955e-05
+          },
+          {
+            "nodes": 296,
+            "lumped_volume_cm3": 0.00021754492001597637,
+            "lumped_volume_fraction_of_domain": 2.1414189759519955e-05
+          },
+          {
+            "nodes": 290,
+            "lumped_volume_cm3": 0.00021158360083423458,
+            "lumped_volume_fraction_of_domain": 2.0827383043162204e-05
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 4,
+      "statistics": {
+        "nodes": 6076,
+        "lumped_volume_cm3": 0.0017459297918704909,
+        "lumped_volume_fraction": 0.0001718618475079452,
+        "outside": [
+          {
+            "nodes": 3241,
+            "lumped_volume_cm3": 0.0008914494676821764,
+            "lumped_volume_fraction_of_domain": 8.775046579146617e-05
+          },
+          {
+            "nodes": 3229,
+            "lumped_volume_cm3": 0.0008858307964436623,
+            "lumped_volume_fraction_of_domain": 8.719738787041398e-05
+          },
+          {
+            "nodes": 2184,
+            "lumped_volume_cm3": 0.000533338251107282,
+            "lumped_volume_fraction_of_domain": 5.249953211678346e-05
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 5,
+      "statistics": {
+        "nodes": 0,
+        "lumped_volume_cm3": 0,
+        "lumped_volume_fraction": 0,
+        "outside": [
+          {
+            "nodes": 0,
+            "lumped_volume_cm3": 0,
+            "lumped_volume_fraction_of_domain": 0
+          },
+          {
+            "nodes": 0,
+            "lumped_volume_cm3": 0,
+            "lumped_volume_fraction_of_domain": 0
+          },
+          {
+            "nodes": 0,
+            "lumped_volume_cm3": 0,
+            "lumped_volume_fraction_of_domain": 0
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 6,
+      "statistics": {
+        "nodes": 2472,
+        "lumped_volume_cm3": 0.00018243744035481942,
+        "lumped_volume_fraction": 1.7958359895107168e-05,
+        "outside": [
+          {
+            "nodes": 1982,
+            "lumped_volume_cm3": 0.00014824967469451107,
+            "lumped_volume_fraction_of_domain": 1.459306273601893e-05
+          },
+          {
+            "nodes": 1979,
+            "lumped_volume_cm3": 0.0001481039341167639,
+            "lumped_volume_fraction_of_domain": 1.4578716658035079e-05
+          },
+          {
+            "nodes": 1934,
+            "lumped_volume_cm3": 0.00014369383841018012,
+            "lumped_volume_fraction_of_domain": 1.414460573367291e-05
+          }
+        ]
+      }
+    },
+    {
+      "role_mask": 7,
+      "statistics": {
+        "nodes": 0,
+        "lumped_volume_cm3": 0,
+        "lumped_volume_fraction": 0,
+        "outside": [
+          {
+            "nodes": 0,
+            "lumped_volume_cm3": 0,
+            "lumped_volume_fraction_of_domain": 0
+          },
+          {
+            "nodes": 0,
+            "lumped_volume_cm3": 0,
+            "lumped_volume_fraction_of_domain": 0
+          },
+          {
+            "nodes": 0,
+            "lumped_volume_cm3": 0,
+            "lumped_volume_fraction_of_domain": 0
+          }
+        ]
+      }
+    }
+  ],
+  "inclusive_groups": {
+    "all": {
+      "nodes": 7183990,
+      "lumped_volume_cm3": 10.158914367482149,
+      "lumped_volume_fraction": 1,
+      "outside": [
+        {
+          "nodes": 1953280,
+          "lumped_volume_cm3": 0.8190885327153097,
+          "lumped_volume_fraction_of_domain": 0.08062756541556693
+        },
+        {
+          "nodes": 1953263,
+          "lumped_volume_cm3": 0.8190791431249762,
+          "lumped_volume_fraction_of_domain": 0.08062664114452833
+        },
+        {
+          "nodes": 1951965,
+          "lumped_volume_cm3": 0.8177986485826618,
+          "lumped_volume_fraction_of_domain": 0.08050059474862473
+        }
+      ]
+    },
+    "labelled_boundary": {
+      "nodes": 1867620,
+      "lumped_volume_cm3": 0.7779604682459986,
+      "lumped_volume_fraction": 0.07657909498048199,
+      "outside": [
+        {
+          "nodes": 1845724,
+          "lumped_volume_cm3": 0.7625023585053944,
+          "lumped_volume_fraction_of_domain": 0.0750574648946842
+        },
+        {
+          "nodes": 1845707,
+          "lumped_volume_cm3": 0.7624929689150609,
+          "lumped_volume_fraction_of_domain": 0.0750565406236456
+        },
+        {
+          "nodes": 1844414,
+          "lumped_volume_cm3": 0.7612184010742584,
+          "lumped_volume_fraction_of_domain": 0.07493107762684328
+        }
+      ]
+    },
+    "internal_unlabelled": {
+      "nodes": 5316370,
+      "lumped_volume_cm3": 9.38095389923615,
+      "lumped_volume_fraction": 0.923420905019518,
+      "outside": [
+        {
+          "nodes": 107556,
+          "lumped_volume_cm3": 0.056586174209915296,
+          "lumped_volume_fraction_of_domain": 0.005570100520882723
+        },
+        {
+          "nodes": 107556,
+          "lumped_volume_cm3": 0.056586174209915296,
+          "lumped_volume_fraction_of_domain": 0.005570100520882723
+        },
+        {
+          "nodes": 107551,
+          "lumped_volume_cm3": 0.05658024750840347,
+          "lumped_volume_fraction_of_domain": 0.005569517121781458
+        }
+      ]
+    },
+    "inlet": {
+      "nodes": 1634,
+      "lumped_volume_cm3": 0.005472696213464189,
+      "lumped_volume_fraction": 0.0005387087650804343,
+      "outside": [
+        {
+          "nodes": 995,
+          "lumped_volume_cm3": 0.0030775767304363605,
+          "lumped_volume_fraction_of_domain": 0.0003029434661136067
+        },
+        {
+          "nodes": 993,
+          "lumped_volume_cm3": 0.0030739515519191524,
+          "lumped_volume_fraction_of_domain": 0.0003025866190740439
+        },
+        {
+          "nodes": 790,
+          "lumped_volume_cm3": 0.002156286352159602,
+          "lumped_volume_fraction_of_domain": 0.00021225558894971078
+        }
+      ]
+    },
+    "wall": {
+      "nodes": 1860258,
+      "lumped_volume_cm3": 0.7709939816003735,
+      "lumped_volume_fraction": 0.07589334388606148,
+      "outside": [
+        {
+          "nodes": 1841784,
+          "lumped_volume_cm3": 0.7587508772272918,
+          "lumped_volume_fraction_of_domain": 0.07468818515253865
+        },
+        {
+          "nodes": 1841781,
+          "lumped_volume_cm3": 0.758750731486714,
+          "lumped_volume_fraction_of_domain": 0.07468817080646066
+        },
+        {
+          "nodes": 1841730,
+          "lumped_volume_cm3": 0.7587403600718258,
+          "lumped_volume_fraction_of_domain": 0.07468714988881996
+        }
+      ]
+    },
+    "outlet": {
+      "nodes": 8548,
+      "lumped_volume_cm3": 0.0019283672322253102,
+      "lumped_volume_fraction": 0.00018982020740305238,
+      "outside": [
+        {
+          "nodes": 5223,
+          "lumped_volume_cm3": 0.0010396991423766875,
+          "lumped_volume_fraction_of_domain": 0.0001023435285274851
+        },
+        {
+          "nodes": 5208,
+          "lumped_volume_cm3": 0.0010339347305604262,
+          "lumped_volume_fraction_of_domain": 0.00010177610452844907
+        },
+        {
+          "nodes": 4118,
+          "lumped_volume_cm3": 0.0006770320895174621,
+          "lumped_volume_fraction_of_domain": 6.664413785045636e-05
+        }
+      ]
+    },
+    "inlet_and_wall": {
+      "nodes": 348,
+      "lumped_volume_cm3": 0.0002521393597094505,
+      "lumped_volume_fraction": 2.4819518167859343e-05,
+      "outside": [
+        {
+          "nodes": 296,
+          "lumped_volume_cm3": 0.00021754492001597637,
+          "lumped_volume_fraction_of_domain": 2.1414189759519955e-05
+        },
+        {
+          "nodes": 296,
+          "lumped_volume_cm3": 0.00021754492001597637,
+          "lumped_volume_fraction_of_domain": 2.1414189759519955e-05
+        },
+        {
+          "nodes": 290,
+          "lumped_volume_cm3": 0.00021158360083423458,
+          "lumped_volume_fraction_of_domain": 2.0827383043162204e-05
+        }
+      ]
+    },
+    "inlet_and_outlet": {
+      "nodes": 0,
+      "lumped_volume_cm3": 0,
+      "lumped_volume_fraction": 0,
+      "outside": [
+        {
+          "nodes": 0,
+          "lumped_volume_cm3": 0,
+          "lumped_volume_fraction_of_domain": 0
+        },
+        {
+          "nodes": 0,
+          "lumped_volume_cm3": 0,
+          "lumped_volume_fraction_of_domain": 0
+        },
+        {
+          "nodes": 0,
+          "lumped_volume_cm3": 0,
+          "lumped_volume_fraction_of_domain": 0
+        }
+      ]
+    },
+    "wall_and_outlet": {
+      "nodes": 2472,
+      "lumped_volume_cm3": 0.00018243744035481942,
+      "lumped_volume_fraction": 1.7958359895107168e-05,
+      "outside": [
+        {
+          "nodes": 1982,
+          "lumped_volume_cm3": 0.00014824967469451107,
+          "lumped_volume_fraction_of_domain": 1.459306273601893e-05
+        },
+        {
+          "nodes": 1979,
+          "lumped_volume_cm3": 0.0001481039341167639,
+          "lumped_volume_fraction_of_domain": 1.4578716658035079e-05
+        },
+        {
+          "nodes": 1934,
+          "lumped_volume_cm3": 0.00014369383841018012,
+          "lumped_volume_fraction_of_domain": 1.414460573367291e-05
+        }
+      ]
+    },
+    "inlet_and_wall_and_outlet": {
+      "nodes": 0,
+      "lumped_volume_cm3": 0,
+      "lumped_volume_fraction": 0,
+      "outside": [
+        {
+          "nodes": 0,
+          "lumped_volume_cm3": 0,
+          "lumped_volume_fraction_of_domain": 0
+        },
+        {
+          "nodes": 0,
+          "lumped_volume_cm3": 0,
+          "lumped_volume_fraction_of_domain": 0
+        },
+        {
+          "nodes": 0,
+          "lumped_volume_cm3": 0,
+          "lumped_volume_fraction_of_domain": 0
+        }
+      ]
+    }
+  },
+  "tolerances": [
+    1e-10,
+    1e-08,
+    1e-06
+  ],
+  "volume": {
+    "total_tetrahedral_cm3": 10.158914367482149,
+    "sum_lumped_weights_cm3": 10.158914367482149,
+    "absolute_conservation_difference": 0,
+    "conservation_rtol": 1e-10,
+    "min_positive_tet_cm3": 8.924527857243224e-10,
+    "max_tet_cm3": 1.2320481947188638e-05,
+    "zero_weight_nodes": 0,
+    "definition": "w_i=sum_of_positive_raw_TET4_volumes_incident_to_original_node_i_divided_by_4;binary64_with_compensated_global_reductions"
+  },
+  "original_fine_before": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "exists": true,
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "original_fine_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "exists": true,
+    "bytes": 975748264,
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "original_membership": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/membership.bin",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/membership.bin",
+    "exists": true,
+    "bytes": 7183990,
+    "sha256": "e3000e207c31c618b57953f4dde2146bf3ddb9efc148fc829f17add4b1e09e58"
+  },
+  "per_node_outputs": {
+    "passed": true,
+    "node_counts_by_exclusive_role": [
+      5316370,
+      1286,
+      1857438,
+      348,
+      6076,
+      0,
+      2472,
+      0
+    ],
+    "zero_weight_nodes": 0,
+    "independent_total_lumped_cm3": 10.158914367482149,
+    "boundary_role_mask": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\objects\\000039",
+      "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\objects\\000039",
+      "exists": true,
+      "bytes": 7183990,
+      "sha256": "1baaf7cf2cce61f51b88ef83822aac2de306b963d90b89ed6a3e26d4aa390790"
+    },
+    "lumped_weights_f64le": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\objects\\000040",
+      "resolved_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\objects\\000040",
+      "exists": true,
+      "bytes": 57471920,
+      "sha256": "76419e8226f6392e61939e7ea8a4d9deeed29ac75b15bdb59b09c0ff2a537dc6"
+    },
+    "method": "Streaming Python integer counts and math.fsum of all original binary64 weights"
+  },
+  "actual_child_libnetcdf": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+    "exists": true,
+    "bytes": 1564448,
+    "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6"
+  },
+  "timing": {
+    "metadata_coordinates_sides_prepare_seconds": 2.89784603,
+    "stream_cells_volume_and_labels_seconds": 41.410726256,
+    "reduce_and_write_seconds": 0.995980407,
+    "total_seconds": 45.305018642
+  },
+  "max_rss_bytes": 321015808,
+  "workspace_preflight_bytes": 366210012,
+  "native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/preparation-001/independent-monitor-2192018/native-000003.stdout",
+    "bytes": 4233,
+    "sha256": "81947b1f764ecfc36387758f96a807f8b0071a0c7d498c6d0939696f5aab2c73"
+  },
+  "original_execution": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/preparation-001/execution/postprocess/execution.json",
+    "bytes": 16271,
+    "sha256": "8ab9ea191ac936b58108faa869bec4fd42c903401cfaf12d01e6d0cef55859b0"
+  },
+  "original_raw_result": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/preparation-001/execution/postprocess/products/result.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/preparation-001/execution/postprocess/products/result.json",
+    "exists": true,
+    "bytes": 13380,
+    "sha256": "315b4bb504933c86203a5c33a531db2f5b0643c5245c1a28a7675b461adb5114"
+  },
+  "original_outer": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/preparation-001/execution/controller-execution.json",
+    "bytes": 1647,
+    "sha256": "562c6c3db6dc56701308edba2701244b49e43229f461f676833ab25333fbb92f"
+  },
+  "original_profile_closure": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-containment-postprocess-dev-20261120/sdk-001/preparation-001/native-bootstrap-closure.json",
+    "bytes": 501,
+    "sha256": "3d4878b925f35974cea9e2b094645d7f8e9f1a8082a1e168d35622b48b5ad6b9"
+  },
+  "independent_replays": {
+    "windows": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\independent-replay-win-002.json",
+      "bytes": 20086,
+      "sha256": "20a16adf7dc0fdc792d326acd1a7d9729dd2fd5e17215f672bc68b89ed42a805"
+    },
+    "wsl": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\independent-replay-wsl-001.json",
+      "bytes": 20034,
+      "sha256": "e175e79549383a3a7f65684fe85417795048a5eacb5311c7873985a0393973bf"
+    }
+  },
+  "local_archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\index.json",
+      "bytes": 92315,
+      "sha256": "49137672373814ca3cf1db9bae1cbd57d752a23a56ce5a8bdd930e8e9148fe8a"
+    },
+    "compressed": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\containment-postprocess-2192018-closed-001\\raw.tar.gz",
+      "bytes": 55753571,
+      "sha256": "74e135b8e81a7ce8b82c3738279ebda05016147fa021fb12ab31d1202170faa6"
+    },
+    "paths": 362,
+    "bytes": 76562588
+  },
+  "interpretation_limits": [
+    "Boundary is the original SideSet face-vertex union; original admission supplies separate full topology/label evidence",
+    "Unlabelled outside nodes are not a measured distance from the wall; no deep-interior claim",
+    "Inlet/wall/outlet sets overlap at rims; use the8 exclusive categories for disjoint totals",
+    "Lumped outside fraction is an original-node-weight indicator, not exact domain intersection/difference volume",
+    "Native projected-point IDs have not been compared pointwise",
+    "No PDE convergence or solver-speed inference"
+  ],
+  "exact_domain_difference_volume_measured": false,
+  "deep_interior_distance_measured": false,
+  "native_projected_point_identity_compared": false,
+  "pde_qualified": false,
+  "performance_qualified": false
+}

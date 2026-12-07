@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_baseline_P256_prespecified_linear_repeat_submissions",
+  "plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p128-time-budget-001/final-audit-plan.json",
+    "bytes": 66034,
+    "sha256": "c633c9c0fe18f65c53ba6680e06ad3cb19904a75c677ada786300d52a5cc7c1f"
+  },
+  "declared_repeat": "002",
+  "intended_comparison": "Second independent frozen linear observation of each previously accepted P256 baseline method.",
+  "resources": {
+    "nodes": 2,
+    "ranks": 256,
+    "ranks_per_node": 128,
+    "core_per_rank": 1,
+    "memory_MiB_per_rank": 3072,
+    "exclusive": true
+  },
+  "runs": [
+    {
+      "id": "linear-p256-hand-002",
+      "job": "2191205",
+      "method": "hand",
+      "prior_accepted": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-004/independent-monitor-2187828/finalize-001.json",
+        "bytes": 32879,
+        "sha256": "f2af00ca339bee9836252b67162264918933dc78c4c49fded2e483ee0a448c58"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-002/preparation.json",
+        "bytes": 52022,
+        "sha256": "ffbf5645a37dc3bbf5e29d52c8f773ddadc4ccf116404341079890f4641bc1b1"
+      },
+      "review": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-002/root-final-review.json",
+        "bytes": 10040,
+        "sha256": "e643c15c0c78f24c72442f9f4f6f5ce8b87136a8f0a34d26cfe3f4570a573075"
+      },
+      "actual_submission": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p256-hand-002/submission.json",
+        "bytes": 6701,
+        "sha256": "b62487d0e2cf384d6edd5ae3cbc800cb48ef0391a4d78bb09f83402955191879"
+      },
+      "original_broker_READY": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-002/queue-broker-001/READY.json",
+        "bytes": 2391,
+        "sha256": "c4d03d076864d28db0f7664d5cb1369d5c53adedd4c945d5667ebd15c70a3e00"
+      },
+      "running_observed": "2026-11-20T09:35:27.815858+00:00",
+      "hosts": [
+        "cn19546",
+        "cn19547"
+      ],
+      "running_native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-002/independent-observation-2191205/native-20261120T093527815858Z.stdout",
+        "bytes": 4362,
+        "sha256": "74682ba5c7eeadbff748c78c7421ba4ff0b430e746f1ce39effeaedc7ed6fb1d"
+      },
+      "capacity_completion": null,
+      "linear_completion": null
+    },
+    {
+      "id": "linear-p256-centerline-002",
+      "job": "2191529",
+      "method": "centerline",
+      "prior_accepted": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-005/independent-monitor-2188216/finalize-001.json",
+        "bytes": 32317,
+        "sha256": "6f5fd91f65143ee435b19d99e2c33d35213d8b0267ea3ee39d29a64c74aed511"
+      },
+      "preparation": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-002/preparation.json",
+        "bytes": 52214,
+        "sha256": "ad3533df06abe389b3b20bdb4bd09a18fcd8e18d85deb888ca0bc2675e11fc1e"
+      },
+      "review": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-002/root-final-review.json",
+        "bytes": 10148,
+        "sha256": "f1779d0e6ef7bc7af6bfe361df98d9377b8ccaf4a1d8c7b5a44ddf6d711e0d7a"
+      },
+      "actual_submission": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p256-centerline-002/submission.json",
+        "bytes": 6767,
+        "sha256": "001e594d3978218a2d290e24e5ec84238f54598396068685769b7ac8e3443267"
+      },
+      "original_broker_READY": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-002/queue-broker-001/READY.json",
+        "bytes": 2421,
+        "sha256": "b93b0b18c42a5bbcecb82f1bf819ed3d3f0bc9610696f7994ee5d053fba3aa19"
+      },
+      "running_observed": "2026-11-20T10:05:51.030253+00:00",
+      "hosts": [
+        "cn19577",
+        "cn19544"
+      ],
+      "running_native": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-002/independent-observation-2191529/native-20261120T100551030253Z.stdout",
+        "bytes": 4386,
+        "sha256": "949e38a5a86f6d7dd794e9e40afe03c47ac6bca7b3a981a833b850229b0e6389"
+      },
+      "capacity_completion": null,
+      "linear_completion": null
+    }
+  ],
+  "scope": "Actual native submission and running observations only. Distinct exclusive nodes. Record overlapping shared-cluster activity when interpreting times."
+}

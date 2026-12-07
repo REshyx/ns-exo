@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_formal_strong_scaling_summary",
+  "observed_utc": "2026-11-20T11:54:39.556977+00:00",
+  "final": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\p128-centerline-2191053-scaling-002\\originals\\raw\\00002",
+    "bytes": 32255,
+    "sha256": "9e7b840ac0b2862c7fd192bcb8f8e67bf7faa604292718aa8f7630d0087a8487"
+  },
+  "batch": {
+    "bytes": 876097,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-centerline-004/independent-monitor-2191053/finalize-001-batch.json",
+    "sha256": "59589ee96d7bae81c36de471ba4e6b469b51bfb1b9c7ffcb39be9f0c0679d966"
+  },
+  "plan": {
+    "bytes": 66034,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p128-time-budget-001/final-audit-plan.json",
+    "sha256": "c633c9c0fe18f65c53ba6680e06ad3cb19904a75c677ada786300d52a5cc7c1f"
+  },
+  "cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+    "mesh_format": "petsc_hdf5",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "planned_rows": 31,
+  "fully_qualified_rows": 8,
+  "groups": [
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "centerline",
+      "phase": "linear",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 1,
+          "median_seconds": 285.663275609,
+          "min_seconds": 285.663275609,
+          "max_seconds": 285.663275609
+        },
+        "256": {
+          "n": 2,
+          "median_seconds": 159.735772568,
+          "min_seconds": 140.492350844,
+          "max_seconds": 178.979194292
+        }
+      },
+      "pairwise": [
+        {
+          "P128_run": "linear-p128-centerline-004",
+          "P256_run": "linear-p256-centerline-002",
+          "policy_time_ratio": 2.033301271513315,
+          "same_geometry_and_counts_time_ratio": 2.033301271513315,
+          "transfer_equality_up_to_renumbering": "unmeasured",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-centerline-004",
+          "P256_run": "linear-p256-centerline-005",
+          "policy_time_ratio": 1.5960697372620174,
+          "same_geometry_and_counts_time_ratio": 1.5960697372620174,
+          "transfer_equality_up_to_renumbering": "unmeasured",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        }
+      ],
+      "P128_to_P256_time_ratio": 1.7883487901083164,
+      "parallel_efficiency": 0.8941743950541582,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "linear-p128-centerline-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-001",
+          "classification": "runtime_deadline",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-centerline-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-centerline-002",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-002",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-centerline-002",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-002",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 140.492350844,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-centerline-003",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-003",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-centerline-003",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-003",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-centerline-004",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-004",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-centerline-005",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-centerline-005",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 178.979194292,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-centerline-004",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-centerline-004",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 285.663275609,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "centerline",
+      "phase": "transient",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        },
+        "256": {
+          "n": 1,
+          "median_seconds": 4062.121685062,
+          "min_seconds": 4062.121685062,
+          "max_seconds": 4062.121685062
+        }
+      },
+      "pairwise": [],
+      "P128_to_P256_time_ratio": null,
+      "parallel_efficiency": null,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "transient-p128-centerline-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-centerline-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "transient-p256-centerline-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": null,
+          "accepted_phase_seconds": 4062.121685062,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "hand",
+      "phase": "linear",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 1,
+          "median_seconds": 263.851014669,
+          "min_seconds": 263.851014669,
+          "max_seconds": 263.851014669
+        },
+        "256": {
+          "n": 2,
+          "median_seconds": 105.9774394225,
+          "min_seconds": 79.062955847,
+          "max_seconds": 132.891922998
+        }
+      },
+      "pairwise": [
+        {
+          "P128_run": "linear-p128-hand-005",
+          "P256_run": "linear-p256-hand-002",
+          "policy_time_ratio": 3.3372267940449345,
+          "same_geometry_and_counts_time_ratio": 3.3372267940449345,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-hand-005",
+          "P256_run": "linear-p256-hand-004",
+          "policy_time_ratio": 1.9854556147326643,
+          "same_geometry_and_counts_time_ratio": 1.9854556147326643,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        }
+      ],
+      "P128_to_P256_time_ratio": 2.489690410589237,
+      "parallel_efficiency": 1.2448452052946184,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "linear-p128-hand-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-hand-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-hand-002",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-002",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-hand-002",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-002",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362964,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.16746102929098955
+          },
+          "accepted_phase_seconds": 79.062955847,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-hand-003",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-003",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-hand-003",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-003",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-hand-004",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-004",
+          "classification": "runtime_deadline",
+          "timing_qualified": false,
+          "transfer": {
+            "fine_zero_rows": 362970,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.21091888430858333
+          },
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-hand-004",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362964,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.16746102929098955
+          },
+          "accepted_phase_seconds": 132.891922998,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-hand-005",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-005",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362970,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.21091888430858333
+          },
+          "accepted_phase_seconds": 263.851014669,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "hand",
+      "phase": "transient",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        },
+        "256": {
+          "n": 1,
+          "median_seconds": 2869.562233678,
+          "min_seconds": 2869.562233678,
+          "max_seconds": 2869.562233678
+        }
+      },
+      "pairwise": [],
+      "P128_to_P256_time_ratio": null,
+      "parallel_efficiency": null,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "transient-p128-hand-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-hand-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "transient-p256-hand-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001",
+          "classification": "passed",
+          "timing_qualified": true,
+          "transfer": {
+            "fine_zero_rows": 362964,
+            "projected_vertices": 1953267,
+            "maximum_projection_coordinate_units": 0.16746102929098955
+          },
+          "accepted_phase_seconds": 2869.562233678,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "ras",
+      "phase": "linear",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        },
+        "256": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        }
+      },
+      "pairwise": [],
+      "P128_to_P256_time_ratio": null,
+      "parallel_efficiency": null,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "linear-p128-ras-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-001",
+          "classification": "linear_nonconvergence_or_breakdown",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": 684.853440005
+        },
+        {
+          "id": "linear-p256-ras-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-ras-002",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-002",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-ras-002",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-002",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p128-ras-003",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-ras-003",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-ras-003",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-003",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "linear-p256-ras-004",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-ras-004",
+          "classification": "linear_nonconvergence_or_breakdown",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": 431.540220784
+        }
+      ]
+    },
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "ras",
+      "phase": "transient",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        },
+        "256": {
+          "n": 0,
+          "median_seconds": null,
+          "min_seconds": null,
+          "max_seconds": null
+        }
+      },
+      "pairwise": [],
+      "P128_to_P256_time_ratio": null,
+      "parallel_efficiency": null,
+      "planned_repeats_reached": false,
+      "observations": [
+        {
+          "id": "transient-p128-ras-001",
+          "ranks": 128,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-ras-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        },
+        {
+          "id": "transient-p256-ras-001",
+          "ranks": 256,
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-ras-001",
+          "classification": "metadata_incomplete",
+          "timing_qualified": false,
+          "transfer": null,
+          "accepted_phase_seconds": null,
+          "unqualified_observed_phase_seconds": null
+        }
+      ]
+    }
+  ],
+  "scope": "Complete frozen KSPSolve or complete three-step TSSolve. Medians use compatible qualified repeats. The cross-layout ratio requires matched recorded coarse geometry and counts. Different zero-row counts rule out identical transfer operators up to renumbering. Equal counts leave operator identity open. RAP identity is unmeasured."
+}

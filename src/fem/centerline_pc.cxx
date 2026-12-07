@@ -1,10 +1,15 @@
 #include "centerline_pc.hxx"
+#include "fine_pattern_pc.hxx"
+#include "mesh_transfer.hxx"
+#include "bench_cycle_core.hxx"
 
 #include <petscdmplex.h>
 #include <petscpc.h>
 #include <petscksp.h>
 #include <algorithm>
+#include <array>
 #include <cmath>
+#include <memory>
 #include <numeric>
 #include <cstdio>
 #include <cstring>
@@ -33,6 +38,7 @@ struct CenterlinePC_t {
   PetscReal   nu, dt;
   PetscReal   gamma, weight;
   PetscBool   galerkin, residual, diagnostic, fullPressure, multiplicative;
+  PetscReal   pressureRadius;   /* >0: pressure support restricted to dist <= pressureRadius*r0; <=0: keep -centerline_full_pressure */
   PetscInt    applications;
   Mat         A, Rt, E;
   Vec         ycl, zcl, ywork, fineResidual, fineImage;
@@ -45,6 +51,239 @@ struct CenterlinePC_t {
   ClBounds   *bounds;
   PetscInt   *searchEdges, nBounds;
 };
+
+/* This short-lived plan deliberately owns no PC/KSP/Mat. In particular, do not
+   put it in a Mat's composed data: the associated PC already owns that Mat.
+   The shared local-PC plan holds only short-lived IS witnesses; its A/P strong
+   references are limited to Commit's NULL -> restore roundtrip. */
+struct CenterlineFinePatternPlan_t {
+  CenterlinePC *cl = nullptr;
+  Mat changed = nullptr, transfer = nullptr, coarse = nullptr;
+  KSP coarseKSP = nullptr;
+  PC coarsePC = nullptr, inner = nullptr, post = nullptr;
+  Vec rhs = nullptr, solution = nullptr;
+  PetscBool galerkin = PETSC_FALSE, productMatched = PETSC_FALSE, coarsePending = PETSC_FALSE, committed = PETSC_FALSE;
+  PetscObjectState transferState = 0, coarseState = 0;
+  std::array<PetscInt, 10> transferLayout = {}, coarseLayout = {};
+  fine_pattern_pc::Plan *local = nullptr;
+  ~CenterlineFinePatternPlan_t() { (void)fine_pattern_pc::Destroy(&local); }
+};
+
+static PetscErrorCode ClPatternSupported(MPI_Comm comm, PetscInt bad, const char *message)
+{
+  PetscInt any;
+
+  PetscFunctionBegin;
+  PetscCallMPI(MPI_Allreduce(&bad, &any, 1, MPIU_INT, MPI_MAX, comm));
+  PetscCheck(!any, comm, PETSC_ERR_SUP, "RC_PATTERN_CENTERLINE_UNSUPPORTED: %s", message);
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode ClPatternLayout(Mat matrix, std::array<PetscInt, 10> *layout)
+{
+  PetscFunctionBegin;
+  PetscCall(MatGetSize(matrix, &(*layout)[0], &(*layout)[1]));
+  PetscCall(MatGetLocalSize(matrix, &(*layout)[2], &(*layout)[3]));
+  PetscCall(MatGetOwnershipRange(matrix, &(*layout)[4], &(*layout)[5]));
+  PetscCall(MatGetOwnershipRangeColumn(matrix, &(*layout)[6], &(*layout)[7]));
+  PetscCall(MatGetBlockSizes(matrix, &(*layout)[8], &(*layout)[9]));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Check a coarse Vec against an already materialized PtAP layout. No vectors
+   are created by the notification, and no unassociated coarse object is reset. */
+static PetscErrorCode ClPatternVectorLayout(Vec vector, const std::array<PetscInt, 10> &matrix, PetscBool right, PetscInt *bad)
+{
+  PetscInt size, localSize, begin, end;
+
+  PetscFunctionBegin;
+  PetscCall(VecGetSize(vector, &size));
+  PetscCall(VecGetLocalSize(vector, &localSize));
+  PetscCall(VecGetOwnershipRange(vector, &begin, &end));
+  if (size != matrix[right ? 1 : 0] || localSize != matrix[right ? 3 : 2] || begin != matrix[right ? 6 : 4] || end != matrix[right ? 7 : 5]) *bad = 1;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Only the project's existing PtAP -> PREONLY/LU chain is supported. Keeping
+   that KSP object preserves its configured prefix, solver package and factor
+   settings. A graph notification must not silently replace unknown solvers. */
+static PetscErrorCode ClPatternCoarseBinding(CenterlineFinePatternPlan *plan, PetscInt *bad)
+{
+  CenterlinePC *cl = plan->cl;
+  PetscBool preonly, lu, reuse, inplace, hasA, hasP;
+  PC pc;
+  Mat a, p;
+
+  PetscFunctionBegin;
+  if (!plan->productMatched && !plan->coarsePending) PetscFunctionReturn(PETSC_SUCCESS);
+  if (!cl->ksp || !cl->ycl || !cl->zcl) { *bad = 1; PetscFunctionReturn(PETSC_SUCCESS); }
+  PetscCall(PetscObjectTypeCompare((PetscObject)cl->ksp, KSPPREONLY, &preonly));
+  /* ClSetCoarseSolver creates this PC together with cl->ksp; it is not a
+     caller-provided unset KSP, so this getter does not manufacture a PC. */
+  PetscCall(KSPGetPC(cl->ksp, &pc));
+  if (plan->coarsePC && pc != plan->coarsePC) *bad = 1;
+  plan->coarsePC = pc;
+  PetscCall(PetscObjectTypeCompare((PetscObject)pc, PCLU, &lu));
+  PetscCall(PCGetReusePreconditioner(pc, &reuse));
+  PetscCall(PCGetOperatorsSet(pc, &hasA, &hasP));
+  if (!preonly || !lu || reuse) *bad = 1;
+  if (lu) {
+    PetscCall(PCFactorGetUseInPlace(pc, &inplace));
+    if (inplace) *bad = 1;
+  }
+  if (plan->coarsePending) {
+    /* A second graph notification can precede the next coarse setup. It must
+       recognize our detached state without manufacturing placeholder Mats. */
+    if (hasA || hasP) *bad = 1;
+  } else if (!hasA || !hasP) *bad = 1;
+  else {
+    PetscCall(PCGetOperators(pc, &a, &p));
+    if (a != plan->coarse || p != plan->coarse) *bad = 1;
+  }
+  PetscCall(ClPatternVectorLayout(cl->ycl, plan->coarseLayout, PETSC_FALSE, bad));
+  PetscCall(ClPatternVectorLayout(cl->zcl, plan->coarseLayout, PETSC_TRUE, bad));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode ClPatternInspectProduct(CenterlineFinePatternPlan *plan, PetscInt *bad)
+{
+  Mat a = nullptr, b = nullptr, c = nullptr;
+  MatProductType product;
+  const auto &e = plan->transferLayout;
+  const auto &q = plan->coarseLayout;
+
+  PetscFunctionBegin;
+  if (!plan->galerkin || !plan->coarse) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(MatProductGetType(plan->coarse, &product));
+  PetscCall(MatProductGetMats(plan->coarse, &a, &b, &c));
+  /* MatGalerkin(E,P,E) calls MatPtAP(P,E), whose public product operands are
+     exactly (P,E,NULL). Cleared product metadata is unsupported, not guessed. */
+  if (product != MATPRODUCT_PtAP || !a || b != plan->transfer || c) *bad = 1;
+  plan->productMatched = (PetscBool)(a == plan->changed);
+  if (q[0] != e[1] || q[1] != e[1] || q[2] != e[3] || q[3] != e[3] || q[4] != e[6] || q[5] != e[7] || q[6] != e[6] || q[7] != e[7]) *bad = 1;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode CenterlinePCPrepareFinePatternChange(CenterlinePC *cl, Mat changed, CenterlineFinePatternPlan **output)
+{
+  std::unique_ptr<CenterlineFinePatternPlan> plan(new CenterlineFinePatternPlan);
+  PetscInt bad = 0, modes[8], low[8], high[8];
+  int comparison;
+
+  PetscFunctionBegin;
+  PetscCheck(cl && changed, PETSC_COMM_SELF, PETSC_ERR_ARG_NULL, "Fine-pattern notification needs cl and changed Mat");
+  PetscCheck(output && !*output, cl->comm, PETSC_ERR_ARG_WRONGSTATE, "Fine-pattern plan output must be empty");
+  PetscCallMPI(MPI_Comm_compare(cl->comm, PetscObjectComm((PetscObject)changed), &comparison));
+  modes[0] = cl->galerkin; modes[1] = !!cl->A; modes[2] = !!cl->ksp;
+  modes[3] = !!cl->ycl; modes[4] = !!cl->zcl; modes[5] = !!cl->E;
+  modes[6] = !!cl->inner; modes[7] = !!cl->post;
+  PetscCallMPI(MPI_Allreduce(modes, low, 8, MPIU_INT, MPI_MIN, cl->comm));
+  PetscCallMPI(MPI_Allreduce(modes, high, 8, MPIU_INT, MPI_MAX, cl->comm));
+  if (comparison != MPI_IDENT && comparison != MPI_CONGRUENT) bad = 1;
+  if (!std::equal(low, low + 8, high) || !cl->E || changed == cl->E || changed == cl->Rt || changed == cl->A) bad = 1;
+  PetscCall(ClPatternSupported(cl->comm, bad, "mode/object registry, communicator or fine-only matrix contract"));
+  PetscCall(ClPatternSupported(cl->comm, cl->post && cl->post != cl->inner,
+    "RC_PATTERN_CENTERLINE_DISTINCT_POST_UNSUPPORTED: a consumable SINGLEIS hint needs an audited per-owner setup protocol; only shared/alias post is supported"));
+  plan->cl = cl; plan->changed = changed; plan->transfer = cl->E; plan->coarse = cl->A;
+  plan->coarseKSP = cl->ksp; plan->inner = cl->inner; plan->post = cl->post;
+  plan->rhs = cl->ycl; plan->solution = cl->zcl; plan->galerkin = cl->galerkin;
+  PetscCall(ClPatternLayout(cl->E, &plan->transferLayout));
+  PetscCall(PetscObjectStateGet((PetscObject)cl->E, &plan->transferState));
+  if (cl->galerkin) {
+    plan->coarsePending = (PetscBool)(!cl->A && cl->ksp);
+    if (!cl->A && !cl->ksp && (cl->ycl || cl->zcl)) bad = 1;
+    if (plan->coarsePending) {
+      const auto &e = plan->transferLayout;
+      plan->coarseLayout = {e[1], e[1], e[3], e[3], e[6], e[7], e[6], e[7], e[9], e[9]};
+      PetscCall(ClPatternCoarseBinding(plan.get(), &bad));
+    }
+    if (cl->A) {
+      if (!cl->ksp || !cl->ycl || !cl->zcl) bad = 1;
+      PetscCall(ClPatternLayout(cl->A, &plan->coarseLayout));
+      PetscCall(PetscObjectStateGet((PetscObject)cl->A, &plan->coarseState));
+      PetscCall(ClPatternInspectProduct(plan.get(), &bad));
+      PetscCall(ClPatternCoarseBinding(plan.get(), &bad));
+    }
+  }
+  PetscInt matched = plan->productMatched, matchMin, matchMax;
+  PetscCallMPI(MPI_Allreduce(&matched, &matchMin, 1, MPIU_INT, MPI_MIN, cl->comm));
+  PetscCallMPI(MPI_Allreduce(&matched, &matchMax, 1, MPIU_INT, MPI_MAX, cl->comm));
+  PetscCall(ClPatternSupported(cl->comm, bad || matchMin != matchMax, "PtAP operands/layout or PREONLY/LU coarse binding"));
+  /* A fresh, currently unassociated J may be bound to this shell after the
+     callback. Without an explicit future-fine-P contract, preserving a warm
+     old product here would permit its next MAT_REUSE_MATRIX on a different
+     graph. Refuse before replacing the fine graph, rather than guessing that
+     the new J is unrelated forever or destroying an unrelated old operator. */
+  PetscCall(ClPatternSupported(cl->comm, plan->galerkin && plan->coarse && !plan->productMatched,
+    "RC_PATTERN_CENTERLINE_FUTURE_FINE_P_REQUIRED: warm PtAP fine operand differs from changed Mat; separate Jac and warm fresh-Mat transitions are unsupported"));
+  fine_pattern_pc::Policy policy; // nested or unknown shells are not allowed here
+  PetscCall(fine_pattern_pc::Prepare({cl->inner, cl->post}, changed, policy, &plan->local));
+  *output = plan.release();
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode CenterlinePCCommitFinePatternChange(CenterlineFinePatternPlan *plan, CenterlineFinePatternSummary *summary)
+{
+  CenterlinePC *cl;
+  PetscInt bad = 0;
+  PetscObjectState state;
+  std::array<PetscInt, 10> layout;
+  fine_pattern_pc::Summary local;
+
+  PetscFunctionBegin;
+  PetscCheck(plan && summary, PETSC_COMM_SELF, PETSC_ERR_ARG_NULL, "Fine-pattern commit needs plan and summary");
+  cl = plan->cl;
+  PetscCall(PetscMemzero(summary, sizeof(*summary)));
+  if (plan->committed || cl->galerkin != plan->galerkin || cl->E != plan->transfer || cl->A != plan->coarse || cl->ksp != plan->coarseKSP || cl->inner != plan->inner || cl->post != plan->post || cl->ycl != plan->rhs || cl->zcl != plan->solution) bad = 1;
+  PetscCall(ClPatternSupported(cl->comm, bad, "plan already committed or owner registry changed after Prepare"));
+  PetscCall(ClPatternLayout(cl->E, &layout));
+  PetscCall(PetscObjectStateGet((PetscObject)cl->E, &state));
+  if (layout != plan->transferLayout || state != plan->transferState) bad = 1;
+  if (plan->galerkin && plan->coarse) {
+    PetscCall(ClPatternLayout(cl->A, &layout));
+    PetscCall(PetscObjectStateGet((PetscObject)cl->A, &state));
+    if (layout != plan->coarseLayout || state != plan->coarseState) bad = 1;
+    const PetscBool matched = plan->productMatched;
+    PetscCall(ClPatternInspectProduct(plan, &bad));
+    if (matched != plan->productMatched) bad = 1;
+    PetscCall(ClPatternCoarseBinding(plan, &bad));
+  } else if (plan->coarsePending) PetscCall(ClPatternCoarseBinding(plan, &bad));
+  PetscCall(ClPatternSupported(cl->comm, bad, "transfer/coarse snapshot, product association or coarse solver changed"));
+  PetscCall(fine_pattern_pc::Commit(plan->local, &local));
+  summary->pcs_seen = local.pcs_seen; summary->unique_pcs = local.unique_pcs;
+  summary->operators_unset = local.operators_unset; summary->unassociated = local.unassociated;
+  summary->matched = local.matched; summary->invalidated = local.invalidated;
+  summary->asm_domains_verified = local.asm_domains_verified; summary->singleis_reapplied = local.singleis_reapplied;
+  summary->galerkin_product_present = (PetscBool)(plan->galerkin && plan->coarse);
+  summary->galerkin_product_matched = plan->productMatched;
+  summary->physical_coarse_retained = (PetscBool)!plan->galerkin;
+  if (plan->productMatched) {
+    /* Public NULL -> new-operator identity transition resets PC's cached matrix
+       states without deleting configured KSP/PC settings or coarse work Vecs.
+       The unchanged E/layout defines the same coarse Vec distribution. The
+       next original SetUp sees A == NULL and uses MAT_INITIAL_MATRIX; its new
+       KSPSetOperators + KSPSetUp rebuilds the LU symbolic and numeric phases. */
+    PetscCall(KSPSetOperators(cl->ksp, NULL, NULL));
+    PetscCall(MatDestroy(&cl->A));
+    summary->galerkin_product_dropped = PETSC_TRUE;
+    summary->coarse_ksp_preserved = PETSC_TRUE;
+    summary->coarse_vectors_preserved = PETSC_TRUE;
+  }
+  summary->galerkin_rebuild_pending = (PetscBool)(plan->galerkin && !cl->A && cl->ksp);
+  plan->committed = PETSC_TRUE;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode CenterlinePCDestroyFinePatternPlan(CenterlineFinePatternPlan **plan)
+{
+  PetscFunctionBegin;
+  if (plan && *plan) {
+    PetscCall(fine_pattern_pc::Destroy(&(*plan)->local));
+    delete *plan;
+    *plan = nullptr;
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
 
 static PetscErrorCode ClSkipLine(FILE *fp, char *buf, size_t n)
 {
@@ -305,7 +544,7 @@ PetscErrorCode CoarseMeshPCCreate(DM fine, DM coarse, CenterlinePC **out)
   PetscCall(PetscOptionsGetReal(NULL, NULL, "-bench_coarse_weight", &cl->weight, NULL));
   PetscCheck(cl->weight > 0.0, cl->comm, PETSC_ERR_ARG_OUTOFRANGE, "bench_coarse_weight must be positive");
   PetscCall(PetscTime(&start));
-  PetscCall(DMCreateInterpolation(coarse, fine, &cl->E, NULL));
+  PetscCall(MeshCreateInterpolation(coarse, fine, &cl->E, NULL));
   PetscCall(MatGetSize(cl->E, &nf, &nc));
   PetscCheck(nc > 0 && nc < nf, cl->comm, PETSC_ERR_ARG_SIZ, "coarse mesh has %" PetscInt_FMT " DOFs, fine mesh has %" PetscInt_FMT, nc, nf);
   PetscCall(MatFindZeroRows(cl->E, &empty));
@@ -890,6 +1129,10 @@ PetscErrorCode CenterlinePCCreate(MPI_Comm comm, const char *graphfile, PetscRea
   PetscCall(PetscOptionsGetBool(NULL, NULL, "-centerline_residual", &cl->residual, NULL));
   PetscCall(PetscOptionsGetBool(NULL, NULL, "-centerline_diagnostic", &cl->diagnostic, NULL));
   PetscCall(PetscOptionsGetBool(NULL, NULL, "-centerline_full_pressure", &cl->fullPressure, NULL));
+  cl->pressureRadius = 0.0;
+  PetscCall(PetscOptionsGetReal(NULL, NULL, "-centerline_pressure_radius", &cl->pressureRadius, NULL));
+  PetscCheck(cl->pressureRadius >= 0.0, comm, PETSC_ERR_ARG_OUTOFRANGE, "centerline_pressure_radius must be nonnegative");
+  if (cl->pressureRadius > 0.0) cl->fullPressure = PETSC_FALSE;
   PetscCall(PetscOptionsGetEList(NULL, NULL, "-centerline_search", searchModes, 2, &cl->searchMode, NULL));
   PetscCall(PetscOptionsGetEList(NULL, NULL, "-centerline_velocity_basis", velocityBases, 2, &cl->velocityBasis, NULL));
   PetscCall(PetscPrintf(comm, "centerline modes: search=%s velocity_basis=%s\n", searchModes[cl->searchMode], velocityBases[cl->velocityBasis]));
@@ -1037,14 +1280,21 @@ PetscErrorCode CenterlinePCSetupTransfer(CenterlinePC *cl, DM dm)
           ++free_k;
         }
       }
-      if (off1 >= 0 && dof1 > cdof1 && (dist <= r0 || cl->fullPressure)) {
+      /* Algorithm 3.2 restricts pressure to D_i cap C_s(s).  The default keeps the historical
+         choice: the inscribed disk (dist <= r0), or the whole lumen with -centerline_full_pressure.
+         A positive -centerline_pressure_radius kappa replaces both by dist <= kappa*r0. */
+      if (off1 >= 0 && dof1 > cdof1 && (cl->pressureRadius > 0.0 ? dist <= cl->pressureRadius * r0 : (dist <= r0 || cl->fullPressure))) {
         ++coverage[4];
         /* Algorithm 3.2: restrict pressure with ψ = 1, extend pressure with ψ = φ. */
         /* The full-lumen variant treats the inscribed disk as a velocity profile,
            while preserving constant pressure over the actual 3D lumen. */
         if (cl->Rt) {
-          PetscCall(MatSetValue(cl->Rt, off1, cl->n_u + ia, 1.0, ADD_VALUES));
-          PetscCall(MatSetValue(cl->Rt, off1, cl->n_u + ib, 1.0, ADD_VALUES));
+          /* Algorithm 3.2 / (3.18): the extension is the transpose of the restriction,
+             so the pressure restriction must carry the same hat weights as E below.
+             Counting 1.0 at both endpoints instead made R != E^T and over-drove the
+             coarse pressure correction (step 0: 113 -> 69 GMRES iterations). */
+          PetscCall(MatSetValue(cl->Rt, off1, cl->n_u + ia, phi_a, ADD_VALUES));
+          PetscCall(MatSetValue(cl->Rt, off1, cl->n_u + ib, phi_b, ADD_VALUES));
         }
         PetscCall(MatSetValue(cl->E, off1, cl->n_u + ia, phi_a, ADD_VALUES));
         PetscCall(MatSetValue(cl->E, off1, cl->n_u + ib, phi_b, ADD_VALUES));
@@ -1076,6 +1326,7 @@ PetscErrorCode CenterlinePCSetupTransfer(CenterlinePC *cl, DM dm)
     PetscCall(PetscFree(norms));
   }
   PetscCall(PetscTime(&end));
+  if (cl->pressureRadius > 0.0) PetscCall(PetscPrintf(cl->comm, "centerline pressure radius: pressure support limited to %.6g*r0\n", (double)cl->pressureRadius));
   PetscCall(PetscPrintf(cl->comm, "centerline transfer setup: %.3f s\n", (double)(end - start)));
   PetscCall(PetscPrintf(cl->comm, "BENCH transfer coarse_dofs=%" PetscInt_FMT " wall_s=%.9f weight=%.16g\n", cl->ncl, (double)(end - start), (double)cl->weight));
   PetscFunctionReturn(PETSC_SUCCESS);
@@ -1169,7 +1420,7 @@ PetscErrorCode CenterlinePCSetMultiplicative(CenterlinePC *cl, PetscBool multipl
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
-static PetscErrorCode ClApplyCoarse(CenterlinePC *cl, Vec r, Vec update)
+static PetscErrorCode ClApplyCoarse(CenterlinePC *cl, Vec r, Vec update, bench_cycle::Counts *counts = NULL)
 {
   PetscFunctionBegin;
   if (cl->galerkin) {
@@ -1182,8 +1433,11 @@ static PetscErrorCode ClApplyCoarse(CenterlinePC *cl, Vec r, Vec update)
     PetscCall(VecAssemblyBegin(cl->ycl));
     PetscCall(VecAssemblyEnd(cl->ycl));
   }
+  if (counts) ++counts->restriction;
   PetscCall(KSPSolve(cl->ksp, cl->ycl, cl->zcl));
+  if (counts) ++counts->coarseSolve;
   PetscCall(MatMult(cl->E, cl->zcl, update));
+  if (counts) ++counts->prolongation;
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -1294,6 +1548,199 @@ PetscErrorCode CenterlinePCAttachKSP(CenterlinePC *cl, KSP ksp)
   PetscCall(KSPSetPC(ksp, shell));
   PetscCall(PCDestroy(&shell));
   PetscCall(PetscPrintf(cl->comm, "centerline: local PC and centerline correction attached\n"));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+struct BenchmarkCyclePC_t {
+  PC inner;
+  CenterlinePC *coarse; // borrowed; existing application owns its lifetime
+  Vec residual, work;
+  bench_cycle::Kind kind;
+  bench_cycle::Counts count, begin;
+  PetscInt setupRequests, eagerBlockRequests, coarseSetupRequests;
+};
+
+PetscErrorCode BenchmarkCycleGetFinePatternLocal(BenchmarkCyclePC *ctx, CenterlinePC *coarse, PC *local)
+{
+  PetscBool isASM;
+
+  PetscFunctionBegin;
+  *local = nullptr;
+  if (!ctx || !ctx->inner || ctx->coarse != coarse) PetscFunctionReturn(PETSC_SUCCESS);
+  if (coarse && (coarse->inner != ctx->inner || (coarse->post && coarse->post != ctx->inner))) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(PetscObjectTypeCompare((PetscObject)ctx->inner, PCASM, &isASM));
+  if (isASM) *local = ctx->inner;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode BenchmarkCycleSetUp(PC pc)
+{
+  BenchmarkCyclePC *ctx;
+  Mat A, P;
+  PetscFunctionBegin;
+  PetscCall(PCShellGetContext(pc,(void **)&ctx));
+  PetscCall(PCGetOperators(pc,&A,&P));
+  ++ctx->setupRequests;
+  PetscCall(PCSetOperators(ctx->inner,A,P));
+  PetscCall(PCSetUp(ctx->inner));
+  {
+    PCASMType type;
+    KSP *sub;
+    PetscInt n,minLevel=PETSC_MAX_INT,maxLevel=-1,globalMin,globalMax,total;
+    PetscCall(PCASMGetType(ctx->inner,&type));
+    PetscCheck(type==PC_ASM_RESTRICT,PetscObjectComm((PetscObject)pc),PETSC_ERR_SUP,"Explicit-cycle pilot requires restricted ASM");
+    PetscCall(PCASMGetSubKSP(ctx->inner,&n,NULL,&sub));
+    for (PetscInt i=0;i<n;++i) {
+      PC factor; PetscBool preonly,ilu; PetscInt level;
+      PetscCall(PetscObjectTypeCompare((PetscObject)sub[i],KSPPREONLY,&preonly));
+      PetscCall(KSPGetPC(sub[i],&factor));
+      PetscCall(PetscObjectTypeCompare((PetscObject)factor,PCILU,&ilu));
+      PetscCheck(preonly && ilu,PetscObjectComm((PetscObject)pc),PETSC_ERR_SUP,"Explicit-cycle pilot requires fixed PREONLY/ILU subdomain actions");
+      PetscCall(PCFactorGetLevels(factor,&level));
+      minLevel=PetscMin(minLevel,level); maxLevel=PetscMax(maxLevel,level);
+    }
+    PetscCallMPI(MPIU_Allreduce(&minLevel,&globalMin,1,MPIU_INT,MPI_MIN,PetscObjectComm((PetscObject)pc)));
+    PetscCallMPI(MPIU_Allreduce(&maxLevel,&globalMax,1,MPIU_INT,MPI_MAX,PetscObjectComm((PetscObject)pc)));
+    PetscCallMPI(MPIU_Allreduce(&n,&total,1,MPIU_INT,MPI_SUM,PetscObjectComm((PetscObject)pc)));
+    PetscCheck(globalMin>=0 && globalMin==globalMax,PetscObjectComm((PetscObject)pc),PETSC_ERR_SUP,"Explicit-cycle pilot requires uniform nonnegative local ILU fill");
+    PetscCall(PetscPrintf(PetscObjectComm((PetscObject)pc),"BENCH cycle_local subdomains=%" PetscInt_FMT " ilu=%" PetscInt_FMT " ksp=preonly pc=ilu asm=restrict post_object=reuse\n",total,globalMin));
+  }
+  ++ctx->eagerBlockRequests;
+  PetscCall(PCSetUpOnBlocks(ctx->inner));
+  if (ctx->coarse && (ctx->coarse->galerkin || !ctx->coarse->ksp)) {
+    ++ctx->coarseSetupRequests;
+    if (ctx->coarse->galerkin) PetscCall(MatGalerkin(ctx->coarse->E,P,ctx->coarse->E,ctx->coarse->A ? MAT_REUSE_MATRIX : MAT_INITIAL_MATRIX,PETSC_DETERMINE,&ctx->coarse->A));
+    PetscCall(ClSetCoarseSolver(ctx->coarse));
+  }
+  if (ctx->coarse) {
+    PC factor; PetscBool preonly,lu;
+    PetscCall(PetscObjectTypeCompare((PetscObject)ctx->coarse->ksp,KSPPREONLY,&preonly));
+    PetscCall(KSPGetPC(ctx->coarse->ksp,&factor));
+    PetscCall(PetscObjectTypeCompare((PetscObject)factor,PCLU,&lu));
+    PetscCheck(preonly && lu,PetscObjectComm((PetscObject)pc),PETSC_ERR_SUP,"Explicit-cycle pilot requires fixed PREONLY/LU coarse action");
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode BenchmarkCycleApply(PC pc, Vec rhs, Vec update)
+{
+  BenchmarkCyclePC *ctx;
+  Mat J;
+  PetscFunctionBegin;
+  PetscCall(PCShellGetContext(pc,(void **)&ctx));
+  PetscCall(PCGetOperators(pc,&J,NULL));
+  if (bench_cycle::ResidualNeeded(ctx->kind) && !ctx->residual) PetscCall(VecDuplicate(rhs,&ctx->residual));
+  if (ctx->kind != bench_cycle::Kind::Ras && !ctx->work) PetscCall(VecDuplicate(rhs,&ctx->work));
+  struct Operations {
+    BenchmarkCyclePC *ctx; Mat J;
+    PetscErrorCode Pre(Vec x,Vec y) { return PCApply(ctx->inner,x,y); }
+    PetscErrorCode Post(Vec x,Vec y) { return PCApply(ctx->inner,x,y); }
+    PetscErrorCode FineImage(Vec x,Vec y) { return MatMult(J,x,y); }
+    PetscErrorCode FormResidual(Vec rhs,Vec image) { return VecAYPX(image,-1.0,rhs); }
+    PetscErrorCode AddInto(Vec target,Vec increment) { return VecAXPY(target,1.0,increment); }
+    PetscErrorCode Coarse(Vec x,Vec y) {
+      PetscFunctionBegin;
+      PetscCheck(ctx->coarse,PetscObjectComm((PetscObject)ctx->inner),PETSC_ERR_PLIB,"Local-only cycle called a coarse operator");
+      PetscCall(ClApplyCoarse(ctx->coarse,x,y,&ctx->count));
+      PetscCall(VecScale(y,ctx->coarse->weight));
+      PetscFunctionReturn(PETSC_SUCCESS);
+    }
+  } operations{ctx,J};
+  PetscCall(bench_cycle::Apply(ctx->kind,operations,rhs,update,ctx->residual,ctx->work,ctx->count));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode BenchmarkCycleDestroy(PC pc)
+{
+  BenchmarkCyclePC *ctx;
+  PetscFunctionBegin;
+  PetscCall(PCShellGetContext(pc,(void **)&ctx));
+  PetscCall(VecDestroy(&ctx->residual));
+  PetscCall(VecDestroy(&ctx->work));
+  PetscCall(PCDestroy(&ctx->inner));
+  PetscCall(PetscFree(ctx));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode BenchmarkCycleAttach(KSP ksp, CenterlinePC *coarse, PetscInt kind, BenchmarkCyclePC **out)
+{
+  BenchmarkCyclePC *ctx;
+  PC inner,shell;
+  DM dm;
+  PetscBool asmType,setPost;
+  MPI_Comm comm=PetscObjectComm((PetscObject)ksp);
+  PetscFunctionBegin;
+  PetscCheck(kind>=0 && kind<=4,comm,PETSC_ERR_ARG_OUTOFRANGE,"Invalid explicit benchmark cycle");
+  const auto cycle=static_cast<bench_cycle::Kind>(kind);
+  PetscCheck(bench_cycle::LocalOnly(cycle) ? !coarse : coarse && coarse->E,comm,PETSC_ERR_ARG_INCOMP,"Cycle and coarse construction disagree");
+  PetscCall(PetscOptionsHasName(NULL,NULL,"-bench_post_ilu_levels",&setPost));
+  PetscCheck(!setPost,comm,PETSC_ERR_SUP,"Explicit-cycle pilot requires one shared local factor, no independent post parameters");
+  if (coarse) PetscCheck(!coarse->inner && !coarse->post && !coarse->residual && !coarse->diagnostic && coarse->weight>0.0,comm,PETSC_ERR_SUP,"Explicit-cycle pilot requires fixed positive coarse weight and no residual/diagnostic correction");
+  PetscCall(KSPGetPC(ksp,&inner));
+  PetscCall(PetscObjectTypeCompare((PetscObject)inner,PCASM,&asmType));
+  PetscCheck(asmType,comm,PETSC_ERR_SUP,"Explicit-cycle pilot supports the fixed ASM local solver only");
+  PetscCall(KSPGetDM(ksp,&dm));
+  if (dm) PetscCall(PCSetDM(inner,dm));
+  PetscCall(PetscNew(&ctx));
+  ctx->kind=cycle; ctx->coarse=coarse;
+  PetscCall(PetscObjectReference((PetscObject)inner)); ctx->inner=inner;
+  if (coarse) { PetscCall(PetscObjectReference((PetscObject)inner)); coarse->inner=inner; }
+  PetscCall(PCCreate(comm,&shell));
+  PetscCall(PCSetType(shell,PCSHELL));
+  PetscCall(PCShellSetContext(shell,ctx));
+  PetscCall(PCShellSetSetUp(shell,BenchmarkCycleSetUp));
+  PetscCall(PCShellSetApply(shell,BenchmarkCycleApply));
+  PetscCall(PCShellSetDestroy(shell,BenchmarkCycleDestroy));
+  PetscCall(PCShellSetName(shell,"ns-exo-explicit-cycle-v1"));
+  PetscCall(KSPSetPC(ksp,shell));
+  PetscCall(PCDestroy(&shell));
+  *out=ctx;
+  PetscCall(PetscPrintf(comm,"BENCH cycle_config cycle=%s local_factor_policy=reuse coarse_present=%d eager_blocks=1 setup_requests_are_factor_counts=0\n",bench_cycle::Name(cycle),(int)(coarse!=NULL)));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode BenchmarkCycleBegin(BenchmarkCyclePC *ctx)
+{
+  PetscFunctionBegin;
+  ctx->begin=ctx->count;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode BenchmarkCyclePrint(BenchmarkCyclePC *ctx,const char *scope,PetscInt solve,bench_cycle::Counts counts)
+{
+  MPI_Comm comm=PetscObjectComm((PetscObject)ctx->inner);
+  PetscMPIInt rank,size,localBad,globalBad;
+  unsigned long long local[9] = {counts.started,counts.completed,counts.pre,counts.post,counts.coarse,counts.residualMatMult,counts.restriction,counts.coarseSolve,counts.prolongation};
+  unsigned long long low[9],high[9],sum[9];
+  const char *names[9]={"started","apply","local_pre","local_post","coarse","fine_residual_matmult","restriction","coarse_solve","prolongation"};
+  PetscFunctionBegin;
+  PetscCallMPI(MPI_Comm_rank(comm,&rank)); PetscCallMPI(MPI_Comm_size(comm,&size));
+  localBad=bench_cycle::Valid(ctx->kind,counts) ? 0 : 1;
+  PetscCallMPI(MPI_Allreduce(&localBad,&globalBad,1,MPI_INT,MPI_MAX,comm));
+  PetscCallMPI(MPI_Allreduce(local,low,9,MPI_UNSIGNED_LONG_LONG,MPI_MIN,comm));
+  PetscCallMPI(MPI_Allreduce(local,high,9,MPI_UNSIGNED_LONG_LONG,MPI_MAX,comm));
+  PetscCallMPI(MPI_Allreduce(local,sum,9,MPI_UNSIGNED_LONG_LONG,MPI_SUM,comm));
+  PetscCall(PetscSynchronizedPrintf(comm,"BENCH cycle_rank scope=%s solve=%" PetscInt_FMT " rank=%d ranks=%d cycle=%s started=%llu apply=%llu local_pre=%llu local_post=%llu coarse=%llu fine_residual_matmult=%llu restriction=%llu coarse_solve=%llu prolongation=%llu passed=%d\n",scope,solve,(int)rank,(int)size,bench_cycle::Name(ctx->kind),local[0],local[1],local[2],local[3],local[4],local[5],local[6],local[7],local[8],(int)!localBad));
+  PetscCall(PetscSynchronizedFlush(comm,PETSC_STDOUT));
+  PetscCall(PetscPrintf(comm,"BENCH cycle scope=%s solve=%" PetscInt_FMT " cycle=%s ranks=%d passed=%d local_factor_policy=reuse local_setup_requests=%" PetscInt_FMT " eager_block_requests=%" PetscInt_FMT " coarse_setup_requests_in_shell=%" PetscInt_FMT,scope,solve,bench_cycle::Name(ctx->kind),(int)size,(int)!globalBad,ctx->setupRequests,ctx->eagerBlockRequests,ctx->coarseSetupRequests));
+  for (PetscInt i=0;i<9;++i) PetscCall(PetscPrintf(comm," %s_min=%llu %s_max=%llu %s_sum=%llu",names[i],low[i],names[i],high[i],names[i],sum[i]));
+  PetscCall(PetscPrintf(comm,"\n"));
+  PetscCheck(!globalBad,comm,PETSC_ERR_PLIB,"Actual explicit-cycle action counts violate the fixed work contract");
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode BenchmarkCycleReport(BenchmarkCyclePC *ctx,PetscInt solve)
+{
+  PetscFunctionBegin;
+  PetscCall(BenchmarkCyclePrint(ctx,"solve",solve,bench_cycle::Difference(ctx->count,ctx->begin)));
+  PetscCall(BenchmarkCyclePrint(ctx,"lifetime",solve,ctx->count));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+PetscErrorCode BenchmarkCycleReportASM(BenchmarkCyclePC *ctx)
+{
+  PetscFunctionBegin;
+  PetscCall(BenchmarkReportASM(ctx->inner));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 

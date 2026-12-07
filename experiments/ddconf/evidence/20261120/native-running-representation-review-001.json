@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_actual_running_native_representation_review",
+  "passed": true,
+  "scope": "Read-only interpretation of captured actual job metadata plus explicit counterexamples. Does not rerun/repair/adopt SDK003/005, publish a native observation, run worker/MPI/PDE or establish performance.",
+  "original_job_id": "2186342",
+  "original_attempt_passed": false,
+  "new_queries": 0,
+  "PDE_executed": false,
+  "actual_closed_fixture_identity": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\verify\\fixtures\\native-running-2186342\\identity.json",
+    "bytes": 1720,
+    "sha256": "b74061f2161cad05ab38924b3d7fa1a7a05a222db77a3e6da47f45cfb19f0dfc"
+  },
+  "actual_and_counterexample_checks": 22,
+  "existing_hardware_checks": 68,
+  "actual_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\native-running-root-replay-001.json",
+    "bytes": 2705,
+    "sha256": "64cfb96079d981bb211c23415ee731bf3bfa2f6d4e6fe557094b71b6e9834765"
+  },
+  "hardware_result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\native-running-hardware-root-verify-001\\result.json",
+    "bytes": 6513,
+    "sha256": "868a80e850a29b13b8102979070946bd1ffc2be24cbceda187fc3db07e0b35cd"
+  },
+  "new_policy_source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\runtime_probe_policy.py",
+    "bytes": 19402,
+    "sha256": "53aa00e668b4c19a2336c72bc6bd33e63642246060c7ad8cc12895c62ed14ea4"
+  },
+  "present_contradictions_always_rejected": true,
+  "missing_representation_requires_all_independent_core1_facts": true,
+  "typed_alternative_source": "running_native_affinity_request_and_actual_allocation",
+  "original_SDK003_and_failure_unchanged": true,
+  "new_SDK_and_actual_small_gate_required": true
+}

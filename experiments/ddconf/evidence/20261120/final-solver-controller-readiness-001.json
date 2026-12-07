@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_final_solver_controller_readiness",
+  "passed": true,
+  "scope": "code and bounded protocol/refusal tests only; not actual preparation, capacity, solver or performance qualification",
+  "controller": {
+    "path": "experiments/ddconf/final_solver_gate.py",
+    "bytes": 47953,
+    "sha256": "4f79d640e1fbfa02478b6c2935e6385be619386e32c1a88249b09867b98881ea"
+  },
+  "tracked_capacity_helper": {
+    "path": "experiments/ddconf/mesh_capacity_gate.py",
+    "bytes": 68929,
+    "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+  },
+  "controller_checks": [
+    {
+      "name": "tracked capacity helper is exact repaired source, not a vendored copy",
+      "passed": true
+    },
+    {
+      "name": "old failed capacity source is not registered",
+      "passed": true
+    },
+    {
+      "name": "template has no executable budgets",
+      "passed": true
+    },
+    {
+      "name": "draft-command-128-ras-linear-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-128-ras-transient-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-128-hand-linear-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-128-hand-transient-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-128-centerline-linear-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-128-centerline-transient-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-256-ras-linear-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-256-ras-transient-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-256-hand-linear-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-256-hand-transient-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-256-centerline-linear-never-executed",
+      "passed": true
+    },
+    {
+      "name": "draft-command-256-centerline-transient-never-executed",
+      "passed": true
+    },
+    {
+      "name": "unknown request key",
+      "passed": true
+    },
+    {
+      "name": "different numerical source",
+      "passed": true
+    },
+    {
+      "name": "P256 single-node layout",
+      "passed": true
+    },
+    {
+      "name": "boolean rank",
+      "passed": true
+    },
+    {
+      "name": "boolean ppn",
+      "passed": true
+    },
+    {
+      "name": "zero memory",
+      "passed": true
+    },
+    {
+      "name": "unknown resource override",
+      "passed": true
+    },
+    {
+      "name": "unbounded native deadline",
+      "passed": true
+    },
+    {
+      "name": "outer truncates unchanged inner budgets",
+      "passed": true
+    },
+    {
+      "name": "changed hardware wait/launch contract",
+      "passed": true
+    },
+    {
+      "name": "unreviewed resource rationale",
+      "passed": true
+    },
+    {
+      "name": "relaxed KSP option",
+      "passed": true
+    },
+    {
+      "name": "large J export option",
+      "passed": true
+    },
+    {
+      "name": "nondeclared profile",
+      "passed": true
+    },
+    {
+      "name": "weight zero",
+      "passed": true
+    },
+    {
+      "name": "changed cycle",
+      "passed": true
+    },
+    {
+      "name": "RAS mesh capacity masquerades as solver",
+      "passed": true
+    },
+    {
+      "name": "unrelated method in run identity",
+      "passed": true
+    },
+    {
+      "name": "linear cannot inherit transient prerequisite",
+      "passed": true
+    },
+    {
+      "name": "unknown prerequisite key",
+      "passed": true
+    },
+    {
+      "name": "missing final prerequisite preserved refusal before every process",
+      "passed": true
+    },
+    {
+      "name": "early128 final prerequisite preserved refusal before every process",
+      "passed": true
+    },
+    {
+      "name": "generation final prerequisite preserved refusal before every process",
+      "passed": true
+    },
+    {
+      "name": "same bytes early capacity is metadata compatible without claiming actual capacity",
+      "passed": true
+    },
+    {
+      "name": "failed capacity row cannot unlock solver",
+      "passed": true
+    },
+    {
+      "name": "construction cannot claim linear success",
+      "passed": true
+    },
+    {
+      "name": "other P capacity does not unlock solver",
+      "passed": true
+    },
+    {
+      "name": "changed cache identity does not unlock solver",
+      "passed": true
+    },
+    {
+      "name": "capacity HWM lower bound cannot be ignored",
+      "passed": true
+    },
+    {
+      "name": "composed small final metadata validates without controller payload scan or solver",
+      "passed": true
+    },
+    {
+      "name": "other campaign",
+      "passed": true
+    },
+    {
+      "name": "wrong final manifest pin",
+      "passed": true
+    },
+    {
+      "name": "cannot hide eleven missing or failed planned rows",
+      "passed": true
+    },
+    {
+      "name": "missing preparation leaves final failed and performance false",
+      "passed": true
+    },
+    {
+      "name": "linear-prerequisite-failed launches no main",
+      "passed": true
+    },
+    {
+      "name": "probe-command-failed launches no main",
+      "passed": true
+    },
+    {
+      "name": "raw-probe-rejected launches no main",
+      "passed": true
+    },
+    {
+      "name": "raw runtime candidate rejection retains false gate and no canonical publication",
+      "passed": true
+    },
+    {
+      "name": "numerical candidate rejection retains false gate and no canonical publication",
+      "passed": true
+    }
+  ],
+  "test_runs": [
+    {
+      "platform": "Windows Python3.13",
+      "passed": true,
+      "checks": 54,
+      "receipt": {
+        "path": "build/final-solver-controller-protocol-final-001.json",
+        "bytes": 5949,
+        "sha256": "8c610c47a7efb59097c1456c37e2db8e5fe56ec30b01b912b81be1b8fdf2f5b5"
+      }
+    },
+    {
+      "platform": "WSL Python3.12",
+      "passed": true,
+      "checks": 54,
+      "receipt": {
+        "path": "build/final-solver-controller-wsl-final-001.json",
+        "bytes": 5935,
+        "sha256": "b252db01b17ab6f19768c7a083348da72a7d78c84d458e29d5aebebb0e36c777"
+      }
+    },
+    {
+      "platform": "Python3.9 grammar only",
+      "passed": true
+    },
+    {
+      "suite": "existing final-plan synthetic controls",
+      "passed": true,
+      "checks": 30,
+      "receipt": {
+        "path": "build/final-solver-existing-plan-regression-001.json",
+        "bytes": 3939,
+        "sha256": "05bfa8ffd8662d9040b8cba08e1d513e529ab2fd25ce6fab44b730df8f18afc9"
+      }
+    },
+    {
+      "suite": "existing SDK004 audit controls",
+      "passed": true,
+      "checks": 22,
+      "receipt": {
+        "path": "build/final-solver-existing-sdk004-regression-001.json",
+        "bytes": 4163,
+        "sha256": "a8cf9c3ebb073b7329e309f0b446c46de159f829162058b3fae28f67bb4ad55b"
+      }
+    }
+  ],
+  "new_scheduler_queries": 0,
+  "new_scheduler_submissions": 0,
+  "new_MPI_launches": 0,
+  "large_payload_scans": 0,
+  "actual_preparation_passed": false,
+  "actual_capacity_passed": false,
+  "actual_solver_passed": false,
+  "performance_qualified": false,
+  "real_missing_prerequisites": [
+    "final actual [128,256] common certificate",
+    "mapped final manifest/provenance",
+    "same-P finalized main capacity",
+    "reviewed finite solver resource budgets"
+  ],
+  "limitations": [
+    "Synthetic positive metadata explicitly substitutes fixture pins and is not production qualification.",
+    "The live pending declaration remains refused; ROOT must explicitly make a final active declaration only after actual proofs exist.",
+    "No SDK, APP, FEM, profile, tolerance or historical failure was modified.",
+    "Controller source must be frozen and end-to-end tested before actual solver adoption; current tests do not prove two-launch physical CPU coverage."
+  ],
+  "source_files": [
+    {
+      "path": "verify/check-final-solver-gate.py",
+      "bytes": 19656,
+      "sha256": "8a78d6f1e68a6b9e0b08ab87bc4b71b4727eac0ed0adc6a5ebf127a6240da481"
+    },
+    {
+      "path": "verify/check-large-final-audit-plan.py",
+      "bytes": 19871,
+      "sha256": "601fca47513ea1ed23b459782cb35784d5c9b812229f0a929474ff148a4714d9"
+    },
+    {
+      "path": "doc/ddconf-final-solver-controller.md",
+      "bytes": 7701,
+      "sha256": "e4a53ad4ea4966f633d0efea607e261462c332550cf33fbe24a5ff49a2d8c2e0"
+    }
+  ]
+}

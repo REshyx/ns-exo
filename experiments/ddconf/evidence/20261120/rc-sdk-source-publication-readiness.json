@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_sdk_source_publication_readiness",
+  "scope": "Synthetic source-only publisher and closure tests; no actual SDK publication or application preparation",
+  "passed": true,
+  "registration_state": "None; all real new-cohort package calls refuse before output",
+  "source_files": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\rc_sdk_source.py",
+      "bytes": 18626,
+      "sha256": "8077dad0ab975a9c1e165a558044f86932ae59b4c33cb8489d54774b30fcf453"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\verify\\check-rc-sdk-source.py",
+      "bytes": 13414,
+      "sha256": "047720558efb7c51bc901531b476915289d27fb09fe944b1b2a1013b19720580"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-rc-sdk-publication.md",
+      "bytes": 5631,
+      "sha256": "24885e5a72fc9552d1bfb7cdef7960a2a3eb6f09635ff8255f28d69ea213e909"
+    }
+  ],
+  "tests": [
+    {
+      "name": "rc-sdk-source-win-003",
+      "checks": 39,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-win-003\\result.json",
+        "bytes": 3246,
+        "sha256": "5c591aa0eb4fa164f51b2e2370f46edcd62ba793cbf4e77ad5eeb6a08a8cb9e5"
+      },
+      "passed": true
+    },
+    {
+      "name": "rc-sdk-source-wsl-003",
+      "checks": 41,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-wsl-003\\result.json",
+        "bytes": 3370,
+        "sha256": "9720270dfa60621bcfdf1f2abb9de47cbe87bdf0401dbadca0c5d51ee6b09929"
+      },
+      "passed": true
+    },
+    {
+      "name": "rc-sdk-source-legacy-policy-regression-001",
+      "checks": 77,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-sdk-source-legacy-policy-regression-001",
+        "bytes": 9246,
+        "sha256": "ba45988a088f652bd25014c5737376a47740c1cc6b55729d5f9d5490c6825b5d"
+      },
+      "passed": true
+    }
+  ],
+  "actual_SDK_publications": 0,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "new_actual_preparations": 0,
+  "large_geometry_reads": 0,
+  "qualification_registry_modified": false,
+  "capacity_success": null,
+  "large_pde_success": null,
+  "performance_qualified": false,
+  "limits": [
+    "Actual four-gate ROOT bundle and source-owned registration remain required before any real package.",
+    "Windows could not create a symlink; Linux executed the two actual broken-link/changed-link checks.",
+    "No installed ARM SDK test or publication is claimed. Existing immutable SDKs and all failures remain unchanged."
+  ]
+}

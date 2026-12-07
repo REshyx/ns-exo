@@ -1,0 +1,555 @@
+{
+  "kind": "ns_exo_closed_patient_transient_physical_and_step_readback",
+  "cohort": "rc-v4",
+  "jobs": [
+    "2192669",
+    "2192781",
+    "2192798"
+  ],
+  "scope": "Independent derived readback of accepted PDE trajectories. Inlet is the prescribed P1 trace; outlet evidence is printed to six significant figures.",
+  "sources": {
+    "physical_outlet_trajectories": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\evidence\\20261120\\rc-v4-poststep-56-outlets-including-2192798.json",
+      "bytes": 145836,
+      "sha256": "2acd8e97cbb146679e086ae59fa9f6d360cbc6beaa5c7297d04cdc0c5576ce9d"
+    },
+    "mass_balance_tool": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\numerics\\patient_mass_balance.py",
+      "bytes": 41916,
+      "sha256": "d05290aba08fc9481304b898531be1986824e6af4658472321922df0c683fab5"
+    },
+    "closed_BDF2_tool": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\numerics\\closed_bdf2_work_by_step.py",
+      "bytes": 29498,
+      "sha256": "43198220bc272073d9828a6c34471f98e07a91b971a6ed4890ce4e696ac33981"
+    },
+    "mass_report": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192798\\mass.json",
+      "bytes": 185765,
+      "sha256": "10074bb8309a3baa3435eb4dd3d79a87babe1c26f0aaf12e8dceddc3246d5970"
+    },
+    "per_inlet_point": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192798\\points.jsonl.gz",
+      "bytes": 261967,
+      "sha256": "6bbf6f2a56d5ae735a805895a41933c7fafa80bcae6d5afcb485fa769d6aea32"
+    },
+    "configuration": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192798\\mass-config.json",
+      "bytes": 5038,
+      "sha256": "c63d76d01c4b93042af8b059bb542c2c24597ab6c4333e3f0faef366c0480629"
+    },
+    "BDF2_report": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192798\\bdf\\report.json",
+      "bytes": 273323,
+      "sha256": "94a894ae504e58c37d93b9cfa359582e6ae6a38b30d3dcbe6033e2ac1c6f25b7"
+    },
+    "BDF2_configuration": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192798\\bdf-config.json",
+      "bytes": 2274,
+      "sha256": "9616cbb1599ce31cd72fe5209a55eeac1631c9d99aa61e9ee50065a73d8a5478"
+    },
+    "separate_70_digit_quadrature_and_printed_Q": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-trajectory-derived-rc-v4-2192798\\decimal.json",
+      "bytes": 5382,
+      "sha256": "e1cbfe3f0b75e1c05e98f8aa2d168a221d863651f0950cca97fff6d91b546fb8"
+    }
+  },
+  "inlet_job": "2193320",
+  "inlet_points": 1634,
+  "runs": [
+    {
+      "job": "2192669",
+      "method": "centerline",
+      "ranks": 128,
+      "TSSolve_seconds": 4283.090000563,
+      "steps": [
+        {
+          "step": 1,
+          "time": 0.001,
+          "prescribed_inflow": [
+            2.493445920363403,
+            2.4934459203634036
+          ],
+          "outflow": 2.493453122,
+          "outflow_print_interval": [
+            2.4934476264999996,
+            2.4934586175000004
+          ],
+          "signed_relative_balance": [
+            6.842484862666831e-07,
+            5.092204524229654e-06
+          ],
+          "includes_zero": false,
+          "newton": 6,
+          "krylov": 195,
+          "step_monitor_seconds": 2117.856
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "prescribed_inflow": [
+            2.9977503470819293,
+            2.99775034708193
+          ],
+          "outflow": 2.997750376,
+          "outflow_print_interval": [
+            2.9977430354999997,
+            2.9977577165000002
+          ],
+          "signed_relative_balance": [
+            -2.439022961527786e-06,
+            2.4583161428745477e-06
+          ],
+          "includes_zero": true,
+          "newton": 5,
+          "krylov": 112,
+          "step_monitor_seconds": 1311.69
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "prescribed_inflow": [
+            3.502054773800455,
+            3.5020547738004555
+          ],
+          "outflow": 3.502054894,
+          "outflow_print_interval": [
+            3.5020456185,
+            3.5020641695
+          ],
+          "signed_relative_balance": [
+            -2.6142653518375215e-06,
+            2.682910505828554e-06
+          ],
+          "includes_zero": true,
+          "newton": 3,
+          "krylov": 77,
+          "step_monitor_seconds": 853.532
+        }
+      ],
+      "originals": {
+        "receipt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p128-centerline001-2192669-closed-001\\terminal-result.json",
+          "bytes": 63829,
+          "sha256": "e1367415308e2ef10a0ab7b4fc4791d3272bd133eeeb586caca0fb003ab832d4"
+        },
+        "indices": [
+          {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p128-centerline001-2192669-closed-001\\originals\\proof-resolution-index-windows.json",
+            "bytes": 498663,
+            "sha256": "513d3916c0d356ba92fb2ab7b072fc40e9472b93e3414b207f5db256dc850a48"
+          }
+        ],
+        "native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/native-20261120T140519680743Z.stdout",
+          "bytes": 4314,
+          "sha256": "1fc00528a002c742972ab05c6bdfcadf4d59bcfadfb4acfc9194bccb0311cb73"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-centerline-001/independent-observation-2192669/formal-final.json",
+          "bytes": 38034,
+          "sha256": "6e41486ffe3eed0adecd805389a6722afc308ddcb1cd00da062d3ce1f83a8cf2"
+        },
+        "native_job": "2192669"
+      },
+      "solver_log": {
+        "bytes": 94377,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001/solve.log",
+        "sha256": "44156ad88df0ac2342cda7a5f0c24edb9cde47a4305536f6318bd768a421a0cc"
+      },
+      "topology_caches": {
+        "inlet_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        },
+        "solver_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        }
+      }
+    },
+    {
+      "job": "2192781",
+      "method": "hand",
+      "ranks": 128,
+      "TSSolve_seconds": 2676.269763952,
+      "steps": [
+        {
+          "step": 1,
+          "time": 0.001,
+          "prescribed_inflow": [
+            2.493445920363403,
+            2.4934459203634036
+          ],
+          "outflow": 2.493444572,
+          "outflow_print_interval": [
+            2.4934390764999996,
+            2.4934500675000004
+          ],
+          "signed_relative_balance": [
+            -2.744741061962177e-06,
+            1.663214976000794e-06
+          ],
+          "includes_zero": true,
+          "newton": 6,
+          "krylov": 64,
+          "step_monitor_seconds": 1282.209
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "prescribed_inflow": [
+            2.9977503470819293,
+            2.99775034708193
+          ],
+          "outflow": 2.997749856,
+          "outflow_print_interval": [
+            2.9977425154999997,
+            2.9977571965000003
+          ],
+          "signed_relative_balance": [
+            -2.6124863723505646e-06,
+            2.284852732051769e-06
+          ],
+          "includes_zero": true,
+          "newton": 5,
+          "krylov": 42,
+          "step_monitor_seconds": 860.704
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "prescribed_inflow": [
+            3.502054773800455,
+            3.5020547738004555
+          ],
+          "outflow": 3.502053775,
+          "outflow_print_interval": [
+            3.5020444994999997,
+            3.5020630505000003
+          ],
+          "signed_relative_balance": [
+            -2.9337920503836017e-06,
+            2.363383807282474e-06
+          ],
+          "includes_zero": true,
+          "newton": 3,
+          "krylov": 29,
+          "step_monitor_seconds": 533.348
+        }
+      ],
+      "originals": {
+        "receipt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p128-hand001-2192781-closed-001\\terminal-result.json",
+          "bytes": 66559,
+          "sha256": "b4eafe474c203b3e8aaaa1d6be70280efd2e4999a3de85ef2b3976e1b7be64d3"
+        },
+        "indices": [
+          {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p128-hand001-2192781-closed-001\\originals\\proof-resolution-index-windows.json",
+            "bytes": 503558,
+            "sha256": "7614226b1ae9149ad9c266f4901136b33ea658a39994061a5f0dccf68beea003"
+          }
+        ],
+        "native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-hand-001/independent-observation-2192781/native-20261120T143612743800Z.stdout",
+          "bytes": 4290,
+          "sha256": "eceaa7bf50926ff2d2b4b4df23da7df702f9cb55be897fc281739a4720c8ff0a"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p128-hand-001/independent-observation-2192781/formal-final.json",
+          "bytes": 39327,
+          "sha256": "31acb62486ec008c0e8ca05245080e511558722f72408ff09a945d1160f18f48"
+        },
+        "native_job": "2192781"
+      },
+      "solver_log": {
+        "bytes": 127217,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-hand-001/solve.log",
+        "sha256": "dbc3b5727ec7138c59e0878934ef4e7b95bc2cbfe10e7f82cd7fd5a0b8a2f237"
+      },
+      "topology_caches": {
+        "inlet_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        },
+        "solver_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        }
+      }
+    },
+    {
+      "job": "2192798",
+      "method": "centerline",
+      "ranks": 256,
+      "TSSolve_seconds": 1618.245374682,
+      "steps": [
+        {
+          "step": 1,
+          "time": 0.001,
+          "prescribed_inflow": [
+            2.493445920363403,
+            2.4934459203634036
+          ],
+          "outflow": 2.493445701,
+          "outflow_print_interval": [
+            2.4934402055,
+            2.4934511965
+          ],
+          "signed_relative_balance": [
+            -2.2919540210323073e-06,
+            2.1160020169306633e-06
+          ],
+          "includes_zero": true,
+          "newton": 6,
+          "krylov": 197,
+          "step_monitor_seconds": 790.907
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "prescribed_inflow": [
+            2.9977503470819293,
+            2.99775034708193
+          ],
+          "outflow": 2.997750385,
+          "outflow_print_interval": [
+            2.9977430445,
+            2.9977577255
+          ],
+          "signed_relative_balance": [
+            -2.4360207101866225e-06,
+            2.4613183942157114e-06
+          ],
+          "includes_zero": true,
+          "newton": 5,
+          "krylov": 112,
+          "step_monitor_seconds": 502.58
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "prescribed_inflow": [
+            3.502054773800455,
+            3.5020547738004555
+          ],
+          "outflow": 3.502053883,
+          "outflow_print_interval": [
+            3.5020446075,
+            3.5020631585000004
+          ],
+          "signed_relative_balance": [
+            -2.902953012454221e-06,
+            2.3942228452118544e-06
+          ],
+          "includes_zero": true,
+          "newton": 3,
+          "krylov": 78,
+          "step_monitor_seconds": 324.756
+        }
+      ],
+      "originals": {
+        "receipt": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p256-centerline001-2192798-closed-001\\terminal-result.json",
+          "bytes": 63937,
+          "sha256": "4dfb5410a143053d52b19a1eaced82feb0caf23e185c1bfcfb617df18e1f810c"
+        },
+        "indices": [
+          {
+            "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-v4-transient-p256-centerline001-2192798-closed-001\\originals\\proof-resolution-index-windows.json",
+            "bytes": 762959,
+            "sha256": "51adc6eef4a72562c1f2bc8d855a95a1aa65ae038ff38b069c09449a41bcaf42"
+          }
+        ],
+        "native": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p256-centerline-001/independent-observation-2192798/native-20261120T145502055877Z.stdout",
+          "bytes": 4801,
+          "sha256": "5f1a86bfddad296ca349a1beef67c50761565e89770f0c9adf59c1e056e65fe0"
+        },
+        "final": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/transient-p256-centerline-001/independent-observation-2192798/formal-final.json",
+          "bytes": 38107,
+          "sha256": "f848274f70903606d2acaca612fab09040c57a5ddc353000fcd2547a72c4565c"
+        },
+        "native_job": "2192798"
+      },
+      "solver_log": {
+        "bytes": 123537,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-centerline-001/solve.log",
+        "sha256": "532455d553600aa7ac771068c683098f6afce7b69a61205f0e8a4cb8e244caac"
+      },
+      "topology_caches": {
+        "inlet_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        },
+        "solver_job": {
+          "path": "runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+          "bytes": 5650099066,
+          "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+        }
+      }
+    }
+  ],
+  "cross_layout_comparisons": [
+    {
+      "p128_job": "2192669",
+      "p256_job": "2192798",
+      "method": "centerline",
+      "same_build_profile_inputs_runtime_contract": true,
+      "TSSolve_time_ratio_p128_over_p256": 2.646749416110438,
+      "steps": [
+        {
+          "step": 1,
+          "observed_monitor_interval_ratio_p128_over_p256": 2.677756044642417,
+          "newton_p128": 6,
+          "newton_p256": 6,
+          "ksp_iterations_p128": [
+            48,
+            48,
+            26,
+            21,
+            25,
+            27
+          ],
+          "ksp_iterations_p256": [
+            48,
+            48,
+            26,
+            21,
+            26,
+            28
+          ],
+          "iteration_work_matches": false
+        },
+        {
+          "step": 2,
+          "observed_monitor_interval_ratio_p128_over_p256": 2.6099128496955712,
+          "newton_p128": 5,
+          "newton_p256": 5,
+          "ksp_iterations_p128": [
+            28,
+            26,
+            19,
+            19,
+            20
+          ],
+          "ksp_iterations_p256": [
+            28,
+            26,
+            19,
+            19,
+            20
+          ],
+          "iteration_work_matches": true
+        },
+        {
+          "step": 3,
+          "observed_monitor_interval_ratio_p128_over_p256": 2.628225498528126,
+          "newton_p128": 3,
+          "newton_p256": 3,
+          "ksp_iterations_p128": [
+            18,
+            29,
+            30
+          ],
+          "ksp_iterations_p256": [
+            19,
+            29,
+            30
+          ],
+          "iteration_work_matches": false
+        }
+      ],
+      "coarse_workload_p128": {
+        "cells": 3772,
+        "count_source": "actual graph and BENCH transfer prints",
+        "counts_kind": "graph_segments_and_1d_dofs",
+        "dofs": 7665,
+        "geometry": {
+          "definition": {
+            "actual_graph_counts": {
+              "dofs": 7665,
+              "inlets": 4,
+              "nodes": 3773,
+              "outlets": 56,
+              "segments": 3772,
+              "terminals": 60
+            },
+            "actual_modes": {
+              "gamma_printed": "0x1.0000000000000p+0",
+              "operator": "1D Stokes beta=0",
+              "pressure_support": "lumen",
+              "search": "bvh",
+              "velocity_basis": "nodal"
+            },
+            "effective_parameters": {
+              "-centerline_full_pressure": true
+            },
+            "graph": {
+              "bytes": 203482,
+              "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+            },
+            "kind": "graph_1d_coarse_space"
+          },
+          "identity": "39b8852dca8d32fa938d9a4e1f40de444e710e06cbf9c39fc7046c30ea0eb5ed",
+          "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation",
+          "status": "known_input_graph_basis"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 0,
+          "coarse_dofs": 0
+        }
+      },
+      "coarse_workload_p256": {
+        "cells": 3772,
+        "count_source": "actual graph and BENCH transfer prints",
+        "counts_kind": "graph_segments_and_1d_dofs",
+        "dofs": 7665,
+        "geometry": {
+          "definition": {
+            "actual_graph_counts": {
+              "dofs": 7665,
+              "inlets": 4,
+              "nodes": 3773,
+              "outlets": 56,
+              "segments": 3772,
+              "terminals": 60
+            },
+            "actual_modes": {
+              "gamma_printed": "0x1.0000000000000p+0",
+              "operator": "1D Stokes beta=0",
+              "pressure_support": "lumen",
+              "search": "bvh",
+              "velocity_basis": "nodal"
+            },
+            "effective_parameters": {
+              "-centerline_full_pressure": true
+            },
+            "graph": {
+              "bytes": 203482,
+              "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+            },
+            "kind": "graph_1d_coarse_space"
+          },
+          "identity": "39b8852dca8d32fa938d9a4e1f40de444e710e06cbf9c39fc7046c30ea0eb5ed",
+          "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation",
+          "status": "known_input_graph_basis"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 0,
+          "coarse_dofs": 0
+        }
+      },
+      "coarse_counts_match": true,
+      "scope": "Only same method/build/profile/physical inputs/runtime configuration may form ratios; different nonlinear/Krylov work is reported, not normalized away."
+    }
+  ],
+  "max_relative_abs_defect_upper_bound": 5.092204524229654e-06
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_p128_coarse_frozen_budget_revision",
+  "purpose": "Obtain a same-cohort frozen-linear P128 measurement for each coarse method after the first assembly exceeded its original wall budget.",
+  "baseline": {
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "parent_plan": {
+    "rows": 29,
+    "bytes": 59073,
+    "sha256": "778982261478190ad93b0d26fac5603d0a590a3589a9b84561049d0303241b22"
+  },
+  "common": {
+    "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+    "admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "p128_capacity_final_sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4",
+    "profile": "controlled",
+    "phase": "linear",
+    "composition": "multiplicative",
+    "coarse_weight": 1,
+    "extra_argv": [],
+    "tetrahedra": 37563960,
+    "free_dofs": 23151328
+  },
+  "resources": {
+    "nodes": 1,
+    "ranks": 128,
+    "ranks_per_node": 128,
+    "cores_per_rank": 1,
+    "memory_mib_per_rank": 3072,
+    "memory_mib_per_node": 393216,
+    "exclusive": true,
+    "UCX_TLS": "tcp,sm,self",
+    "profile_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "limits_seconds": {
+    "prepare": 1800,
+    "hardware_child": 120,
+    "hardware_postprocess": 60,
+    "hardware_wrapper": 360,
+    "solver_child": 14400,
+    "public_cli": 15600,
+    "postprocess": 120,
+    "native": 16800
+  },
+  "budget_basis": {
+    "first_solver_child_limit_seconds": 7200,
+    "p128_ras_first_completed_ijacobian_seconds": 4389.934,
+    "p128_ras_frozen_solve_seconds": 684.853440005,
+    "observed_complete_mesh_max_rank_HWM_bytes": 1310859264,
+    "interpretation": "The previous two coarse-method observations are right-censored at their first Jacobian. Double the child ceiling once in new attempts. The RAS timing and mesh HWM provide context without predicting completion or factor memory.",
+    "public_margin_seconds": 1200,
+    "native_margin_over_public_seconds": 1200
+  },
+  "order": [
+    {
+      "run_id": "linear-p128-hand-005",
+      "previous_run_id": "linear-p128-hand-004",
+      "previous_job": "2187523",
+      "ready_seconds": 929.286602052,
+      "previous_outcome": "Deadline during first IJacobian before KSP",
+      "evidence": "experiments/ddconf/evidence/20261120/hand128-linear-deadline-2187523.json",
+      "matching_p256_job": "2187828"
+    },
+    {
+      "run_id": "linear-p128-centerline-004",
+      "previous_run_id": "linear-p128-centerline-001",
+      "previous_job": "2187172",
+      "ready_seconds": 769.799515115,
+      "previous_outcome": "Deadline during first IJacobian before KSP",
+      "evidence": "experiments/ddconf/evidence/20261120/cl128-linear-deadline-2187172.json",
+      "matching_p256_job": "2188216"
+    }
+  ],
+  "acceptance": "Use the original numerical true residual, KSP reason, strict same-allocation CPU and library audit, and original one-shot native finalizer. Time only fully accepted metrics with the same definitions. Keep both original and new outcomes, every missing or failed row, and observed transfer diagnostics.",
+  "scaling": "A successful same-method P128/P256 pair gives a two-point first measurement. Target three separate accepted runs per layout and method for timing dispersion. Report each nonnested coarse transfer and local sweep count."
+}

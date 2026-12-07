@@ -1,0 +1,1335 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_mesh_cache_conversion_audit",
+  "passed": true,
+  "scope": "Conversion/producer stage only; no independent prewrite comparison, large-reader admission, main mesh, PDE or solver scaling result.",
+  "job_id": "2183395",
+  "app_source_commit": "551559f",
+  "stage_name": "conversion",
+  "stage_exit_code": 0,
+  "generation_exit_code": 0,
+  "native_outer_state_at_stage_end": "RUNNING",
+  "following_controller_stage_observed": "sort-prewrite",
+  "checks": {
+    "driver_passed": true,
+    "wrapper_generation_passed": true,
+    "controller_conversion_passed": true,
+    "all_exit_codes_zero": true,
+    "launch_binding_transport_passed": true,
+    "receipt_chain_fingerprints_match": true,
+    "original_source_unchanged": true,
+    "all_owned_tets_positive_actual_full_J": true,
+    "all_entity_cones_and_finite_coordinates_checked": true,
+    "written_counts_equal_preflight": true,
+    "actual_crypto_matches_build": true,
+    "actual_petsc_matches_build": true
+  },
+  "actual_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+    "bytes": 975748264
+  },
+  "actual_source_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+    "bytes": 975748264
+  },
+  "published_cache": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "bytes": 5650099066
+  },
+  "producer": {
+    "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+    "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+    "sha256_backend": "openssl-evp",
+    "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+    "actual_libcrypto": {
+      "exists": true,
+      "path": "/usr/lib64/libcrypto.so.1.1",
+      "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+      "bytes": 2832848,
+      "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+      "source": "dladdr",
+      "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+    },
+    "actual_libpetsc": {
+      "bytes": 33054712,
+      "exists": true,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "source": "ldd",
+      "wall_seconds": 0.05526659800671041
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+      "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c",
+      "bytes": 24259
+    }
+  },
+  "storage": {
+    "reader_backend": "indexed",
+    "dm_name": "ns_exo_topology",
+    "storage_version": "3.0.0",
+    "distribution_name": null,
+    "fully_interpolated": true,
+    "stream_builtin_key_reuse": true
+  },
+  "actual_launch": {
+    "actual_ranks": 1,
+    "hosts": [
+      "cn12078"
+    ],
+    "process_manager": "drun-pmix",
+    "rank": {
+      "rank": 0,
+      "host": "cn12078",
+      "pid": 3604636,
+      "cpus": [
+        0
+      ],
+      "transport_environment": {
+        "recorded_keys": [
+          "OMPI_MCA_btl",
+          "OMPI_MCA_coll",
+          "OMPI_MCA_coll_hcoll_enable",
+          "OMPI_MCA_coll_ucc_enable",
+          "OMPI_MCA_coll_ucg_enable",
+          "OMPI_MCA_pml",
+          "UCX_IB_ADDR_TYPE",
+          "UCX_IB_GID_INDEX",
+          "UCX_MAX_RNDV_RAILS",
+          "UCX_MEMTYPE_CACHE",
+          "UCX_NET_DEVICES",
+          "UCX_RNDV_THRESH",
+          "UCX_SELF_DEVICES",
+          "UCX_SHM_DEVICES",
+          "UCX_TLS",
+          "UCX_UNIFIED_MODE"
+        ],
+        "schema_version": 1,
+        "stage": "after_launcher_before_exec",
+        "values": {
+          "OMPI_MCA_btl": null,
+          "OMPI_MCA_coll": null,
+          "OMPI_MCA_coll_hcoll_enable": null,
+          "OMPI_MCA_coll_ucc_enable": null,
+          "OMPI_MCA_coll_ucg_enable": null,
+          "OMPI_MCA_pml": null,
+          "UCX_IB_ADDR_TYPE": null,
+          "UCX_IB_GID_INDEX": null,
+          "UCX_MAX_RNDV_RAILS": null,
+          "UCX_MEMTYPE_CACHE": null,
+          "UCX_NET_DEVICES": null,
+          "UCX_RNDV_THRESH": null,
+          "UCX_SELF_DEVICES": null,
+          "UCX_SHM_DEVICES": null,
+          "UCX_TLS": "tcp,sm,self",
+          "UCX_UNIFIED_MODE": null
+        }
+      }
+    },
+    "rank_cgroup": "13:perf_event:/\n12:freezer:/batch/container_2183395_rg0_00000000_e01/step_0\n11:cpu,cpuacct:/batch/container_2183395_rg0_00000000_e01\n10:pids:/system.slice/batch-agent.service\n9:files:/\n8:memory:/batch/container_2183395_rg0_00000000_e01\n7:rdma:/\n6:net_cls,net_prio:/\n5:cpuset:/batch/container_2183395_rg0_00000000_e01\n4:blkio:/\n3:hugetlb:/\n2:devices:/system.slice/batch-agent.service\n1:name=systemd:/system.slice/batch-agent.service\n",
+    "rank_status_masks": {
+      "Cpus_allowed_list": "0",
+      "Mems_allowed_list": "0-31"
+    },
+    "binding": {
+      "errors": [],
+      "observed_hosts": [
+        "cn12078"
+      ],
+      "passed": true,
+      "physical_cores_unique": true,
+      "runtime_observed_ranks": [
+        0
+      ]
+    },
+    "scheduler_containment": {
+      "all_observed_ranks_in_job_cgroup": true,
+      "interpretation": "Job ID membership is an observed path check, not proof of exclusive cores. Inspect effective cpuset masks and submission exclusivity.",
+      "rank_job_cgroup_membership": {
+        "0": true
+      }
+    }
+  },
+  "resources": {
+    "submission": {
+      "requested_ranks": 1,
+      "requested_nodes": 1,
+      "reserved_cores_per_rank": 16,
+      "max_requested_cores_per_node": 16,
+      "memory_mb_per_rank": 262144,
+      "max_requested_memory_mb_per_node": 262144,
+      "exclusive": true,
+      "resource_kind": "core",
+      "timeout_seconds": 21600
+    },
+    "native_allocation_text": "cn12078 16 1\n",
+    "launcher_initial_cpus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "leader_only_before_snapshot": {
+      "MemTotal": 606664708096,
+      "MemAvailable": 488420270080
+    },
+    "driver_load_hwm_bytes": 20726431744,
+    "driver_complete_hwm_before_DMDestroy_bytes": 20726431744,
+    "driver_complete_hwm_GiB": 19.302993774414062,
+    "stream_end_hwm_before_HDF5_bytes": 20726431744,
+    "per_stream_buffer_bytes": 8388608,
+    "owner_copy_bytes": 0,
+    "label_index_cap_bytes": 536870912,
+    "max_preflight_face_stratum_points": 76995540,
+    "largest_emitted_nonbuiltin_label_stratum_points": 37563960,
+    "scope": "CPP HWM is process getrusage, sampled before DM destruction; stream HWM precedes HDF5. Native memMax/cache include the preceding oracle and filesystem cache. Native rss samples are neither per-function nor a continuous peak; unavailable cpuset files were Permission denied, while process affinity and status masks were recorded."
+  },
+  "timing": {
+    "outer_controller_stage_wall_seconds": 3970.730532016023,
+    "generation_wrapper_wall_including_input_rehash_cache_hash_seconds": 3969.5388036649674,
+    "launcher_execution_wall_seconds": 3945.847008742974,
+    "cpp_timed_work_total_seconds": 3933.8377606149998,
+    "nonoverlapping_cpp_components": {
+      "load_seconds": 691.6397151259999,
+      "stream_seconds": 2004.0351189819999,
+      "hdf5_write_seconds": 1238.162926507
+    },
+    "nested_load_intervals": {
+      "source_open_to_build_cell_list_begin_seconds": 2.323880891,
+      "cell_list_and_initial_labels_seconds": 19.705974716,
+      "DMPlexInterpolate_seconds": 593.1235565940001,
+      "coordinate_read_build_seconds": 0.6128880410000193,
+      "nodesets_sidesets_and_lookup_to_last_side_seconds": 75.8716324269999
+    },
+    "nested_stream_intervals": {
+      "entities_incidence_seconds": 1676.7074718170002,
+      "labels_close_seconds": 257.19790376499986,
+      "other_stream_setup_preflight_buffers_manifest_seconds": 70.12974339999982
+    },
+    "wrapper_minus_cpp_timed_work_seconds": 35.701043049967666,
+    "note": "Nested load/stream intervals are parts of their parent components and must not be added again. Other stream overhead is a difference, not an isolated preflight timer. Wrapper-minus-CPP includes hashes, startup, cleanup and metadata; it is not an isolated hash timer."
+  },
+  "stream_records": {
+    "E": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-raw/rank-000000/E.bin",
+      "record_bytes": 104,
+      "records": 168359060,
+      "bytes": 17509342240,
+      "sha256": "e468e5aedbdeb1da5d4076b0e9567316095ab66014e9a0deddcd84605f8200e2"
+    },
+    "I": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-raw/rank-000000/I.bin",
+      "record_bytes": 128,
+      "records": 150255840,
+      "bytes": 19232747520,
+      "sha256": "52453388e9a01fe7faf1963caf7f0b60ac82f5471e64b82042749369ed16faf4"
+    },
+    "L": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-raw/rank-000000/L.bin",
+      "record_bytes": 120,
+      "records": 381752560,
+      "bytes": 45810307200,
+      "sha256": "26e6d59e39dac3a8823095fdf4539a11b2af6d4433fb0357545011789f12b0f8"
+    }
+  },
+  "payload_bytes": 82552396960,
+  "geometry": {
+    "owned_tets_checked": 37563960,
+    "min_detJ": 6.693395892932424e-10
+  },
+  "builtin_key_reuse": {
+    "enabled": true,
+    "verified_owned_points": 168359060,
+    "depth_actual_owned_memberships": 168359060,
+    "celltype_actual_owned_memberships": 168359060,
+    "reused_physical_keys": 336718120,
+    "entities_phase_includes_builtin_L": true
+  },
+  "native_trace": [
+    {
+      "observed_utc": "2026-11-19T19:06:33.833822+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2386,
+      "systemCpuTime": 992,
+      "wallclockDuration": 3889,
+      "cpuUtilRecent": 93,
+      "rss": 33,
+      "cache": 103791,
+      "memReal": 103824,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:07:29.713245+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2433,
+      "systemCpuTime": 998,
+      "wallclockDuration": 3949,
+      "cpuUtilRecent": 88,
+      "rss": 3996,
+      "cache": 103985,
+      "memReal": 107981,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:08:48.475703+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2491,
+      "systemCpuTime": 1000,
+      "wallclockDuration": 4009,
+      "cpuUtilRecent": 99,
+      "rss": 5690,
+      "cache": 103985,
+      "memReal": 109676,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:10:37.065606+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2606,
+      "systemCpuTime": 1005,
+      "wallclockDuration": 4129,
+      "cpuUtilRecent": 99,
+      "rss": 7864,
+      "cache": 103985,
+      "memReal": 111850,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:11:59.840755+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2722,
+      "systemCpuTime": 1009,
+      "wallclockDuration": 4249,
+      "cpuUtilRecent": 99,
+      "rss": 11895,
+      "cache": 103985,
+      "memReal": 115881,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:13:26.775378+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2780,
+      "systemCpuTime": 1011,
+      "wallclockDuration": 4309,
+      "cpuUtilRecent": 99,
+      "rss": 12795,
+      "cache": 103985,
+      "memReal": 116781,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:15:07.186329+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 2895,
+      "systemCpuTime": 1015,
+      "wallclockDuration": 4429,
+      "cpuUtilRecent": 99,
+      "rss": 17558,
+      "cache": 103985,
+      "memReal": 121543,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:16:58.598963+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3007,
+      "systemCpuTime": 1023,
+      "wallclockDuration": 4549,
+      "cpuUtilRecent": 99,
+      "rss": 10216,
+      "cache": 103985,
+      "memReal": 114203,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:18:51.298958+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3035,
+      "systemCpuTime": 1054,
+      "wallclockDuration": 4609,
+      "cpuUtilRecent": 99,
+      "rss": 9885,
+      "cache": 103985,
+      "memReal": 113873,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:20:59.554148+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3207,
+      "systemCpuTime": 1058,
+      "wallclockDuration": 4789,
+      "cpuUtilRecent": 96,
+      "rss": 9853,
+      "cache": 104369,
+      "memReal": 114223,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:22:56.755188+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3320,
+      "systemCpuTime": 1060,
+      "wallclockDuration": 4909,
+      "cpuUtilRecent": 96,
+      "rss": 9853,
+      "cache": 104369,
+      "memReal": 114223,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:24:34.108191+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3377,
+      "systemCpuTime": 1061,
+      "wallclockDuration": 4969,
+      "cpuUtilRecent": 95,
+      "rss": 9853,
+      "cache": 104369,
+      "memReal": 114223,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:26:14.506438+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3490,
+      "systemCpuTime": 1062,
+      "wallclockDuration": 5089,
+      "cpuUtilRecent": 96,
+      "rss": 9853,
+      "cache": 104369,
+      "memReal": 114223,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:27:40.756005+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3547,
+      "systemCpuTime": 1063,
+      "wallclockDuration": 5149,
+      "cpuUtilRecent": 96,
+      "rss": 9853,
+      "cache": 104369,
+      "memReal": 114223,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:29:12.062726+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3661,
+      "systemCpuTime": 1065,
+      "wallclockDuration": 5269,
+      "cpuUtilRecent": 96,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114223,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:31:13.248942+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3775,
+      "systemCpuTime": 1066,
+      "wallclockDuration": 5389,
+      "cpuUtilRecent": 95,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:32:26.157323+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3832,
+      "systemCpuTime": 1067,
+      "wallclockDuration": 5449,
+      "cpuUtilRecent": 96,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:34:09.063661+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 3944,
+      "systemCpuTime": 1069,
+      "wallclockDuration": 5569,
+      "cpuUtilRecent": 95,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:35:40.837195+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4000,
+      "systemCpuTime": 1070,
+      "wallclockDuration": 5629,
+      "cpuUtilRecent": 94,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:37:12.725315+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4113,
+      "systemCpuTime": 1071,
+      "wallclockDuration": 5749,
+      "cpuUtilRecent": 95,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:39:09.936867+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4226,
+      "systemCpuTime": 1073,
+      "wallclockDuration": 5869,
+      "cpuUtilRecent": 95,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:40:17.634861+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4282,
+      "systemCpuTime": 1074,
+      "wallclockDuration": 5929,
+      "cpuUtilRecent": 94,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:41:47.490923+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4339,
+      "systemCpuTime": 1074,
+      "wallclockDuration": 5989,
+      "cpuUtilRecent": 95,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:43:45.227338+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4452,
+      "systemCpuTime": 1076,
+      "wallclockDuration": 6109,
+      "cpuUtilRecent": 95,
+      "rss": 9854,
+      "cache": 104369,
+      "memReal": 114224,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:45:25.550473+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4562,
+      "systemCpuTime": 1078,
+      "wallclockDuration": 6229,
+      "cpuUtilRecent": 93,
+      "rss": 9855,
+      "cache": 104369,
+      "memReal": 114225,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:46:53.845142+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4617,
+      "systemCpuTime": 1079,
+      "wallclockDuration": 6289,
+      "cpuUtilRecent": 93,
+      "rss": 9855,
+      "cache": 104369,
+      "memReal": 114225,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:49:02.462017+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4789,
+      "systemCpuTime": 1081,
+      "wallclockDuration": 6469,
+      "cpuUtilRecent": 98,
+      "rss": 9997,
+      "cache": 104369,
+      "memReal": 114367,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:50:26.477811+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4847,
+      "systemCpuTime": 1082,
+      "wallclockDuration": 6529,
+      "cpuUtilRecent": 98,
+      "rss": 9997,
+      "cache": 104369,
+      "memReal": 114367,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:51:55.668399+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4942,
+      "systemCpuTime": 1090,
+      "wallclockDuration": 6649,
+      "cpuUtilRecent": 74,
+      "rss": 12489,
+      "cache": 104370,
+      "memReal": 116861,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 555726616,
+      "unpublished_mtime_ns": 1795117915776799000,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:53:54.549350+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4943,
+      "systemCpuTime": 1092,
+      "wallclockDuration": 6709,
+      "cpuUtilRecent": 4,
+      "rss": 12514,
+      "cache": 104370,
+      "memReal": 116886,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 1279104112,
+      "unpublished_mtime_ns": 1795118034563303000,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:56:24.946267+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4954,
+      "systemCpuTime": 1099,
+      "wallclockDuration": 6889,
+      "cpuUtilRecent": 20,
+      "rss": 13683,
+      "cache": 104370,
+      "memReal": 118055,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 2513556344,
+      "unpublished_mtime_ns": 1795118185031892000,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T19:59:38.331715+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4957,
+      "systemCpuTime": 1104,
+      "wallclockDuration": 7069,
+      "cpuUtilRecent": 4,
+      "rss": 13838,
+      "cache": 104371,
+      "memReal": 118210,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 3397668224,
+      "unpublished_mtime_ns": 1795118378337816000,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T20:02:20.733068+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4961,
+      "systemCpuTime": 1110,
+      "wallclockDuration": 7249,
+      "cpuUtilRecent": 3,
+      "rss": 13841,
+      "cache": 104371,
+      "memReal": 118213,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 3439387448,
+      "unpublished_mtime_ns": 1795118540681348000,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T20:04:48.168429+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4967,
+      "systemCpuTime": 1115,
+      "wallclockDuration": 7369,
+      "cpuUtilRecent": 14,
+      "rss": 13075,
+      "cache": 104370,
+      "memReal": 117447,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 4192200032,
+      "unpublished_mtime_ns": 1795118688296775000,
+      "unpublished_blocks_512": 8187904,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T20:06:37.900183+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4969,
+      "systemCpuTime": 1119,
+      "wallclockDuration": 7489,
+      "cpuUtilRecent": 3,
+      "rss": 13075,
+      "cache": 104370,
+      "memReal": 117447,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 4794438384,
+      "unpublished_mtime_ns": 1795118797925571000,
+      "unpublished_blocks_512": 9364160,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T20:09:15.755699+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4973,
+      "systemCpuTime": 1125,
+      "wallclockDuration": 7669,
+      "cpuUtilRecent": 6,
+      "rss": 11327,
+      "cache": 104370,
+      "memReal": 115699,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 5318661144,
+      "unpublished_mtime_ns": 1795118955833257000,
+      "unpublished_blocks_512": 10388032,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T20:11:02.371454+00:00",
+      "controller_stage": "conversion",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3603899,3604041,3604618,3604635,3604636",
+      "userCpuTime": 4975,
+      "systemCpuTime": 1129,
+      "wallclockDuration": 7789,
+      "cpuUtilRecent": 4,
+      "rss": 11292,
+      "cache": 104370,
+      "memReal": 115664,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": 5619809848,
+      "unpublished_mtime_ns": 1795119062491955000,
+      "unpublished_blocks_512": 10976192,
+      "published_hdf5_bytes": null
+    },
+    {
+      "observed_utc": "2026-11-19T20:12:09.314268+00:00",
+      "controller_stage": "sort-prewrite",
+      "state": "RUNNING",
+      "node": "cn12078",
+      "pids": "3219232,3994869,3994924",
+      "userCpuTime": 4979,
+      "systemCpuTime": 1135,
+      "wallclockDuration": 7849,
+      "cpuUtilRecent": 16,
+      "rss": 25,
+      "cache": 104371,
+      "memReal": 104398,
+      "memMax": 123918,
+      "swap": 0,
+      "unpublished_hdf5_bytes": null,
+      "unpublished_mtime_ns": null,
+      "unpublished_blocks_512": null,
+      "published_hdf5_bytes": 5650099066
+    }
+  ],
+  "raw_small_receipts": [
+    {
+      "name": "generation.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/generation.json",
+        "bytes": 5665,
+        "sha256": "501ba9e941cde6fc0debae41ae78a22e458dbf60980acdd73046f8e84e6a8401"
+      }
+    },
+    {
+      "name": "prewrite-stream.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/prewrite-stream.json",
+        "bytes": 13976,
+        "sha256": "397b3ef90b10f325101d6277ed156b4f1c486e6be7ecdf9f63f2001261d3b39a"
+      }
+    },
+    {
+      "name": "driver-rank-000000.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/launch/mesh-cache-driver-rank-000000.json",
+        "bytes": 902,
+        "sha256": "19390f04039e47e6882c5f901235374e339ddbf792d0258e156111b7c641feed"
+      }
+    },
+    {
+      "name": "rank-000000.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/launch/rank-placement/rank-000000.json",
+        "bytes": 3215,
+        "sha256": "bd03b771bb0d27f391fceff5f9131f8efadec9e25f077db726eea6885d51f9de"
+      }
+    },
+    {
+      "name": "stream-rank-000000.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/prewrite-raw/rank-000000/manifest.json",
+        "bytes": 2255,
+        "sha256": "d1bf86e3a03a6e86957a5f27991c2b20c054d3b71e8c655a37b8c0e63eb597f6"
+      }
+    },
+    {
+      "name": "launch-evidence.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/launch/launch-evidence.json",
+        "bytes": 26789,
+        "sha256": "3f69d243d86dd73dac7b2ffa4c62f27ab96a2f8ea804e20f2bb71e7eed322179"
+      }
+    },
+    {
+      "name": "process.log",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/process.log",
+        "bytes": 15698,
+        "sha256": "72282324de40e98807e8a778a7d835cb1956855916993443e41dacd2b3598f20"
+      }
+    },
+    {
+      "name": "conversion-execution.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/conversion-execution.json",
+        "bytes": 4722,
+        "sha256": "8c2d01b9e475afe1f5f18a2e08f93e2b32d8ffb05875895a7fa8ba5b78adbc26"
+      }
+    },
+    {
+      "name": "conversion-command.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/conversion-command.json",
+        "bytes": 1170,
+        "sha256": "ba7518b58a82e2ee7d3b14efda086b6b3f41e3a43f4605a440ad0280ef24f58e"
+      }
+    },
+    {
+      "name": "resource-guard.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/resource-guard.json",
+        "bytes": 1383,
+        "sha256": "4f7a187d14e65e0b38009201c17495b11d69f9bf4a8d931ed78633c5707ab4ac"
+      }
+    },
+    {
+      "name": "submission.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/submission.json",
+        "bytes": 2649,
+        "sha256": "889e3a928b1f0f3e3e73e388de156c98868ae66fb60e42c1d80d812101f4a1b4"
+      }
+    },
+    {
+      "name": "build.json",
+      "remote": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+        "bytes": 24259,
+        "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c"
+      }
+    }
+  ],
+  "native_and_log_observation_fingerprints": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T190634.027059Z.json",
+      "bytes": 25403,
+      "sha256": "20699d40ee9dbc1b0a0c5c3bcc01394a4882ec2fa06c854d0037d4c6bcf73716"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T190729.912004Z.json",
+      "bytes": 25407,
+      "sha256": "e8073af97b24cb9271ff034908e38ad3eedf37dce14502ffc5491a25a2c25e62"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T190848.653327Z.json",
+      "bytes": 25408,
+      "sha256": "2d4669871f0d54377f5952a9a380b4a976a2e141c339cd224f2561f5d03447e9"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T191037.248491Z.json",
+      "bytes": 25407,
+      "sha256": "0b77af6f0449b758296a1b58916834ec77706447c915e2792e5f13dd137181cb"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T191200.024768Z.json",
+      "bytes": 25409,
+      "sha256": "21db049b36aa42f524e98c0300b51ed748af82a193cf9f15ea8bfe806c89705d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T191326.966440Z.json",
+      "bytes": 25409,
+      "sha256": "6bb5867e4e3afc905a72132264a0cc02b61dee34ab593dc07a7cc97836806358"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T191507.395636Z.json",
+      "bytes": 25409,
+      "sha256": "432dbde6d914abc2192c4ef2a99e6adab022d7167137cf5ec90c9b5eed51e5f7"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T191658.780257Z.json",
+      "bytes": 25717,
+      "sha256": "50a6a4d8306bdcb75cceae68fa6e4cc6134dea6153415b5ee74bf32af5858bb4"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T191851.488171Z.json",
+      "bytes": 27106,
+      "sha256": "66cf661375e585f9610a2b799a6ce59654cc16d63e8504ff2b63e91355f41f75"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T192059.752255Z.json",
+      "bytes": 27658,
+      "sha256": "6216cf6e8271b4be1f4e5fc01b6aca0903250083c8cffc5bf13e9b3923c89a83"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T192256.943737Z.json",
+      "bytes": 28216,
+      "sha256": "4ef3a51074466c0674480c25a3109e2c08dac12fda2e36b81be7c9e5e43acc68"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T192434.292074Z.json",
+      "bytes": 28640,
+      "sha256": "6702804955e2c067998a962ecbee125a493ce85793ff1ae2f350379ac2f0cbf6"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T192614.694863Z.json",
+      "bytes": 29206,
+      "sha256": "441b1d0c29b9bfd49a72a9e128d4e5b164d6c9ffd70d1a18b073f7873388876a"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T192740.938223Z.json",
+      "bytes": 29488,
+      "sha256": "920adc39fc4545590b9b953b72327330b7c2ad4b07fd400c4f426767d78c423f"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T192912.264043Z.json",
+      "bytes": 29914,
+      "sha256": "5ce47f29444a602b38274867052395195154a0968d78b34db882e5ad9c772fc3"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T193113.615899Z.json",
+      "bytes": 30481,
+      "sha256": "0ba1c349b320c090f1aaefd89c8b8d6d45488f12ad9f9e0b2c674cfe006bc833"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T193226.357251Z.json",
+      "bytes": 30909,
+      "sha256": "bc123d9660a9ed138a26cc62585c58c94d8517124c5c8db3cc657bdb804e7d1e"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T193409.251821Z.json",
+      "bytes": 31339,
+      "sha256": "e30717a6c0f37f5c84917b21829e56502f2337a90b083e9ea183673ba4cda476"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T193541.026962Z.json",
+      "bytes": 31767,
+      "sha256": "dc6915a6936e0cfa2cf37c95676dac84b7ea2150da49261abbafe25fd50b82d5"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T193712.913371Z.json",
+      "bytes": 32200,
+      "sha256": "7856fe6633c2d4e9652243ec8603710bb46b6a8f65f52c383cef5ca0df20dfc0"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T193910.129713Z.json",
+      "bytes": 32777,
+      "sha256": "8e8f35acba01c4423ebf2f14e178e95d3d6d32088d5d62bb1ea632a455a6da1e"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T194017.823403Z.json",
+      "bytes": 33065,
+      "sha256": "f1b2c723624d5c39555e58a158aa370347f06cdfb219a86ffef1633f796c38b2"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T194147.669647Z.json",
+      "bytes": 33501,
+      "sha256": "8b1349d33d03d738de78af8851cf6638322d8bf5575cbac8c598c15fa15ce0a3"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T194345.415791Z.json",
+      "bytes": 34081,
+      "sha256": "78ca2865bbaa1c168c8965a7b9857878afecfa8fde27c3efc60bc6a05e6d4ab4"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T194525.745611Z.json",
+      "bytes": 34662,
+      "sha256": "efa477ded4a2089a7716f5df35458f0aa7a42fd465954f85d72cbf190a534f9d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T194654.035016Z.json",
+      "bytes": 35047,
+      "sha256": "0cb6a6543466050f2753c4f4a435031927e88c31da093a7ee105ed9542b69e54"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T194902.657779Z.json",
+      "bytes": 35760,
+      "sha256": "3adeb037c4e93a8061ecd16b0526eb5594ad94b5c332615562cc7279d2da4cbc"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T195026.863627Z.json",
+      "bytes": 36138,
+      "sha256": "bd8eea0c6ea39a2a37f1ed31bb6e481007d1e69f9b50a15eef3f5a127e1a4f35"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T195155.867077Z.json",
+      "bytes": 39897,
+      "sha256": "9a4a457ad7fce54420b9c8daa62b1ab2a8b638aa22a883f4622b74cbc8484d95"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T195354.740748Z.json",
+      "bytes": 39897,
+      "sha256": "b529c22e67ff0061801ec7a76d289cf5c5cd4c1a7b2b472b293e892e36dc7c21"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T195625.147610Z.json",
+      "bytes": 39898,
+      "sha256": "3a193f6fc4778ed7981dcd3549114f44750df1327d967a8da109df3b1109dda0"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T195938.527948Z.json",
+      "bytes": 39897,
+      "sha256": "9145729a0a20d219ac17101f2325dd33b397334a292fe777f437fee23def8ee8"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T200220.929658Z.json",
+      "bytes": 39897,
+      "sha256": "96e65bbf8a646cc63d308f71c4f4d891a738d72e17ce751760de3097c6ca7b5d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T200448.500462Z.json",
+      "bytes": 40018,
+      "sha256": "da3fb12e8270f67349bebdfb5a3f2cf8a24ddc0a8fef850b19b9f218e6ca6a66"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T200638.129204Z.json",
+      "bytes": 40016,
+      "sha256": "33c7fb1553d929bb81308526909ec0d2fbf04f0821b8bcb4c4fdcfb5fa07f8fb"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T200915.945854Z.json",
+      "bytes": 40017,
+      "sha256": "3ddecf92e79d0741d0182e1cb4c506bfacd60a2670472f411cf9d1dff0655bd1"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T201102.585097Z.json",
+      "bytes": 40017,
+      "sha256": "b2554e21b6bc99c4ed1e1a1a9f3d3b6b78d68b10b057f6883a849ecc0034f7d2"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-observations\\20261119T201209.529559Z.json",
+      "bytes": 53897,
+      "sha256": "daa5407286811fd4ece7084aca9c8bef98f444edbd357c0c19af3106500cb76f"
+    }
+  ],
+  "local_archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\b61-v9-conversion-small-evidence.zip",
+    "bytes": 295949,
+    "sha256": "72a4ebf410617cac254a460dc6187e88dc7a605fee4373311f7f4e67c4edd26a"
+  },
+  "remaining_evidence": {
+    "independent_raw_to_prewrite_full_byte_comparison": "pending A sort/baseline",
+    "actual_large_reader_proofs_p128_p256": "not run",
+    "main_mesh_free_dofs": "unmeasured",
+    "linear_transient_PDE": "not run"
+  },
+  "limitations": [
+    "Generation receipt legacy scope wording mentions1/2/4; it does not authorize largeP128/P256. Final admission needs actual exact-P reader proofs.",
+    "Native resource accounting has delayed refresh and includes controller/launcher/prior oracle/page cache. Do not label totalMaxMem as converter RSS.",
+    "HDF5 stat length/mtime were read only; size differences are not actual I/O byte counters or completion percentages. Active HDF5 content was never opened.",
+    "Source/load label and HDF5 internals have long uninstrumented spans; native CPU activity or file writes alone do not establish numerical completion.",
+    "No successful old native37M baseline is available for a speedup claim. This is one-rank preparation, not solver scalability.",
+    "No SDK, active source, resource setting or transport setting was modified and no scheduler job was submitted by this audit."
+  ]
+}

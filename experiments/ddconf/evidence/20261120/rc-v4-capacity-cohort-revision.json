@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_capacity_identity_correction",
+  "passed": true,
+  "prior_registration": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/registration.json",
+    "bytes": 5659,
+    "sha256": "301ef6e7b39af246548f7cd7bc087a7bacf8d7f491fb523a3fe39950667ab3f6"
+  },
+  "registration": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/finalizer-revision-001/registration.json",
+    "bytes": 5659,
+    "sha256": "fa152e9969708f97c32bc78f581be6d29938dc964f6cb5d874a416bdabfa5b62"
+  },
+  "qualification_bundle": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+    "bytes": 5903,
+    "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+  },
+  "coarse_replay": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/coarse-replay.json",
+    "bytes": 8627,
+    "sha256": "1e7f43712ed3d9f75edc61ef83c8c351315811ca564603b4fc0ed923986a1fbb"
+  },
+  "unchanged_numerical_cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115"
+  },
+  "affected_stages": [
+    "capacity execution",
+    "capacity finalization"
+  ],
+  "issue": "The previous metric check compared both application policies with the original legacy application. Both call sites now pass the reviewed request.",
+  "old_finalizer": "c1498b238180bc5bb30144513603e10f26c5111bc2ee86f9be5c1009188f9b98",
+  "corrected_source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\mesh_capacity_gate.py",
+    "bytes": 71394,
+    "sha256": "7f5377d9c446d1bab6855bd5077af43cd9e68c2a81b72854b9b3cd925ca6b44d"
+  },
+  "formal_helper_consumer": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-17\\dan\\ns-exo\\experiments\\ddconf\\final_solver_gate.py",
+    "bytes": 50665,
+    "sha256": "f05698df4167b5c41d5595e1fc13e36e36ce812b75e7928d9752376ed9c8123d"
+  },
+  "local_regressions": {
+    "Windows_registered": {
+      "checks": 91,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-capacity-metrics-regression-001.json",
+        "bytes": 16466,
+        "sha256": "7a969ba3c6950ce7d4876ea30e4d6d36c35574616da98c382d9ec2037f95930b"
+      }
+    },
+    "WSL_registered": {
+      "checks": 91,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-capacity-metrics-linux-regression-001.json",
+        "bytes": 16436,
+        "sha256": "0a8a59bfcbff9eba0a6cd703a38e916eda690387ac6e39285e47d573312fcced"
+      }
+    },
+    "Windows_legacy_capacity": {
+      "checks": 85,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-capacity-metrics-legacy-001.json",
+        "bytes": 8445,
+        "sha256": "cddef90fe80430af2729612db6fe905c6d13535cc3777c8b01ebc441b86fe6e9"
+      }
+    },
+    "Windows_formal": {
+      "checks": 54,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-capacity-metrics-formal-001.json",
+        "bytes": 5924,
+        "sha256": "e2bf7fca1290452961015fd790871a938f727e9a9ff1a5ed39883cc64c8cb1fa"
+      }
+    },
+    "Windows_publisher": {
+      "checks": 40,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-capacity-metrics-sdk-001\\result.json",
+        "bytes": 3317,
+        "sha256": "d8905a3edd8bf673ff88fc3c94fca75eee6a0d5f00604d9ad4e512ee554f61c3"
+      }
+    },
+    "WSL_publisher": {
+      "checks": 42,
+      "result": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\root-capacity-metrics-linux-sdk-001\\result.json",
+        "bytes": 3441,
+        "sha256": "0106a9deac2110882d2b4476e752f9a0bb25658c9311f24d4a58f0d07a824a9b"
+      }
+    }
+  },
+  "original_gates": {
+    "coarse_cache": "2190956",
+    "generic_lifecycle": "2189764",
+    "production_pair": "2190280",
+    "six_ts": "2190606"
+  },
+  "candidate_large_capacity": null,
+  "large_pde_success": null
+}

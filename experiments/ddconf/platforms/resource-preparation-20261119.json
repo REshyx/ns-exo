@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "kind": "resource_preparation_record",
+  "scope": "Development probes and point-in-time planning facts; no application scaling result.",
+  "dawn": {
+    "job_id": 23277235,
+    "ranks": 2,
+    "nodes": 1,
+    "state": "COMPLETED",
+    "exit": "0:0",
+    "host": "f04r1n12",
+    "MPI": "MPICH 5.0.1",
+    "rank_cpus": {
+      "0": [
+        7
+      ],
+      "1": [
+        15
+      ]
+    },
+    "runtime_all_ranks_observed": true,
+    "collective_sum": 1,
+    "evidence_remote": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ddconf-platform-dev-20261119/probe-bootstrap/integrated-slurm-two-ranks-r2/launch-evidence.json",
+    "failed_probe_job": 23277089,
+    "failure_cause": "compute PATH python3 lacks pathlib; pinned submit bootstrap to submitting sys.executable"
+  },
+  "szcs": {
+    "job_id": 2180299,
+    "observed_utc": "2026-11-19T12:38:41.923073+00:00",
+    "host": "cn12038",
+    "memory_kb": {
+      "MemTotal": 592446008,
+      "MemAvailable": 23802896,
+      "MemFree": 3612828
+    },
+    "MemTotal_GiB": 565.0005416870117,
+    "MemAvailable_GiB": 22.700210571289062,
+    "cpu": {
+      "Architecture": "aarch64",
+      "CPU(s)": "608",
+      "Thread(s) per core": "1",
+      "Core(s) per socket": "304",
+      "Socket(s)": "2",
+      "NUMA node(s)": "32",
+      "Vendor ID": "HiSilicon",
+      "Model name": null
+    },
+    "numa_cpu_nodes": 16,
+    "numa_memory_only_nodes": 16,
+    "PETSc_version_macros": {
+      "PETSC_VERSION_RELEASE": "0",
+      "PETSC_VERSION_MAJOR": "3",
+      "PETSC_VERSION_MINOR": "25",
+      "PETSC_VERSION_SUBMINOR": "3",
+      "PETSC_VERSION_DATE": "\"unknown\"",
+      "PETSC_VERSION_GIT": "\"unknown\"",
+      "PETSC_VERSION_DATE_GIT": "\"unknown\""
+    },
+    "PETSc_CXX_FLAGS": "-Wall -Wwrite-strings -Wno-strict-aliasing -Wno-unknown-pragmas -Wno-psabi -Wno-lto-type-mismatch -fstack-protector -fvisibility=hidden -O3 -mcpu=tsv110  -std=gnu++20 -fPIC",
+    "dependency_sha256": {
+      "petscconf": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b",
+      "petscvariables": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10",
+      "libpetsc": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "actual_libpetsc": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    "evidence_remote": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-platform-dev-20261119/probe-bootstrap/resource-preparation-szcs.json",
+    "raw_snapshot_sha256": "8cfa539667c51806dd506ac35bb8dd4a641aa79ef56c56749700f50fc390c767"
+  },
+  "planned_resource_templates": [
+    {
+      "ranks": 32,
+      "nodes": 1,
+      "ranks_per_node": 32,
+      "memory_MB_per_rank": 1024,
+      "max_memory_MB_per_node": 32768,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 128,
+      "nodes": 1,
+      "ranks_per_node": 128,
+      "memory_MB_per_rank": 1024,
+      "max_memory_MB_per_node": 131072,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 256,
+      "nodes": 1,
+      "ranks_per_node": 256,
+      "memory_MB_per_rank": 1024,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 512,
+      "nodes": 2,
+      "ranks_per_node": 256,
+      "memory_MB_per_rank": 1024,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 1024,
+      "nodes": 4,
+      "ranks_per_node": 256,
+      "memory_MB_per_rank": 1024,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 2048,
+      "nodes": 8,
+      "ranks_per_node": 256,
+      "memory_MB_per_rank": 1024,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    }
+  ],
+  "constraints": [
+    "MemAvailable is transient and is not a reservation; check again inside each allocation.",
+    "Use typed core resources and verified Donau PMIx for szcs.",
+    "Per-node capacity checks do not prove sufficient memory for the application.",
+    "This preparation record is not an application scaling result."
+  ],
+  "szcs_scheduler_capacity": {
+    "observed_utc": "2026-11-19T13:48:08.622227+00:00",
+    "host": "cn12067",
+    "source_command": [
+      "dnode",
+      "-J",
+      "cn12067"
+    ],
+    "visible_physical_memory_GiB_approx": 565,
+    "native_ordinary_memory_MB": 514380,
+    "separate_hugepages_MB": 64180,
+    "OS_reserved_memory_MB": 61440,
+    "OS_reserved_cores": 16,
+    "ordinary_schedulable_memory_MB": 452940,
+    "schedulable_cores": 592,
+    "conservative_memory_ceiling_MB": 450000,
+    "conservative_core_ceiling": 592,
+    "evidence_file": "szcs-schedulable-capacity-20261119.json",
+    "evidence_sha256": "c51e2baae10067ed6cd5287ea07e3fe600cd46b73c5c4d3f7070e94e50e5862e",
+    "scope": "Scheduler capacity, distinct from physical memory and transient free memory; original physical snapshot above is unchanged."
+  },
+  "planned_2048MB_per_rank_templates": [
+    {
+      "ranks": 256,
+      "nodes": 2,
+      "ranks_per_node": 128,
+      "memory_MB_per_rank": 2048,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 512,
+      "nodes": 4,
+      "ranks_per_node": 128,
+      "memory_MB_per_rank": 2048,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    },
+    {
+      "ranks": 1024,
+      "nodes": 8,
+      "ranks_per_node": 128,
+      "memory_MB_per_rank": 2048,
+      "max_memory_MB_per_node": 262144,
+      "resource": "core=1",
+      "exclusive_for_performance": true
+    }
+  ]
+}

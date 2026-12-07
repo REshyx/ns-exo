@@ -1,0 +1,224 @@
+{
+  "kind": "ns_exo_observed_hand_frozen_scaling",
+  "observed_utc": "2026-11-20T10:47:16.472883+00:00",
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/independent-monitor-2190649/finalize-001.json",
+    "bytes": 32803,
+    "sha256": "d913a5ec59faee1d9fe2371556c770fcb756d90fba3615cf5fa3f0f68b3e3484"
+  },
+  "batch": {
+    "bytes": 798758,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/independent-monitor-2190649/finalize-001-batch.json",
+    "sha256": "c0c05eceec63bfc468446d0f2867b30870f416040fa86dfb151602a014574ef9"
+  },
+  "plan": {
+    "bytes": 66034,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-p128-time-budget-001/final-audit-plan.json",
+    "sha256": "c633c9c0fe18f65c53ba6680e06ad3cb19904a75c677ada786300d52a5cc7c1f"
+  },
+  "P128_native": {
+    "bytes": 4268,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-005/independent-monitor-2190649/native-000118.stdout",
+    "sha256": "a76410a75f259f7e3b453b96f2993ba2a8b8afffb3aabef675fc39556a98ecd6"
+  },
+  "P128_iterations": 15,
+  "P128_max_rank_hwm_bytes": 2397003776,
+  "P128_primary_archive": {
+    "files": 6,
+    "bytes": 1046754,
+    "archive_sha256": "aa0522ff230c3ae956b67ba7f0b9b9c5fed3c4263bb41918db31a90839897e25",
+    "index_sha256": "c9f47051703e6db57378b24c5530a1450fc0934404c73da9ccd0c1b9a00359d0"
+  },
+  "P256_repeat_final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-002/independent-observation-2191205/formal-final.json",
+    "bytes": 32928,
+    "sha256": "758c82a7c362351a62d8a8c538bc8c0d6880ae8e3010c1c2e25a8eb9d298c334"
+  },
+  "P256_repeat_full_archive": {
+    "files": 1085,
+    "bytes": 19985460,
+    "archive_sha256": "8afdf3ab29d3b75a77147c0ddebe184c7e7778d1529a63f4ff46a347f2aa72b4",
+    "index_sha256": "52cc7b76accecd63e9184b414443ce23ce9365b35d3d3a964f80a541847dc473"
+  },
+  "cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "manifest_sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+    "mesh_format": "petsc_hdf5",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "rows": [
+    {
+      "run": "linear-p256-hand-002",
+      "job": "2191205",
+      "hosts": [
+        "cn19546",
+        "cn19547"
+      ],
+      "ranks": 256,
+      "linear": {
+        "displayed_target": 4.0588483525900625e-05,
+        "errors": [],
+        "independent_target": 4.0588483525900625e-05,
+        "passed": true,
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": 0.4058848352590062,
+        "solve": 1,
+        "true_residual": 3.9908389459311614e-05
+      },
+      "mesh": {
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "fine_layout": "807af72d70e48512"
+      },
+      "timing": {
+        "complete_phase_seconds": 79.062955847,
+        "monitor_window_sum_seconds_diagnostic_only": 39.762923167,
+        "process_seconds_diagnostic_only": 4153.438803748926,
+        "scope": "frozen KSPSolve including PC/setup-on-blocks"
+      },
+      "assembly_seconds": 1705.180127096,
+      "coarse_setup_seconds": 8.135275415,
+      "zero_rows": 362964,
+      "original_solve_log": {
+        "bytes": 158752,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-002/solve.log",
+        "sha256": "5c9153e736b519793425f69d89b4cb95c52dc2d7fc1b809c1577d2d6a0c8f3f4"
+      }
+    },
+    {
+      "run": "linear-p256-hand-004",
+      "job": "2187828",
+      "hosts": [
+        "cn12150",
+        "cn12159"
+      ],
+      "ranks": 256,
+      "linear": {
+        "displayed_target": 4.0588483525900625e-05,
+        "errors": [],
+        "independent_target": 4.0588483525900625e-05,
+        "passed": true,
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": 0.4058848352590062,
+        "solve": 1,
+        "true_residual": 3.990838944123186e-05
+      },
+      "mesh": {
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "fine_layout": "807af72d70e48512"
+      },
+      "timing": {
+        "complete_phase_seconds": 132.891922998,
+        "monitor_window_sum_seconds_diagnostic_only": 79.216294157,
+        "process_seconds_diagnostic_only": 3639.9369510181714,
+        "scope": "frozen KSPSolve including PC/setup-on-blocks"
+      },
+      "assembly_seconds": 1744.954174131,
+      "coarse_setup_seconds": 11.856456567,
+      "zero_rows": 362964,
+      "original_solve_log": {
+        "bytes": 158565,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-004/solve.log",
+        "sha256": "c649d3bbbc124606f4e0825916ad0859f0e0c32d0ed07ec57ace6ef097da1fce"
+      }
+    },
+    {
+      "run": "linear-p128-hand-005",
+      "job": "2190649",
+      "hosts": [
+        "cn12115"
+      ],
+      "ranks": 128,
+      "linear": {
+        "displayed_target": 4.0588483525900625e-05,
+        "errors": [],
+        "independent_target": 4.0588483525900625e-05,
+        "passed": true,
+        "reason": "CONVERGED_RTOL",
+        "rhs_norm": 0.4058848352590062,
+        "solve": 1,
+        "true_residual": 3.7240128325740356e-05
+      },
+      "mesh": {
+        "coarse_cells": "156679",
+        "coarse_dofs": "71611",
+        "fine_cells": "37563960",
+        "fine_dofs": "23151328",
+        "fine_layout": "40dbe21c9f9b220a"
+      },
+      "timing": {
+        "complete_phase_seconds": 263.851014669,
+        "monitor_window_sum_seconds_diagnostic_only": 197.37614539,
+        "process_seconds_diagnostic_only": 7238.507452982012,
+        "scope": "frozen KSPSolve including PC/setup-on-blocks"
+      },
+      "assembly_seconds": 5915.360223072,
+      "coarse_setup_seconds": 8.067697536,
+      "zero_rows": 362970,
+      "original_solve_log": {
+        "bytes": 93774,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-005/solve.log",
+        "sha256": "8df47439136a2f2b17554f000ef877d411e218cbe33940e8e0cb81592b6cfe6d"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "case": "fine1-red1-cache",
+      "profile": "controlled",
+      "method": "hand",
+      "phase": "linear",
+      "complete_phase_distributions": {
+        "128": {
+          "n": 1,
+          "median_seconds": 263.851014669,
+          "min_seconds": 263.851014669,
+          "max_seconds": 263.851014669
+        },
+        "256": {
+          "n": 2,
+          "median_seconds": 105.9774394225,
+          "min_seconds": 79.062955847,
+          "max_seconds": 132.891922998
+        }
+      },
+      "pairwise": [
+        {
+          "P128_run": "linear-p128-hand-005",
+          "P256_run": "linear-p256-hand-002",
+          "policy_time_ratio": 3.3372267940449345,
+          "same_geometry_and_counts_time_ratio": 3.3372267940449345,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        },
+        {
+          "P128_run": "linear-p128-hand-005",
+          "P256_run": "linear-p256-hand-004",
+          "policy_time_ratio": 1.9854556147326643,
+          "same_geometry_and_counts_time_ratio": 1.9854556147326643,
+          "transfer_equality_up_to_renumbering": "ruled_out_by_different_zero_row_counts",
+          "coarse_work_differences": [],
+          "comparison_errors": []
+        }
+      ],
+      "P128_to_P256_time_ratio": 2.489690410589237,
+      "parallel_efficiency": 1.2448452052946184,
+      "planned_repeats_reached": false
+    }
+  ],
+  "limitations": [
+    "P128 has one qualifying repeat and P256 two in this snapshot.",
+    "Cross-layout zero-row counts differ. The ratio compares the same documented solver policy and mesh, with different transfer matrices.",
+    "The endpoint is KSPSolve including setup. Mesh, physical assembly, total process and scheduler queue have distinct clocks."
+  ]
+}

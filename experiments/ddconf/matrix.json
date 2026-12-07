@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "title": "Fresh E3 controls and existing-mesh E5 strong-scaling pilots",
+  "limitations": [
+    "These stages reuse packaged geometry as input and rerun every solver result.",
+    "No stage refines a mesh or establishes a new large-mesh result.",
+    "Setup and mesh-construction times are not solve-performance measurements.",
+    "Resource templates are plans, not completed scalability results."
+  ],
+  "profiles": {
+    "controlled": {
+      "base": "controlled",
+      "description": "The committed common controlled profile, unchanged.",
+      "set_options": {}
+    },
+    "robust-ilu3": {
+      "base": "controlled",
+      "description": "Explicit ILU(3) local solves; coarse multiplicative cycles use ILU(3) pre/post. RAS has its single ILU(3) application. Physical parameters and tolerances are unchanged.",
+      "set_options": {"-sub_pc_factor_levels": "3", "-bench_post_ilu_levels": "3"}
+    }
+  },
+  "stages": {
+    "e3-synthetic": {
+      "experiment_id": "E3",
+      "description": "Sequential five-method controls on both packaged bifurcations at a common rank count.",
+      "cases": ["y30", "y65"],
+      "methods": ["ras", "coarse-off", "coarse-on", "centerline", "parmmg"],
+      "ranks": [4],
+      "phases": ["linear"],
+      "mesh_scope": "existing-packaged-synthetic-input",
+      "scaling_kind": "controlled-comparison"
+    },
+    "e3-medium": {
+      "experiment_id": "E3",
+      "description": "Sequential four-method controls on the existing medium patient mesh.",
+      "cases": ["medium"],
+      "methods": ["ras", "hand", "centerline", "parmmg"],
+      "ranks": [16],
+      "phases": ["linear"],
+      "mesh_scope": "existing-packaged-patient-input",
+      "scaling_kind": "controlled-comparison"
+    },
+    "e5-strong-pilot": {
+      "experiment_id": "E5",
+      "description": "Fixed Fine1 mesh strong-scaling pilot; separate setup and converged frozen-linear measurements.",
+      "cases": ["fine1"],
+      "methods": ["ras", "hand", "centerline", "parmmg"],
+      "ranks": [32, 64, 128, 256, 512],
+      "phases": ["setup", "linear"],
+      "mesh_scope": "existing-packaged-Fine1-not-a-new-large-mesh",
+      "scaling_kind": "fixed-mesh-strong-scaling-pilot",
+      "requires_explicit_phase_for_execution": true
+    },
+    "e5-strong-multinode": {
+      "experiment_id": "E5",
+      "description": "Next fixed-mesh pilot stage after review of lower-rank evidence; not an automatic escalation.",
+      "cases": ["fine1"],
+      "methods": ["ras", "hand", "centerline", "parmmg"],
+      "ranks": [1024, 2048],
+      "phases": ["setup", "linear"],
+      "mesh_scope": "existing-packaged-Fine1-not-a-new-large-mesh",
+      "scaling_kind": "fixed-mesh-strong-scaling-pilot",
+      "requires_explicit_phase_for_execution": true,
+      "review_before_execution": ["Real two-node MPI probe passed", "Lower-rank memory and solver evidence reviewed", "Allocation and time/memory budget selected by coordinator"]
+    }
+  },
+  "szcs_resources": {
+    "4": {"nodes": 1, "ranks_per_node": 4},
+    "16": {"nodes": 1, "ranks_per_node": 16},
+    "32": {"nodes": 1, "ranks_per_node": 32},
+    "64": {"nodes": 1, "ranks_per_node": 64},
+    "128": {"nodes": 1, "ranks_per_node": 128},
+    "256": {"nodes": 1, "ranks_per_node": 256},
+    "512": {"nodes": 2, "ranks_per_node": 256},
+    "1024": {"nodes": 4, "ranks_per_node": 256},
+    "2048": {"nodes": 8, "ranks_per_node": 256}
+  },
+  "szcs_resource_template_memory_mb_per_rank": 1024,
+  "szcs_resources_2048mb_per_rank": {
+    "128": {"nodes": 1, "ranks_per_node": 128},
+    "256": {"nodes": 2, "ranks_per_node": 128},
+    "512": {"nodes": 4, "ranks_per_node": 128},
+    "1024": {"nodes": 8, "ranks_per_node": 128}
+  }
+}

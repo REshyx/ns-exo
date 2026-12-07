@@ -1,0 +1,575 @@
+{
+  "schema_version": 2,
+  "kind": "ns_exo_prospective_experiment_plan",
+  "status": "awaiting_actual_P_admission_and_main_capacity",
+  "policy_id": "rc_registered_cpu_aij_v1",
+  "rc_qualification": {
+    "bytes": 5903,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+    "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+  },
+  "scope": "New registered v4 RC graph policy first-pass declaration and conditional repeats; no executable preparation, submission, new capacity, large PDE or performance result.",
+  "frozen_application": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "source_exodus_sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+  },
+  "pending_measured_identities": {
+    "cache_sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "final_P128_P256_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "final_manifest_sha256": null,
+    "actual_free_dofs_by_P": {
+      "128": null,
+      "256": null
+    },
+    "actual_main_capacity_by_P": {
+      "128": null,
+      "256": null
+    }
+  },
+  "common_input_binding": {
+    "source_exodus": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+    "coarse_mesh": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+    "centerline": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+    "cache": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+      "bytes": 5650099066,
+      "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b"
+    },
+    "admission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-large-inputs-v4-001/admission.json",
+      "bytes": 23478,
+      "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+    },
+    "common_manifest": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-001/manifest.json",
+    "manifest_materialization_policy": "Exact byte copy of the first successful current-v4 capacity cache_case manifest and its provenance; no profile change or extra cache_case only to rename.",
+    "copied_input_evidence": "experiments/ddconf/evidence/20261120/rc-v4-input-copy-closed.json",
+    "input_scope": "APP4c source/coarse/cache/BC/CL bytes only; f623 main capacity and PDE results are not v4 results."
+  },
+  "runtime_design": {
+    "platform": "szcs",
+    "scaling_layouts": [
+      "128:1x128",
+      "256:2x128"
+    ],
+    "UCX_TLS": "tcp,sm,self",
+    "threads_per_rank": 1,
+    "fixed_NEON_profile_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+    "transport_scope": "Actual delivered environment and layout, not a final-wire transport assertion.",
+    "hardware_qualification": "Every formal run needs its own strict SDK004 expected CPU class, seven-library closure, native exclusive evidence and complete main coverage. Small validation and observation-only capacity do not qualify performance."
+  },
+  "capacity_gates": [
+    {
+      "ranks": 128,
+      "phase": "mesh",
+      "profile": "controlled_rc_graph",
+      "status": "not_executed_in_this_declaration",
+      "actual_free_dofs": null,
+      "actual_complete_max_rank_HWM_bytes": null,
+      "actual_final": null,
+      "scope": "Fresh same-P registered v4 construction; no matrix, PC or PDE inferred."
+    },
+    {
+      "ranks": 256,
+      "phase": "mesh",
+      "profile": "controlled_rc_graph",
+      "status": "not_executed_in_this_declaration",
+      "actual_free_dofs": null,
+      "actual_complete_max_rank_HWM_bytes": null,
+      "actual_final": null,
+      "scope": "Fresh same-P registered v4 construction; no matrix, PC or PDE inferred."
+    }
+  ],
+  "planned_first_pass": [
+    {
+      "id": "linear-p128-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "linear",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p128-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "transient",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure",
+        "same_P_same_method_strict_accepted_linear"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p128-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p128-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "transient",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure",
+        "same_P_same_method_strict_accepted_linear"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p128-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p128-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "linear",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p128-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p128-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "transient",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 128,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure",
+        "same_P_same_method_strict_accepted_linear"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 1,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p256-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "linear",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p256-ras-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-ras-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "ras",
+        "phase": "transient",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure",
+        "same_P_same_method_strict_accepted_linear"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p256-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "linear",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p256-hand-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-hand-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "hand",
+        "phase": "transient",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure",
+        "same_P_same_method_strict_accepted_linear"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "linear-p256-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/linear-p256-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "linear",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure"
+      ],
+      "recorded_overrides": [],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    },
+    {
+      "id": "transient-p256-centerline-001",
+      "directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/large-rc-v4-tcp-001/transient-p256-centerline-001",
+      "expected": {
+        "case": "fine1-red1-cache",
+        "method": "centerline",
+        "phase": "transient",
+        "profile": "controlled_rc_graph",
+        "role": "formal",
+        "ranks": 256,
+        "threads_per_rank": 1
+      },
+      "preconditions": [
+        "fixed_four_original_small_RC_gates",
+        "actual_same_P_v4_main_capacity",
+        "common_manifest_and_actual_reader_union_128_256",
+        "actual_same_allocation_strict_runtime_and_library_closure",
+        "same_P_same_method_strict_accepted_linear"
+      ],
+      "recorded_overrides": [
+        "-ts_max_steps",
+        "3"
+      ],
+      "child_timeout_seconds": null,
+      "public_timeout_seconds": null,
+      "scheduler_timeout_seconds": null,
+      "resource_review_status": "Await fresh v4 same-P capacity and explicit ROOT finite solver limits; previous f623 capacity is a different cohort.",
+      "initial_resources": {
+        "nodes": 2,
+        "ranks_per_node": 128,
+        "cores_per_rank": 1,
+        "memory_mib_per_rank": 3072,
+        "exclusive": true
+      }
+    }
+  ],
+  "timing_repeat_rule": {
+    "accepted_linear_runs_per_P_method_target": 3,
+    "first_pass_success_required_for_additional_repeats": true,
+    "additional_repeat_ids": [
+      "002",
+      "003"
+    ],
+    "failed_runs_retained": true,
+    "do_not_pool_changed_profile_source_layout_or_transport": true,
+    "fixed_P_pool": "Exact same P/method/physical/cohort and timing-qualified runtime. Missing or failed declared 001/002/003 remain; no silent replacement.",
+    "statistics": "Report every run plus median and min/max of eligible complete-phase linear times. Fewer than three eligible runs is incomplete.",
+    "repeat_execution_qualification": "Each repeat needs its own normal same-P/public/runtime/native acceptance."
+  },
+  "comparison_design": {
+    "same_P_methods": [
+      "ras",
+      "hand",
+      "centerline"
+    ],
+    "composition": "multiplicative",
+    "coarse_weight": 1,
+    "fixed_controls": "Protected controlled_rc_graph profile equals controlled plus explicit RC graph flag true; physics/tolerances and unlisted PETSc options unchanged.",
+    "fine_workload": "Same 37563960-TET4 mesh, inlet fields, waveform and RC closure. Require new v4 actual free DOF equality across P.",
+    "coarse_scope": "hand is supplied independent 3D coarse mesh; centerline is current 1D graph. No Steiner-point ablation or equal coarse-dimension claim.",
+    "like_P_method_ratio": "median_complete_phase_seconds(RAS,P)/median_complete_phase_seconds(method,P), after three eligible predeclared linear runs per group.",
+    "strong_scaling": "S=median(T128)/median(T256); efficiency=S/2, within method/phase and actual runtime/physical policy consistency.",
+    "coarse_work_strata": "Retain coarse SHA/counts, transfer/fallback and RAP diagnostics; equal coarse geometry/counts do not prove equal transfer/RAP matrices.",
+    "phase_scopes": "Show input read/partition/construction, Jacobian/WK/PC setup and complete solve/phase separately. Mesh ready/setup-only is not solver speedup.",
+    "failed_observations": "Retain native/public/numerical failure class, original finite cap and last observed stage; failure/timeout duration is never a successful timing denominator."
+  },
+  "acceptance": {
+    "frozen_linear": "One actual frozen solve, original KSP reason/true residual target, complete current v4 provenance and same-allocation strict runtime.",
+    "transient": "Exactly 3 accepted/0 rejected steps and time .003, normal TS and all actual original SNES/KSP targets; strict same-P/method linear prerequisite.",
+    "method_scope": "centerline is the current 1D graph coarse space; hand is the supplied 3D independent coarse mesh, not new Steiner ablation",
+    "failed_precondition": "not executed is distinct from numerical failure; retain the planned row and the blocking gate",
+    "performance": "complete frozen KSPSolve and full phase costs; failed times never speedup denominators; coarse geometry/count equality is distinct from transfer/RAP identity",
+    "hand_support": "Report actual unresolved/snapped counts and maximum distance; successful fine original true residual does not prove strict geometric support or partition-independent transfer.",
+    "source_change": "Do not pool old 551/558, failed e7c, or another repaired source/binary cohort with this 4c/f623/923 cohort.",
+    "startup": "Fresh fixed-step BDF2 has half-step startup plus three full steps; inspect every actual SNES/KSP and cumulative counter, not a fixed Newton/KSP count.",
+    "parallelism": "P128=one node and P256=two nodes. Report actual ranks/hosts/unique CPU/TCP environment; no P512+ or universal scaling conclusion."
+  },
+  "resource_design_arithmetic": {
+    "memory_mib_per_rank": 3072,
+    "requested_memory_mib": {
+      "128": 393216,
+      "256": 786432
+    },
+    "requested_memory_GiB": {
+      "128": 384,
+      "256": 768
+    },
+    "memory_mib_per_node": 393216,
+    "nodes": {
+      "128": 1,
+      "256": 2
+    },
+    "cores_per_rank": 1,
+    "first_pass_rows": 12,
+    "additional_linear_repeat_rows": 12,
+    "strict_plan_rows": 24,
+    "scope": "Request arithmetic only; no v4 matrix/PC/factor memory sufficiency or throughput claim."
+  },
+  "next_steps": [
+    "Use the registered immutable main-gates SDK and exact source/publication.",
+    "ROOT performs new same-P v4 capacity preparation and native job.",
+    "Copy the first successful capacity manifest and provenance bytes to common path without more payload hashing.",
+    "Use existing strict materializer with --linear-repeats 002 003 to preserve all 24 declared rows.",
+    "ROOT reviews finite per-run memory/time limits and uniquely submits through queue-broker READY."
+  ],
+  "new_solver_executions": 0,
+  "new_native_submissions": 0,
+  "large_PDE_success": null,
+  "performance_qualified": false,
+  "required_RC_raw_observations": {
+    "scope": "Read original run/argv/options and BENCH lines; never fill missing observations from profile or earlier small gates. This record does not change numeric acceptance.",
+    "switch_evidence": {
+      "requested_argv": "Preserve full original argv and exact -wk_rc_preallocate_graph true/false occurrence.",
+      "delivered_options": "Preserve actual options/argv evidence and discrepancies; absent is missing, not inferred true."
+    },
+    "records": [
+      "BENCH rc_graph_preallocation",
+      "BENCH rc_graph_pattern_change",
+      "BENCH rc_graph_solver_notification",
+      "BENCH rc_graph_state_refusal"
+    ],
+    "grouping": "Keep original line order, callback and matrix role; do not merge distinct matrix roles or equate callback count with time-step count.",
+    "first_Jacobian": "Record actual first callback per matrix role, owned_row_visits, added_unique_entries and union_performed; preserve preceding original IJacobian stage context.",
+    "later_callbacks": "Record every observed later callback and separate growth (union=1/positive added), no-growth (union=0/zero added), and contradictory or incomplete records.",
+    "absence": "Explicit missing with path/line coverage. A job that never entered IJacobian has no observed RC growth; do not substitute expected growth or claim cache reuse."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_parallel_reader_prelaunch_site_failure",
+  "job_id": "2185517",
+  "classification": "site_host_pre_hook_failure_before_controller",
+  "scope": "scheduler/prelaunch failure only; no actual reader ranks or geometry/numerical acceptance was produced",
+  "observed_utc": "2026-11-20T05:10:43.944241+08:00",
+  "campaign_source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "requested": {
+    "platform": "szcs",
+    "requested_ranks": 128,
+    "requested_nodes": 1,
+    "ranks_per_node": 128,
+    "reserved_cores_per_rank": 1,
+    "memory_mb_per_rank": 3072,
+    "max_requested_memory_mb_per_node": 393216,
+    "exclusive": true,
+    "timeout_seconds": 11400,
+    "resource_kind": "core"
+  },
+  "native": {
+    "state": "FAILED",
+    "startTime": "2026/11/20 05:08:57",
+    "endTime": "2026/11/20 05:08:58",
+    "execNodes": "cn12062",
+    "execNodeCnt": "1",
+    "totalUtime": "0",
+    "totalStime": "0",
+    "totalMaxMem": "0",
+    "jobWallclockDuration": "0",
+    "jobExitCode": "1",
+    "systemExitCode": "10007",
+    "exitMessage": "Host-pre-hook command execution failed, err: host hook script /home/share/software/donau/hook/hosthook/no_exclusive/hostPreHook.sh does not exist"
+  },
+  "reader_output_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-001",
+  "output_directory_exists": false,
+  "evidence_absent": {
+    "controller_resource_guard": true,
+    "actual_128_rank_layout": true,
+    "loader_start": true,
+    "reader_stream": true,
+    "P128_admission": true
+  },
+  "site_error_path": "/home/share/software/donau/hook/hosthook/no_exclusive/hostPreHook.sh",
+  "inputs_preserved": {
+    "raw_oracle_prepared_job": "2183395",
+    "prepared_sha256": "77e04a4f59cb6a885b91aac09c7d3ac2957241567e2b144eae17d30be0f66672",
+    "source_sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+    "cache_sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "scope": "Existing preparation artifacts remain untouched; no large payload checksum was repeated for this archive."
+  },
+  "handling": {
+    "agent_submitted_retry": false,
+    "agent_modified_active_source": false,
+    "agent_submitted_P256": false,
+    "small_archive_all_bytes_SHA_rechecked": true,
+    "all_prior_artifacts_retained": true
+  },
+  "evidence_files": {
+    "submission/scheduler.log": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-001/scheduler.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "submission/submission.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-001/submission.json",
+      "bytes": 2730,
+      "sha256": "e6e40f64a50fb799aefb94c36c32cb2d6204d95b45a55341e55c68fda211bcae"
+    },
+    "controls/native-preview.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/native-preview.json",
+      "bytes": 2613,
+      "sha256": "271c8c51dae757eaced6258a41dad730afc064f93ac9273e5e298b46f6f86724"
+    },
+    "controls/root-final-review.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/root-final-review.json",
+      "bytes": 952,
+      "sha256": "6c7b1da5867ff0c2c001a6d0bc827b3f9563f7f96dab106a016b4b70c9ea7b5d"
+    },
+    "controls/submit.stderr": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/submit.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controls/reader_bootstrap.py": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/reader_bootstrap.py",
+      "bytes": 1010,
+      "sha256": "ebb07c96b15e5ece9be2a06dcb8885e540b6fdc73ca016b0f5f185db9088a8a2"
+    },
+    "controls/budget-review.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/budget-review.json",
+      "bytes": 780,
+      "sha256": "ca2fc38069d1a8623c676daa61f7a4f54ce3d6d6f27fa4c82e828886afc12b7b"
+    },
+    "controls/submit.stdout": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/submit.stdout",
+      "bytes": 2730,
+      "sha256": "e6e40f64a50fb799aefb94c36c32cb2d6204d95b45a55341e55c68fda211bcae"
+    },
+    "controls/reader-argv.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/reader-argv.json",
+      "bytes": 1820,
+      "sha256": "c6a0c9d68376bd370b3f1940a42090ba80cbc68025731b752a985b9047217ea8"
+    },
+    "controls/submit-command.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/submit-command.json",
+      "bytes": 1035,
+      "sha256": "d222503bba145213f2e190daf8f72e5aa9b8d828106cf257c07478ac588fded4"
+    },
+    "controls/job.sh": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/controls/reader-p128-tcp-001/job.sh",
+      "bytes": 680,
+      "sha256": "02da0cffcabf1a4e7689e4e501ad4662e71d939a288cc987fd1f39bf4a51a59f"
+    },
+    "native-final.txt": {
+      "argv": [
+        "djob",
+        "-l",
+        "2185517"
+      ],
+      "returncode": 0,
+      "bytes": 8250,
+      "sha256": "1e6393b5a9a860299796f3e53174a5ff567aba30462fa7d683c43991b492db01"
+    },
+    "submission/job.sh": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-reader-p128-tcp-001/job.sh",
+      "bytes": 910,
+      "sha256": "94be588d14209304e889591e8c7c9898462d5ef5855b58f5021f9167b53b62d1"
+    }
+  },
+  "local_archive": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2185517-hook-failure",
+  "limitations": [
+    "The submission receipt proves only submission; native hook failure occurred before controller or launcher evidence.",
+    "Requested128 ranks and resource values are not observations of actual executed ranks, binding or memory.",
+    "This is not an input, geometry, cache-read or PDE numerical failure.",
+    "A fresh subsequent attempt, if Root authorizes and submits it, must retain this failure and use a fresh control/submission identity."
+  ]
+}

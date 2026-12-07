@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_original_hand_runtime_failure_and_consumer_readiness",
+  "scope": "Original pre-main formal failure retained; separate multiple-window hardware consumer reconstruction only",
+  "original_job": {
+    "job_id": "2187175",
+    "state": "FAILED",
+    "exit_code": 10001,
+    "job_exit_code": 1,
+    "start_utc": "2026-11-20T02:29:35Z",
+    "end_utc": "2026-11-20T02:30:12Z",
+    "terminal": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-001/independent-observation-001/native-001.stdout",
+      "bytes": 4258,
+      "sha256": "e19d0832fe1e4b7670f042926f3870184e11b05b22f64d9b13b833d608029540"
+    }
+  },
+  "original_controller": {
+    "passed": false,
+    "error": "ValueError: Complete actual runtime-affinity samples are required",
+    "commands": 1,
+    "outer_cleanup_passed": true,
+    "remaining_running": [],
+    "execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/solver-execution.json",
+      "bytes": 41815,
+      "sha256": "1ebc038734ee29fc975bdacd62ff7712be1b6d7e5c2597d34f363bd06e5fb7cb"
+    }
+  },
+  "original_fresh_finalize": {
+    "passed": false,
+    "classification": "missing_or_mismatched_original_evidence",
+    "error": "ValueError: Original execution/probe/main/controller-stage cleanup not successful",
+    "record": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-001/independent-observation-001/linear-final-001.json",
+      "bytes": 366,
+      "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+    }
+  },
+  "original_public_audit": {
+    "classification": "metadata_incomplete",
+    "errors": [
+      "FileNotFoundError: [Errno 2] No such file or directory: '/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-001/run.json'"
+    ],
+    "passed": false,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p128-hand-001"
+  },
+  "classification": "runtime_envelope_representation_rejected_before_main",
+  "hand_PDE_attempted": false,
+  "hand_PDE_passed": null,
+  "original_full_gate_passed": false,
+  "performance_qualified": false,
+  "minimal_counterexample": {
+    "startup_ranks": 128,
+    "runtime_envelopes": 256,
+    "raw_window_count": 2,
+    "each_window_envelopes": 128,
+    "envelopes_per_rank": 2,
+    "every_existing_other_sample_check_passed": true,
+    "raw_diagnostic": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-001/independent-observation-001/multiple-windows-diagnostic-001.json",
+      "bytes": 10561,
+      "sha256": "e3e9e6a3135814064634a221d53eefbeeaf3fd5c9d2cea8be5b39a4cb0350c60"
+    },
+    "root_cause": "Pinned launcher concatenates per-time-window runtime envelopes; consumer incorrectly assumed one envelope per logical MPI rank."
+  },
+  "separate_new_consumer_cold_replay": {
+    "PDE_passed": null,
+    "evidence_files": 162,
+    "external_handshake_rechecked": true,
+    "hardware_observation_reconstructed": true,
+    "hosts": [
+      "cn12135"
+    ],
+    "kernel_status": "unknown_unreadable",
+    "main_attempted": false,
+    "no_runtime_PID_invented": true,
+    "original_controller_passed": false,
+    "original_final_passed": false,
+    "original_native_state": "FAILED",
+    "original_preparation": {
+      "bytes": 51941,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/preparation.json",
+      "sha256": "5024202fd63046f832706362c680483d46fb42c28c537ee8263f63d5f6f2a2a7"
+    },
+    "original_terminal": {
+      "bytes": 4258,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p128-hand-001/independent-observation-001/native-001.stdout",
+      "sha256": "e19d0832fe1e4b7670f042926f3870184e11b05b22f64d9b13b833d608029540"
+    },
+    "performance_qualified": false,
+    "ranks": 128,
+    "raw_windows": [
+      {
+        "bytes": 286649,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/launch/runtime-affinity-cn12135-897570901.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/launch/runtime-affinity-cn12135-897570901.json",
+        "sha256": "d58df7bd35cb62989622f056595b56bcc898bec64ac0a229480e4f5a3c84c790"
+      },
+      {
+        "bytes": 286746,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/launch/runtime-affinity-cn12135-897570902.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-001/execution/hardware-probe/launch/runtime-affinity-cn12135-897570902.json",
+        "sha256": "c1b21f0daeba786a1f0093f660e1bba6b2227907966ccaacf92ccd5477ca48f6"
+      }
+    ],
+    "runtime_envelopes": 256,
+    "scope": "original 2187175 hardware observation only, reconstructed from every raw window; no main/PDE or original-gate promotion"
+  },
+  "readiness": {
+    "new_synthetic_controls": 22,
+    "actual_cold_replay_windows": true,
+    "actual_native_promoted": false,
+    "new_verifier_source": {
+      "path": "experiments\\ddconf\\numerics\\large_runtime_audit.py",
+      "bytes": 48322,
+      "sha256": "33187b6bcb0f68e69d81648c5a1a9069b9f8142481da82297049fdde26fa0854"
+    },
+    "prior_frozen_sdk001_runtime_sha256": "f0e88f83441b6627300fe74cbf6ba58a8cc3630cea118c93414459ee4aaa41a6",
+    "windows_actual_replay": {
+      "path": "build\\runtime-multiwindow-actual-hand-001.json",
+      "bytes": 4986,
+      "sha256": "2037e61835286219b281389a3be843340d77d8ed36149a3e4c24c15ed18ffc53"
+    },
+    "wsl_actual_replay": {
+      "path": "build\\runtime-multiwindow-actual-hand-wsl-001.json",
+      "bytes": 4978,
+      "sha256": "4323de9a051700f6d023f00e8521a142c937498f47ce7ef8093cbb726d72bca8"
+    },
+    "legacy_runtime46": {
+      "path": "build\\runtime-multiwindow-legacy-runtime-001.json",
+      "bytes": 11263,
+      "sha256": "6dfc6abc387f4d29ae9d947ea43eb59e37cd9ca477b6ec3ec5d593f25a437f96"
+    },
+    "SDK004_22": {
+      "path": "build\\runtime-multiwindow-sdk004-regression-001.json",
+      "bytes": 4163,
+      "sha256": "c7cfb5e1bb8a20f3cbda6edf1a098a4bc437103b32a98274755f51484c6940fd"
+    },
+    "formal_controller54": {
+      "path": "build\\runtime-multiwindow-formal54-001.json",
+      "bytes": 5949,
+      "sha256": "f0033fa5f03eacc141519c26ba6fae30461212134a34857578247b9e79716a5b"
+    }
+  },
+  "archive": {
+    "remote": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-formal-linear-evidence-20261120/hand-2187175-failed-001/raw.tar.gz",
+    "bytes": 266809,
+    "sha256": "df5556710d0ba89091ae58d582914b9b6c24247b6704f51bd0381ed59db2c181",
+    "files_rehashed": 343,
+    "original_bytes": 7045179
+  },
+  "operations": {
+    "hand_native_monitor_queries": 1,
+    "hand_queries_after_terminal": 0,
+    "resubmissions_retries_cancels": 0,
+    "app_or_frozen_SDK_modified": false,
+    "math_or_tolerances_modified": false
+  },
+  "limitations": [
+    "Cold replay proves only the original hardware observation can be reconstructed from all pinned raw windows.",
+    "Original FAILED/native/full gate/public absence are not rewritten; no hand PDE or large performance result exists.",
+    "Runtime envelopes have no PID; no field was fabricated. Startup unique process/core checks remain strict.",
+    "Active centerline job remains on its original SDK and is monitored separately."
+  ]
+}

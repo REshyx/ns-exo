@@ -1,0 +1,9 @@
+# Branch case, low-Reynolds reference: steady multiplier -0.5 (mean inlet speed 0.5 cm/s).
+# u_inlet(t) = exo_profile * inlet_scale * scale(t); negative = inflow along the stored normal.
+# Inlet area 10.109773 cm^2 -> Q ~ 5.05 mL/s, local centreline Re ~ 20-40 against -nu 0.03.
+# At this Reynolds number the convective term is small, so a 1D Stokes coarse operator is a
+# fair approximation; comparing it with the 3D Galerkin coarse space here isolates how much
+# of the hand-versus-centreline gap comes from the inertia the 1D operator drops.
+
+0.0	-0.5
+1.0	-0.5

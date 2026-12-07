@@ -1,0 +1,85 @@
+{
+  "job": "2192107",
+  "terminal": "FAILED",
+  "native_exits": [
+    10001,
+    1
+  ],
+  "formal_final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/independent-observation-2192107/formal-final.json",
+    "bytes": 366,
+    "sha256": "a8f9e8c1c32ddc6f70059cada7d3f33cc585c791f2040fe33057f86fb149c92c"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/independent-observation-2192107/native-20261120T112851598018Z.stdout",
+    "bytes": 4261,
+    "sha256": "f13ff882363a2786a2aa48ee09885de66c79814b21c3c2f157b8e2ba206e2968"
+  },
+  "preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/preparation.json",
+    "bytes": 59097,
+    "sha256": "49c23ec7a936586790f3764165cce97c14069c0756ccf4a80ee8fb40c59efbaf"
+  },
+  "public_profile": "controlled_rc_graph",
+  "run_id": "linear-p128-hand-004",
+  "original_prerequisites": {
+    "request": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/hardware-probe/native-allocation/request.json",
+      "bytes": 13814,
+      "sha256": "e3d102973ff1ce43308e9d59120fffdab2bdf8090d2fbafe33501979828261bb"
+    },
+    "broker_final": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-001/result.json",
+      "bytes": 946,
+      "sha256": "673056691607c31a316a35570ad9b6439d96114cd12aa52f8c561f2b5cb7fdb8"
+    },
+    "ready": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-001/READY.json",
+      "bytes": 2400,
+      "sha256": "6a4d132ef489ccb64b2cce71137e2b8009c1d2224768b8d71e18e510696140ec"
+    },
+    "last_heartbeat": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-001/heartbeat.json",
+      "bytes": 587,
+      "sha256": "552243342febd669b10581cfa46081bdbb70ddb52b8990f721533979dacf6e38"
+    },
+    "solver_execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/solver-execution.json",
+      "bytes": 21536,
+      "sha256": "054baec7cb62394ca4bd3e0c2203c3dc5c62613bab6a391b3cc9c898107bc9c1"
+    },
+    "hardware_result": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/hardware-probe/result.json",
+      "bytes": 1162,
+      "sha256": "9c239fcc52e2466d64789a46cdb310635862188891907d8dcd8e6f2995cada06"
+    },
+    "broker_config": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/queue-broker-config-001.json",
+      "bytes": 3038,
+      "sha256": "74f5b99b83605f9943e109e71dc5e1d05244ec5242282acc14d904aa98ba1b9b"
+    }
+  },
+  "observer_invocations": 0,
+  "formal_pde_passed": false,
+  "numerical_solve_was_launched": false,
+  "login_broker_host": "login05",
+  "queue_wait_seconds": 3600,
+  "request_max_age_seconds": 60,
+  "compute_request_created_ns": 1795174023654228702,
+  "login_failed_heartbeat_ns": 1795174102149136363,
+  "recorded_cross_host_timestamp_difference_seconds": 78.494907661,
+  "producer_to_observer_delay_cause": "The timestamps use different host clocks. The original broker retained no per-poll timings; the contribution of file visibility, login process delay and clock offset is unresolved.",
+  "earliest_recorded_failure": "ValueError: request too old or clock ordering unknown; no late observer",
+  "hardware_error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/linear-p128-hand-004/execution/hardware-probe/launch/launch-evidence.json'",
+  "solver_controller_error": "ValueError: Strict same-allocation probe failed; main not launched",
+  "archive": {
+    "files": 131,
+    "bytes": 2269408,
+    "archive_sha256": "04b4cd251b512fa38935ef45b37cdaf47284fed9537dbd4ee8145d1c87e01d6b",
+    "index_sha256": "a71ca89d04e0fcb277ffa5d51c7b457e56e9f5e8813a4f6fc53481d142bf5f14"
+  },
+  "external_prepare_files": 5,
+  "external_prepare_bytes": 8202,
+  "external_prepare_archive_sha256": "31c16729d650f0a7f1d9749c410efbd45a63054c38e7d2292404f5615dbef864",
+  "external_prepare_index_sha256": "0ed511e4862a6a4d21444b00d7abe5d19678ea4ceb5306b0ebbf4aa37928c88f"
+}

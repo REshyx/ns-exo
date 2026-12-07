@@ -1,0 +1,886 @@
+{
+ "schema_version": 1,
+ "title": "Fresh ns-exo domain decomposition experiments",
+ "experiments": {
+  "E0": {
+   "title": "Numerical correctness",
+   "state": "new_runs_required"
+  },
+  "E1": {
+   "title": "Reproducible coarse mesh construction",
+   "state": "new_runs_required"
+  },
+  "E2": {
+   "title": "Non-nested transfer",
+   "state": "new_runs_required"
+  },
+  "E3": {
+   "title": "Controlled solver comparison",
+   "state": "new_runs_required"
+  },
+  "E4": {
+   "title": "Geometry complexity",
+   "state": "planned"
+  },
+  "E5": {
+   "title": "szcs strong and weak scaling",
+   "state": "planned"
+  },
+  "E6": {
+   "title": "Centerline point and edge ablation",
+   "state": "planned"
+  },
+  "E7": {
+   "title": "Composition, smoothing and cumulative cost",
+   "state": "planned"
+  }
+ },
+ "cases": {
+  "y30": {
+   "unit": "cm",
+   "mesh": "geometry/y30/fine.e",
+   "boundary": "cases/boundary/y30/boundary.json",
+   "graph": "geometry/y30/graph.txt",
+   "coarse_meshes": {
+    "coarse-off": "geometry/y30/coarse-off.e",
+    "coarse-off-matched": "geometry/y30/coarse-off-matched.e",
+    "coarse-on": "geometry/y30/coarse-on.e"
+   },
+   "parmmg_hsiz": 0.23,
+   "provenance": "Packaged frozen geometry; every solver result must be newly generated. The historical coarse-on/off pair does not isolate point placement from edge constraints."
+  },
+  "y65": {
+   "unit": "cm",
+   "mesh": "geometry/y65/fine.e",
+   "boundary": "cases/boundary/y65/boundary.json",
+   "graph": "geometry/y65/graph.txt",
+   "coarse_meshes": {
+    "coarse-off": "geometry/y65/coarse-off.e",
+    "coarse-off-matched": "geometry/y65/coarse-off-matched.e",
+    "coarse-on": "geometry/y65/coarse-on.e"
+   },
+   "parmmg_hsiz": 0.23,
+   "provenance": "Packaged frozen geometry; every solver result must be newly generated."
+  },
+  "medium": {
+   "unit": "cm",
+   "mesh": "geometry/patient/cm/clipAndRemesh_petsc_cm.e",
+   "boundary": "cases/boundary/cl-paper/boundary.json",
+   "graph": "geometry/patient/cm/centerline_graph.txt",
+   "coarse_meshes": {
+    "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e"
+   },
+   "parmmg_hsiz": 0.1135,
+   "provenance": "Existing supplied independent coarse mesh; offline construction is not measured by a solver run. A target edge size does not imply a matched coarse DOF budget."
+  },
+  "fine1": {
+   "unit": "cm",
+   "mesh": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+   "boundary": "cases/boundary/cl-paper/boundary.json",
+   "graph": "geometry/patient/cm/centerline_graph.txt",
+   "coarse_meshes": {
+    "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e"
+   },
+   "parmmg_hsiz": 0.1135,
+   "provenance": "Existing supplied independent coarse mesh; new states and solves are required."
+  },
+  "wholebody-test": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyCoarse_cm.e",
+   "boundary": "cases/boundary/wholebody/boundary.json",
+   "provenance": "Whole-body arterial tree (coarse, 631k nodes / 1.86M tets); single aortic-root inlet, 715 outlets; area-scaled RC."
+  },
+  "wholebody": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyFine_cm.e",
+   "boundary": "cases/boundary/wholebody/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/wholebody/wholebodyCoarse_cm.e"
+   },
+   "provenance": "Whole-body arterial tree (fine, 10.83M nodes / 49.35M tets); coarse variant as 3D coarse space."
+  },
+  "tumor": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarse_cm.e"
+   },
+   "provenance": "Supplied tumour fragment (fine 26,154 nodes / 129,003 tets). The centreline coarse mesh has no interior node inside the tumour body, so its P1 velocity has no interior degree of freedom there. One inlet, one outlet, wall. Supplied as tumour*_mm.e with side sets 5/6/7; converted to cm with tools/scale_exo_coords.py --factor 0.1 --field-scale BoundaryRadialValueNormal_{x,y,z} (the nodal normal field is proportional to length, so leaving it alone makes the imposed inlet velocity 10x too large), then tools/exo_tet4_petsc.py normalises elem_type."
+  },
+  "tumor-add1": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd1Point_cm.e"
+   },
+   "provenance": "Same fine mesh and boundary as tumor. One Steiner point exactly at the tumour centre (1009 nodes / 2965 tets vs 1008 / 3095). Boundary faces, inlet/outlet areas and volume 5.599743 cm^3 are identical to tumor, so only the coarse interior differs."
+  },
+  "tumor-add17": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd17Point_cm.e"
+   },
+   "provenance": "Same fine mesh and boundary as tumor. Seventeen Steiner points on a sphere of radius 0.5000 cm about the tumour centre (1025 nodes / 3093 tets). Boundary faces, inlet/outlet areas and volume 5.599743 cm^3 are identical to tumor."
+  },
+  "tumor-q25": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q25/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarse_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor at inlet multiplier -25 (Q = 0.2687 mL/s = 16.12 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-add1-q25": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q25/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd1Point_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor-add1 at inlet multiplier -25 (Q = 0.2687 mL/s = 16.12 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-add17-q25": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q25/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd17Point_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor-add17 at inlet multiplier -25 (Q = 0.2687 mL/s = 16.12 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-q50": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q50/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarse_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor at inlet multiplier -50 (Q = 0.5374 mL/s = 32.24 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-add1-q50": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q50/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd1Point_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor-add1 at inlet multiplier -50 (Q = 0.5374 mL/s = 32.24 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-add17-q50": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q50/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd17Point_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor-add17 at inlet multiplier -50 (Q = 0.5374 mL/s = 32.24 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-q100": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q100/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarse_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor at inlet multiplier -100 (Q = 1.075 mL/s = 64.49 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-add1-q100": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q100/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd1Point_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor-add1 at inlet multiplier -100 (Q = 1.075 mL/s = 64.49 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "tumor-add17-q100": {
+   "unit": "cm",
+   "mesh": "geometry/tumor/tumorFine_cm.e",
+   "boundary": "cases/boundary/tumor-q100/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/tumor/tumorCoarseAdd17Point_cm.e"
+   },
+   "provenance": "Tumour coarse variant tumor-add17 at inlet multiplier -100 (Q = 1.075 mL/s = 64.49 mL/min from the measured 0.107479 mL/s at -10). Same fine mesh and outlet row as tumor; only the inlet table differs."
+  },
+  "fine1-peak": {
+   "unit": "cm",
+   "mesh": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+   "boundary": "cases/boundary/cl-peak/boundary.json",
+   "graph": "geometry/patient/cm/centerline_graph.txt",
+   "coarse_meshes": {
+    "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e"
+   },
+   "parmmg_hsiz": 0.1135,
+   "provenance": "Strong-nonlinearity variant: inlet multipliers constant at the original waveform peak (negative/inflow sign)."
+  },
+  "fine1-ramp": {
+   "unit": "cm",
+   "mesh": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+   "boundary": "cases/boundary/cl-ramp/boundary.json",
+   "graph": "geometry/patient/cm/centerline_graph.txt",
+   "coarse_meshes": {
+    "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e"
+   },
+   "parmmg_hsiz": 0.1135,
+   "provenance": "Strong-nonlinearity variant: inlet multipliers ramp 20/40/60/80/100 % of peak over four dt=0.01 steps, then hold at peak."
+  },
+  "fine1-ramp0": {
+   "unit": "cm",
+   "mesh": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+   "boundary": "cases/boundary/cl-ramp0/boundary.json",
+   "graph": "geometry/patient/cm/centerline_graph.txt",
+   "coarse_meshes": {
+    "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e"
+   },
+   "parmmg_hsiz": 0.1135,
+   "provenance": "Same as fine1-ramp but the inlet tables start at zero flow at t=0 so that the static initial condition is an exact solution of the discrete system. The BDF2 startup step is only consistent when that holds; the fine1-ramp table starts at 20 percent of peak and makes step two inconsistent."
+  },
+  "wholebody-flip-test": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyCoarse_cm.e",
+   "boundary": "cases/boundary/wholebody-flip/boundary.json",
+   "provenance": "Whole-body coarse mesh with the inlet multiplier sign flipped (outward normals on this mesh)."
+  },
+  "wholebody-flip": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyFine_cm.e",
+   "boundary": "cases/boundary/wholebody-flip/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/wholebody/wholebodyCoarse_cm.e"
+   },
+   "provenance": "Whole-body fine mesh + coarse 3D coarse space, inlet multiplier sign flipped (outward normals)."
+  },
+  "wholebody-ramp-test": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyCoarse_cm.e",
+   "boundary": "cases/boundary/wholebody-ramp/boundary.json",
+   "provenance": "Whole-body coarse mesh with a 15-step inlet ramp (20 % -> 100 % of peak)."
+  },
+  "wholebody-ramp": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyFine_cm.e",
+   "boundary": "cases/boundary/wholebody-ramp/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/wholebody/wholebodyCoarse_cm.e"
+   },
+   "provenance": "Whole-body fine mesh + coarse 3D coarse space, 15-step inlet ramp."
+  },
+  "wholebody-ramp0": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyFine_cm.e",
+   "boundary": "cases/boundary/wholebody-ramp0/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/wholebody/wholebodyCoarse_cm.e"
+   },
+   "provenance": "Whole-body fine mesh + hand 3D coarse space, zero-flow start with an 8-step (2 s) inlet ramp; act-4 steady-state campaign case."
+  },
+  "wholebody-ramp0-test": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyCoarse_cm.e",
+   "boundary": "cases/boundary/wholebody-ramp0/boundary.json",
+   "provenance": "Coarse-mesh smoke case for the zero-flow ramp boundary."
+  },
+  "wholebody-cycle": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyFine_cm.e",
+   "boundary": "cases/boundary/wholebody-cycle/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/wholebody/wholebodyCoarse_cm.e"
+   },
+   "provenance": "Whole-body fine mesh + hand 3D coarse space, one 0.8 s cardiac cycle (zero-flow start, mean 5 L/min); act-4 scalability case."
+  },
+  "wholebody-cycle-test": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyCoarse_cm.e",
+   "boundary": "cases/boundary/wholebody-cycle/boundary.json",
+   "provenance": "Coarse-mesh smoke case for the one-cycle inlet table."
+  },
+  "branch": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch/boundary.json",
+   "graph": "geometry/branch/centerline_good.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Good.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the good centreline with its coarse mesh and centreline both derived from the good centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_good.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree."
+  },
+  "branch-middle": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch/boundary.json",
+   "graph": "geometry/branch/centerline_middle.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Middle.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the middle centreline with its coarse mesh and centreline both derived from the middle-quality centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_middle.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree."
+  },
+  "branch-worse": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch/boundary.json",
+   "graph": "geometry/branch/centerline_worse.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Worse.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the worse centreline with its coarse mesh and centreline both derived from the degraded centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_worse.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree."
+  },
+  "branch-dof727": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch/boundary.json",
+   "graph": "geometry/branch/centerline_good_dof727.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Good.e"
+   },
+   "provenance": "Act 3 resolution ladder, middle rung. Same fine mesh, boundary and coarse 3D mesh as branch; the 1D graph is the good centreline subdivided to 361 points (727 coarse DOFs = 2*361 + 5) by tools/centerline_refine.py --target-dof 727. Original point indices and the five terminal indices are unchanged, so the side-set assignment is identical to branch; only the axial 1D resolution differs."
+  },
+  "branch-dof1809": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch/boundary.json",
+   "graph": "geometry/branch/centerline_good_dof1809.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Good.e"
+   },
+   "provenance": "Act 3 resolution ladder, matched rung. Same fine mesh, boundary and coarse 3D mesh as branch; the 1D graph is the good centreline subdivided to 902 points (1809 coarse DOFs = 2*902 + 5) by tools/centerline_refine.py --target-dof 1809, which matches the hand coarse space (Branch_Coarse_Good.e, 1810 DOFs) to within one DOF. Original point indices and the five terminal indices are unchanged; only the axial 1D resolution differs."
+  },
+  "branch-worse-dof1809": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch/boundary.json",
+   "graph": "geometry/branch/centerline_worse_dof1809.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Worse.e"
+   },
+   "provenance": "Act 3 resolution ladder, worse centreline at the matched rung. Same fine mesh, boundary and coarse 3D mesh as branch-worse; the 1D graph is the worse centreline subdivided to 902 points (1809 coarse DOFs) by tools/centerline_refine.py --target-dof 1809. This separates the centreline-quality effect from the resolution effect: at 247 DOFs worse is 19 vs good 17, and this pair asks whether that ordering survives at 1809 DOFs."
+  },
+  "branch-q20": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch-q20/boundary.json",
+   "graph": "geometry/branch/centerline_good.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Good.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the good centreline with its coarse mesh and centreline both derived from the good centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_good.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree. Inlet table is cases/branch-q20 (multiplier -20, Q ~ 202 mL/s, Re ~ 2400); everything else is shared with branch."
+  },
+  "branch-middle-q20": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch-q20/boundary.json",
+   "graph": "geometry/branch/centerline_middle.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Middle.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the middle centreline with its coarse mesh and centreline both derived from the middle-quality centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_middle.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree. Inlet table is cases/branch-q20 (multiplier -20, Q ~ 202 mL/s, Re ~ 2400); everything else is shared with branch-middle."
+  },
+  "branch-worse-q20": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch-q20/boundary.json",
+   "graph": "geometry/branch/centerline_worse.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Worse.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the worse centreline with its coarse mesh and centreline both derived from the degraded centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_worse.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree. Inlet table is cases/branch-q20 (multiplier -20, Q ~ 202 mL/s, Re ~ 2400); everything else is shared with branch-worse."
+  },
+  "branch-q05": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch-q05/boundary.json",
+   "graph": "geometry/branch/centerline_good.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Good.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the good centreline with its coarse mesh and centreline both derived from the good centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_good.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree. Inlet table is cases/branch-q05 (multiplier -0.5, local Re ~ 20-40): the low-Reynolds reference where a 1D Stokes coarse operator should be at its best."
+  },
+  "branch-middle-q05": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch-q05/boundary.json",
+   "graph": "geometry/branch/centerline_middle.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Middle.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the middle centreline with its coarse mesh and centreline both derived from the middle-quality centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_middle.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree. Inlet table is cases/branch-q05 (multiplier -0.5, local Re ~ 20-40): the low-Reynolds reference where a 1D Stokes coarse operator should be at its best."
+  },
+  "branch-worse-q05": {
+   "unit": "cm",
+   "mesh": "geometry/branch/Branch_Fine.e",
+   "boundary": "cases/branch-q05/boundary.json",
+   "graph": "geometry/branch/centerline_worse.txt",
+   "coarse_meshes": {
+    "hand": "geometry/branch/Branch_Coarse_Worse.e"
+   },
+   "provenance": "Supplied branched phantom (fine 69,547 nodes / 361,129 tets, volume 217.333924 cm^3). Three centreline qualities share one fine mesh and one boundary; this case pairs the worse centreline with its coarse mesh and centreline both derived from the degraded centreline. Both coarse spaces therefore see the same centreline quality, which is what lets the hand and centerline methods be compared at equal input quality. Side sets wall 8, inlet 9, side2..side5 10..13; normals are unit on the inlet. Graph derived from the supplied cl_worse.vtp, terminals assigned to the five fine-mesh openings by minimum total offset and the tree pruned to their spanning subtree. Inlet table is cases/branch-q05 (multiplier -0.5, local Re ~ 20-40): the low-Reynolds reference where a 1D Stokes coarse operator should be at its best."
+  },
+  "fine1-ramp0-h5": {
+   "unit": "cm",
+   "mesh": "geometry/patient/cm/fine1.h5",
+   "bc_source_mesh": "geometry/patient/cm/clipAndRemeshFine1_cm.e",
+   "boundary": "cases/boundary/cl-ramp0/boundary.json",
+   "graph": "geometry/patient/cm/centerline_graph.txt",
+   "coarse_meshes": {
+    "hand": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e"
+   },
+   "parmmg_hsiz": 0.1135,
+   "provenance": "fine1-ramp0 with the topology read from a PETSc HDF5 copy of the Exodus mesh and BC still sourced from the original Exodus file; used to validate parallel HDF5 topology input."
+  },
+  "wholebody-cycle-h5": {
+   "unit": "cm",
+   "mesh": "geometry/wholebody/wholebodyFine_cm.h5",
+   "bc_source_mesh": "geometry/wholebody/wholebodyFine_cm.e",
+   "boundary": "cases/boundary/wholebody-cycle/boundary.json",
+   "coarse_meshes": {
+    "hand": "geometry/wholebody/wholebodyCoarse_cm.e"
+   },
+   "provenance": "wholebody-cycle with the fine topology read from a PETSc HDF5 copy; removes the serial Exodus parse from every run and is independent of the rank count."
+  }
+ },
+ "methods": [
+  "ras",
+  "coarse-off",
+  "coarse-off-matched",
+  "coarse-points",
+  "coarse-on",
+  "hand",
+  "centerline",
+  "parmmg"
+ ],
+ "profiles": {
+  "controlled": {
+   "description": "Controlled P1-P1 baseline; not a claim that these settings are optimal for every method.",
+   "argv": [
+    "-physics",
+    "ns",
+    "-nu",
+    "0.03",
+    "-dt",
+    "0.001",
+    "-outlet_bc",
+    "rc",
+    "-outlet_wk_consistent_jacobian",
+    "-outlet_wk_pv",
+    "0",
+    "-petscpartitioner_type",
+    "parmetis",
+    "-dm_plex_hash_location",
+    "-mesh_fine_overlap",
+    "1",
+    "-mesh_coarse_overlap",
+    "1",
+    "-vel_petscspace_degree",
+    "1",
+    "-pres_petscspace_degree",
+    "1",
+    "-stabilization",
+    "-ts_type",
+    "bdf",
+    "-ts_bdf_order",
+    "2",
+    "-ts_adapt_type",
+    "none",
+    "-ts_max_steps",
+    "1",
+    "-ts_max_snes_failures",
+    "1",
+    "-ts_max_step_rejections",
+    "0",
+    "-ts_monitor",
+    "-ts_converged_reason",
+    "-snes_type",
+    "newtonls",
+    "-snes_rtol",
+    "1e-4",
+    "-snes_atol",
+    "1e-6",
+    "-snes_stol",
+    "0",
+    "-snes_max_it",
+    "20",
+    "-snes_monitor_short",
+    "-snes_converged_reason",
+    "-ksp_type",
+    "gmres",
+    "-ksp_pc_side",
+    "right",
+    "-ksp_gmres_restart",
+    "30",
+    "-ksp_rtol",
+    "1e-4",
+    "-ksp_atol",
+    "1e-6",
+    "-ksp_max_it",
+    "600",
+    "-ksp_converged_reason",
+    "-pc_type",
+    "asm",
+    "-pc_asm_type",
+    "restrict",
+    "-pc_asm_dm_subdomains",
+    "-sub_ksp_type",
+    "preonly",
+    "-sub_pc_type",
+    "ilu",
+    "-sub_pc_factor_levels",
+    "1",
+    "-sub_pc_factor_shift_type",
+    "nonzero"
+   ]
+  },
+  "controlled_scotch": {
+   "description": "The controlled protocol with PT-Scotch instead of ParMETIS; the partitioner alone changes single-level iteration counts by 1.5x on the Liu geometry, so it is a declared axis rather than an ad-hoc flag.",
+   "argv": [
+    "-physics",
+    "ns",
+    "-nu",
+    "0.03",
+    "-dt",
+    "0.001",
+    "-outlet_bc",
+    "rc",
+    "-outlet_wk_consistent_jacobian",
+    "-outlet_wk_pv",
+    "0",
+    "-petscpartitioner_type",
+    "ptscotch",
+    "-dm_plex_hash_location",
+    "-mesh_fine_overlap",
+    "1",
+    "-mesh_coarse_overlap",
+    "1",
+    "-vel_petscspace_degree",
+    "1",
+    "-pres_petscspace_degree",
+    "1",
+    "-stabilization",
+    "-ts_type",
+    "bdf",
+    "-ts_bdf_order",
+    "2",
+    "-ts_adapt_type",
+    "none",
+    "-ts_max_steps",
+    "1",
+    "-ts_max_snes_failures",
+    "1",
+    "-ts_max_step_rejections",
+    "0",
+    "-ts_monitor",
+    "-ts_converged_reason",
+    "-snes_type",
+    "newtonls",
+    "-snes_rtol",
+    "1e-4",
+    "-snes_atol",
+    "1e-6",
+    "-snes_stol",
+    "0",
+    "-snes_max_it",
+    "20",
+    "-snes_monitor_short",
+    "-snes_converged_reason",
+    "-ksp_type",
+    "gmres",
+    "-ksp_pc_side",
+    "right",
+    "-ksp_gmres_restart",
+    "30",
+    "-ksp_rtol",
+    "1e-4",
+    "-ksp_atol",
+    "1e-6",
+    "-ksp_max_it",
+    "600",
+    "-ksp_converged_reason",
+    "-pc_type",
+    "asm",
+    "-pc_asm_type",
+    "restrict",
+    "-pc_asm_dm_subdomains",
+    "-sub_ksp_type",
+    "preonly",
+    "-sub_pc_type",
+    "ilu",
+    "-sub_pc_factor_levels",
+    "1",
+    "-sub_pc_factor_shift_type",
+    "nonzero"
+   ]
+  },
+  "controlled_rc_graph_off": {
+   "description": "Controlled parameters with the explicitly recorded RC graph allocation policy; qualification is separate.",
+   "construction_policy": "rc_graph_preallocation_off",
+   "argv": [
+    "-physics",
+    "ns",
+    "-nu",
+    "0.03",
+    "-dt",
+    "0.001",
+    "-outlet_bc",
+    "rc",
+    "-outlet_wk_consistent_jacobian",
+    "-outlet_wk_pv",
+    "0",
+    "-petscpartitioner_type",
+    "parmetis",
+    "-dm_plex_hash_location",
+    "-mesh_fine_overlap",
+    "1",
+    "-mesh_coarse_overlap",
+    "1",
+    "-vel_petscspace_degree",
+    "1",
+    "-pres_petscspace_degree",
+    "1",
+    "-stabilization",
+    "-ts_type",
+    "bdf",
+    "-ts_bdf_order",
+    "2",
+    "-ts_adapt_type",
+    "none",
+    "-ts_max_steps",
+    "1",
+    "-ts_max_snes_failures",
+    "1",
+    "-ts_max_step_rejections",
+    "0",
+    "-ts_monitor",
+    "-ts_converged_reason",
+    "-snes_type",
+    "newtonls",
+    "-snes_rtol",
+    "1e-4",
+    "-snes_atol",
+    "1e-6",
+    "-snes_stol",
+    "0",
+    "-snes_max_it",
+    "20",
+    "-snes_monitor_short",
+    "-snes_converged_reason",
+    "-ksp_type",
+    "gmres",
+    "-ksp_pc_side",
+    "right",
+    "-ksp_gmres_restart",
+    "30",
+    "-ksp_rtol",
+    "1e-4",
+    "-ksp_atol",
+    "1e-6",
+    "-ksp_max_it",
+    "600",
+    "-ksp_converged_reason",
+    "-pc_type",
+    "asm",
+    "-pc_asm_type",
+    "restrict",
+    "-pc_asm_dm_subdomains",
+    "-sub_ksp_type",
+    "preonly",
+    "-sub_pc_type",
+    "ilu",
+    "-sub_pc_factor_levels",
+    "1",
+    "-sub_pc_factor_shift_type",
+    "nonzero",
+    "-wk_rc_preallocate_graph",
+    "false"
+   ]
+  },
+  "controlled_rc_graph": {
+   "description": "Controlled parameters with the explicitly recorded RC graph allocation policy; qualification is separate.",
+   "construction_policy": "rc_graph_preallocation_on",
+   "argv": [
+    "-physics",
+    "ns",
+    "-nu",
+    "0.03",
+    "-dt",
+    "0.001",
+    "-outlet_bc",
+    "rc",
+    "-outlet_wk_consistent_jacobian",
+    "-outlet_wk_pv",
+    "0",
+    "-petscpartitioner_type",
+    "parmetis",
+    "-dm_plex_hash_location",
+    "-mesh_fine_overlap",
+    "1",
+    "-mesh_coarse_overlap",
+    "1",
+    "-vel_petscspace_degree",
+    "1",
+    "-pres_petscspace_degree",
+    "1",
+    "-stabilization",
+    "-ts_type",
+    "bdf",
+    "-ts_bdf_order",
+    "2",
+    "-ts_adapt_type",
+    "none",
+    "-ts_max_steps",
+    "1",
+    "-ts_max_snes_failures",
+    "1",
+    "-ts_max_step_rejections",
+    "0",
+    "-ts_monitor",
+    "-ts_converged_reason",
+    "-snes_type",
+    "newtonls",
+    "-snes_rtol",
+    "1e-4",
+    "-snes_atol",
+    "1e-6",
+    "-snes_stol",
+    "0",
+    "-snes_max_it",
+    "20",
+    "-snes_monitor_short",
+    "-snes_converged_reason",
+    "-ksp_type",
+    "gmres",
+    "-ksp_pc_side",
+    "right",
+    "-ksp_gmres_restart",
+    "30",
+    "-ksp_rtol",
+    "1e-4",
+    "-ksp_atol",
+    "1e-6",
+    "-ksp_max_it",
+    "600",
+    "-ksp_converged_reason",
+    "-pc_type",
+    "asm",
+    "-pc_asm_type",
+    "restrict",
+    "-pc_asm_dm_subdomains",
+    "-sub_ksp_type",
+    "preonly",
+    "-sub_pc_type",
+    "ilu",
+    "-sub_pc_factor_levels",
+    "1",
+    "-sub_pc_factor_shift_type",
+    "nonzero",
+    "-wk_rc_preallocate_graph",
+    "true"
+   ]
+  }
+ },
+ "tools": {
+  "e0-mms": {
+   "experiment_id": "E0",
+   "expected_scope": "manufactured-solution-pilot",
+   "requires_solver": true,
+   "required_files": [
+    "experiments/ddconf/numerics/suite.py"
+   ],
+   "argv": [
+    "{python}",
+    "{root}/experiments/ddconf/numerics/suite.py",
+    "e0",
+    "--output",
+    "{run_dir}/products",
+    "--ranks",
+    "{ranks}",
+    "--platform",
+    "{platform}",
+    "--pressure-drop",
+    "1.0",
+    "--timeout",
+    "300"
+   ]
+  },
+  "e0-nullspace": {
+   "experiment_id": "E0",
+   "expected_scope": "pressure-nullspace-diagnostic-pilot",
+   "requires_solver": true,
+   "required_files": [
+    "experiments/ddconf/numerics/suite.py"
+   ],
+   "argv": [
+    "{python}",
+    "{root}/experiments/ddconf/numerics/suite.py",
+    "e0-nullspace",
+    "--output",
+    "{run_dir}/products",
+    "--ranks",
+    "{ranks}",
+    "--platform",
+    "{platform}",
+    "--timeout",
+    "300"
+   ]
+  },
+  "e1-construct": {
+   "experiment_id": "E1",
+   "expected_scope": "prescribed-point-edge-construction-pilot",
+   "requires_solver": false,
+   "required_files": [
+    "experiments/ddconf/numerics/suite.py"
+   ],
+   "argv": [
+    "{python}",
+    "{root}/experiments/ddconf/numerics/suite.py",
+    "e1",
+    "--output",
+    "{run_dir}/products"
+   ]
+  },
+  "e2-transfer": {
+   "experiment_id": "E2",
+   "expected_scope": "nonnested-affine-transfer-pilot",
+   "requires_solver": true,
+   "required_files": [
+    "experiments/ddconf/numerics/suite.py"
+   ],
+   "argv": [
+    "{python}",
+    "{root}/experiments/ddconf/numerics/suite.py",
+    "e2",
+    "--output",
+    "{run_dir}/products",
+    "--ranks",
+    "{ranks}",
+    "--platform",
+    "{platform}",
+    "--timeout",
+    "300"
+   ]
+  },
+  "e7-coarse-error": {
+   "experiment_id": "E7",
+   "expected_scope": "single-coarse-correction-after-shared-RAS",
+   "requires_solver": true,
+   "required_files": [
+    "experiments/ddconf/numerics/coarse_error_modes.py",
+    "experiments/ddconf/numerics/suite.py",
+    "experiments/ddconf/numerics/large_run_audit.py"
+   ],
+   "argv": [
+    "{python}",
+    "{root}/experiments/ddconf/numerics/coarse_error_modes.py",
+    "--output",
+    "{run_dir}/products",
+    "--ranks",
+    "{ranks}",
+    "--platform",
+    "{platform}"
+   ]
+  }
+ }
+}

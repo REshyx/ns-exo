@@ -13,6 +13,8 @@ static char help[] = "Incompressible NS FEM on an Exodus tet mesh with velocity 
 #include "bc_config.hxx"
 #include "solver_options.hxx"
 #include "centerline_pc.hxx"
+#include "mesh_transfer.hxx"
+#include "mesh_cache.hxx"
 
 #include <petscdmplex.h>
 #include <petsc/private/dmpleximpl.h>
@@ -25,6 +27,9 @@ static char help[] = "Incompressible NS FEM on an Exodus tet mesh with velocity 
 #include <petscviewer.h>
 #include <petsclog.h>
 
+#include "bench_ijacobian_stages.hxx"
+#include "wk_rc_graph_preallocation.hxx"
+
 #include <algorithm>
 #include <cctype>
 #include <cstring>
@@ -32,6 +37,11 @@ static char help[] = "Incompressible NS FEM on an Exodus tet mesh with velocity 
 #include <sstream>
 #include <string>
 #include <vector>
+#include <sys/resource.h>
+#include <cstdio>
+#include <unistd.h>
+#include "vtkhdf_export.h"
+#include "dump_layout.h"
 
 typedef struct {
   DM       dm;
@@ -45,11 +55,24 @@ typedef struct {
 
 static PetscErrorCode VtkMonitorEnsureDir(const char *dir)
 {
-  PetscBool exists = PETSC_FALSE;
+  PetscMPIInt rank;
+  PetscBool   exists = PETSC_FALSE;
 
   PetscFunctionBegin;
-  PetscCall(PetscTestDirectory(dir, 'w', &exists));
-  if (!exists) PetscCall(PetscMkdir(dir));
+  PetscCallMPI(MPI_Comm_rank(PETSC_COMM_WORLD, &rank));
+  /* Only one rank may create the directory: every rank testing and then creating it
+     races, and the losers fail the VTU write with PETSC_ERR_FILE_UNEXPECTED. */
+  if (rank == 0) {
+    PetscCall(PetscTestDirectory(dir, 'w', &exists));
+    if (!exists) {
+      PetscErrorCode ierr = PetscMkdir(dir);
+      if (ierr) { /* a concurrent writer may have won the race */
+        PetscCall(PetscTestDirectory(dir, 'w', &exists));
+        if (!exists) PetscCall(PetscMkdir(dir));
+      }
+    }
+  }
+  PetscCallMPI(MPI_Barrier(PETSC_COMM_WORLD));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -209,6 +232,7 @@ typedef struct {
   PetscBool  havePrev;
   PetscBool  pd0Set;
   PetscReal  pd0;
+  char       pdFile[PETSC_MAX_PATH_LEN];
   PetscReal  pv;
   PetscReal *Rp, *Rd, *C, *L, *Pv;
   PetscReal *area, *centroid, *navg;
@@ -217,13 +241,6 @@ typedef struct {
   WkStencil *stencil;
   PetscReal *tangent;
 } WkOutlet;
-
-typedef struct {
-  PetscInt   ncells;
-  PetscInt   cStart;
-  PetscReal *volume;
-  PetscReal *G;
-} StabCellMetrics;
 
 typedef struct {
   PetscReal    G[9];
@@ -245,12 +262,14 @@ typedef struct {
   PetscBool           work6Coarsening;
   PetscBool           wkConsistentJacobian, wkConsistentJacobianSet;
   PetscBool           checkJacobianDirection;
+  PetscBool           ddconfMms, ddconfTransferCheck, ddconfPressureNullspaceCheck;
   WkOutlet            wk;
   TS                  ts;
   PetscReal           nu;
   PetscReal           Reynolds;
   PetscReal           dt;
   PetscReal           inletScale;
+  PetscReal           ddconfMmsPressureDrop;
   PetscReal           hCell;
   PetscBool           stabilization;
   PetscBool           stabFreezeTau;
@@ -268,6 +287,9 @@ typedef struct {
   PetscInt     meshCoarseOverlap;
   char         meshCoarseRepart[32];
   char         meshfile[PETSC_MAX_PATH_LEN];
+  char         meshCacheWrite[PETSC_MAX_PATH_LEN];
+  char         meshCacheRead[PETSC_MAX_PATH_LEN];
+  char         bcSourceMesh[PETSC_MAX_PATH_LEN];
   char         meshCoarseFile[PETSC_MAX_PATH_LEN];
   char         centerlineFile[PETSC_MAX_PATH_LEN];
   PetscBool    centerlineSetupOnly;
@@ -280,17 +302,143 @@ typedef struct {
   BenchPhase     benchPhase;
   BenchComposition benchComposition;
   PetscBool      benchMultiplicative;
+  PetscInt       benchCycle; // -1 retains the original composition path
+  BenchmarkCyclePC *benchCyclePC; // borrowed from the explicit-cycle KSP shell
   PetscLogDouble benchKspStart;
   PetscInt       benchKspCount;
   PetscBool      benchFailed;
+  PetscBool      benchIJacobianStages;
+  PetscInt       benchIJacobianStageCalls, benchIJacobianStageCount;
+  PetscBool      wkRcPreallocateGraph;
+  PetscInt       wkRcGraphCalls;
   char           benchSnapshotDir[PETSC_MAX_PATH_LEN], benchFineLayout[17];
   PetscInt       benchSnapshotSteps[16], benchSnapshotCount, benchLastSnapshot;
   PetscReal      benchJacobianTime, benchJacobianShift;
   PetscBool      benchReplay;
   char           benchErrorDir[PETSC_MAX_PATH_LEN], benchErrorGraph[PETSC_MAX_PATH_LEN];
+  char           benchCorrectionDir[PETSC_MAX_PATH_LEN];
+  char           checkpointDir[PETSC_MAX_PATH_LEN], restartFrom[PETSC_MAX_PATH_LEN];
+  char           vtkhdfFile[PETSC_MAX_PATH_LEN];
+  char           dumpLayoutDir[PETSC_MAX_PATH_LEN];
+  char           dumpRefVtu[PETSC_MAX_PATH_LEN], dumpRefCkpt[PETSC_MAX_PATH_LEN];
+  char           watchFile[PETSC_MAX_PATH_LEN], watchVtkDir[PETSC_MAX_PATH_LEN];
+  PetscInt       checkpointEvery, checkpointKeep;
 } AppCtx;
 
+static PetscErrorCode WriteSolutionCheckpoint(AppCtx *user, Vec u, PetscInt step, PetscReal ptime);
+static PetscErrorCode WatchCookieDump(AppCtx *user, Vec u, PetscInt step, PetscReal ptime);
+
 static AppCtx *g_app = NULL;
+
+/* Only a short synchronous call borrows the TS/SNES/KSP and CenterlinePC
+   owners. No handler or solver reference is composed onto a matrix. */
+struct WkPatternContext {
+  AppCtx *user = nullptr;
+  fine_pattern_pc::Plan *outer = nullptr;
+  CenterlineFinePatternPlan *centerline = nullptr;
+  fine_pattern_pc::Summary outerSummary;
+  CenterlineFinePatternSummary centerlineSummary = {};
+  ~WkPatternContext()
+  {
+    (void)fine_pattern_pc::Destroy(&outer);
+    (void)CenterlinePCDestroyFinePatternPlan(&centerline);
+  }
+};
+
+static PetscErrorCode WkPatternPreflight(const wk_rc_graph::PatternChange &change, void *opaque)
+{
+  auto *context = static_cast<WkPatternContext *>(opaque);
+  AppCtx *user = context->user;
+  MPI_Comm comm = PetscObjectComm((PetscObject)change.matrix);
+  std::vector<PC> pcs;
+  fine_pattern_pc::Policy policy;
+  PetscInt bad = 0;
+
+  PetscFunctionBegin;
+  PetscCheck(user && !context->outer && !context->centerline, comm, PETSC_ERR_ARG_WRONGSTATE, "RC production pattern context is invalid or already prepared");
+  if (user->ts) {
+    SNES snes;
+    KSP ksp;
+    PC pc;
+    PetscBool hasA, hasP;
+    PetscCall(TSGetSNES(user->ts, &snes));
+    PetscCall(SNESGetKSP(snes, &ksp));
+    PetscCall(KSPGetOperatorsSet(ksp, &hasA, &hasP));
+    if (hasA != hasP) bad = 1;
+    PetscCall(KSPGetPC(ksp, &pc));
+    pcs.push_back(pc);
+    PetscBool shell;
+    PetscCall(PetscObjectTypeCompare((PetscObject)pc, PCSHELL, &shell));
+    if (user->benchCyclePC && !shell) bad = 1;
+    if (shell) {
+      void *shellContext = nullptr;
+      PetscCall(PCShellGetContext(pc, &shellContext));
+      // A wrapped local solver may retain the old fine matrix independently
+      // of the shell's A/P. Register each known owner exactly once.
+      if (user->benchCyclePC && shellContext == user->benchCyclePC) {
+        PC inner = nullptr;
+        PetscCall(BenchmarkCycleGetFinePatternLocal(user->benchCyclePC, user->centerlinePC, &inner));
+        if (!inner) bad = 1;
+        else {
+          policy.allow_project_shell = PETSC_TRUE;
+          // With a coarse space the verified alias is handled by its own plan.
+          if (!user->centerlinePC) pcs.push_back(inner);
+        }
+      } else if (!user->benchCyclePC && user->centerlinePC && shellContext == user->centerlinePC) {
+        policy.allow_project_shell = PETSC_TRUE;
+      } else bad = 1;
+    }
+  }
+  PetscCall(fine_pattern_pc::CollectiveSupported(comm, bad, "partial outer operators or unknown shell owner registry"));
+  // Both plans are complete before either component performs any setter.
+  PetscCall(fine_pattern_pc::Prepare(pcs, change.matrix, policy, &context->outer));
+  if (user->centerlinePC) PetscCall(CenterlinePCPrepareFinePatternChange(user->centerlinePC, change.matrix, &context->centerline));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WkPatternCommit(const wk_rc_graph::PatternChange &change, void *opaque)
+{
+  auto *context = static_cast<WkPatternContext *>(opaque);
+  PetscFunctionBegin;
+  PetscCall(fine_pattern_pc::Commit(context->outer, &context->outerSummary));
+  if (context->centerline) PetscCall(CenterlinePCCommitFinePatternChange(context->centerline, &context->centerlineSummary));
+  const auto &a = context->outerSummary;
+  const auto &b = context->centerlineSummary;
+  PetscCall(PetscPrintf(PetscObjectComm((PetscObject)change.matrix), "BENCH rc_graph_solver_notification callback=%" PetscInt_FMT " matrix=%s outer_seen=%" PetscInt_FMT " outer_matched=%" PetscInt_FMT " outer_invalidated=%" PetscInt_FMT " outer_asm_domains=%" PetscInt_FMT " inner_post_seen=%" PetscInt_FMT " inner_post_matched=%" PetscInt_FMT " inner_post_invalidated=%" PetscInt_FMT " inner_post_asm_domains=%" PetscInt_FMT " galerkin_product_matched=%d galerkin_product_dropped=%d galerkin_rebuild_pending=%d coarse_ksp_preserved=%d coarse_vectors_preserved=%d physical_coarse_retained=%d scope=rank_local_known_registry\n", change.callback, change.role, a.unique_pcs, a.matched, a.invalidated, a.asm_domains_verified, b.unique_pcs, b.matched, b.invalidated, b.asm_domains_verified, (int)b.galerkin_product_matched, (int)b.galerkin_product_dropped, (int)b.galerkin_rebuild_pending, (int)b.coarse_ksp_preserved, (int)b.coarse_vectors_preserved, (int)b.physical_coarse_retained));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WkPatternCleanup(void *opaque)
+{
+  auto *context = static_cast<WkPatternContext *>(opaque);
+  PetscFunctionBegin;
+  const PetscErrorCode outerError = fine_pattern_pc::Destroy(&context->outer);
+  const PetscErrorCode innerError = CenterlinePCDestroyFinePatternPlan(&context->centerline);
+  PetscCall(outerError);
+  PetscCall(innerError);
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Independent unit-box manufactured solution for the opt-in E0 experiment.
+   u=(y(1-y)z(1-z),0,0), p=drop*(1-x) has div(u)=0 and (u.grad)u=0.
+   For f1=nu grad(u)-p I, -div(f1)=(2 nu [y(1-y)+z(1-z)]-drop) e_x.
+   The x=1 natural traction is exactly zero; the other four walls are no-slip. */
+static PetscErrorCode DdconfExactVelocity(PetscInt dim, PetscReal, const PetscReal x[], PetscInt Nc, PetscScalar value[], void *)
+{
+  PetscFunctionBeginUser;
+  for (PetscInt c = 0; c < Nc; ++c) value[c] = 0.0;
+  PetscCheck(dim == 3 && Nc == 3, PETSC_COMM_SELF, PETSC_ERR_SUP, "DDCONF MMS requires 3D velocity");
+  value[0] = x[1] * (1.0 - x[1]) * x[2] * (1.0 - x[2]);
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfExactPressure(PetscInt, PetscReal, const PetscReal x[], PetscInt Nc, PetscScalar value[], void *ctx)
+{
+  PetscFunctionBeginUser;
+  for (PetscInt c = 0; c < Nc; ++c) value[c] = 0.0;
+  if (ctx) value[0] = *static_cast<PetscReal *>(ctx) * (1.0 - x[0]);
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
 
 static PetscBool WkEnabled(const AppCtx *user)
 {
@@ -602,11 +750,24 @@ static void WkUpdateTangents(WkOutlet *wk, PetscReal dt, PetscReal shift)
   }
 }
 
-static PetscErrorCode WkAddOutletJacobian(WkOutlet *wk, Mat J)
+static PetscErrorCode WkAddOutletJacobian(WkOutlet *wk, Mat J, const BenchIJacobianTrace &trace, const char *matrixRole, PetscBool preallocateGraph, PetscInt graphCallback, AppCtx *user)
 {
   std::vector<PetscScalar> values;
+  MPI_Comm comm = MPI_COMM_NULL;
+  PetscLogDouble stageStart = 0.0;
 
   PetscFunctionBegin;
+  if (preallocateGraph) {
+    WkPatternContext context;
+    context.user = user;
+    const wk_rc_graph::PatternChangeHandler handler = {"ns_exo_outer_inner_post_galerkin_v1", &context, WkPatternPreflight, WkPatternCommit, WkPatternCleanup};
+    PetscCall(wk_rc_graph::Ensure(wk, J, graphCallback, matrixRole, &handler));
+    PetscCall(BenchIJacobianMatrixInfo(trace, J, "after_rc_graph_preallocation", matrixRole));
+  }
+  if (trace.active) {
+    PetscCall(PetscObjectGetComm((PetscObject)J, &comm));
+    PetscCall(BenchIJacobianStageBegin(trace, comm, "rc_insert", matrixRole, &stageStart));
+  }
   PetscCall(MatSetOption(J, MAT_NEW_NONZERO_ALLOCATION_ERR, PETSC_FALSE));
   for (PetscInt k = 0; k < wk->n; ++k) {
     const WkStencil &s = wk->stencil[k];
@@ -619,8 +780,16 @@ static PetscErrorCode WkAddOutletJacobian(WkOutlet *wk, Mat J)
       PetscCall(MatSetValues(J, 1, &s.globalDofs[row], count, s.globalDofs.data(), values.data(), ADD_VALUES));
     }
   }
+  if (trace.active) {
+    PetscCall(BenchIJacobianStageEnd(trace, comm, "rc_insert", matrixRole, stageStart));
+    PetscCall(BenchIJacobianStageBegin(trace, comm, "rc_assembly", matrixRole, &stageStart));
+  }
   PetscCall(MatAssemblyBegin(J, MAT_FINAL_ASSEMBLY));
   PetscCall(MatAssemblyEnd(J, MAT_FINAL_ASSEMBLY));
+  if (trace.active) {
+    PetscCall(BenchIJacobianStageEnd(trace, comm, "rc_assembly", matrixRole, stageStart));
+    PetscCall(BenchIJacobianMatrixInfo(trace, J, "after_rc_assembly", matrixRole));
+  }
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -897,6 +1066,28 @@ static PetscErrorCode WkSetup(DM dm, AppCtx *user)
     PetscCall(PetscPrintf(comm, "WK outlet%" PetscInt_FMT " FaceSet=%" PetscInt_FMT " area=%g centroid=(%g,%g,%g) n_avg=(%g,%g,%g)\n", k + 1, bc->outletIds[k], (double)wk->area[k], (double)wk->centroid[k * 3 + 0], (double)wk->centroid[k * 3 + 1], (double)wk->centroid[k * 3 + 2], (double)wk->navg[k * 3 + 0], (double)wk->navg[k * 3 + 1], (double)wk->navg[k * 3 + 2]));
     PetscCall(PetscPrintf(comm, "  Rp=%g Rd=%g C=%g L=%g Pv=%g Pd0=%g\n", (double)wk->Rp[k], (double)wk->Rd[k], (double)wk->C[k], (double)wk->L[k], (double)wk->Pv[k], (double)wk->Pd_commit[k]));
   }
+  if (user->wk.pdFile[0]) {
+    FILE    *fseed = std::fopen(user->wk.pdFile, "r");
+    PetscInt seeded = 0;
+    char     line[256];
+    PetscCheck(fseed, comm, PETSC_ERR_FILE_OPEN, "Cannot open -outlet_wk_pd_file %s", user->wk.pdFile);
+    while (std::fgets(line, sizeof(line), fseed)) {
+      long     idx;
+      double   pd = 0.0, pdp = 0.0;
+      PetscInt nf;
+      if (line[0] == '#' || line[0] == '\n' || line[0] == '\r') continue;
+      nf = std::sscanf(line, "%ld %lf %lf", &idx, &pd, &pdp);
+      if (nf < 2 || idx < 1 || idx > wk->n) continue;
+      if (nf < 3) pdp = pd;
+      wk->Pd_commit[idx - 1]      = (PetscReal)pd;
+      wk->Pd_commit_prev[idx - 1] = (PetscReal)pdp;
+      wk->Pd[idx - 1]             = (PetscReal)pd;
+      wk->P[idx - 1]              = (PetscReal)pd;
+      seeded++;
+    }
+    std::fclose(fseed);
+    PetscCall(PetscPrintf(comm, "WK per-outlet Pd seed %s: %" PetscInt_FMT "/%" PetscInt_FMT " outlets\n", user->wk.pdFile, seeded, wk->n));
+  }
   if (user->physics == PHYS_STEADY_NS) {
     PetscCall(PetscPrintf(comm, "Warning: -outlet_bc %s with steady_ns uses P=(Rp+Rd)Q+Pv (no C, no L)\n", WkTypeName(user->outletBc)));
   }
@@ -926,7 +1117,7 @@ static PetscErrorCode WkSNESJacobian(DM dm, Vec locX, Mat Jac, Mat JacP, void *c
 
 /* NS volume kernels (ex71 / ex46) */
 
-static void f0_steady_ns_u(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt[], const PetscScalar u[], const PetscScalar[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt, const PetscScalar[], PetscScalar f0[])
+static void f0_steady_ns_u(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt[], const PetscScalar u[], const PetscScalar[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal x[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f0[])
 {
   const PetscInt Ncomp = dim;
   PetscInt       c, d;
@@ -934,6 +1125,8 @@ static void f0_steady_ns_u(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff
   for (c = 0; c < Ncomp; ++c) {
     for (d = 0; d < dim; ++d) f0[c] += u[uOff[0] + d] * u_x[c * dim + d];
   }
+  if (numConstants > 3 && PetscRealPart(constants[3]) != 0.0) f0[0] -= 2.0 * constants[0] * (x[1] * (1.0 - x[1]) + x[2] * (1.0 - x[2]));
+  if (numConstants > 4 && PetscRealPart(constants[3]) != 0.0) f0[0] += constants[4];
 }
 
 static void f0_ns_u(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt, const PetscScalar[], PetscScalar f0[])
@@ -965,17 +1158,28 @@ static void f0_p(PetscInt dim, PetscInt, PetscInt, const PetscInt[], const Petsc
   for (d = 0, f0[0] = 0.0; d < dim; ++d) f0[0] += u_x[d * dim + d];
 }
 
-static PetscErrorCode StabDestroyMetrics(PetscCtxRt ctx)
+/* Empty coarse ranks must use the nonempty ranks' reference-cell family.
+   DMPlexIsSimplex() alone returns false on an empty local cell stratum. */
+static PetscErrorCode MeshIsSimplexCollective(DM dm, PetscBool *simplex)
 {
-  auto **context = static_cast<void **>(ctx);
-  auto  *m = static_cast<StabCellMetrics *>(*context);
+  PetscInt       cStart, cEnd, dim, localType = 0, globalType;
+  DMPolytopeType simplexType, tensorType;
+  MPI_Comm       comm = PetscObjectComm((PetscObject)dm);
 
   PetscFunctionBegin;
-  if (m) {
-    PetscCall(PetscFree2(m->volume, m->G));
-    PetscCall(PetscFree(m));
-    *context = NULL;
+  PetscCall(DMGetDimension(dm, &dim));
+  PetscCheck(dim > 0 && dim <= 3, comm, PETSC_ERR_SUP, "Expected a one-, two- or three-dimensional mesh");
+  simplexType = dim == 1 ? DM_POLYTOPE_SEGMENT : dim == 2 ? DM_POLYTOPE_TRIANGLE : DM_POLYTOPE_TETRAHEDRON;
+  tensorType = dim == 1 ? DM_POLYTOPE_SEGMENT : dim == 2 ? DM_POLYTOPE_QUADRILATERAL : DM_POLYTOPE_HEXAHEDRON;
+  PetscCall(DMPlexGetHeightStratum(dm, 0, &cStart, &cEnd));
+  for (PetscInt c = cStart; c < cEnd; ++c) {
+    DMPolytopeType type;
+    PetscCall(DMPlexGetCellType(dm, c, &type));
+    localType |= type == simplexType ? 1 : type == tensorType ? 2 : 4;
   }
+  PetscCallMPI(MPI_Allreduce(&localType, &globalType, 1, MPIU_INT, MPI_BOR, comm));
+  PetscCheck(globalType == 1 || globalType == 2, comm, PETSC_ERR_SUP, "A nonempty mesh with one consistent simplex/tensor cell family is required");
+  *simplex = (PetscBool)(globalType == 1);
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -1012,85 +1216,92 @@ static PetscErrorCode StabComputeMetricCell(DM dm, PetscInt cell, PetscInt dim, 
 
 static PetscErrorCode StabPrecomputeMetrics(DM dm)
 {
-  StabCellMetrics *m = NULL;
-  PetscContainer   container = NULL;
-  PetscInt         cStart, cEnd, c, dim;
-  PetscReal        cellScale;
+  DM                 auxDM = NULL, coordinateDM;
+  PetscFE            primary, metricFE = NULL;
+  PetscSpace         primarySpace;
+  DMField            coordinateField;
+  PetscSection       section;
+  Vec                metric = NULL, existing = NULL, installed = NULL;
+  PetscScalar       *array;
+  const PetscInt    *dofs;
+  PetscInt           cStart, cEnd, dim, components, fields, localSize, degree, maxDegree;
+  PetscBool          simplex;
 
   PetscFunctionBegin;
-  PetscCall(PetscObjectQuery((PetscObject)dm, "stab_metrics", (PetscObject *)&container));
-  if (container) PetscFunctionReturn(PETSC_SUCCESS);
-
-  PetscCall(DMGetDimension(dm, &dim));
-  PetscCall(DMPlexGetHeightStratum(dm, 0, &cStart, &cEnd));
-  cellScale = PetscPowReal(2.0, (PetscReal)dim);
-  PetscCall(PetscNew(&m));
-  m->cStart = cStart;
-  m->ncells = PetscMax(0, cEnd - cStart);
-  PetscCall(PetscMalloc2(m->ncells, &m->volume, m->ncells * dim * dim, &m->G));
-  for (c = cStart; c < cEnd; ++c) {
-    PetscReal v0[3], J[9], invJ[9], detJ;
-    PetscInt  idx = c - cStart;
-
-    PetscCall(StabComputeMetricCell(dm, c, dim, &m->G[idx * dim * dim]));
-    PetscCall(DMPlexComputeCellGeometryAffineFEM(dm, c, v0, J, invJ, &detJ));
-    m->volume[idx] = detJ * cellScale;
+  PetscCall(DMGetAuxiliaryVec(dm, NULL, 0, 0, &existing));
+  PetscCall(PetscObjectQuery((PetscObject)dm, "ns_exo_stab_metric_aux", (PetscObject *)&installed));
+  if (installed) {
+    PetscCheck(existing == installed, PetscObjectComm((PetscObject)dm), PETSC_ERR_ARG_WRONGSTATE, "Stabilization auxiliary field was replaced after setup");
+    PetscFunctionReturn(PETSC_SUCCESS);
   }
-  PetscCall(PetscContainerCreate(PETSC_COMM_SELF, &container));
-  PetscCall(PetscContainerSetPointer(container, m));
-  PetscCall(PetscContainerSetCtxDestroy(container, StabDestroyMetrics));
-  PetscCall(PetscObjectCompose((PetscObject)dm, "stab_metrics", (PetscObject)container));
-  PetscCall(PetscContainerDestroy(&container));
-  PetscCall(PetscPrintf(PetscObjectComm((PetscObject)dm), "Precomputed element metric tensors for %" PetscInt_FMT " cells\n", m->ncells));
+  PetscCheck(!existing, PetscObjectComm((PetscObject)dm), PETSC_ERR_ARG_WRONGSTATE, "Stabilization metric cannot overwrite an existing auxiliary field");
+  PetscCall(DMGetDimension(dm, &dim));
+  PetscCheck(dim > 0 && dim <= 3, PetscObjectComm((PetscObject)dm), PETSC_ERR_SUP, "Unsupported stabilization metric dimension %" PetscInt_FMT, dim);
+  components = dim * dim;
+  PetscCall(MeshIsSimplexCollective(dm, &simplex));
+  PetscCheck(simplex, PetscObjectComm((PetscObject)dm), PETSC_ERR_SUP, "Cellwise stabilization metrics currently require simplex cells");
+  PetscCall(DMGetField(dm, 0, NULL, (PetscObject *)&primary));
+  PetscCall(PetscFEGetBasisSpace(primary, &primarySpace));
+  PetscCall(PetscSpaceGetDegree(primarySpace, &degree, &maxDegree));
+  PetscCheck(degree == 1 && maxDegree == 1, PetscObjectComm((PetscObject)dm), PETSC_ERR_SUP, "The cellwise stabilization metric is defined for P1 velocity; higher-order stabilized velocity is not implemented");
+  /* Coordinate-field lazy creation can require collective cell-type setup.
+     Do it on every rank here, before FEM integration skips empty cell ranks. */
+  PetscCall(DMGetCoordinateField(dm, &coordinateField));
+  PetscCheck(coordinateField, PetscObjectComm((PetscObject)dm), PETSC_ERR_ARG_WRONGSTATE, "Stabilization setup requires a coordinate field on every rank");
+  PetscCall(DMGetCoordinateDM(dm, &coordinateDM));
+  PetscCall(DMClone(dm, &auxDM));
+  PetscCall(DMSetCoordinateDM(auxDM, coordinateDM));
+  PetscCall(DMGetNumFields(auxDM, &fields));
+  PetscCheck(!fields, PetscObjectComm((PetscObject)dm), PETSC_ERR_PLIB, "Expected an empty cloned auxiliary discretization");
+  PetscCall(PetscFECreateLagrange(PETSC_COMM_SELF, dim, components, simplex, 0, PETSC_DETERMINE, &metricFE));
+  PetscCall(PetscFECopyQuadrature(primary, metricFE));
+  PetscCall(PetscFEGetNumDof(metricFE, &dofs));
+  for (PetscInt d = 0; d <= dim; ++d) PetscCheck(dofs[d] == (d == dim ? components : 0), PetscObjectComm((PetscObject)dm), PETSC_ERR_PLIB, "Metric FE must have exactly one cellwise P0 value per tensor component");
+  PetscCall(PetscObjectSetName((PetscObject)metricFE, "cellwise_stabilization_metric"));
+  PetscCall(DMSetField(auxDM, 0, NULL, (PetscObject)metricFE));
+  PetscCall(DMCreateDS(auxDM));
+  PetscCall(DMCreateLocalVector(auxDM, &metric));
+  PetscCall(PetscObjectSetName((PetscObject)metric, "cellwise_stabilization_metric"));
+  PetscCall(DMGetLocalSection(auxDM, &section));
+  PetscCall(VecGetLocalSize(metric, &localSize));
+  PetscCall(DMPlexGetHeightStratum(dm, 0, &cStart, &cEnd));
+  PetscCheck((PetscInt64)localSize == (PetscInt64)components * (cEnd - cStart), PetscObjectComm((PetscObject)dm), PETSC_ERR_PLIB, "Metric auxiliary storage is not one tensor per local cell");
+  PetscCall(VecGetArray(metric, &array));
+  for (PetscInt c = cStart; c < cEnd; ++c) {
+    PetscReal G[9];
+    PetscInt  count, offset;
+
+    PetscCall(PetscSectionGetFieldDof(section, c, 0, &count));
+    PetscCall(PetscSectionGetFieldOffset(section, c, 0, &offset));
+    PetscCheck(count == components && offset >= 0 && offset + components <= localSize, PetscObjectComm((PetscObject)dm), PETSC_ERR_PLIB, "Invalid P0 metric cell section");
+    PetscCall(StabComputeMetricCell(dm, c, dim, G));
+    for (PetscInt i = 0; i < components; ++i) {
+      PetscCheck(!PetscIsInfOrNanReal(G[i]), PetscObjectComm((PetscObject)dm), PETSC_ERR_FP, "Nonfinite stabilization metric at local cell %" PetscInt_FMT, c);
+      array[offset + i] = G[i];
+    }
+  }
+  PetscCall(VecRestoreArray(metric, &array));
+  /* The auxiliary DM shares this particular level's point numbering/topology.
+     PETSc evaluates its current cell's P0 tensor before invoking callbacks. */
+  PetscCall(DMSetAuxiliaryVec(dm, NULL, 0, 0, metric));
+  PetscCall(PetscObjectCompose((PetscObject)dm, "ns_exo_stab_metric_aux", (PetscObject)metric));
+  PetscCall(VecDestroy(&metric));
+  PetscCall(PetscFEDestroy(&metricFE));
+  PetscCall(DMDestroy(&auxDM));
+  PetscCall(PetscPrintf(PetscObjectComm((PetscObject)dm), "Precomputed element metric tensors for %" PetscInt_FMT " cells (cellwise P0 auxiliary, %" PetscInt_FMT " components)\n", cEnd - cStart, components));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
-static void StabIsotropicMetric(PetscInt dim, PetscReal h, PetscReal G[])
+static void StabLookupMetric(PetscInt dim, PetscInt NfAux, const PetscInt aOff[], const PetscScalar a[], PetscReal G[])
 {
-  PetscInt c;
-
-  for (c = 0; c < dim * dim; ++c) G[c] = 0.0;
-  for (c = 0; c < dim; ++c) G[c * dim + c] = 1.0 / (h * h);
-}
-
-// PetscDS passes cell volume in constants[numConstants + 2] during integration
-static void StabLookupMetric(PetscInt dim, PetscInt numConstants, const PetscScalar constants[], DM dm, PetscReal G[])
-{
-  static thread_local PetscReal lastVol = -1.0;
-  static thread_local PetscReal lastG[9];
-  PetscReal                     vol, h, tol;
-  PetscInt                      c, i;
-
-  if (dm && numConstants >= 3) {
-    PetscContainer   container = NULL;
-    StabCellMetrics *m           = NULL;
-
-    vol = PetscRealPart(constants[numConstants + 2]);
-    if (vol == lastVol) {
-      for (i = 0; i < dim * dim; ++i) G[i] = lastG[i];
-      return;
-    }
-    PetscObjectQuery((PetscObject)dm, "stab_metrics", (PetscObject *)&container);
-    if (container) {
-      PetscContainerGetPointer(container, (void **)&m);
-      if (m) {
-        tol = 1.0e-10 * PetscMax(vol, 1.0);
-        for (c = 0; c < m->ncells; ++c) {
-          if (PetscAbsReal(m->volume[c] - vol) <= tol) {
-            for (i = 0; i < dim * dim; ++i) {
-              G[i]    = m->G[c * dim * dim + i];
-              lastG[i] = G[i];
-            }
-            lastVol = vol;
-            return;
-          }
-        }
-      }
-    }
+  /* Point callbacks return void. PetscCheckAbort is also active in optimized
+     builds; a missing tensor must not silently change the stabilization. */
+  PetscCheckAbort(dim > 0 && dim <= 3 && NfAux == 1 && aOff && a, PETSC_COMM_SELF, PETSC_ERR_ARG_WRONGSTATE, "Cellwise stabilization requires its P0 tensor auxiliary field");
+  PetscCheckAbort(aOff[0] == 0, PETSC_COMM_SELF, PETSC_ERR_ARG_INCOMP, "Unexpected stabilization auxiliary field offset");
+  for (PetscInt i = 0; i < dim * dim; ++i) {
+    PetscCheckAbort(!PetscIsInfOrNanScalar(a[aOff[0] + i]), PETSC_COMM_SELF, PETSC_ERR_FP, "Nonfinite stabilization auxiliary tensor");
+    G[i] = PetscRealPart(a[aOff[0] + i]);
   }
-  h = (numConstants > 1) ? PetscRealPart(constants[1]) : 1.0;
-  StabIsotropicMetric(dim, h, G);
-  lastVol = -1.0;
 }
 
 // Stabilization: tau_m parameter (Tezduyar-Sathe / Chen group)
@@ -1196,13 +1407,13 @@ static void StabComputeMomentumResidual(PetscInt dim, const PetscInt uOff[], con
   }
 }
 
-static void StabUpdateState(PetscInt dim, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], PetscInt numConstants, const PetscScalar constants[], StabState *stab)
+static void StabUpdateState(PetscInt dim, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], PetscInt NfAux, const PetscInt aOff[], const PetscScalar a[], PetscInt numConstants, const PetscScalar constants[], StabState *stab)
 {
   const PetscReal nu = PetscRealPart(constants[0]);
   const PetscReal dt = (numConstants > 2) ? PetscRealPart(constants[2]) : 0.01;
   PetscInt        c;
 
-  StabLookupMetric(dim, numConstants, constants, g_app ? g_app->dm : NULL, stab->G);
+  StabLookupMetric(dim, NfAux, aOff, a, stab->G);
   for (c = 0; c < dim; ++c) stab->vel[c] = u[uOff[0] + c];
   stab->transient = (g_app && g_app->physics == PHYS_NS);
   stab->tau_m     = ComputeTauM(dim, stab->vel, nu, stab->G, stab->transient, dt);
@@ -1212,35 +1423,35 @@ static void StabUpdateState(PetscInt dim, const PetscInt uOff[], const PetscInt 
 }
 
 // SUPG: tau_m * R_m · (u·∇v)
-static void f1_stab_momentum_u(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f1[])
+static void f1_stab_momentum_u(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f1[])
 {
   StabState stab;
   PetscInt  c, d;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (c = 0; c < dim; ++c) {
     for (d = 0; d < dim; ++d) f1[c * dim + d] += stab.tau_m * stab.R[c] * PetscRealPart(stab.vel[d]);
   }
 }
 
 // PSPG: tau_m * R_m · ∇q
-static void f1_stab_continuity_p(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f1[])
+static void f1_stab_continuity_p(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f1[])
 {
   StabState stab;
   PetscInt  d;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (d = 0; d < dim; ++d) f1[d] += stab.tau_m * stab.R[d];
 }
 
 // Grad-div: tau_c * (∇·u) * (∇·v)
-static void f1_stab_graddiv_u(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f1[])
+static void f1_stab_graddiv_u(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar f1[])
 {
   StabState stab;
   PetscReal div_u = 0.0;
   PetscInt  c, d;
 
-  StabUpdateState(dim, uOff, uOff_x, u, NULL, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, NULL, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (d = 0; d < dim; ++d) div_u += PetscRealPart(u_x[uOff_x[0] + d * dim + d]);
   for (c = 0; c < dim; ++c) f1[c * dim + c] += stab.tau_c * div_u;
 }
@@ -1248,14 +1459,14 @@ static void f1_stab_graddiv_u(PetscInt dim, PetscInt, PetscInt, const PetscInt u
 // Stabilization residuals live in f1 (∫ ∇v : f1), so their Jacobian is g2=∂f1/∂u and g3=∂f1/∂∇u.
 // g2[(fc*NcJ+gc)*dim+df]  ->  ∂v_fc/∂x_df * (·) * δu_gc
 // g3[((fc*NcJ+gc)*dim+df)*dim+dg] -> ∂v_fc/∂x_df * (·) * ∂(δu_gc)/∂x_dg
-static void g2_stab_uu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal u_tShift, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g2[])
+static void g2_stab_uu(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal u_tShift, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g2[])
 {
   StabState stab;
   PetscInt  c, d, g;
   PetscBool freeze = (g_app && g_app->stabFreezeTau) ? PETSC_TRUE : PETSC_FALSE;
   PetscReal div_u  = 0.0;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   if (!freeze) {
     for (d = 0; d < dim; ++d) div_u += PetscRealPart(u_x[uOff_x[0] + d * dim + d]);
   }
@@ -1275,12 +1486,12 @@ static void g2_stab_uu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], 
   }
 }
 
-static void g3_stab_uu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
+static void g3_stab_uu(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
 {
   StabState stab;
   PetscInt  c, d, e, g;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   /* SUPG: tau_m (u·∇ δu_c) u_d */
   for (c = 0; c < dim; ++c) {
     for (d = 0; d < dim; ++d) {
@@ -1294,24 +1505,24 @@ static void g3_stab_uu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], 
 }
 
 /* SUPG: tau_m (∇δp)_c u_d */
-static void g3_stab_up(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
+static void g3_stab_up(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
 {
   StabState stab;
   PetscInt  c, d;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (c = 0; c < dim; ++c) {
     for (d = 0; d < dim; ++d) g3[(c * dim + d) * dim + c] += stab.tau_m * PetscRealPart(stab.vel[d]);
   }
 }
 
-static void g2_stab_pu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal u_tShift, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g2[])
+static void g2_stab_pu(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal u_tShift, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g2[])
 {
   StabState stab;
   PetscInt  d, g;
   PetscBool freeze = (g_app && g_app->stabFreezeTau) ? PETSC_TRUE : PETSC_FALSE;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (d = 0; d < dim; ++d) {
     for (g = 0; g < dim; ++g) {
       g2[g * dim + d] += stab.tau_m * PetscRealPart(u_x[uOff_x[0] + d * dim + g]);
@@ -1322,24 +1533,24 @@ static void g2_stab_pu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], 
 }
 
 /* PSPG: tau_m (u·∇ δu_d) on ∇q */
-static void g3_stab_pu(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
+static void g3_stab_pu(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
 {
   StabState stab;
   PetscInt  d, e;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (d = 0; d < dim; ++d) {
     for (e = 0; e < dim; ++e) g3[(d * dim + d) * dim + e] += stab.tau_m * PetscRealPart(stab.vel[e]);
   }
 }
 
 /* PSPG: tau_m ∇q · ∇δp */
-static void g3_stab_pp(PetscInt dim, PetscInt, PetscInt, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt[], const PetscInt[], const PetscScalar[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
+static void g3_stab_pp(PetscInt dim, PetscInt, PetscInt NfAux, const PetscInt uOff[], const PetscInt uOff_x[], const PetscScalar u[], const PetscScalar u_t[], const PetscScalar u_x[], const PetscInt aOff[], const PetscInt[], const PetscScalar a[], const PetscScalar[], const PetscScalar[], PetscReal, PetscReal, const PetscReal[], PetscInt numConstants, const PetscScalar constants[], PetscScalar g3[])
 {
   StabState stab;
   PetscInt  d;
 
-  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, numConstants, constants, &stab);
+  StabUpdateState(dim, uOff, uOff_x, u, u_t, u_x, NfAux, aOff, a, numConstants, constants, &stab);
   for (d = 0; d < dim; ++d) g3[d * dim + d] += stab.tau_m;
 }
 
@@ -1387,6 +1598,7 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
   user->wk.pv = 0.0;
   user->wk.pd0 = 0.0;
   user->wk.pd0Set = PETSC_FALSE;
+  user->wk.pdFile[0] = '\0';
   user->nu                  = 1.0;
   user->Reynolds            = 100.0;
   user->dt                  = 0.01;
@@ -1394,6 +1606,11 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
   user->hCell               = 1.0;
   user->stabilization       = PETSC_TRUE;
   user->stabFreezeTau       = PETSC_FALSE;
+  user->benchIJacobianStages = PETSC_FALSE;
+  user->benchIJacobianStageCalls = 1;
+  user->benchIJacobianStageCount = 0;
+  user->wkRcPreallocateGraph = PETSC_FALSE;
+  user->wkRcGraphCalls = 0;
   user->vtkMonitor          = PETSC_FALSE;
   user->vtkMonitorKspInterval  = 1;
   user->vtkMonitorSnesInterval = 1;
@@ -1408,15 +1625,24 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
   user->meshCoarseOverlap      = -1;
   PetscCall(PetscStrncpy(user->meshCoarseRepart, "none", sizeof(user->meshCoarseRepart)));
   user->meshfile[0]         = '\0';
+  user->meshCacheWrite[0]   = '\0';
+  user->meshCacheRead[0]    = '\0';
+  user->bcSourceMesh[0]     = '\0';
   user->meshCoarseFile[0]   = '\0';
   user->centerlineFile[0]   = '\0';
   user->centerlineSetupOnly = PETSC_FALSE;
   user->centerlinePC        = NULL;
+  user->benchCycle          = -1;
+  user->benchCyclePC        = NULL;
   PetscCall(PetscStrncpy(user->vtkMonitorDir, "vtk_ksp", sizeof(user->vtkMonitorDir)));
   user->vtkMonitorPrefix[0] = '\0';
   user->meshHierarchyVtkDir[0] = '\0';
 
   PetscOptionsBegin(PETSC_COMM_WORLD, "", "Exodus NS Options", "DMPLEX");
+  PetscCall(PetscOptionsBool("-wk_rc_preallocate_graph", "New cohort only: preallocate the exact active WK outlet graph union on controlled real CPU AIJ matrices (rejects special -mat_* options)", NULL, user->wkRcPreallocateGraph, &user->wkRcPreallocateGraph, NULL));
+  PetscCall(PetscOptionsBool("-bench_ijacobian_stages", "Diagnostic/new cohort only: bounded Jacobian stage and assembled matrix summaries (adds synchronization)", NULL, user->benchIJacobianStages, &user->benchIJacobianStages, NULL));
+  PetscCall(PetscOptionsInt("-bench_ijacobian_stage_calls", "Number of initial Jacobian callbacks to diagnose (1..16)", NULL, user->benchIJacobianStageCalls, &user->benchIJacobianStageCalls, NULL));
+  PetscCheck(user->benchIJacobianStageCalls >= 1 && user->benchIJacobianStageCalls <= 16, PETSC_COMM_WORLD, PETSC_ERR_ARG_OUTOFRANGE, "-bench_ijacobian_stage_calls must be in 1..16");
   {
     const char *phases[] = {"off", "setup", "linear", "transient", "mesh"};
     PetscInt phase = BENCH_OFF;
@@ -1431,7 +1657,24 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
     user->benchMultiplicative = (PetscBool)(composition == BENCH_MULTIPLICATIVE);
     PetscCheck(composition != BENCH_COMPARE || user->benchPhase == BENCH_LINEAR, PETSC_COMM_WORLD, PETSC_ERR_ARG_INCOMP, "composition comparison requires -bench_phase linear");
   }
-  PetscCall(PetscOptionsString("-mesh", "Exodus mesh filename", "ns_exo.cxx", user->meshfile, user->meshfile, sizeof(user->meshfile), NULL));
+  {
+    const char *cycles[]={"ras","ras2","additive","pre-coarse","pre-coarse-post"};
+    PetscInt cycle=0;
+    PetscBool setCycle,setComposition;
+    PetscCall(PetscOptionsEList("-bench_cycle","Explicit fixed-work linear cycle pilot",NULL,cycles,5,cycles[0],&cycle,&setCycle));
+    if (setCycle) {
+      const BenchComposition expected=cycle==2 ? BENCH_ADDITIVE : BENCH_MULTIPLICATIVE;
+      PetscCall(PetscOptionsHasName(NULL,NULL,"-bench_composition",&setComposition));
+      PetscCheck(!setComposition || user->benchComposition==expected,PETSC_COMM_WORLD,PETSC_ERR_ARG_INCOMP,"Explicit cycle conflicts with composition; additive requires additive, other cycles require multiplicative");
+      user->benchCycle=cycle;
+      user->benchComposition=expected;
+      user->benchMultiplicative=(PetscBool)(expected==BENCH_MULTIPLICATIVE);
+    }
+  }
+  PetscCall(PetscOptionsString("-mesh", "Fine mesh filename (Exodus or admitted PETSc HDF5 topology)", "ns_exo.cxx", user->meshfile, user->meshfile, sizeof(user->meshfile), NULL));
+  PetscCall(PetscOptionsString("-mesh_cache_write", "Dump the distributed fine mesh to this directory", "ns_exo.cxx", user->meshCacheWrite, user->meshCacheWrite, sizeof(user->meshCacheWrite), NULL));
+  PetscCall(PetscOptionsString("-mesh_cache_read", "Rebuild the distributed fine mesh from this directory", "ns_exo.cxx", user->meshCacheRead, user->meshCacheRead, sizeof(user->meshCacheRead), NULL));
+  PetscCall(PetscOptionsString("-bc_source_mesh", "Exodus nodal-field and side-set source; defaults to -mesh", NULL, user->bcSourceMesh, user->bcSourceMesh, sizeof(user->bcSourceMesh), NULL));
   PetscCall(PetscOptionsString("-bench_snapshot_dir", "Directory for recorded Newton systems", NULL, user->benchSnapshotDir, user->benchSnapshotDir, sizeof(user->benchSnapshotDir), NULL));
   user->benchSnapshotCount = PETSC_STATIC_ARRAY_LENGTH(user->benchSnapshotSteps);
   {
@@ -1442,9 +1685,22 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
   }
   PetscCheck(!user->benchSnapshotCount || user->benchSnapshotDir[0], PETSC_COMM_WORLD, PETSC_ERR_ARG_WRONG, "-bench_snapshot_steps requires -bench_snapshot_dir");
   PetscCall(PetscOptionsBool("-bench_replay", "Replay recorded Newton systems in the linear phase", NULL, user->benchReplay, &user->benchReplay, NULL));
+  PetscCall(PetscOptionsString("-checkpoint_dir", "Directory for per-step solution checkpoints", NULL, user->checkpointDir, user->checkpointDir, sizeof(user->checkpointDir), NULL));
+  PetscCall(PetscOptionsInt("-checkpoint_every", "Write a checkpoint every N accepted steps", NULL, 1, &user->checkpointEvery, NULL));
+  PetscCall(PetscOptionsInt("-checkpoint_keep", "Keep only the most recent N checkpoints (0 = keep all)", NULL, 0, &user->checkpointKeep, NULL));
+  PetscCall(PetscOptionsString("-restart_from", "Solution checkpoint to continue from", NULL, user->restartFrom, user->restartFrom, sizeof(user->restartFrom), NULL));
+  PetscCall(PetscOptionsString("-vtkhdf_file", "Export all checkpoints in -checkpoint_dir into one VTKHDF time series file", NULL, user->vtkhdfFile, user->vtkhdfFile, sizeof(user->vtkhdfFile), NULL));
+  PetscCall(PetscOptionsString("-dump_layout", "Dump the distributed dof layout to per-rank files (input for tools/ckpt2vtkhdf_serial.py)", NULL, user->dumpLayoutDir, user->dumpLayoutDir, sizeof(user->dumpLayoutDir), NULL));
+  PetscCall(PetscOptionsString("-dump_ref_vtu", "Validation only: with -dump_layout, load -dump_ref_ckpt and write a reference VTU", NULL, user->dumpRefVtu, user->dumpRefVtu, sizeof(user->dumpRefVtu), NULL));
+  PetscCall(PetscOptionsString("-dump_ref_ckpt", "Validation only: checkpoint loaded before the reference VTU is written", NULL, user->dumpRefCkpt, user->dumpRefCkpt, sizeof(user->dumpRefCkpt), NULL));
+  PetscCall(PetscOptionsString("-watch_file", "Cookie file; when present a VTU is dumped at the next step", NULL, user->watchFile, user->watchFile, sizeof(user->watchFile), NULL));
+  PetscCall(PetscOptionsString("-watch_vtk_dir", "Directory for cookie-triggered VTU output", NULL, user->watchVtkDir, user->watchVtkDir, sizeof(user->watchVtkDir), NULL));
+  if (user->checkpointDir[0]) PetscCall(VtkMonitorEnsureDir(user->checkpointDir));
   PetscCall(PetscOptionsString("-bench_error_dir", "Write or read shared reference and RAS vectors", NULL, user->benchErrorDir, user->benchErrorDir, sizeof(user->benchErrorDir), NULL));
   PetscCall(PetscOptionsString("-bench_error_graph", "Graph used for the common error decomposition", NULL, user->benchErrorGraph, user->benchErrorGraph, sizeof(user->benchErrorGraph), NULL));
+  PetscCall(PetscOptionsString("-bench_correction_dir", "Export the single coarse correction and its physical DOF coordinates", NULL, user->benchCorrectionDir, user->benchCorrectionDir, sizeof(user->benchCorrectionDir), NULL));
   PetscCheck(!user->benchErrorDir[0] || (user->benchReplay && user->benchErrorGraph[0]), PETSC_COMM_WORLD, PETSC_ERR_USER, "Error decomposition requires snapshot replay and a measurement graph");
+  PetscCheck(!user->benchCorrectionDir[0] || user->benchErrorDir[0], PETSC_COMM_WORLD, PETSC_ERR_USER, "A correction export requires a coarse-error replay");
   user->benchLastSnapshot = -1;
   PetscCheck(!user->benchReplay || user->benchSnapshotDir[0], PETSC_COMM_WORLD, PETSC_ERR_USER, "-bench_replay requires a snapshot directory");
   if (user->benchSnapshotDir[0]) {
@@ -1478,8 +1734,13 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
   }
   PetscCall(PetscOptionsReal("-outlet_wk_pv", "Venous pressure Pv applied to every outlet", "ns_exo.cxx", user->wk.pv, &user->wk.pv, NULL));
   PetscCall(PetscOptionsReal("-outlet_wk_pd0", "Initial Windkessel distal pressure Pd(0); default Pv", "ns_exo.cxx", user->wk.pd0, &user->wk.pd0, &user->wk.pd0Set));
+  PetscCall(PetscOptionsString("-outlet_wk_pd_file", "Per-outlet seed for the Windkessel distal pressure: rows index Pd Pd_prev", "ns_exo.cxx", user->wk.pdFile, user->wk.pdFile, sizeof(user->wk.pdFile), NULL));
   PetscCall(PetscOptionsBool("-outlet_wk_consistent_jacobian", "Assemble the Windkessel tangent for transient P1 or P2 velocity (automatic for P1 RCR and RCRL)", NULL, user->wkConsistentJacobian, &user->wkConsistentJacobian, &user->wkConsistentJacobianSet));
   PetscCall(PetscOptionsBool("-check_jacobian_direction", "Check the first assembled Jacobian by a directional finite difference", NULL, user->checkJacobianDirection, &user->checkJacobianDirection, NULL));
+  PetscCall(PetscOptionsBool("-ddconf_mms", "Opt-in steady unit-box manufactured-solution E0 check (P2-P1, no stabilization, traction outlet)", NULL, user->ddconfMms, &user->ddconfMms, NULL));
+  PetscCall(PetscOptionsReal("-ddconf_mms_pressure_drop", "MMS exact p=drop*(1-x), body force includes -drop", NULL, user->ddconfMmsPressureDrop, &user->ddconfMmsPressureDrop, NULL));
+  PetscCall(PetscOptionsBool("-ddconf_transfer_check", "Independent constant/affine reproduction checks with -mesh_interp_probe", NULL, user->ddconfTransferCheck, &user->ddconfTransferCheck, NULL));
+  PetscCall(PetscOptionsBool("-ddconf_pressure_nullspace_check", "Diagnose constant pressure in the global Jacobian, pressure block and exact Schur complement (small cases)", NULL, user->ddconfPressureNullspaceCheck, &user->ddconfPressureNullspaceCheck, NULL));
   PetscCall(PetscOptionsBool("-stabilization", "Enable P1-P1 SUPG/PSPG stabilization", "ns_exo.cxx", user->stabilization, &user->stabilization, NULL));
   PetscCall(PetscOptionsBool("-stab_freeze_tau", "Treat tau as constant in the Jacobian (omit d(tau)/du)", "ns_exo.cxx", user->stabFreezeTau, &user->stabFreezeTau, NULL));
   PetscCall(PetscOptionsBool("-vtk_monitor", "Write VTU during TS/SNES/KSP iterations", "ns_exo.cxx", user->vtkMonitor, &user->vtkMonitor, NULL));
@@ -1509,6 +1770,21 @@ static PetscErrorCode ProcessOptions(AppCtx *user)
   PetscCall(PetscOptionsBool("-centerline_setup_only", "Build 1D Stokes + R/E then exit (no TS)", "ns_exo_overlap_test.cxx", user->centerlineSetupOnly, &user->centerlineSetupOnly, NULL));
   PetscCall(PetscOptionsString("-mesh_hierarchy_vtk_dir", "Write each ParMMG coarse-chain mesh as VTU in this directory", "ns_exo_overlap_test.cxx", user->meshHierarchyVtkDir, user->meshHierarchyVtkDir, sizeof(user->meshHierarchyVtkDir), NULL));
   PetscOptionsEnd();
+  if (user->benchCycle>=0) {
+    PetscCheck(user->benchPhase==BENCH_LINEAR && user->physics==PHYS_NS && !user->benchReplay && !user->benchSnapshotDir[0],PETSC_COMM_WORLD,PETSC_ERR_SUP,"Explicit-cycle pilot supports only initial frozen NS linear systems, not steady/TS/replay");
+    PetscBool postOption;
+    PetscCall(PetscOptionsHasName(NULL,NULL,"-bench_post_ilu_levels",&postOption));
+    PetscCheck(!postOption,PETSC_COMM_WORLD,PETSC_ERR_SUP,"Explicit-cycle pilot requires shared post factors and forbids independent post parameters");
+    if (user->benchCycle<=1) {
+      PetscCheck(!user->meshCoarseFile[0] && !user->centerlineFile[0] && !user->parmmgCoarsenLevels && !user->meshCoarsenSerialFirst && !user->meshRepartBoth && !user->meshInterpProbe,PETSC_COMM_WORLD,PETSC_ERR_ARG_INCOMP,"Local-only cycles cannot load/generate a coarse hierarchy or graph");
+      const char *forbidden[]={"-dm_refine","-dm_refine_hierarchy","-dm_coarsen","-dm_coarsen_hierarchy","-dm_plex_transform_type","-mesh_coarse_repart","-bench_coarse_weight","-centerline_galerkin","-centerline_residual","-centerline_diagnostic","-centerline_full_pressure"};
+      for (const char *name:forbidden) {
+        PetscBool present;
+        PetscCall(PetscOptionsHasName(NULL,NULL,name,&present));
+        PetscCheck(!present,PETSC_COMM_WORLD,PETSC_ERR_ARG_INCOMP,"Local-only cycle forbids %s",name);
+      }
+    }
+  }
   {
     PetscInt  defOvl = 0;
     PetscBool none = PETSC_FALSE, parmetis = PETSC_FALSE, wrap = PETSC_FALSE;
@@ -2102,6 +2378,45 @@ static PetscErrorCode ReportGhostHalo(DM dm, PetscInt level)
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
+/* Linux per-process resident high-water marks include mesh loading and BC
+   replication. Their sum is a sum of individual maxima, not a simultaneous
+   node peak, and shared resident pages can be counted on several ranks. */
+static PetscErrorCode BenchmarkMemory(MPI_Comm comm, const char *stage)
+{
+  struct rusage usage;
+  const PetscMPIInt available = getrusage(RUSAGE_SELF,&usage) == 0 ? 1 : 0;
+  PetscMPIInt allAvailable;
+  PetscInt64 bytes = available ? (PetscInt64)usage.ru_maxrss*1024 : 0, minimum, maximum, sum;
+  PetscFunctionBegin;
+  PetscCallMPI(MPI_Allreduce(&available,&allAvailable,1,MPI_INT,MPI_MIN,comm));
+  PetscCallMPI(MPI_Allreduce(&bytes,&minimum,1,MPIU_INT64,MPI_MIN,comm));
+  PetscCallMPI(MPI_Allreduce(&bytes,&maximum,1,MPIU_INT64,MPI_MAX,comm));
+  PetscCallMPI(MPI_Allreduce(&bytes,&sum,1,MPIU_INT64,MPI_SUM,comm));
+  PetscCall(PetscPrintf(comm,"BENCH memory stage=%s available=%d min_rank_hwm_bytes=%" PetscInt64_FMT " max_rank_hwm_bytes=%" PetscInt64_FMT " sum_rank_hwm_bytes=%" PetscInt64_FMT "\n",stage,(int)allAvailable,minimum,maximum,sum));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Observe existing call boundaries without changing mesh/input algorithms.
+   Starts are not synchronized: wall_s is the maximum rank-local elapsed time,
+   not a globally synchronized makespan. Parent combined stages can contain
+   child-stage logging; they must not be added to their children. */
+static PetscErrorCode BenchmarkConstructionStage(MPI_Comm comm, const char *stage, const char *scope, PetscLogDouble start, PetscInt level = -1, const char *parent = "none")
+{
+  PetscLogDouble end, elapsed, minimum, maximum;
+  char memoryStage[128];
+
+  PetscFunctionBegin;
+  PetscCall(PetscTime(&end));
+  elapsed = end - start;
+  if (level < 0) PetscCall(PetscSNPrintf(memoryStage, sizeof(memoryStage), "construction_%s", stage));
+  else PetscCall(PetscSNPrintf(memoryStage, sizeof(memoryStage), "construction_%s_L%" PetscInt_FMT, stage, level));
+  PetscCall(BenchmarkMemory(comm, memoryStage));
+  PetscCallMPI(MPI_Allreduce(&elapsed, &minimum, 1, MPI_DOUBLE, MPI_MIN, comm));
+  PetscCallMPI(MPI_Allreduce(&elapsed, &maximum, 1, MPI_DOUBLE, MPI_MAX, comm));
+  PetscCall(PetscPrintf(comm, "BENCH construction_stage stage=%s scope=%s level=%" PetscInt_FMT " parent=%s wall_s=%.9f min_rank_wall_s=%.9f max_rank_wall_s=%.9f clock=rank_elapsed_no_barrier memory_stage=%s\n", stage, scope, level, parent, (double)maximum, (double)minimum, (double)maximum, memoryStage));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
 static PetscErrorCode ReportLocateFineOnCoarse(DM fine, DM coarse)
 {
   MPI_Comm           comm, sfcomm;
@@ -2117,6 +2432,8 @@ static PetscErrorCode ReportLocateFineOnCoarse(DM fine, DM coarse)
   PetscInt           oInOwn = 0, oInHalo = 0, oSnap = 0, oMiss = 0;
   PetscInt           gInOwn = 0, gInHalo = 0, gSnap = 0, gMiss = 0;
   PetscInt           remoteHits = 0;
+  PetscInt           ownedMoved = 0, ghostMoved = 0, globalOwnedMoved, globalGhostMoved;
+  PetscReal          maxOwnedMove = 0, globalMaxOwnedMove;
   PetscInt           goInOwn, goInHalo, goSnap, goMiss, ggInOwn, ggInHalo, ggSnap, ggMiss, gRemote, gOwned, gGhost;
   PetscMPIInt        result = MPI_UNEQUAL, rank;
   PetscReal          gmin[3], gmax[3];
@@ -2156,18 +2473,24 @@ static PetscErrorCode ReportLocateFineOnCoarse(DM fine, DM coarse)
   PetscCallMPI(MPI_Comm_compare(sfcomm, PETSC_COMM_SELF, &result));
   PetscCall(PetscSFGetGraph(cellSF, NULL, &nLocated, NULL, &found));
   PetscCall(VecGetArrayRead(pointVec, &pV));
+  PetscCall(VecGetArrayRead(coords, &carr));
   for (i = 0; i < npts; ++i) {
     PetscBool fineGhost = (vStart + i >= fpS && vStart + i < fpE) ? (PetscBool)fineLeaf[vStart + i - fpS] : PETSC_FALSE;
     PetscBool outside = PETSC_FALSE;
-    PetscInt  cell = (i < nLocated && found) ? found[i].index : DMLOCATEPOINT_POINT_NOT_FOUND, d;
+    PetscInt  cell = (i < nLocated && found) ? found[i].index : DMLOCATEPOINT_POINT_NOT_FOUND, d, off;
+    PetscReal displacement = 0;
 
     if (fineGhost) ++nGhost;
     else ++nOwned;
+    PetscCall(PetscSectionGetOffset(cs,vStart+i,&off));
     for (d = 0; d < dim; ++d) {
-      PetscReal x = PetscRealPart(pV[i * dim + d]);
+      const PetscReal x = PetscRealPart(carr[off+d]);
 
       if (x < gmin[d] || x > gmax[d]) outside = PETSC_TRUE;
+      displacement += PetscSqr(PetscRealPart(pV[i*dim+d])-x);
     }
+    if (displacement > 1.e-24) { if (fineGhost) ++ghostMoved; else ++ownedMoved; }
+    if (!fineGhost) maxOwnedMove = PetscMax(maxOwnedMove,PetscSqrtReal(displacement));
     if (found && i < nLocated && found[i].rank != 0) ++remoteHits;
     if (cell < 0) {
       if (fineGhost) ++gMiss;
@@ -2186,6 +2509,7 @@ static PetscErrorCode ReportLocateFineOnCoarse(DM fine, DM coarse)
       }
     }
   }
+  PetscCall(VecRestoreArrayRead(coords, &carr));
   PetscCall(VecRestoreArrayRead(pointVec, &pV));
   PetscCall(PetscSFDestroy(&cellSF));
   PetscCall(VecDestroy(&pointVec));
@@ -2205,9 +2529,13 @@ static PetscErrorCode ReportLocateFineOnCoarse(DM fine, DM coarse)
   PetscCallMPI(MPIU_Allreduce(&remoteHits, &gRemote, 1, MPIU_INT, MPI_SUM, comm));
   PetscCallMPI(MPIU_Allreduce(&nOwned, &gOwned, 1, MPIU_INT, MPI_SUM, comm));
   PetscCallMPI(MPIU_Allreduce(&nGhost, &gGhost, 1, MPIU_INT, MPI_SUM, comm));
+  PetscCallMPI(MPIU_Allreduce(&ownedMoved,&globalOwnedMoved,1,MPIU_INT,MPI_SUM,comm));
+  PetscCallMPI(MPIU_Allreduce(&ghostMoved,&globalGhostMoved,1,MPIU_INT,MPI_SUM,comm));
+  PetscCallMPI(MPIU_Allreduce(&maxOwnedMove,&globalMaxOwnedMove,1,MPIU_REAL,MPI_MAX,comm));
   PetscCall(PetscPrintf(comm, "  Locate comm=%s, remoteHits=%" PetscInt_FMT " (must be 0; interpolator is local NEAREST)\n", (result == MPI_IDENT || result == MPI_CONGRUENT) ? "SELF" : "NOT_SELF", gRemote));
   PetscCall(PetscPrintf(comm, "  locate owned verts %" PetscInt_FMT ": inCoarseOwned %" PetscInt_FMT " inCoarseHalo %" PetscInt_FMT " bboxSnap %" PetscInt_FMT " NOT_FOUND %" PetscInt_FMT "  hitOwnedFrac %g\n", gOwned, goInOwn, goInHalo, goSnap, goMiss, gOwned ? (double)goInOwn / (double)gOwned : 0.0));
   PetscCall(PetscPrintf(comm, "  locate ghost verts %" PetscInt_FMT ": inCoarseOwned %" PetscInt_FMT " inCoarseHalo %" PetscInt_FMT " bboxSnap %" PetscInt_FMT " NOT_FOUND %" PetscInt_FMT "\n", gGhost, ggInOwn, ggInHalo, ggSnap, ggMiss));
+  PetscCall(PetscPrintf(comm,"DDCONF_LEGACY_LOCATION owned_moved=%" PetscInt_FMT " ghost_moved=%" PetscInt_FMT " max_owned_displacement=%.17g search=distributed_plex_owned_cells_only\n",globalOwnedMoved,globalGhostMoved,(double)globalMaxOwnedMove));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -2550,6 +2878,201 @@ static PetscErrorCode ReportSectionConstraints(DM dm, const char *tag)
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
+static PetscErrorCode DdconfTransferPressure(PetscInt, PetscReal, const PetscReal x[], PetscInt, PetscScalar value[], void *ctx)
+{
+  const PetscInt mode = *static_cast<PetscInt *>(ctx);
+  PetscFunctionBeginUser;
+  value[0] = mode == 0 ? 1.0 : mode == 1 ? 1.0 + x[0] + 2.0*x[1] - x[2] : mode == 3 ? PetscSinReal(PETSC_PI*x[0])*PetscCosReal(PETSC_PI*x[1]) + x[2]*x[2] : 0.0;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfTransferVelocity(PetscInt, PetscReal, const PetscReal x[], PetscInt Nc, PetscScalar value[], void *ctx)
+{
+  const PetscInt mode = *static_cast<PetscInt *>(ctx);
+  PetscFunctionBeginUser;
+  for (PetscInt c = 0; c < Nc; ++c) value[c] = mode == 2 ? 1.0 + c + x[c] : 0.0;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfDofCoordinate(PetscInt, PetscReal, const PetscReal[], PetscInt, PetscScalar[], void *);
+
+/* Same five-file coordinate/component contract as the MMS export. The
+   non-affine sample is a fixed coarse FE function, not an exact analytic
+   fine-space function: only compare it across MPI partitions of the same mesh. */
+static PetscErrorCode DdconfTransferExportDofs(DM dm, Vec value, const char *prefix)
+{
+  PetscViewer viewer;
+  Vec coordinate;
+  char path[PETSC_MAX_PATH_LEN];
+  PetscErrorCode (*functions[2])(PetscInt, PetscReal, const PetscReal[], PetscInt, PetscScalar[], void *) = {DdconfDofCoordinate,DdconfDofCoordinate};
+  PetscFunctionBegin;
+  PetscCall(PetscSNPrintf(path,sizeof(path),"%s-solution.bin",prefix));
+  PetscCall(PetscViewerBinaryOpen(PetscObjectComm((PetscObject)dm),path,FILE_MODE_WRITE,&viewer));
+  PetscCall(VecView(value,viewer));
+  PetscCall(PetscViewerDestroy(&viewer));
+  PetscCall(VecDuplicate(value,&coordinate));
+  for (PetscInt axis=0;axis<4;++axis) {
+    void *contexts[2] = {&axis,&axis};
+    PetscCall(DMProjectFunction(dm,0.0,functions,contexts,INSERT_VALUES,coordinate));
+    PetscCall(PetscSNPrintf(path,sizeof(path),"%s-%s.bin",prefix,axis == 0 ? "x" : axis == 1 ? "y" : axis == 2 ? "z" : "component"));
+    PetscCall(PetscViewerBinaryOpen(PetscObjectComm((PetscObject)dm),path,FILE_MODE_WRITE,&viewer));
+    PetscCall(VecView(coordinate,viewer));
+    PetscCall(PetscViewerDestroy(&viewer));
+  }
+  PetscCall(VecDestroy(&coordinate));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Pressure has no essential constraints for traction/RC cases. Thus constant and
+   affine pressure with zero velocity are admissible global P1 coarse functions.
+   Nonzero affine velocity is tested only in the explicit coarse-skip-BC
+   diagnostic, never mistaken for a homogeneous-wall coarse function. */
+static PetscErrorCode DdconfTransferCheck(DM fine, DM coarse, Mat interpolation, AppCtx *user)
+{
+  MPI_Comm comm = PetscObjectComm((PetscObject)fine);
+  Vec coarseValue, fineValue, expected;
+  PetscErrorCode (*functions[2])(PetscInt, PetscReal, const PetscReal[], PetscInt, PetscScalar[], void *) = {DdconfTransferVelocity, DdconfTransferPressure};
+  PetscInt rows, columns;
+  IS empty = NULL;
+  PetscInt emptyRows = 0;
+  char exportPrefix[PETSC_MAX_PATH_LEN] = "";
+  PetscViewer viewer;
+  PetscFunctionBegin;
+  PetscCheck(user->outletBc != OUTLET_BC_DIRICHLET, comm, PETSC_ERR_ARG_INCOMP, "DDCONF pressure reproduction requires unconstrained pressure (traction/RC outlet)");
+  PetscCall(MatGetSize(interpolation, &rows, &columns));
+  PetscCall(MatFindZeroRows(interpolation, &empty));
+  if (empty) PetscCall(ISGetSize(empty, &emptyRows));
+  PetscCall(ISDestroy(&empty));
+  PetscCall(DMCreateGlobalVector(coarse, &coarseValue));
+  PetscCall(DMCreateGlobalVector(fine, &fineValue));
+  PetscCall(VecDuplicate(fineValue, &expected));
+  PetscCall(PetscOptionsGetString(NULL,NULL,"-ddconf_transfer_export_prefix",exportPrefix,sizeof(exportPrefix),NULL));
+  if (exportPrefix[0]) {
+    char path[PETSC_MAX_PATH_LEN];
+    PetscCall(PetscSNPrintf(path,sizeof(path),"%s-P.bin",exportPrefix));
+    PetscCall(PetscViewerBinaryOpen(comm,path,FILE_MODE_WRITE,&viewer));
+    PetscCall(MatView(interpolation,viewer));
+    PetscCall(PetscViewerDestroy(&viewer));
+    DM levels[2] = {coarse,fine};
+    for (PetscInt level=0;level<2;++level) {
+      PetscInt count;
+      char **names = NULL;
+      IS *index = NULL;
+      PetscCall(DMCreateFieldIS(levels[level],&count,&names,&index));
+      for (PetscInt field=0;field<count;++field) {
+        PetscCall(PetscSNPrintf(path,sizeof(path),"%s-%s-field%" PetscInt_FMT ".bin",exportPrefix,level ? "fine":"coarse",field));
+        PetscCall(PetscViewerBinaryOpen(comm,path,FILE_MODE_WRITE,&viewer));
+        PetscCall(ISView(index[field],viewer));
+        PetscCall(PetscViewerDestroy(&viewer));
+        PetscCall(ISDestroy(&index[field]));
+        PetscCall(PetscFree(names[field]));
+      }
+      PetscCall(PetscFree(index));
+      PetscCall(PetscFree(names));
+    }
+  }
+  for (PetscInt mode = 0; mode < (user->meshCoarseSkipBc ? 3 : 2); ++mode) {
+    void *contexts[2] = {&mode, &mode};
+    PetscReal error, reference;
+    PetscCall(VecZeroEntries(coarseValue));
+    PetscCall(VecZeroEntries(expected));
+    PetscCall(DMProjectFunction(coarse, 0.0, functions, contexts, INSERT_VALUES, coarseValue));
+    PetscCall(DMProjectFunction(fine, 0.0, functions, contexts, INSERT_VALUES, expected));
+    PetscCall(MatMult(interpolation, coarseValue, fineValue));
+    if (exportPrefix[0]) {
+      Vec vectors[3] = {coarseValue,expected,fineValue};
+      const char *labels[3] = {"coarse","expected","actual"};
+      for (PetscInt i=0;i<3;++i) {
+        char path[PETSC_MAX_PATH_LEN];
+        PetscCall(PetscSNPrintf(path,sizeof(path),"%s-mode%" PetscInt_FMT "-%s.bin",exportPrefix,mode,labels[i]));
+        PetscCall(PetscViewerBinaryOpen(comm,path,FILE_MODE_WRITE,&viewer));
+        PetscCall(VecView(vectors[i],viewer));
+        PetscCall(PetscViewerDestroy(&viewer));
+      }
+    }
+    PetscCall(VecNorm(expected, NORM_INFINITY, &reference));
+    PetscCall(VecAXPY(fineValue, -1.0, expected));
+    PetscCall(VecNorm(fineValue, NORM_INFINITY, &error));
+    const PetscBool passed = (PetscBool)(!PetscIsInfOrNanReal(error) && error <= 1.e-10 * PetscMax(1.0, reference));
+    const char *name = mode == 0 ? "pressure_constant" : mode == 1 ? "pressure_affine" : "velocity_affine_coarse_unconstrained";
+    PetscCall(PetscPrintf(comm, "DDCONF_E2 check=%s passed=%d fine_dofs=%" PetscInt_FMT " coarse_dofs=%" PetscInt_FMT " zero_rows=%" PetscInt_FMT " max_error=%.17g reference_max=%.17g coarse_skip_bc=%d\n", name, (int)passed, rows, columns, emptyRows, (double)error, (double)reference, (int)user->meshCoarseSkipBc));
+    if (!passed) user->benchFailed = PETSC_TRUE;
+  }
+  if (exportPrefix[0]) {
+    PetscInt mode = 3;
+    PetscReal norm;
+    char path[PETSC_MAX_PATH_LEN];
+    void *contexts[2] = {&mode,&mode};
+    PetscCall(DMProjectFunction(coarse,0.0,functions,contexts,INSERT_VALUES,coarseValue));
+    PetscCall(MatMult(interpolation,coarseValue,fineValue));
+    PetscCall(PetscSNPrintf(path,sizeof(path),"%s-coarse-sample",exportPrefix));
+    PetscCall(DdconfTransferExportDofs(coarse,coarseValue,path));
+    PetscCall(PetscSNPrintf(path,sizeof(path),"%s-nonaffine",exportPrefix));
+    PetscCall(DdconfTransferExportDofs(fine,fineValue,path));
+    PetscCall(VecNorm(fineValue,NORM_INFINITY,&norm));
+    PetscCall(PetscPrintf(comm,"DDCONF_E2_SAMPLE mode=coarse_nodal_nonaffine fine_max=%.17g comparison=across_partitions_only\n",(double)norm));
+  }
+  PetscCall(VecDestroy(&coarseValue));
+  PetscCall(VecDestroy(&fineValue));
+  PetscCall(VecDestroy(&expected));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfPressureNullspaceReport(DM dm, Mat J)
+{
+  MPI_Comm comm = PetscObjectComm((PetscObject)dm);
+  PetscObject pressure;
+  MatNullSpace fieldSpace = NULL, globalSpace = NULL, constant = NULL;
+  Vec vector, image;
+  PetscInt mode = 0, fields;
+  PetscErrorCode (*functions[2])(PetscInt, PetscReal, const PetscReal[], PetscInt, PetscScalar[], void *) = {DdconfTransferVelocity,DdconfTransferPressure};
+  void *contexts[2] = {&mode,&mode};
+  PetscReal vectorNorm, imageNorm, matrixNorm;
+  PetscBool globalHintValid = PETSC_FALSE, blockNull = PETSC_FALSE, schurNull = PETSC_FALSE;
+  char **names = NULL;
+  IS *index = NULL;
+  Mat blocks[4], schur;
+  KSP inverse;
+  PC pc;
+  PetscFunctionBegin;
+  PetscCall(DMGetField(dm,1,NULL,&pressure));
+  PetscCall(PetscObjectQuery(pressure,"nullspace",(PetscObject *)&fieldSpace));
+  PetscCall(MatGetNullSpace(J,&globalSpace));
+  if (globalSpace) PetscCall(MatNullSpaceTest(globalSpace,J,&globalHintValid));
+  PetscCall(DMCreateGlobalVector(dm,&vector));
+  PetscCall(VecDuplicate(vector,&image));
+  PetscCall(DMProjectFunction(dm,0.0,functions,contexts,INSERT_VALUES,vector));
+  PetscCall(MatMult(J,vector,image));
+  PetscCall(VecNorm(vector,NORM_2,&vectorNorm));
+  PetscCall(VecNorm(image,NORM_2,&imageNorm));
+  PetscCall(MatNorm(J,NORM_INFINITY,&matrixNorm));
+  PetscCall(DMCreateFieldIS(dm,&fields,&names,&index));
+  PetscCheck(fields == 2,comm,PETSC_ERR_SUP,"DDCONF nullspace diagnostic requires velocity/pressure fields");
+  PetscCall(MatCreateSubMatrix(J,index[0],index[0],MAT_INITIAL_MATRIX,&blocks[0]));
+  PetscCall(MatCreateSubMatrix(J,index[0],index[1],MAT_INITIAL_MATRIX,&blocks[1]));
+  PetscCall(MatCreateSubMatrix(J,index[1],index[0],MAT_INITIAL_MATRIX,&blocks[2]));
+  PetscCall(MatCreateSubMatrix(J,index[1],index[1],MAT_INITIAL_MATRIX,&blocks[3]));
+  PetscCall(MatNullSpaceCreate(comm,PETSC_TRUE,0,NULL,&constant));
+  PetscCall(MatNullSpaceTest(constant,blocks[3],&blockNull));
+  PetscCall(MatCreateSchurComplement(blocks[0],blocks[0],blocks[1],blocks[2],blocks[3],&schur));
+  PetscCall(MatSchurComplementGetKSP(schur,&inverse));
+  PetscCall(KSPSetType(inverse,KSPPREONLY));
+  PetscCall(KSPGetPC(inverse,&pc));
+  PetscCall(PCSetType(pc,PCLU));
+  PetscCall(PCFactorSetMatSolverType(pc,MATSOLVERMUMPS));
+  PetscCall(MatNullSpaceTest(constant,schur,&schurNull));
+  PetscCall(PetscPrintf(comm,"DDCONF_PRESSURE_NULLSPACE field_hint=%d global_hint=%d global_hint_valid=%d constant_J_norm=%.17g constant_relative=%.17g pressure_block_is_null=%d schur_is_null=%d\n",(int)(fieldSpace!=NULL),(int)(globalSpace!=NULL),(int)globalHintValid,(double)imageNorm,(double)(imageNorm/PetscMax(matrixNorm*vectorNorm,PETSC_SMALL)),(int)blockNull,(int)schurNull));
+  PetscCall(MatDestroy(&schur));
+  for (PetscInt i=0;i<4;++i) PetscCall(MatDestroy(&blocks[i]));
+  for (PetscInt i=0;i<fields;++i) { PetscCall(ISDestroy(&index[i])); PetscCall(PetscFree(names[i])); }
+  PetscCall(PetscFree(index));
+  PetscCall(PetscFree(names));
+  PetscCall(MatNullSpaceDestroy(&constant));
+  PetscCall(VecDestroy(&vector));
+  PetscCall(VecDestroy(&image));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
 static PetscErrorCode InterpProbeTransfer(DM fine, DM coarse, Mat I, AppCtx *user)
 {
   Vec         Xf = NULL, Xc = NULL, lf = NULL, lc = NULL, rscale = NULL;
@@ -2699,8 +3222,11 @@ static PetscErrorCode DistributeHierarchyOverlap(DM *dm, AppCtx *user)
     /* Replacing the fine DM releases its references to the old hierarchy. */
     for (l = 1; l < n; ++l) PetscCall(PetscObjectReference((PetscObject)levels[l]));
     for (l = 0; l < n; ++l) {
+      PetscLogDouble constructionStart = 0.0;
       target = (l == 0) ? user->meshFineOverlap : user->meshCoarseOverlap;
+      if (user->benchPhase != BENCH_OFF) PetscCall(PetscTime(&constructionStart));
       PetscCall(ApplyOverlapToLevel(&levels[l], target, (PetscBool)(l == 0), dm));
+      if (user->benchPhase != BENCH_OFF) PetscCall(BenchmarkConstructionStage(comm, l == 0 ? "fine_overlap_request" : "coarse_overlap_request", "overlap_call_dm_replacement", constructionStart, l, "hierarchy_partition_overlap_combined"));
     }
     PetscCall(HierarchyRelink(dm, levels, n));
     for (l = 1; l < n; ++l) PetscCall(DMDestroy(&levels[l]));
@@ -2891,9 +3417,12 @@ static PetscErrorCode WrapCentroidOwners(DM fine, const PetscReal centroids[], P
   PetscCall(DMPlexGetHeightStratum(fine, 0, &cStart, &cEnd));
   PetscCall(WrapBBoxCandidates(fine, centroids, ncells, dim, &cand, &nCand));
   PetscCall(PetscTime(&t0));
-  PetscCall(WrapLocateOnFine(fine, centroids, ncells, dim, cand, nCand, DM_POINTLOCATION_NONE, isLeaf, pStart, cStart, cEnd, sentinel, localOwner));
+  /* Exact containment with explicit query indices for partial hits. The pinned
+     NONE backend reports numFound without compacting cells, losing late hits.
+     REMOVE preserves the input coordinates and returns the compact SF/ilocal. */
+  PetscCall(WrapLocateOnFine(fine, centroids, ncells, dim, cand, nCand, DM_POINTLOCATION_REMOVE, isLeaf, pStart, cStart, cEnd, sentinel, localOwner));
   PetscCall(PetscTime(&t1));
-  PetscCall(PetscSynchronizedPrintf(comm, "  wrap centroid NONE rank %d bboxCand %" PetscInt_FMT "/%" PetscInt_FMT " locate %.1fs\n", (int)rank, nCand, ncells, (double)(t1 - t0)));
+  PetscCall(PetscSynchronizedPrintf(comm, "  wrap centroid EXACT_REMOVE rank %d bboxCand %" PetscInt_FMT "/%" PetscInt_FMT " locate %.1fs\n", (int)rank, nCand, ncells, (double)(t1 - t0)));
   PetscCall(PetscSynchronizedFlush(comm, PETSC_STDOUT));
   PetscCallMPI(MPIU_Allreduce(localOwner, owner, ncells, MPIU_INT, MPI_MIN, comm));
   PetscCall(PetscMalloc1(ncells, &miss));
@@ -3047,23 +3576,296 @@ static PetscErrorCode WrapGatherReals(MPI_Comm comm, const PetscReal *local, Pet
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
-static PetscErrorCode WrapMajorityOwners(DM coarse, const PetscReal *allCoords, const PetscInt *recvcounts, PetscInt ntot, PetscInt dim, PetscMPIInt size, const PetscInt *centOwner, PetscInt *owner, PetscInt *nW, PetscInt *nRe, PetscInt *nMulti, PetscInt *nMiss)
+
+/* Nearest coarse cell for every gathered interface point, using a uniform-grid
+ * bucket index over the coarse cell centroids.
+ *
+ * The previous code called DMLocatePoints(coarse, ..., DM_POINTLOCATION_NEAREST) on
+ * the serial copy of the coarse mesh.  With 1.86M coarse cells and 2.77M points
+ * (16k ranks) each lookup degenerates into an almost global search and the phase
+ * ran for over an hour.  The grid makes a lookup O(1) and returns the cell with the
+ * nearest centroid, which is what NEAREST settles on for points that are not
+ * strictly inside a cell (interface points sit on subdomain boundaries). */
+static PetscErrorCode WrapCoarseNearestCells(DM coarse, const PetscReal *pts, PetscInt npts, PetscInt dim, PetscInt *cellOf)
+{
+  PetscInt   cStart, cEnd, ncells, c, d, pnt, b, slot, ring, maxring, gtot;
+  PetscInt   gn[3] = {1, 1, 1}, *cnt = NULL, *off = NULL, *items = NULL, *fill = NULL;
+  PetscReal  gmin[3] = {0, 0, 0}, gmax[3] = {0, 0, 0}, span[3] = {1, 1, 1}, dxmin = PETSC_MAX_REAL;
+  PetscReal *cent = NULL;
+
+  PetscFunctionBegin;
+  PetscCall(DMPlexGetHeightStratum(coarse, 0, &cStart, &cEnd));
+  ncells = cEnd - cStart;
+  if (ncells <= 0 || npts <= 0) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(PetscMalloc1(ncells * dim, &cent));
+  for (c = 0; c < ncells; ++c) {
+    PetscReal vol = 0, centroid[3] = {0, 0, 0};
+
+    PetscCall(DMPlexComputeCellGeometryFVM(coarse, cStart + c, &vol, centroid, NULL));
+    for (d = 0; d < dim; ++d) cent[c * dim + d] = centroid[d];
+  }
+  for (d = 0; d < dim; ++d) {
+    gmin[d] = PETSC_MAX_REAL;
+    gmax[d] = -PETSC_MAX_REAL;
+  }
+  for (c = 0; c < ncells; ++c) {
+    for (d = 0; d < dim; ++d) {
+      gmin[d] = PetscMin(gmin[d], cent[c * dim + d]);
+      gmax[d] = PetscMax(gmax[d], cent[c * dim + d]);
+    }
+  }
+  for (d = 0; d < dim; ++d) {
+    span[d] = gmax[d] - gmin[d];
+    if (span[d] <= 0.0) span[d] = 1.0;
+  }
+  {
+    PetscInt n = (PetscInt)PetscPowReal((PetscReal)ncells, 1.0 / (PetscReal)dim);
+
+    if (n < 1) n = 1;
+    if (n > 200) n = 200;
+    for (d = 0; d < dim; ++d) gn[d] = n;
+  }
+  for (d = 0; d < dim; ++d) dxmin = PetscMin(dxmin, span[d] / (PetscReal)gn[d]);
+  if (dxmin <= 0.0) dxmin = 1.0;
+  gtot = gn[0] * (dim > 1 ? gn[1] : 1) * (dim > 2 ? gn[2] : 1);
+  PetscCall(PetscCalloc1(gtot, &cnt));
+  for (c = 0; c < ncells; ++c) {
+    PetscInt b3[3] = {0, 0, 0};
+
+    for (d = 0; d < dim; ++d) {
+      const PetscReal t  = (cent[c * dim + d] - gmin[d]) / span[d];
+      PetscInt        bi = (PetscInt)(t * (PetscReal)gn[d]);
+
+      if (bi < 0) bi = 0;
+      if (bi > gn[d] - 1) bi = gn[d] - 1;
+      b3[d] = bi;
+    }
+    b = (dim > 2 ? (b3[2] * gn[1] + b3[1]) * gn[0] : (dim > 1 ? b3[1] * gn[0] : 0)) + b3[0];
+    ++cnt[b];
+  }
+  PetscCall(PetscMalloc1(gtot + 1, &off));
+  off[0] = 0;
+  for (b = 0; b < gtot; ++b) off[b + 1] = off[b] + cnt[b];
+  PetscCall(PetscMalloc1(off[gtot] > 0 ? off[gtot] : 1, &items));
+  PetscCall(PetscMalloc1(gtot, &fill));
+  for (b = 0; b < gtot; ++b) fill[b] = off[b];
+  for (c = 0; c < ncells; ++c) {
+    PetscInt b3[3] = {0, 0, 0};
+
+    for (d = 0; d < dim; ++d) {
+      const PetscReal t  = (cent[c * dim + d] - gmin[d]) / span[d];
+      PetscInt        bi = (PetscInt)(t * (PetscReal)gn[d]);
+
+      if (bi < 0) bi = 0;
+      if (bi > gn[d] - 1) bi = gn[d] - 1;
+      b3[d] = bi;
+    }
+    b = (dim > 2 ? (b3[2] * gn[1] + b3[1]) * gn[0] : (dim > 1 ? b3[1] * gn[0] : 0)) + b3[0];
+    items[fill[b]++] = c;
+  }
+  maxring = PetscMax(gn[0], PetscMax(dim > 1 ? gn[1] : 1, dim > 2 ? gn[2] : 1));
+  for (pnt = 0; pnt < npts; ++pnt) {
+    PetscInt  b3[3] = {0, 0, 0}, best = -1;
+    PetscReal bestd = PETSC_MAX_REAL;
+
+    cellOf[pnt] = -1;
+    for (d = 0; d < dim; ++d) {
+      const PetscReal t  = (pts[pnt * dim + d] - gmin[d]) / span[d];
+      PetscInt        bi = (PetscInt)(t * (PetscReal)gn[d]);
+
+      if (bi < 0) bi = 0;
+      if (bi > gn[d] - 1) bi = gn[d] - 1;
+      b3[d] = bi;
+    }
+    for (ring = 0; ring <= maxring; ++ring) {
+      if (best >= 0 && ring > 0) {
+        const PetscReal lb = (PetscReal)(ring - 1) * dxmin;
+
+        if (lb * lb > bestd) break;
+      }
+      const PetscInt i0 = PetscMax(0, b3[0] - ring), i1 = PetscMin(gn[0] - 1, b3[0] + ring);
+      const PetscInt j0 = dim > 1 ? PetscMax(0, b3[1] - ring) : 0, j1 = dim > 1 ? PetscMin(gn[1] - 1, b3[1] + ring) : 0;
+      const PetscInt k0 = dim > 2 ? PetscMax(0, b3[2] - ring) : 0, k1 = dim > 2 ? PetscMin(gn[2] - 1, b3[2] + ring) : 0;
+      PetscInt       i, j, k;
+
+      for (k = k0; k <= k1; ++k) {
+        for (j = j0; j <= j1; ++j) {
+          for (i = i0; i <= i1; ++i) {
+            PetscInt bb;
+
+            if (ring > 0 && i != i0 && i != i1 && j != j0 && j != j1 && k != k0 && k != k1) continue;
+            bb = (dim > 2 ? (k * gn[1] + j) * gn[0] : (dim > 1 ? j * gn[0] : 0)) + i;
+            for (slot = off[bb]; slot < off[bb + 1]; ++slot) {
+              const PetscInt cc = items[slot];
+              PetscReal      dist = 0.0;
+
+              for (d = 0; d < dim; ++d) {
+                const PetscReal delta = pts[pnt * dim + d] - cent[cc * dim + d];
+                dist += delta * delta;
+              }
+              if (dist < bestd) {
+                bestd = dist;
+                best  = cc;
+              }
+            }
+          }
+        }
+      }
+    }
+    if (best >= 0) cellOf[pnt] = cStart + best;
+  }
+  PetscCall(PetscFree(cnt));
+  PetscCall(PetscFree(off));
+  PetscCall(PetscFree(items));
+  PetscCall(PetscFree(fill));
+  PetscCall(PetscFree(cent));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WrapMajorityOwnersGrid(DM coarse, const PetscReal *allCoords, const PetscInt *recvcounts, PetscInt ntot, PetscInt dim, PetscMPIInt size, const PetscInt *centOwner, PetscInt *owner, PetscInt *nW, PetscInt *nRe, PetscInt *nMulti, PetscInt *nMiss)
+{
+  PetscInt    *bestv = NULL, *best = NULL, *nz = NULL, *cellOf = NULL;
+  PetscInt64  *hkey = NULL;
+  PetscInt    *hval = NULL;
+  PetscInt     hcap = 0, hmask = 0, slot;
+  PetscInt     cStart, cEnd, ncells, c, p, r, w = 0, re = 0, multi = 0, miss = 0;
+  PetscLogDouble tStart = 0.0, tMark = 0.0;
+
+  PetscFunctionBegin;
+  PetscCall(DMPlexGetHeightStratum(coarse, 0, &cStart, &cEnd));
+  ncells = cEnd - cStart;
+  PetscCall(PetscTime(&tStart));
+  /* Votes are kept sparsely: only the (coarse cell, rank) pairs that actually
+     receive a vote exist, so the storage is O(located interface points) instead
+     of O(ncells*size).  The dense form needs ~244 GB on rank 0 at 16k ranks and
+     ~488 GB at 32k ranks, which made the 16k run die with a SEGV.  The per-cell
+     aggregates stay dense: max vote, its rank, and the voter count. */
+  PetscCall(PetscCalloc3(ncells, &bestv, ncells, &best, ncells, &nz));
+  for (c = 0; c < ncells; ++c) best[c] = (PetscInt)size; /* sentinel: no voter yet */
+  PetscCall(WrapMarkHash(coarse));
+  if (ntot > 0) {
+    PetscInt i, *pref;
+
+    for (hcap = 16; hcap < 2 * ntot; hcap <<= 1);
+    hmask = hcap - 1;
+    PetscCall(PetscCalloc1(hcap, &hkey));
+    PetscCall(PetscCalloc1(hcap, &hval));
+    PetscCall(PetscMalloc1(ntot, &cellOf));
+    PetscCall(PetscMalloc1((PetscInt)size + 1, &pref));
+    pref[0] = 0;
+    for (r = 0; r < size; ++r) pref[r + 1] = pref[r] + recvcounts[r];
+    PetscCall(PetscTime(&tMark));
+    PetscCall(WrapCoarseNearestCells(coarse, allCoords, ntot, dim, cellOf));
+    {
+      PetscLogDouble tNow;
+
+      PetscCall(PetscTime(&tNow));
+      PetscCall(PetscPrintf(PETSC_COMM_SELF, "  wrap-vote: grid-located %" PetscInt_FMT " points in %.1fs\n", ntot, (double)(tNow - tMark)));
+    }
+    for (i = 0; i < ntot; ++i) {
+      PetscInt   cell, voter = -1;
+      PetscInt64 key;
+
+      cell = cellOf[i];
+      if (cell < cStart || cell >= cEnd) {
+        ++miss;
+        continue;
+      }
+      {
+        /* smallest r with pref[r+1] > pt == the rank that contributed point i */
+        PetscInt lo = 0, hi = (PetscInt)size - 1;
+        while (lo < hi) {
+          const PetscInt mid = lo + (hi - lo) / 2;
+          if (i < pref[mid + 1]) hi = mid;
+          else lo = mid + 1;
+        }
+        if (i < pref[lo + 1]) voter = lo;
+      }
+      if (voter < 0) {
+        ++miss;
+        continue;
+      }
+      key  = ((PetscInt64)(cell - cStart)) * (PetscInt64)size + (PetscInt64)voter;
+      slot = (PetscInt)((key + 1) & (PetscInt64)hmask);
+      while (hkey[slot] && hkey[slot] != key + 1) slot = (PetscInt)((slot + 1) & (PetscInt64)hmask);
+      if (!hkey[slot]) {
+        hkey[slot] = key + 1;
+        hval[slot] = 1;
+      } else ++hval[slot];
+    }
+    for (slot = 0; slot < hcap; ++slot) {
+      PetscInt64 key;
+      PetscInt   cell, voter, v;
+
+      if (!hkey[slot]) continue;
+      key   = hkey[slot] - 1;
+      cell  = (PetscInt)(key / (PetscInt64)size);
+      voter = (PetscInt)(key % (PetscInt64)size);
+      v     = hval[slot];
+      ++nz[cell];
+      if (v > bestv[cell] || (v == bestv[cell] && v > 0 && voter < best[cell])) {
+        bestv[cell] = v;
+        best[cell]  = voter;
+      }
+    }
+    PetscCall(PetscFree(cellOf));
+    PetscCall(PetscFree(hkey));
+    PetscCall(PetscFree(hval));
+    PetscCall(PetscFree(pref));
+  }
+  for (c = 0; c < ncells; ++c) {
+    if (bestv[c] > 0) {
+      ++w;
+      if (nz[c] > 1) ++multi;
+      if (best[c] != centOwner[c]) ++re;
+      owner[c] = best[c];
+    } else owner[c] = centOwner[c];
+  }
+  PetscCall(PetscFree3(bestv, best, nz));
+  {
+    PetscLogDouble tNow;
+
+    PetscCall(PetscTime(&tNow));
+    PetscCall(PetscPrintf(PETSC_COMM_SELF, "  wrap-vote: total %.1fs for %" PetscInt_FMT " coarse cells\n", (double)(tNow - tStart), ncells));
+  }
+  *nW     = w;
+  *nRe    = re;
+  *nMulti = multi;
+  *nMiss  = miss;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WrapMajorityOwnersDM(DM coarse, const PetscReal *allCoords, const PetscInt *recvcounts, PetscInt ntot, PetscInt dim, PetscMPIInt size, const PetscInt *centOwner, PetscInt *owner, PetscInt *nW, PetscInt *nRe, PetscInt *nMulti, PetscInt *nMiss)
 {
   Vec                pointVec = NULL;
   PetscSF            cellSF   = NULL;
   const PetscSFNode *found    = NULL;
-  PetscInt          *votes, nLocated = 0, cStart, cEnd, ncells, c, p, r, w = 0, re = 0, multi = 0, miss = 0;
+  PetscInt          *bestv = NULL, *best = NULL, *nz = NULL;
+  PetscInt64        *hkey  = NULL;
+  PetscInt          *hval  = NULL;
+  PetscInt          hcap = 0, hmask = 0, slot;
+  PetscInt          nLocated = 0, cStart, cEnd, ncells, c, p, r, w = 0, re = 0, multi = 0, miss = 0;
   PetscScalar       *buf = NULL;
 
   PetscFunctionBegin;
   PetscCall(DMPlexGetHeightStratum(coarse, 0, &cStart, &cEnd));
   ncells = cEnd - cStart;
-  PetscCall(PetscCalloc1(ncells * (PetscInt)size, &votes));
+  /* Votes are kept sparsely: only the (coarse cell, rank) pairs that actually
+     receive a vote exist, so the storage is O(located interface points) instead
+     of O(ncells*size).  The dense form needs ~244 GB on rank 0 at 16k ranks and
+     ~488 GB at 32k ranks, which is what made the 16k run die with a SEGV.
+     The per-cell aggregates stay dense: max vote, its rank, and the voter count. */
+  PetscCall(PetscCalloc3(ncells, &bestv, ncells, &best, ncells, &nz));
+  for (c = 0; c < ncells; ++c) best[c] = (PetscInt)size; /* sentinel: no voter yet */
   PetscCall(WrapMarkHash(coarse));
   if (ntot > 0) {
     const PetscInt *ilocal = NULL;
     PetscInt        i, *pref;
 
+    for (hcap = 16; hcap < 2 * ntot; hcap <<= 1);
+    hmask = hcap - 1;
+    PetscCall(PetscCalloc1(hcap, &hkey));
+    PetscCall(PetscCalloc1(hcap, &hval));
     PetscCall(VecCreateSeq(PETSC_COMM_SELF, ntot * dim, &pointVec));
     PetscCall(VecSetBlockSize(pointVec, dim));
     PetscCall(VecGetArray(pointVec, &buf));
@@ -3076,54 +3878,85 @@ static PetscErrorCode WrapMajorityOwners(DM coarse, const PetscReal *allCoords, 
     pref[0] = 0;
     for (r = 0; r < size; ++r) pref[r + 1] = pref[r] + recvcounts[r];
     for (i = 0; i < nLocated && found; ++i) {
-      PetscInt cell, voter = -1;
-      PetscInt pt = ilocal ? ilocal[i] : i;
+      PetscInt   cell, voter = -1;
+      PetscInt   pt = ilocal ? ilocal[i] : i;
+      PetscInt64 key;
 
       cell = found[i].index;
       if (pt < 0 || pt >= ntot || cell < cStart || cell >= cEnd) {
         ++miss;
         continue;
       }
-      for (r = 0; r < size; ++r) {
-        if (pt < pref[r + 1]) {
-          voter = r;
-          break;
+      {
+        /* smallest r with pref[r+1] > pt == the rank that contributed point pt */
+        PetscInt lo = 0, hi = (PetscInt)size - 1;
+        while (lo < hi) {
+          const PetscInt mid = lo + (hi - lo) / 2;
+          if (pt < pref[mid + 1]) hi = mid;
+          else lo = mid + 1;
         }
+        if (pt < pref[lo + 1]) voter = lo;
       }
       if (voter < 0) {
         ++miss;
         continue;
       }
-      votes[(cell - cStart) * (PetscInt)size + voter] += 1;
+      key  = ((PetscInt64)(cell - cStart)) * (PetscInt64)size + (PetscInt64)voter;
+      slot = (PetscInt)((key + 1) & (PetscInt64)hmask);
+      while (hkey[slot] && hkey[slot] != key + 1) slot = (PetscInt)((slot + 1) & (PetscInt64)hmask);
+      if (!hkey[slot]) {
+        hkey[slot] = key + 1;
+        hval[slot] = 1;
+      } else ++hval[slot];
     }
+    for (slot = 0; slot < hcap; ++slot) {
+      PetscInt64 key;
+      PetscInt   cell, voter, v;
+
+      if (!hkey[slot]) continue;
+      key   = hkey[slot] - 1;
+      cell  = (PetscInt)(key / (PetscInt64)size);
+      voter = (PetscInt)(key % (PetscInt64)size);
+      v     = hval[slot];
+      ++nz[cell];
+      if (v > bestv[cell] || (v == bestv[cell] && v > 0 && voter < best[cell])) {
+        bestv[cell] = v;
+        best[cell]  = voter;
+      }
+    }
+    PetscCall(PetscFree(hkey));
+    PetscCall(PetscFree(hval));
     PetscCall(PetscFree(pref));
     PetscCall(PetscSFDestroy(&cellSF));
     PetscCall(VecDestroy(&pointVec));
   }
   for (c = 0; c < ncells; ++c) {
-    PetscInt best = centOwner[c], bestv = 0, nz = 0;
-
-    for (r = 0; r < size; ++r) {
-      PetscInt v = votes[c * (PetscInt)size + r];
-
-      if (v > 0) ++nz;
-      if (v > bestv || (v == bestv && v > 0 && r < best)) {
-        bestv = v;
-        best  = r;
-      }
-    }
-    if (bestv > 0) {
+    if (bestv[c] > 0) {
       ++w;
-      if (nz > 1) ++multi;
-      if (best != centOwner[c]) ++re;
-      owner[c] = best;
+      if (nz[c] > 1) ++multi;
+      if (best[c] != centOwner[c]) ++re;
+      owner[c] = best[c];
     } else owner[c] = centOwner[c];
   }
-  PetscCall(PetscFree(votes));
+  PetscCall(PetscFree3(bestv, best, nz));
   *nW     = w;
   *nRe    = re;
   *nMulti = multi;
   *nMiss  = miss;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WrapMajorityOwners(DM coarse, const PetscReal *allCoords, const PetscInt *recvcounts, PetscInt ntot, PetscInt dim, PetscMPIInt size, const PetscInt *centOwner, PetscInt *owner, PetscInt *nW, PetscInt *nRe, PetscInt *nMulti, PetscInt *nMiss)
+{
+  PetscBool grid = PETSC_FALSE;
+
+  PetscFunctionBegin;
+  PetscCall(PetscOptionsGetBool(NULL, NULL, "-wrap_grid_locator", &grid, NULL));
+  if (grid) {
+    PetscCall(WrapMajorityOwnersGrid(coarse, allCoords, recvcounts, ntot, dim, size, centOwner, owner, nW, nRe, nMulti, nMiss));
+  } else {
+    PetscCall(WrapMajorityOwnersDM(coarse, allCoords, recvcounts, ntot, dim, size, centOwner, owner, nW, nRe, nMulti, nMiss));
+  }
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -3174,21 +4007,34 @@ static PetscErrorCode WrapDistributeCoarse(DM *dm)
       ++nCentMiss;
     }
   }
-  PetscCall(WrapCollectIfaceCoords(levels[0], &localXY, &nlocal));
-  nlIface = nlocal;
-  PetscCall(WrapGatherReals(comm, localXY, nlocal, dim, &allXY, &recvcounts, &displs, &ntot));
-  if (!rank) {
-    DM localCoarse;
+  {
+    PetscLogDouble tw0, tw1;
+    PetscCall(PetscTime(&tw0));
+    PetscCall(WrapCollectIfaceCoords(levels[0], &localXY, &nlocal));
+    nlIface = nlocal;
+    PetscCall(PetscTime(&tw1));
+    PetscCall(PetscPrintf(comm, "  wrap-phase: iface coords %.1fs (local %" PetscInt_FMT ")\n", (double)(tw1 - tw0), nlocal));
+    PetscCall(PetscTime(&tw0));
+    PetscCall(WrapGatherReals(comm, localXY, nlocal, dim, &allXY, &recvcounts, &displs, &ntot));
+    PetscCall(PetscTime(&tw1));
+    PetscCall(PetscPrintf(comm, "  wrap-phase: gather %.1fs (ntot %" PetscInt_FMT ")\n", (double)(tw1 - tw0), ntot));
+    PetscCall(PetscTime(&tw0));
+    if (!rank) {
+      DM localCoarse;
 
-    PetscCall(MeshCopyRoot(coarse, PETSC_COMM_SELF, &localCoarse));
-    PetscCall(WrapMajorityOwners(localCoarse, allXY, recvcounts, ntot, dim, size, centOwner, owner, &nW, &nRe, &nMulti, &nMiss));
-    PetscCall(DMDestroy(&localCoarse));
+      PetscCall(MeshCopyRoot(coarse, PETSC_COMM_SELF, &localCoarse));
+      PetscCall(WrapMajorityOwners(localCoarse, allXY, recvcounts, ntot, dim, size, centOwner, owner, &nW, &nRe, &nMulti, &nMiss));
+      PetscCall(DMDestroy(&localCoarse));
+    }
+    PetscCall(PetscTime(&tw1));
+    PetscCall(PetscPrintf(comm, "  wrap-phase: majority owners %.1fs\n", (double)(tw1 - tw0)));
   }
   PetscCallMPI(MPI_Bcast(owner, (PetscMPIInt)ncells, MPIU_INT, 0, comm));
   PetscCallMPI(MPI_Bcast(&nW, 1, MPIU_INT, 0, comm));
   PetscCallMPI(MPI_Bcast(&nRe, 1, MPIU_INT, 0, comm));
   PetscCallMPI(MPI_Bcast(&nMulti, 1, MPIU_INT, 0, comm));
   PetscCallMPI(MPI_Bcast(&nMiss, 1, MPIU_INT, 0, comm));
+  PetscCall(PetscPrintf(comm, "wrap owners: voted %" PetscInt_FMT " (multi-voter %" PetscInt_FMT ", revised-vs-centroid %" PetscInt_FMT "), centroid-only %" PetscInt_FMT ", unlocated points %" PetscInt_FMT "\n", nW, nMulti, nRe, ncells - nW, nMiss));
   {
     PetscInt gIface = 0, gCentMiss = 0;
 
@@ -3250,12 +4096,71 @@ static PetscErrorCode WrapDistributeCoarse(DM *dm)
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
+
+/* The cache format and the rebuild logic live in src/fem/mesh_cache.cxx, so that
+   tools/cache_probe.cxx exercises exactly the code the solver runs. */
+static PetscErrorCode WriteMeshCache(DM dm, const char *dir)
+{
+  PetscFunctionBeginUser;
+  PetscCall(MeshCacheWrite(dm, dir));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Rebuild the distributed fine mesh from a per-rank cache directory written by
+   WriteMeshCache. */
+static PetscErrorCode LoadMeshCache(MPI_Comm comm, const char *dir, DM *dm)
+{
+  PetscFunctionBeginUser;
+  PetscCall(MeshCacheRead(comm, dir, dm));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+
+/* Distribute the loaded mesh with an explicitly chosen partitioner.
+ *
+ * Since PETSc 3.15, DMPlexDistribute() no longer calls
+ * PetscPartitionerSetFromOptions() itself (see PETSc commit a0058e54,
+ * "partitioner must be set from options explicitly"), so options such as
+ * -petscpartitioner_type never reach the PetscPartitioner unless we apply them
+ * here.  typeOverride forces a concrete type (used for the cheap first stage of
+ * a two-stage distribution); when it is NULL the type comes from the options
+ * database, e.g. -petscpartitioner_type multistage. */
+static PetscErrorCode DistributeMeshExplicit(DM *dm, PetscInt overlap, const char *typeOverride)
+{
+  DM               dmd = NULL;
+  PetscPartitioner part = NULL;
+  const char      *name = NULL, *ptype = NULL;
+
+  PetscFunctionBeginUser;
+  PetscCall(DMPlexGetPartitioner(*dm, &part));
+  if (typeOverride) {
+    PetscCall(PetscPartitionerSetType(part, typeOverride));
+  } else {
+    /* Default the final distribution to ParMETIS, but let
+     * -petscpartitioner_type (e.g. multistage) override it.  The DM produced by a
+     * previous DMPlexDistribute inherits that distribution's partitioner type,
+     * so without this reset a two-stage run would distribute with "simple" twice. */
+    PetscCall(PetscPartitionerSetType(part, PETSCPARTITIONERPARMETIS));
+    PetscCall(PetscPartitionerSetFromOptions(part));
+  }
+  PetscCall(PetscObjectGetType((PetscObject)part, &ptype));
+  PetscCall(PetscPrintf(PetscObjectComm((PetscObject)*dm), "  distribute: partitioner=%s overlap=%" PetscInt_FMT "\n", ptype ? ptype : "?", overlap));
+  PetscCall(PetscObjectGetName((PetscObject)*dm, &name));
+  PetscCall(DMPlexDistribute(*dm, overlap, NULL, &dmd));
+  if (dmd) {
+    if (name && name[0]) PetscCall(PetscObjectSetName((PetscObject)dmd, name));
+    PetscCall(DMDestroy(dm));
+    *dm = dmd;
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
 static PetscErrorCode CreateMesh(MPI_Comm comm, AppCtx *user, DM *dm)
 {
   char      ovl[16];
   PetscBool coarseParmetis = PETSC_FALSE, wrap = PETSC_FALSE, haveCoarseFile = PETSC_FALSE;
   PetscInt  initOvl;
-  PetscLogDouble start, fineReady, coarseReady, overlapReady;
+  PetscLogDouble start, fineReady, coarseReady, overlapReady, constructionStart = 0.0;
 
   PetscFunctionBeginUser;
   PetscCall(PetscStrcmp(user->meshCoarseRepart, "parmetis", &coarseParmetis));
@@ -3271,17 +4176,65 @@ static PetscErrorCode CreateMesh(MPI_Comm comm, AppCtx *user, DM *dm)
     PetscCall(PetscOptionsSetValue(NULL, "-petscpartitioner_type", "simple"));
   }
   PetscCall(PetscTime(&start));
+  if (user->meshCacheRead[0]) {
+    PetscCall(LoadMeshCache(comm, user->meshCacheRead, dm));
+    {
+      PetscInt  cachedRanks = 0, commSize = 0;
+      PetscBool cacheRanksSet = PETSC_FALSE;
+
+      PetscCallMPI(MPI_Comm_size(comm, &commSize));
+      PetscCall(PetscOptionsGetInt(NULL, NULL, "-mesh_cache_read_ranks", &cachedRanks, &cacheRanksSet));
+      if (cacheRanksSet && cachedRanks > 0 && cachedRanks < commSize) {
+        PetscInt ovlp = 0;
+
+        PetscCall(PetscOptionsGetInt(NULL, NULL, "-dm_distribute_overlap", &ovlp, NULL));
+        PetscCall(PetscPrintf(comm, "  redistribute cache: %" PetscInt_FMT " -> %" PetscInt_FMT " ranks with ParMETIS\n", cachedRanks, commSize));
+        PetscCall(DistributeMeshExplicit(dm, ovlp, PETSCPARTITIONERPARMETIS));
+      }
+    }
+  } else {
   PetscCall(DMCreate(comm, dm));
   PetscCall(DMSetType(*dm, DMPLEX));
   if (user->meshCoarsenSerialFirst) PetscCall(DMPlexDistributeSetDefault(*dm, PETSC_FALSE));
   if (user->meshfile[0]) PetscCall(PetscOptionsSetValue(NULL, "-dm_plex_filename", user->meshfile));
-  PetscCall(DMSetFromOptions(*dm));
+  {
+    PetscBool       twoStage = PETSC_FALSE;
+    PetscPartitioner part = NULL;
+    char            finalType[64] = "";
+
+    PetscCall(PetscOptionsGetBool(NULL, NULL, "-mesh_two_stage", &twoStage, NULL));
+    PetscCall(PetscOptionsGetString(NULL, NULL, "-mesh_final_partitioner", finalType, sizeof(finalType), NULL));
+    if (twoStage) PetscCall(PetscOptionsSetValue(NULL, "-petscpartitioner_type", "simple"));
+    /* Apply the partitioner options to the DM partitioner *before* the mesh is
+     * loaded.  Since PETSc 3.15 DMPlexDistribute() no longer calls
+     * PetscPartitionerSetFromOptions(), so without this -petscpartitioner_type
+     * (e.g. multistage) never reaches the partitioner actually used. */
+    PetscCall(DMPlexGetPartitioner(*dm, &part));
+    if (part) PetscCall(PetscPartitionerSetFromOptions(part));
+    PetscCall(DMSetFromOptions(*dm));
+    if (twoStage) {
+      PetscInt distributeOverlap = 0;
+
+      PetscCall(PetscOptionsGetInt(NULL, NULL, "-dm_distribute_overlap", &distributeOverlap, NULL));
+      PetscCall(DistributeMeshExplicit(dm, distributeOverlap, finalType[0] ? finalType : PETSCPARTITIONERPARMETIS));
+    }
+  }
   PetscCall(DMSetUp(*dm));
   PetscCall(DMGetCoordinatesLocalSetUp(*dm));
+  }
+  if (user->meshCacheWrite[0]) PetscCall(WriteMeshCache(*dm, user->meshCacheWrite));
   PetscCall(PetscTime(&fineReady));
+  if (user->benchPhase != BENCH_OFF) {
+    PetscCall(BenchmarkConstructionStage(comm, "fine_load_build_partition_combined", "petsc_options_load_build_partition", start));
+    PetscCall(PetscTime(&constructionStart));
+  }
   if (user->parmmgCoarsenLevels && !haveCoarseFile) PetscCall(CoarsenMeshParMMG(*dm, user->parmmgCoarsenLevels, user->work6Coarsening));
   if (haveCoarseFile) PetscCall(LoadCoarseMeshFile(comm, user->meshCoarseFile, *dm));
   PetscCall(PetscTime(&coarseReady));
+  if (user->benchPhase != BENCH_OFF) {
+    PetscCall(BenchmarkConstructionStage(comm, "coarse_generate_load_combined", "optional_generate_or_load", constructionStart));
+    PetscCall(PetscTime(&constructionStart));
+  }
   if (wrap) {
     PetscCall(HierarchyEnsureCoarseLevels(*dm));
     if (user->meshCoarsenSerialFirst) PetscCall(RepartLevelsParmetis(dm, 0, 1, 0));
@@ -3297,6 +4250,8 @@ static PetscErrorCode CreateMesh(MPI_Comm comm, AppCtx *user, DM *dm)
   PetscCall(PetscTime(&overlapReady));
   if (user->benchPhase != BENCH_OFF) {
     PetscCall(PetscPrintf(comm, "BENCH mesh_time fine_load_partition_s=%.9f coarse_generate_load_s=%.9f overlap_wrap_s=%.9f\n", (double)(fineReady - start), (double)(coarseReady - fineReady), (double)(overlapReady - coarseReady)));
+    PetscCall(BenchmarkConstructionStage(comm, "hierarchy_partition_overlap_combined", "partition_wrap_overlap_nested", constructionStart));
+    PetscCall(PetscTime(&constructionStart));
   }
   PetscCall(PrintMeshHierarchy(*dm));
   {
@@ -3331,6 +4286,7 @@ static PetscErrorCode CreateMesh(MPI_Comm comm, AppCtx *user, DM *dm)
   PetscCall(PrintFaceSetHierarchy(*dm, user->bc));
   PetscCall(DMViewFromOptions(*dm, NULL, "-dm_view"));
   if (!user->meshCoarsenOnly && !user->meshInterpProbe) PetscCall(BcDataVerifyMeshCoords(comm, *dm, user->bc));
+  if (user->benchPhase != BENCH_OFF) PetscCall(BenchmarkConstructionStage(comm, "mesh_diagnostics_bc_verify_combined", "quality_labels_views_bc_verify", constructionStart));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -3340,7 +4296,7 @@ static PetscErrorCode SetupBoundaries(DM dm, AppCtx *user)
   PetscWeakForm wf;
   DMLabel       label;
   PetscInt      bd, i;
-  PetscScalar   constants[3];
+  PetscScalar   constants[5];
   BcData       *bc = user->bc;
 
   PetscFunctionBeginUser;
@@ -3356,14 +4312,16 @@ static PetscErrorCode SetupBoundaries(DM dm, AppCtx *user)
   constants[0] = user->nu;
   constants[1] = user->hCell;
   constants[2] = user->dt;
-  PetscCall(PetscDSSetConstants(ds, 3, constants));
+  constants[3] = user->ddconfMms ? 1.0 : 0.0;
+  constants[4] = user->ddconfMmsPressureDrop;
+  PetscCall(PetscDSSetConstants(ds, user->ddconfMms ? 5 : 3, constants));
 
   PetscCall(PetscPrintf(PetscObjectComm((PetscObject)dm), "Face Sets: num_inlets=%" PetscInt_FMT " num_walls=%" PetscInt_FMT " num_outlets=%" PetscInt_FMT "\n", bc->numInlets, bc->numWalls, bc->numOutlets));
   for (i = 0; i < bc->numInlets; ++i) {
     char bname[64];
     PetscCall(PetscSNPrintf(bname, sizeof(bname), "inlet%" PetscInt_FMT, bc->inletNumbers[i]));
     PetscCall(PetscPrintf(PetscObjectComm((PetscObject)dm), "  %s Face Set %" PetscInt_FMT "\n", bname, bc->inletIds[i]));
-    PetscCall(DMAddBoundary(dm, DM_BC_ESSENTIAL, bname, label, 1, &bc->inletIds[i], 0, 0, NULL, (PetscVoidFn *)inlet_velocity, NULL, &bc->inletCtx[i], NULL));
+    PetscCall(DMAddBoundary(dm, DM_BC_ESSENTIAL, bname, label, 1, &bc->inletIds[i], 0, 0, NULL, user->ddconfMms ? (PetscVoidFn *)DdconfExactVelocity : (PetscVoidFn *)inlet_velocity, NULL, &bc->inletCtx[i], NULL));
   }
   PetscCall(DMAddBoundary(dm, DM_BC_ESSENTIAL, "wall", label, bc->numWalls, bc->wallIds, 0, 0, NULL, (PetscVoidFn *)zero_velocity, NULL, NULL, NULL));
 
@@ -3465,7 +4423,7 @@ static PetscErrorCode SetupDiscretization(DM dm, AppCtx *user)
   user->dm = dm;
   PetscCall(PetscObjectGetComm((PetscObject)dm, &comm));
   PetscCall(DMGetDimension(dm, &dim));
-  PetscCall(DMPlexIsSimplex(dm, &simplex));
+  PetscCall(MeshIsSimplexCollective(dm, &simplex));
   PetscCall(PetscFECreateDefault(comm, dim, dim, simplex, "vel_", PETSC_DEFAULT, &fe[0]));
   PetscCall(PetscObjectSetName((PetscObject)fe[0], "velocity"));
   PetscCall(PetscFEGetBasisSpace(fe[0], &velocitySpace));
@@ -3473,11 +4431,22 @@ static PetscErrorCode SetupDiscretization(DM dm, AppCtx *user)
   PetscCall(PetscFECreateDefault(comm, dim, 1, simplex, "pres_", PETSC_DEFAULT, &fe[1]));
   PetscCall(PetscFEGetBasisSpace(fe[1], &pressureSpace));
   PetscCall(PetscSpaceGetDegree(pressureSpace, &pressureDegree, NULL));
+  if (user->ddconfMms) {
+    PetscReal lo[3], hi[3];
+    PetscCheck(dim == 3 && user->physics == PHYS_STEADY_NS && user->outletBc == OUTLET_BC_TRACTION && !user->stabilization && velocityDegree == 2 && pressureDegree == 1,
+               comm, PETSC_ERR_ARG_INCOMP, "-ddconf_mms requires 3D steady_ns, traction outlet, P2-P1 and -stabilization false");
+    PetscCheck(!PetscIsInfOrNanReal(user->ddconfMmsPressureDrop),comm,PETSC_ERR_ARG_OUTOFRANGE,"MMS pressure drop must be finite");
+    PetscCall(DMGetBoundingBox(dm, lo, hi));
+    for (PetscInt d = 0; d < 3; ++d) PetscCheck(PetscAbsReal(lo[d]) < 1.e-12 && PetscAbsReal(hi[d] - 1.0) < 1.e-12, comm, PETSC_ERR_ARG_INCOMP, "DDCONF MMS requires the unit cube");
+  }
   interpolate = (PetscBool)(user->bc->fieldSampling == BC_FIELD_SAMPLING_IDW2);
   user->bc->interpolateVelocity = (PetscBool)(interpolate || (user->bc->fieldSampling == BC_FIELD_SAMPLING_AUTO && velocityDegree > 1));
   user->bc->interpolatePressure = (PetscBool)(interpolate || (user->bc->fieldSampling == BC_FIELD_SAMPLING_AUTO && pressureDegree > 1));
-  if (user->bc->interpolateVelocity && velocityDegree == 2) PetscCall(PetscPrintf(comm, "P2 inlet sampling: inverse-distance interpolation of Exodus nodal velocities\n"));
-  PetscCall(PetscPrintf(comm, "Boundary field sampling: policy=%s velocity=%s pressure=%s\n", sampling[user->bc->fieldSampling], user->bc->interpolateVelocity ? "idw2" : "node", user->bc->interpolatePressure ? "idw2" : "node"));
+  if (user->ddconfMms) PetscCall(PetscPrintf(comm,"Boundary field sampling: manufactured analytic inlet, zero natural outlet traction\n"));
+  else {
+    if (user->bc->interpolateVelocity && velocityDegree == 2) PetscCall(PetscPrintf(comm, "P2 inlet sampling: inverse-distance interpolation of Exodus nodal velocities\n"));
+    PetscCall(PetscPrintf(comm, "Boundary field sampling: policy=%s velocity=%s pressure=%s\n", sampling[user->bc->fieldSampling], user->bc->interpolateVelocity ? "idw2" : "node", user->bc->interpolatePressure ? "idw2" : "node"));
+  }
   PetscCall(PetscFECopyQuadrature(fe[0], fe[1]));
   PetscCall(PetscObjectSetName((PetscObject)fe[1], "pressure"));
   PetscCall(DMSetField(dm, 0, NULL, (PetscObject)fe[0]));
@@ -3506,20 +4475,12 @@ static PetscErrorCode SetupDiscretization(DM dm, AppCtx *user)
     cdm->ops->createinjection = NULL;
     PetscCall(DMGetCoarseDM(cdm, &cdm));
   }
-  /* Attach the constant-pressure nullspace on both outlet BC branches.
-     In the traction branch it removes the true constant mode.
-     In the Dirichlet branch it hints KSP about the residual near-null mode
-     that P1-P1 leaves in the interior even after boundary pinning. */
-  for (cdm = dm; cdm;) {
-    PetscObject pressure;
-    MatNullSpace nsp;
-
-    PetscCall(DMGetField(cdm, 1, NULL, &pressure));
-    PetscCall(MatNullSpaceCreate(PetscObjectComm(pressure), PETSC_TRUE, 0, NULL, &nsp));
-    PetscCall(PetscObjectCompose(pressure, "nullspace", (PetscObject)nsp));
-    PetscCall(MatNullSpaceDestroy(&nsp));
-    PetscCall(DMGetCoarseDM(cdm, &cdm));
-  }
+  /* Every supported outlet fixes an absolute pressure: prescribed pressure,
+     prescribed traction, or Windkessel pressure relative to fixed Pv/Pd0.
+     A constant pressure may annihilate J_pp, but not the coupled Jacobian or
+     its Schur complement. A field "nullspace" hint propagates through PETSc
+     DMCreateSubDM/PCFIELDSPLIT onto the Schur matrix, so do not attach that
+     incorrect exact-nullspace hint, including on copied coarse levels. */
   PetscCall(PetscFEDestroy(&fe[0]));
   PetscCall(PetscFEDestroy(&fe[1]));
   PetscFunctionReturn(PETSC_SUCCESS);
@@ -3694,6 +4655,188 @@ static PetscErrorCode ExportFieldOrderedJacobian(SNES snes, DM dm)
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
+struct DdconfFlux { const PetscScalar *u; PetscReal flux; };
+
+/* DMComputeL2FieldDiff_Plex in the pinned PETSc integrates all local cells,
+   including overlap. Integrate only point-SF owners so MPI rank count cannot
+   change the physical error norm. The fixture is affine TET4 with P2-P1. */
+static PetscErrorCode DdconfOwnedL2(DM dm, Vec u, AppCtx *user, PetscReal errors[2])
+{
+  PetscDS ds;
+  PetscFE fe[2];
+  PetscTabulation tab[2];
+  PetscQuadrature quadrature;
+  const PetscReal *weights;
+  PetscInt components[2], basis[2], offset[2], dim, qcomp, count, cStart, cEnd, pStart, pEnd, *leaf;
+  PetscInt localCells = 0, globalCells;
+  PetscReal localError[2] = {0,0}, globalError[2];
+  Vec local;
+  PetscFunctionBegin;
+  PetscCall(DMGetDimension(dm,&dim));
+  PetscCall(DMGetDS(dm,&ds));
+  for (PetscInt f=0; f<2; ++f) {
+    PetscCall(PetscDSGetDiscretization(ds,f,(PetscObject *)&fe[f]));
+    PetscCall(PetscFEGetNumComponents(fe[f],&components[f]));
+    PetscCall(PetscFEGetDimension(fe[f],&basis[f]));
+    PetscCall(PetscDSGetFieldOffset(ds,f,&offset[f]));
+    PetscCall(PetscFEGetCellTabulation(fe[f],0,&tab[f]));
+  }
+  PetscCall(PetscFEGetQuadrature(fe[0],&quadrature));
+  PetscCall(PetscQuadratureGetData(quadrature,NULL,&qcomp,&count,NULL,&weights));
+  PetscCheck(qcomp == 1,PetscObjectComm((PetscObject)dm),PETSC_ERR_SUP,"DDCONF owned L2 requires scalar quadrature weights");
+  std::vector<PetscReal> coords(dim*count), jac(dim*dim*count), inverse(dim*dim*count), determinant(count);
+  PetscCall(MeshGetLeafMask(dm,&leaf,&pStart,&pEnd));
+  PetscCall(DMPlexGetHeightStratum(dm,0,&cStart,&cEnd));
+  PetscCall(DMGetLocalVector(dm,&local));
+  PetscCall(VecZeroEntries(local));
+  PetscCall(DMGlobalToLocalBegin(dm,u,INSERT_VALUES,local));
+  PetscCall(DMGlobalToLocalEnd(dm,u,INSERT_VALUES,local));
+  PetscCall(DMPlexInsertBoundaryValues(dm,PETSC_TRUE,local,0.0,NULL,NULL,NULL));
+  for (PetscInt cell=cStart; cell<cEnd; ++cell) {
+    PetscScalar *values = NULL;
+    if (cell >= pStart && cell < pEnd && leaf[cell-pStart]) continue;
+    ++localCells;
+    PetscCall(DMPlexComputeCellGeometryFEM(dm,cell,quadrature,coords.data(),jac.data(),inverse.data(),determinant.data()));
+    PetscCall(DMPlexVecGetClosure(dm,NULL,local,cell,NULL,&values));
+    for (PetscInt q=0;q<count;++q) {
+      PetscScalar exact[2][3] = {{0,0,0},{0,0,0}};
+      PetscCall(DdconfExactVelocity(dim,0.0,&coords[q*dim],components[0],exact[0],NULL));
+      PetscCall(DdconfExactPressure(dim,0.0,&coords[q*dim],components[1],exact[1],&user->ddconfMmsPressureDrop));
+      PetscCheck(determinant[q] > 0,PETSC_COMM_SELF,PETSC_ERR_ARG_OUTOFRANGE,"Invalid MMS cell determinant");
+      for (PetscInt f=0;f<2;++f) for (PetscInt component=0;component<components[f];++component) {
+        PetscScalar value = 0;
+        for (PetscInt b=0;b<basis[f];++b) value += values[offset[f]+b]*tab[f]->T[0][(q*basis[f]+b)*components[f]+component];
+        localError[f] += PetscSqr(PetscAbsScalar(value-exact[f][component]))*weights[q]*determinant[q];
+      }
+    }
+    PetscCall(DMPlexVecRestoreClosure(dm,NULL,local,cell,NULL,&values));
+  }
+  PetscCall(PetscFree(leaf));
+  PetscCall(DMRestoreLocalVector(dm,&local));
+  PetscCallMPI(MPIU_Allreduce(localError,globalError,2,MPIU_REAL,MPI_SUM,PetscObjectComm((PetscObject)dm)));
+  PetscCallMPI(MPIU_Allreduce(&localCells,&globalCells,1,MPIU_INT,MPI_SUM,PetscObjectComm((PetscObject)dm)));
+  for (PetscInt f=0;f<2;++f) errors[f] = PetscSqrtReal(globalError[f]);
+  PetscCall(PetscPrintf(PetscObjectComm((PetscObject)dm),"DDCONF_OWNED_L2 cells=%" PetscInt_FMT " velocity_l2=%.17g pressure_l2=%.17g\n",globalCells,(double)errors[0],(double)errors[1]));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfDofCoordinate(PetscInt, PetscReal, const PetscReal x[], PetscInt Nc, PetscScalar values[], void *ctx)
+{
+  const PetscInt axis = *static_cast<PetscInt *>(ctx);
+  PetscFunctionBegin;
+  for (PetscInt c=0;c<Nc;++c) values[c] = axis < 3 ? x[axis] : Nc == 1 ? 3 : c;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Export each free DOF's value, coordinates and component tag (0..2 velocity,
+   3 pressure). These records can be matched across different MPI numbering. */
+static PetscErrorCode DdconfMmsExport(DM dm, Vec u)
+{
+  char prefix[PETSC_MAX_PATH_LEN] = "", path[PETSC_MAX_PATH_LEN];
+  PetscViewer viewer;
+  Vec coordinate;
+  PetscErrorCode (*functions[2])(PetscInt,PetscReal,const PetscReal[],PetscInt,PetscScalar[],void *) = {DdconfDofCoordinate,DdconfDofCoordinate};
+  PetscFunctionBegin;
+  PetscCall(PetscOptionsGetString(NULL,NULL,"-ddconf_mms_export_prefix",prefix,sizeof(prefix),NULL));
+  if (!prefix[0]) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(PetscSNPrintf(path,sizeof(path),"%s-solution.bin",prefix));
+  PetscCall(PetscViewerBinaryOpen(PetscObjectComm((PetscObject)dm),path,FILE_MODE_WRITE,&viewer));
+  PetscCall(VecView(u,viewer));
+  PetscCall(PetscViewerDestroy(&viewer));
+  PetscCall(VecDuplicate(u,&coordinate));
+  for (PetscInt axis=0;axis<4;++axis) {
+    void *contexts[2] = {&axis,&axis};
+    PetscCall(DMProjectFunction(dm,0.0,functions,contexts,INSERT_VALUES,coordinate));
+    PetscCall(PetscSNPrintf(path,sizeof(path),"%s-%s.bin",prefix,axis == 0 ? "x" : axis == 1 ? "y" : axis == 2 ? "z" : "component"));
+    PetscCall(PetscViewerBinaryOpen(PetscObjectComm((PetscObject)dm),path,FILE_MODE_WRITE,&viewer));
+    PetscCall(VecView(coordinate,viewer));
+    PetscCall(PetscViewerDestroy(&viewer));
+  }
+  PetscCall(VecDestroy(&coordinate));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfFluxFace(DM dm, PetscInt face, PetscInt dim, void *ctx)
+{
+  auto *acc = static_cast<DdconfFlux *>(ctx);
+  PetscReal area = 0.0, normal[3] = {0.0, 0.0, 0.0};
+  PetscScalar velocity[3];
+  PetscFunctionBegin;
+  PetscCall(WkFaceOutward(dm, face, dim, &area, NULL, normal));
+  PetscCall(WkFaceAverageVelocity(dm, acc->u, face, dim, velocity));
+  for (PetscInt d = 0; d < dim; ++d) acc->flux += area * normal[d] * PetscRealPart(velocity[d]);
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode DdconfMmsReport(DM dm, Vec u, SNES snes, AppCtx *user)
+{
+  PetscReal errors[2], flux[3] = {0,0,0}, globalFlux[3], unorm, derivativeNorm, derivativeError;
+  PetscScalar const *values;
+  Vec local, direction, trial, base, difference, image;
+  Mat J, Jp;
+  PetscRandom random;
+  SNESConvergedReason reason;
+  PetscInt iterations;
+  MPI_Comm comm = PetscObjectComm((PetscObject)dm);
+  PetscFunctionBegin;
+  PetscCall(DdconfOwnedL2(dm,u,user,errors));
+  PetscCall(DdconfMmsExport(dm,u));
+  PetscCall(DMGetLocalVector(dm, &local));
+  PetscCall(DMGlobalToLocalBegin(dm, u, INSERT_VALUES, local));
+  PetscCall(DMGlobalToLocalEnd(dm, u, INSERT_VALUES, local));
+  PetscCall(DMPlexInsertBoundaryValues(dm, PETSC_TRUE, local, 0.0, NULL, NULL, NULL));
+  PetscCall(VecGetArrayRead(local, &values));
+  for (PetscInt kind = 0; kind < 3; ++kind) {
+    const PetscInt n = kind == 0 ? user->bc->numInlets : kind == 1 ? user->bc->numOutlets : user->bc->numWalls;
+    const PetscInt *ids = kind == 0 ? user->bc->inletIds : kind == 1 ? user->bc->outletIds : user->bc->wallIds;
+    DdconfFlux acc = {values, 0.0};
+    for (PetscInt k = 0; k < n; ++k) PetscCall(WkForEachOwnedFace(dm, ids[k], DdconfFluxFace, &acc));
+    flux[kind] = acc.flux;
+  }
+  PetscCall(VecRestoreArrayRead(local, &values));
+  PetscCall(DMRestoreLocalVector(dm, &local));
+  PetscCallMPI(MPIU_Allreduce(flux, globalFlux, 3, MPIU_REAL, MPI_SUM, comm));
+  PetscCall(VecDuplicate(u, &direction));
+  PetscCall(VecDuplicate(u, &trial));
+  PetscCall(VecDuplicate(u, &base));
+  PetscCall(VecDuplicate(u, &difference));
+  PetscCall(VecDuplicate(u, &image));
+  PetscCall(PetscRandomCreate(comm, &random));
+  PetscCall(PetscRandomSetSeed(random, 112358));
+  PetscCall(PetscRandomSeed(random));
+  PetscCall(VecSetRandom(direction, random));
+  PetscCall(VecNormalize(direction, NULL));
+  PetscCall(VecNorm(u, NORM_2, &unorm));
+  const PetscReal epsilon = 1.e-6 * (1.0 + unorm);
+  PetscCall(SNESGetJacobian(snes, &J, &Jp, NULL, NULL));
+  PetscCall(SNESComputeJacobian(snes, u, J, Jp));
+  if (user->ddconfPressureNullspaceCheck) PetscCall(DdconfPressureNullspaceReport(dm,J));
+  PetscCall(MatMult(J, direction, image));
+  PetscCall(SNESComputeFunction(snes, u, base));
+  PetscCall(VecWAXPY(trial, epsilon, direction, u));
+  PetscCall(SNESComputeFunction(snes, trial, difference));
+  PetscCall(VecAXPY(difference, -1.0, base));
+  PetscCall(VecScale(difference, 1.0 / epsilon));
+  PetscCall(VecNorm(difference, NORM_2, &derivativeNorm));
+  PetscCall(VecAXPY(difference, -1.0, image));
+  PetscCall(VecNorm(difference, NORM_2, &derivativeError));
+  PetscCall(SNESGetConvergedReason(snes, &reason));
+  PetscCall(SNESGetIterationNumber(snes, &iterations));
+  const PetscReal jacobianRelative = derivativeError / PetscMax(derivativeNorm, PETSC_SMALL);
+  const PetscReal balance = PetscAbsReal(globalFlux[0]+globalFlux[1]+globalFlux[2]) / PetscMax(PetscAbsReal(globalFlux[0]), PETSC_SMALL);
+  const PetscReal velocityRelative = 30.0 * errors[0]; /* ||u_exact||_L2([0,1]^3) = 1/30. */
+  const PetscBool passed = (PetscBool)(reason > 0 && !PetscIsInfOrNanReal(velocityRelative) && !PetscIsInfOrNanReal(errors[1]) && velocityRelative < 0.5 && jacobianRelative < 1.e-5 && balance < 1.e-5);
+  PetscCall(PetscPrintf(comm, "DDCONF_E0 passed=%d snes_reason=%d snes_iterations=%" PetscInt_FMT " velocity_l2=%.17g velocity_relative=%.17g pressure_l2=%.17g inlet_flux=%.17g outlet_flux=%.17g wall_flux=%.17g exact_flux=%.17g flux_balance_relative=%.17g jacobian_relative=%.17g pressure_drop=%.17g\n", (int)passed, (int)reason, iterations, (double)errors[0], (double)velocityRelative, (double)errors[1], (double)globalFlux[0], (double)globalFlux[1], (double)globalFlux[2], 1.0/36.0, (double)balance, (double)jacobianRelative, (double)user->ddconfMmsPressureDrop));
+  if (!passed) user->benchFailed = PETSC_TRUE;
+  PetscCall(PetscRandomDestroy(&random));
+  PetscCall(VecDestroy(&direction));
+  PetscCall(VecDestroy(&trial));
+  PetscCall(VecDestroy(&base));
+  PetscCall(VecDestroy(&difference));
+  PetscCall(VecDestroy(&image));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
 static PetscErrorCode SolveSteadyFEM(DM dm, AppCtx *user, const char *label)
 {
   SNES          snes;
@@ -3732,6 +4875,7 @@ static PetscErrorCode SolveSteadyFEM(DM dm, AppCtx *user, const char *label)
   }
   PetscCall(PetscOptionsGetBool(NULL, NULL, "-inspect_pp_block", &inspectPP, NULL));
   PetscCall(SNESSolve(snes, NULL, u));
+  if (user->ddconfMms) PetscCall(DdconfMmsReport(dm, u, snes, user));
   if (inspectPP) PetscCall(InspectPressureBlock(snes, dm));
   PetscCall(ExportFieldOrderedJacobian(snes, dm));
   PetscCall(VecNorm(u, NORM_2, &norm));
@@ -3913,6 +5057,9 @@ static PetscErrorCode LoggedIJacobian(DM dm, PetscReal time, Vec locX, Vec locX_
   AppCtx        *user = (AppCtx *)ctx;
   MPI_Comm       comm;
   PetscLogDouble t0, t1;
+  PetscLogDouble stageStart = 0.0;
+  BenchIJacobianTrace trace;
+  PetscInt       rcGraphCallback = 0;
   char           msg[128];
 
   PetscFunctionBegin;
@@ -3922,6 +5069,13 @@ static PetscErrorCode LoggedIJacobian(DM dm, PetscReal time, Vec locX, Vec locX_
   PetscCall(TimingNote(comm, user, 6, "IJacobian begin"));
   PetscCallMPI(MPI_Barrier(comm));
   PetscCall(PetscTime(&t0));
+  if (user->wkRcPreallocateGraph) rcGraphCallback = ++user->wkRcGraphCalls;
+  if (user->benchIJacobianStages && user->benchIJacobianStageCount < user->benchIJacobianStageCalls) {
+    trace.active = PETSC_TRUE;
+    trace.callback = ++user->benchIJacobianStageCount;
+    PetscCall(PetscPrintf(comm, "BENCH ijac_callback diagnostic=1 callback=%" PetscInt_FMT " event=begin callback_limit=%" PetscInt_FMT " scope=new_cohort_with_observer_overhead\n", trace.callback, user->benchIJacobianStageCalls));
+    PetscCall(BenchIJacobianStageBegin(trace, comm, "wk_update", "none", &stageStart));
+  }
   PetscCall(WkUpdateFromLocal(dm, locX, locX_t, user));
   if ((user->centerlinePC || user->wk.stencil) && user->ts) {
     PetscReal dt;
@@ -3930,13 +5084,22 @@ static PetscErrorCode LoggedIJacobian(DM dm, PetscReal time, Vec locX, Vec locX_
     if (user->wk.stencil) WkUpdateTangents(&user->wk, dt, X_tShift);
     PetscCall(CenterlinePCSetTimeStep(user->centerlinePC, dt, user->wk.tangent));
   }
+  if (trace.active) {
+    PetscCall(BenchIJacobianStageEnd(trace, comm, "wk_update", "none", stageStart));
+    PetscCall(BenchIJacobianStageBegin(trace, comm, "fem", "Jac_JacP", &stageStart));
+  }
   PetscCall(DMPlexTSComputeIJacobianFEM(dm, time, locX, locX_t, X_tShift, Jac, JacP, ctx));
+  if (trace.active) {
+    PetscCall(BenchIJacobianStageEnd(trace, comm, "fem", "Jac_JacP", stageStart));
+    PetscCall(BenchIJacobianMatrixInfo(trace, JacP, "after_fem", "JacP"));
+    if (Jac != JacP) PetscCall(BenchIJacobianMatrixInfo(trace, Jac, "after_fem", "Jac"));
+  }
   if (user->wk.stencil) {
-    PetscCall(WkAddOutletJacobian(&user->wk, JacP));
+    PetscCall(WkAddOutletJacobian(&user->wk, JacP, trace, "JacP", user->wkRcPreallocateGraph, rcGraphCallback, user));
     if (Jac != JacP) {
       PetscBool assembled;
       PetscCall(MatHasOperation(Jac, MATOP_SET_VALUES, &assembled));
-      if (assembled) PetscCall(WkAddOutletJacobian(&user->wk, Jac));
+      if (assembled) PetscCall(WkAddOutletJacobian(&user->wk, Jac, trace, "Jac", user->wkRcPreallocateGraph, rcGraphCallback, user));
     }
   }
   if (user->checkJacobianDirection) {
@@ -3947,6 +5110,11 @@ static PetscErrorCode LoggedIJacobian(DM dm, PetscReal time, Vec locX, Vec locX_
   PetscCall(PetscTime(&t1));
   PetscCall(PetscSNPrintf(msg, sizeof(msg), "IJacobian %.3fs", (double)(t1 - t0)));
   PetscCall(TimingNote(comm, user, 6, msg));
+  if (trace.active) {
+    PetscCall(PetscPrintf(comm, "BENCH ijac_callback diagnostic=1 callback=%" PetscInt_FMT " event=end callback_limit=%" PetscInt_FMT "\n", trace.callback, user->benchIJacobianStageCalls));
+    if (trace.callback == user->benchIJacobianStageCalls) PetscCall(PetscPrintf(comm, "BENCH ijac_coverage diagnostic=1 traced_callbacks=%" PetscInt_FMT " event=limit_reached subsequent_callbacks=original_numeric_path_without_stage_observer\n", trace.callback));
+    PetscCall(PetscViewerFlush(PETSC_VIEWER_STDOUT_(comm)));
+  }
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -3970,6 +5138,244 @@ static PetscErrorCode SNESMonitorTimed(SNES snes, PetscInt it, PetscReal fnorm, 
   PetscFunctionBegin;
   PetscCall(PetscSNPrintf(msg, sizeof(msg), "SNES it=%3" PetscInt_FMT " fnorm=%g", it, (double)fnorm));
   PetscCall(TimingNote(PetscObjectComm((PetscObject)snes), user, 6, msg));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+
+/* ---- per-step solution checkpoint ------------------------------------- */
+static PetscErrorCode EnsureLayoutFingerprint(AppCtx *user, Vec u)
+{
+  PetscInt           nlocal = 0, nglobal = 0, np = 1, rank = 0;
+  unsigned long long h;
+
+  PetscFunctionBegin;
+  if (user->benchFineLayout[0]) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCallMPI(MPI_Comm_rank(PETSC_COMM_WORLD, &rank));
+  PetscCall(VecGetLocalSize(u, &nlocal));
+  PetscCall(VecGetSize(u, &nglobal));
+  PetscCallMPI(MPI_Comm_size(PETSC_COMM_WORLD, &np));
+  h = (unsigned long long)np * 1315423911ULL ^ (unsigned long long)nglobal * 2654435761ULL ^ (unsigned long long)rank * 40503ULL ^
+      (unsigned long long)nlocal;
+  h ^= h >> 33;
+  h *= 0xff51afd7ed558ccdULL;
+  h ^= h >> 33;
+  PetscCall(PetscSNPrintf(user->benchFineLayout, sizeof(user->benchFineLayout), "%016llx", h));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+
+/* ---- inlet boundary values sidecar ------------------------------------
+ * The checkpoints store the solution vector only, so the Dirichlet inlet
+ * profile is not recoverable from them.  Write, for every checkpoint, the
+ * values the solver itself inserts at the owned inlet vertices:
+ *   int32 nranks | int32 count[nranks] | nranks * count*4 doubles (pid,vx,vy,vz)
+ * base64-encoded into ckpt_NNNNNN.json as "inlet".  The serial converter
+ * (tools/ckpt2vtkhdf_serial.py) reads it and reproduces the inlet exactly.  */
+static PetscBool             g_inletPtsReady = PETSC_FALSE;
+static std::vector<PetscInt> g_inletPts;
+
+static void Base64Encode(const unsigned char data[], size_t n, std::string *out)
+{
+  static const char tbl[] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  out->clear();
+  out->reserve((n + 2) / 3 * 4);
+  for (size_t i = 0; i < n; i += 3) {
+    unsigned v = (unsigned)data[i] << 16;
+    if (i + 1 < n) v |= (unsigned)data[i + 1] << 8;
+    if (i + 2 < n) v |= (unsigned)data[i + 2];
+    out->push_back(tbl[(v >> 18) & 63]);
+    out->push_back(tbl[(v >> 12) & 63]);
+    out->push_back(i + 1 < n ? tbl[(v >> 6) & 63] : '=');
+    out->push_back(i + 2 < n ? tbl[v & 63] : '=');
+  }
+}
+
+static PetscErrorCode BuildInletSidecar(AppCtx *user, Vec u, PetscReal ptime, std::string *b64)
+{
+  DM                 dm = NULL;
+  Vec                loc = NULL;
+  PetscSection       lsec = NULL;
+  PetscMPIInt        rank, size;
+  PetscInt           vStart, vEnd, fStart, fEnd;
+  DMLabel            label = NULL;
+  const PetscScalar *la = NULL;
+  std::vector<double> send, recv;
+  std::vector<int>    counts, displs;
+
+  PetscFunctionBegin;
+  b64->clear();
+  if (!user->bc) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(VecGetDM(u, &dm));
+  PetscCallMPI(MPI_Comm_rank(PETSC_COMM_WORLD, &rank));
+  PetscCallMPI(MPI_Comm_size(PETSC_COMM_WORLD, &size));
+  PetscCall(DMPlexGetDepthStratum(dm, 0, &vStart, &vEnd));
+  PetscCall(DMPlexGetHeightStratum(dm, 1, &fStart, &fEnd));
+  if (!g_inletPtsReady) {
+    std::vector<char> mark((size_t)(vEnd - vStart), 0);
+    PetscCall(DMGetLabel(dm, "Face Sets", &label));
+    if (label) {
+      for (PetscInt f = fStart; f < fEnd; ++f) {
+        PetscInt  id = -1, *closure = NULL, cs = 0;
+        PetscCall(DMLabelGetValue(label, f, &id));
+        if (BcClassFromId(user->bc, id) != 2) continue;
+        PetscCall(DMPlexGetTransitiveClosure(dm, f, PETSC_TRUE, &cs, &closure));
+        for (PetscInt cl = 0; cl < cs * 2; cl += 2) {
+          const PetscInt p = closure[cl];
+          if (p >= vStart && p < vEnd) mark[(size_t)(p - vStart)] = 1;
+        }
+        PetscCall(DMPlexRestoreTransitiveClosure(dm, f, PETSC_TRUE, &cs, &closure));
+      }
+    }
+    for (PetscInt v = vStart; v < vEnd; ++v)
+      if (mark[(size_t)(v - vStart)]) g_inletPts.push_back(v);
+    g_inletPtsReady = PETSC_TRUE;
+  }
+  PetscCall(DMGetLocalVector(dm, &loc));
+  PetscCall(DMGlobalToLocalBegin(dm, u, INSERT_VALUES, loc));
+  PetscCall(DMGlobalToLocalEnd(dm, u, INSERT_VALUES, loc));
+  PetscCall(DMPlexInsertBoundaryValues(dm, PETSC_TRUE, loc, ptime, NULL, NULL, NULL));
+  PetscCall(DMGetLocalSection(dm, &lsec));
+  PetscCall(VecGetArrayRead(loc, &la));
+  for (size_t k = 0; k < g_inletPts.size(); ++k) {
+    const PetscInt p = g_inletPts[k];
+    PetscInt       off = 0;
+    PetscCall(PetscSectionGetOffset(lsec, p, &off));
+    if (off < 0) continue;
+    send.push_back((double)p);
+    send.push_back((double)PetscRealPart(la[off + 0]));
+    send.push_back((double)PetscRealPart(la[off + 1]));
+    send.push_back((double)PetscRealPart(la[off + 2]));
+  }
+  PetscCall(VecRestoreArrayRead(loc, &la));
+  PetscCall(DMRestoreLocalVector(dm, &loc));
+  {
+    const int nsend = (int)send.size();
+    counts.assign((size_t)size, 0);
+    displs.assign((size_t)size, 0);
+    PetscCallMPI(MPI_Gather(&nsend, 1, MPI_INT, counts.data(), 1, MPI_INT, 0, PETSC_COMM_WORLD));
+    int total = 0;
+    for (int r = 0; r < (int)size; ++r) { displs[(size_t)r] = total; total += counts[(size_t)r]; }
+    if (!rank) recv.resize((size_t)total);
+    PetscCallMPI(MPI_Gatherv(send.data(), nsend, MPI_DOUBLE, recv.data(), counts.data(), displs.data(), MPI_DOUBLE, 0, PETSC_COMM_WORLD));
+    if (!rank && total > 0) {
+      std::vector<unsigned char> blob;
+      const int32_t nr = (int32_t)size;
+      blob.insert(blob.end(), (const unsigned char *)&nr, (const unsigned char *)&nr + sizeof(nr));
+      for (int r = 0; r < (int)size; ++r) {
+        const int32_t c = (int32_t)(counts[(size_t)r] / 4);
+        blob.insert(blob.end(), (const unsigned char *)&c, (const unsigned char *)&c + sizeof(c));
+      }
+      const unsigned char *raw = (const unsigned char *)recv.data();
+      blob.insert(blob.end(), raw, raw + (size_t)total * sizeof(double));
+      Base64Encode(blob.data(), blob.size(), b64);
+    }
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WriteSolutionCheckpoint(AppCtx *user, Vec u, PetscInt step, PetscReal ptime)
+{
+  char        path[PETSC_MAX_PATH_LEN], tmp[PETSC_MAX_PATH_LEN], meta[PETSC_MAX_PATH_LEN];
+  PetscViewer viewer;
+  PetscMPIInt rank;
+
+  PetscFunctionBegin;
+  if (!user->checkpointDir[0]) PetscFunctionReturn(PETSC_SUCCESS);
+  if (user->checkpointEvery > 1 && (step % user->checkpointEvery) != 0) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCallMPI(MPI_Comm_rank(PETSC_COMM_WORLD, &rank));
+  PetscCall(EnsureLayoutFingerprint(user, u));
+  PetscCall(PetscSNPrintf(tmp, sizeof(tmp), "%s/ckpt_%06" PetscInt_FMT ".bin.tmp", user->checkpointDir, step));
+  PetscCall(PetscSNPrintf(path, sizeof(path), "%s/ckpt_%06" PetscInt_FMT ".bin", user->checkpointDir, step));
+  PetscCall(PetscViewerBinaryOpen(PETSC_COMM_WORLD, tmp, FILE_MODE_WRITE, &viewer));
+  PetscCall(VecView(u, viewer));
+  PetscCall(PetscViewerDestroy(&viewer));
+  PetscCallMPI(MPI_Barrier(PETSC_COMM_WORLD));
+  {
+    std::string inletB64;
+    FILE       *fmeta2 = NULL;
+    PetscCall(BuildInletSidecar(user, u, ptime, &inletB64));
+    if (rank == 0) {
+      PetscCall(PetscSNPrintf(meta, sizeof(meta), "%s/ckpt_%06" PetscInt_FMT ".json", user->checkpointDir, step));
+      fmeta2 = std::fopen(meta, "w");
+      if (fmeta2) {
+        std::fprintf(fmeta2, "{\"step\": %" PetscInt_FMT ", \"time\": %.17g, \"fine_layout\": \"%s\", \"inlet\": \"%s\"}\n", step, (double)ptime,
+                     user->benchFineLayout, inletB64.c_str());
+        std::fclose(fmeta2);
+      }
+    }
+  }
+  if (rank == 0) {
+    char  tmpInfo[PETSC_MAX_PATH_LEN], pathInfo[PETSC_MAX_PATH_LEN];
+    FILE *fmeta;
+    PetscCall(PetscSNPrintf(tmpInfo, sizeof(tmpInfo), "%s.info", tmp));
+    PetscCall(PetscSNPrintf(pathInfo, sizeof(pathInfo), "%s.info", path));
+    (void)std::rename(tmpInfo, pathInfo);
+    if (std::rename(tmp, path) != 0) SETERRQ(PETSC_COMM_SELF, PETSC_ERR_FILE_WRITE, "Cannot publish checkpoint");
+    if (WkEnabled(user) && user->wk.allocated) {
+      char  wpath[PETSC_MAX_PATH_LEN];
+      FILE *fwk;
+      PetscCall(PetscSNPrintf(wpath, sizeof(wpath), "%s/ckpt_%06" PetscInt_FMT ".wk", user->checkpointDir, step));
+      fwk = std::fopen(wpath, "w");
+      if (fwk) {
+        for (PetscInt kk = 0; kk < user->wk.n; ++kk) std::fprintf(fwk, "%" PetscInt_FMT " %.17g %.17g\n", kk + 1, (double)user->wk.Pd_commit[kk], (double)user->wk.Pd_commit_prev[kk]);
+        std::fclose(fwk);
+      }
+    }
+    if (user->checkpointKeep > 0 && step > user->checkpointKeep) {
+      char stale[PETSC_MAX_PATH_LEN], staleJson[PETSC_MAX_PATH_LEN], staleInfo[PETSC_MAX_PATH_LEN];
+      PetscCall(PetscSNPrintf(stale, sizeof(stale), "%s/ckpt_%06" PetscInt_FMT ".bin", user->checkpointDir, step - user->checkpointKeep));
+      PetscCall(PetscSNPrintf(staleJson, sizeof(staleJson), "%s/ckpt_%06" PetscInt_FMT ".json", user->checkpointDir, step - user->checkpointKeep));
+      PetscCall(PetscSNPrintf(staleInfo, sizeof(staleInfo), "%s.info", stale));
+      (void)std::remove(stale);
+      (void)std::remove(staleJson);
+      (void)std::remove(staleInfo);
+    }
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* ---- cookie-triggered VTU dump (checked once per accepted TS step) ----- */
+static PetscErrorCode WatchCookieDump(AppCtx *user, Vec u, PetscInt step, PetscReal ptime)
+{
+  char        done[PETSC_MAX_PATH_LEN], out[PETSC_MAX_PATH_LEN];
+  PetscMPIInt rank;
+  PetscInt    flag = 0;
+
+  PetscFunctionBegin;
+  if (!user->watchFile[0]) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCallMPI(MPI_Comm_rank(PETSC_COMM_WORLD, &rank));
+  if (rank == 0 && access(user->watchFile, F_OK) == 0) {
+    PetscCall(PetscSNPrintf(done, sizeof(done), "%s.done.%06" PetscInt_FMT, user->watchFile, step));
+    if (std::rename(user->watchFile, done) == 0) flag = 1;
+  }
+  PetscCallMPI(MPI_Bcast(&flag, 1, MPIU_INT, 0, PETSC_COMM_WORLD));
+  if (flag) {
+    const char *dir = user->watchVtkDir[0] ? user->watchVtkDir : user->vtkMonitorDir;
+    PetscCheck(dir[0], PETSC_COMM_WORLD, PETSC_ERR_USER, "-watch_file requires -watch_vtk_dir");
+    PetscCall(VtkMonitorEnsureDir(dir));
+    PetscCall(PetscSNPrintf(out, sizeof(out), "%s/watch_%04" PetscInt_FMT ".vtu", dir, step));
+    PetscCall(VtkViewSolution(u, out, step, ptime));
+    PetscCall(PetscPrintf(PETSC_COMM_WORLD, "WATCH dump step=%" PetscInt_FMT " t=%g -> %s\n", step, (double)ptime, out));
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode CheckpointPostStep(TS ts)
+{
+  AppCtx *user = g_app;
+  Vec     u;
+  PetscInt step;
+  PetscReal ptime;
+
+  PetscFunctionBegin;
+  if (!user) PetscFunctionReturn(PETSC_SUCCESS);
+  if (WkEnabled(user)) PetscCall(WkPostStep(ts));
+  if (!user->checkpointDir[0] && !user->watchFile[0]) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(TSGetSolution(ts, &u));
+  PetscCall(TSGetStepNumber(ts, &step));
+  PetscCall(TSGetTime(ts, &ptime));
+  PetscCall(WriteSolutionCheckpoint(user, u, step, ptime));
+  PetscCall(WatchCookieDump(user, u, step, ptime));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -4067,7 +5473,8 @@ static PetscErrorCode BenchLinearEnd(KSP ksp, Vec b, Vec x, void *ctx)
   if (!user->benchKspCount && reason != KSP_DIVERGED_PC_FAILED) {
     PC pc;
     PetscCall(KSPGetPC(ksp, &pc));
-    PetscCall(BenchmarkReportASM(pc));
+    if (user->benchCyclePC) PetscCall(BenchmarkCycleReportASM(user->benchCyclePC));
+    else PetscCall(BenchmarkReportASM(pc));
   }
   PetscCall(PetscPrintf(PetscObjectComm((PetscObject)ksp),
       "BENCH linear composition=%s solve=%" PetscInt_FMT " iterations=%" PetscInt_FMT " reason=%s rhs_norm=%.17g estimated_residual=%.17g true_residual=%.17g true_relative=%.17g target=%.17g passed=%d wall_s=%.9f\n",
@@ -4085,10 +5492,12 @@ static PetscErrorCode BenchFrozenSystem(TS ts, KSP ksp, DM dm, Vec initial, Pets
   PetscRandom random;
   PetscReal bnorm, imageNorm;
   PetscLogDouble start, ready, end;
+  char exportPrefix[PETSC_MAX_PATH_LEN] = "";
   const PetscReal time = 0.5 * dt, shift = 2.0 / dt;
   MPI_Comm comm = PetscObjectComm((PetscObject)ts);
 
   PetscFunctionBegin;
+  PetscCall(PetscOptionsGetString(NULL, NULL, "-bench_frozen_export_prefix", exportPrefix, sizeof(exportPrefix), NULL));
   PetscCall(TSSetSolution(ts, initial));
   PetscCall(TSSetUp(ts));
   PetscCall(VecDuplicate(initial, &udot));
@@ -4103,6 +5512,7 @@ static PetscErrorCode BenchFrozenSystem(TS ts, KSP ksp, DM dm, Vec initial, Pets
   PetscCall(TSComputeIFunction(ts, time, initial, udot, rhs, PETSC_FALSE));
   PetscCall(VecScale(rhs, -1.0));
   PetscCall(TSComputeIJacobian(ts, time, initial, udot, shift, J, J, PETSC_FALSE));
+  if (user->ddconfPressureNullspaceCheck) PetscCall(DdconfPressureNullspaceReport(dm,J));
   PetscCall(PetscTime(&ready));
   PetscCall(PetscRandomCreate(comm, &random));
   PetscCall(VecSetRandom(probe, random));
@@ -4132,10 +5542,24 @@ static PetscErrorCode BenchFrozenSystem(TS ts, KSP ksp, DM dm, Vec initial, Pets
     }
     const char *composition = BenchActiveComposition(user);
     PetscCall(PetscPrintf(comm, "BENCH solve_start composition=%s\n", composition));
+    if (user->benchCyclePC) PetscCall(BenchmarkCycleBegin(user->benchCyclePC));
     PetscCall(PetscTime(&start));
     PetscCall(KSPSolve(ksp, solveRhs, step));
     PetscCall(PetscTime(&end));
     PetscCall(PetscPrintf(comm, "BENCH frozen composition=%s wall_s=%.9f\n", composition, (double)(end - start)));
+    if (user->benchCyclePC) PetscCall(BenchmarkCycleReport(user->benchCyclePC,user->benchKspCount));
+  }
+  if (exportPrefix[0]) {
+    PetscViewer viewer;
+    char path[PETSC_MAX_PATH_LEN];
+    PetscCall(PetscSNPrintf(path, sizeof(path), "%s-jacobian.bin", exportPrefix));
+    PetscCall(PetscViewerBinaryOpen(comm, path, FILE_MODE_WRITE, &viewer));
+    PetscCall(MatView(J, viewer));
+    PetscCall(PetscViewerDestroy(&viewer));
+    PetscCall(PetscSNPrintf(path, sizeof(path), "%s-rhs", exportPrefix));
+    PetscCall(DdconfTransferExportDofs(dm, rhs, path));
+    PetscCall(PetscSNPrintf(path, sizeof(path), "%s-solution", exportPrefix));
+    PetscCall(DdconfTransferExportDofs(dm, step, path));
   }
   if (compare) PetscCall(VecDestroy(&solveRhs));
   PetscCall(MatDestroy(&J));
@@ -4147,7 +5571,7 @@ static PetscErrorCode BenchFrozenSystem(TS ts, KSP ksp, DM dm, Vec initial, Pets
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
-static PetscErrorCode BenchMeasureCoarse(KSP ksp, Mat J, Vec rhs, Vec solution, PetscInt step, AppCtx *user, CenterlineErrorGeometry *geometry)
+static PetscErrorCode BenchMeasureCoarse(DM dm, KSP ksp, Mat J, Vec rhs, Vec solution, PetscInt step, AppCtx *user, CenterlineErrorGeometry *geometry)
 {
   Vec reference, ras, residual, correction;
   PetscViewer viewer;
@@ -4199,6 +5623,10 @@ static PetscErrorCode BenchMeasureCoarse(KSP ksp, Mat J, Vec rhs, Vec solution, 
   PetscCall(VecWAXPY(solution, -1.0, ras, reference));
   PetscCall(CenterlineErrorMeasure(geometry, solution, before));
   PetscCall(CenterlinePCApplyCoarse(user->centerlinePC, residual, correction));
+  if (user->benchCorrectionDir[0]) {
+    PetscCall(PetscSNPrintf(path, sizeof(path), "%s/step_%" PetscInt_FMT, user->benchCorrectionDir, step));
+    PetscCall(DdconfTransferExportDofs(dm, correction, path));
+  }
   PetscCall(VecAXPY(solution, -1.0, correction));
   PetscCall(CenterlineErrorMeasure(geometry, solution, after));
   PetscCall(MatMult(J, correction, solution));
@@ -4252,7 +5680,7 @@ static PetscErrorCode BenchReplaySystems(KSP ksp, DM dm, Vec solution, AppCtx *u
     PetscCall(VecZeroEntries(solution));
     PetscCall(PetscPrintf(PETSC_COMM_WORLD, "BENCH snapshot_read step=%" PetscInt_FMT " t=%.17g shift=%.17g\n", step, (double)metadata[1], (double)metadata[2]));
     PetscCall(PetscTime(&start));
-    if (geometry) PetscCall(BenchMeasureCoarse(ksp, J, rhs, solution, step, user, geometry));
+    if (geometry) PetscCall(BenchMeasureCoarse(dm, ksp, J, rhs, solution, step, user, geometry));
     else PetscCall(KSPSolve(ksp, rhs, solution));
     PetscCall(PetscTime(&end));
     PetscCall(PetscPrintf(PETSC_COMM_WORLD, "BENCH snapshot_solve step=%" PetscInt_FMT " wall_s=%.9f\n", step, (double)(end - start)));
@@ -4278,6 +5706,19 @@ static PetscErrorCode SolveNS(DM dm, AppCtx *user)
   PetscCall(DMPlexCreateClosureIndex(dm, NULL));
   PetscCall(DMCreateGlobalVector(dm, &u));
   PetscCall(VecSet(u, 0.0));
+  if (user->dumpLayoutDir[0]) {
+    PetscCall(DumpMeshLayout(dm, u, user->dumpLayoutDir));
+    if (user->dumpRefVtu[0] && user->dumpRefCkpt[0]) {
+      PetscViewer refview;
+      PetscCall(PetscViewerBinaryOpen(PETSC_COMM_WORLD, user->dumpRefCkpt, FILE_MODE_READ, &refview));
+      PetscCall(VecLoad(u, refview));
+      PetscCall(PetscViewerDestroy(&refview));
+      PetscCall(VtkViewSolution(u, user->dumpRefVtu, 1, 0.0));
+      PetscCall(PetscPrintf(PETSC_COMM_WORLD, "LAYOUT reference VTU written to %s\n", user->dumpRefVtu));
+    }
+    PetscFunctionReturn(PETSC_SUCCESS);
+  }
+
   PetscCall(TSSetDM(ts, dm));
   PetscCall(DMTSSetBoundaryLocal(dm, DMPlexTSComputeBoundary, user));
   PetscCall(DMTSSetIFunctionLocal(dm, LoggedIFunction, user));
@@ -4311,7 +5752,8 @@ static PetscErrorCode SolveNS(DM dm, AppCtx *user)
     user->tLast  = now;
     PetscCall(TSGetSNES(ts, &snes));
     PetscCall(SNESGetKSP(snes, &ksp));
-    if (user->centerlinePC) {
+    if (user->benchCycle>=0) PetscCall(BenchmarkCycleAttach(ksp,user->centerlinePC,user->benchCycle,&user->benchCyclePC));
+    else if (user->centerlinePC) {
       PetscCall(CenterlinePCSetMultiplicative(user->centerlinePC, user->benchMultiplicative));
       PetscCall(CenterlinePCAttachKSP(user->centerlinePC, ksp));
     }
@@ -4325,6 +5767,7 @@ static PetscErrorCode SolveNS(DM dm, AppCtx *user)
       else PetscCall(BenchFrozenSystem(ts, ksp, dm, u, dt, user));
       PetscCall(VecDestroy(&u));
       PetscCall(TSDestroy(&ts));
+      user->benchCyclePC=NULL;
       PetscFunctionReturn(PETSC_SUCCESS);
     }
     PetscCall(TSMonitorSet(ts, TSMonitorTimed, user, NULL));
@@ -4347,7 +5790,75 @@ static PetscErrorCode SolveNS(DM dm, AppCtx *user)
     if (vtkctx.snesInterval > 0) PetscCall(SNESMonitorSet(snes, SNESMonitorWriteVTK, &vtkctx, NULL));
     PetscCall(PetscPrintf(PetscObjectComm((PetscObject)ts), "VTU monitor: dir %s prefix \"%s\" (ts_XXXX.vtu + snes_XXXX_final.vtu), ts_interval %" PetscInt_FMT " snes_interval %" PetscInt_FMT "\n", vtkctx.outdir, vtkctx.prefix, vtkctx.tsInterval, vtkctx.snesInterval));
   }
-  if (WkEnabled(user)) PetscCall(TSSetPostStep(ts, WkPostStep));
+  if (user->restartFrom[0]) {
+    PetscViewer rv;
+    PetscInt    rstep = 0, maxSteps = 0;
+    PetscReal   rtime = 0.0;
+    char        meta[PETSC_MAX_PATH_LEN];
+    FILE       *fmeta;
+    PetscBool   setMax = PETSC_FALSE;
+
+    PetscCall(PetscViewerBinaryOpen(PETSC_COMM_WORLD, user->restartFrom, FILE_MODE_READ, &rv));
+    PetscCall(VecLoad(u, rv));
+    PetscCall(PetscViewerDestroy(&rv));
+    PetscCall(EnsureLayoutFingerprint(user, u));
+    PetscCall(PetscStrncpy(meta, user->restartFrom, sizeof(meta)));
+    {
+      char *p = std::strstr(meta, ".bin");
+      if (p) PetscCall(PetscStrncpy(p, ".json", sizeof(meta) - (size_t)(p - meta)));
+    }
+    fmeta = std::fopen(meta, "r");
+    if (fmeta) {
+      char line[256] = "";
+      if (std::fgets(line, sizeof(line), fmeta)) {
+        int    js = 0;
+        double jt = 0.0;
+        if (std::sscanf(line, "{\"step\": %d, \"time\": %lf}", &js, &jt) == 2) {
+          rstep = (PetscInt)js;
+          rtime = (PetscReal)jt;
+        }
+        {
+          const char *p = std::strstr(line, "\"fine_layout\": \"");
+          if (p) {
+            char   jl[17] = "";
+            size_t n      = 0;
+            p += std::strlen("\"fine_layout\": \"");
+            while (p[n] && p[n] != '\"' && n < 16) n++;
+            if (n == 16) {
+              std::memcpy(jl, p, 16);
+              PetscCheck(!jl[0] || !user->benchFineLayout[0] || !std::strcmp(jl, user->benchFineLayout), PETSC_COMM_WORLD,
+                         PETSC_ERR_ARG_INCOMP,
+                         "Checkpoint fine layout %s differs from this run's %s: restart requires the same rank count and mesh input", jl,
+                         user->benchFineLayout);
+            }
+          }
+        }
+      }
+      std::fclose(fmeta);
+    }
+    if (user->watchVtkDir[0]) {
+      char dump[PETSC_MAX_PATH_LEN];
+      PetscCall(VtkMonitorEnsureDir(user->watchVtkDir));
+      PetscCall(PetscSNPrintf(dump, sizeof(dump), "%s/restart_%04" PetscInt_FMT ".vtu", user->watchVtkDir, rstep));
+      PetscCall(VtkViewSolution(u, dump, rstep, rtime));
+      PetscCall(PetscPrintf(PETSC_COMM_WORLD, "RESTART dump step=%" PetscInt_FMT " t=%g -> %s\n", rstep, (double)rtime, dump));
+    }
+    PetscCall(TSSetTime(ts, rtime));
+    PetscCall(TSSetStepNumber(ts, rstep));
+    PetscCall(PetscOptionsGetInt(NULL, NULL, "-ts_max_steps", &maxSteps, &setMax));
+    if (setMax && maxSteps > rstep) PetscCall(TSSetMaxSteps(ts, maxSteps));
+    PetscCall(PetscPrintf(PETSC_COMM_WORLD,
+                          "RESTART %s step=%" PetscInt_FMT " t=%g (BDF history is not restored: the first step runs at order 1)\n",
+                          user->restartFrom, rstep, (double)rtime));
+  }
+  if (user->vtkhdfFile[0]) {
+    PetscCheck(user->checkpointDir[0], PETSC_COMM_WORLD, PETSC_ERR_USER, "-vtkhdf_file requires -checkpoint_dir");
+    /* DMPlexInsertBoundaryValues inside the exporter needs the boundary-local hook. */
+    PetscCall(DMTSSetBoundaryLocal(dm, DMPlexTSComputeBoundary, user));
+    PetscCall(VtkhdfExportCheckpoints(dm, u, user->checkpointDir, user->vtkhdfFile));
+    PetscFunctionReturn(PETSC_SUCCESS);
+  }
+  if (WkEnabled(user) || user->checkpointDir[0] || user->watchFile[0]) PetscCall(TSSetPostStep(ts, CheckpointPostStep));
   if (user->benchPhase == BENCH_TRANSIENT) {
     TSConvergedReason reason;
     PetscInt steps, rejected, newton, linear;
@@ -4442,8 +5953,9 @@ static PetscErrorCode Run(int *status)
 {
   AppCtx user;
   DM     dm;
-  PetscLogDouble start, ready;
+  PetscLogDouble start, ready, constructionStart = 0.0;
   BcConfig       boundary;
+  const char    *bcSourceMesh;
   PetscBool      audit = PETSC_FALSE;
 
   PetscFunctionBegin;
@@ -4451,14 +5963,22 @@ static PetscErrorCode Run(int *status)
   PetscCall(BcConfigFromOptions(PETSC_COMM_WORLD, PETSC_TRUE, &boundary, &user.boundary, &audit));
   PetscCall(ProcessOptions(&user));
   PetscCall(PetscTime(&start));
-  PetscCheck(user.meshfile[0], PETSC_COMM_WORLD, PETSC_ERR_USER, "Must provide -mesh <file.e>");
+  PetscCheck(user.meshfile[0], PETSC_COMM_WORLD, PETSC_ERR_USER, "Must provide -mesh <mesh file>");
+  bcSourceMesh = user.bcSourceMesh[0] ? user.bcSourceMesh : user.meshfile;
+  if (user.bcSourceMesh[0] || user.benchPhase != BENCH_OFF) PetscCall(PetscPrintf(PETSC_COMM_WORLD, "Mesh inputs: topology=%s bc_source=%s bc_source_default=%d\n", user.meshfile, bcSourceMesh, (int)!user.bcSourceMesh[0]));
 
   PetscCall(BcDataCreate(PETSC_COMM_WORLD, &user.bc));
-  PetscCall(BcDataReadExodus(PETSC_COMM_WORLD, user.meshfile, user.bc, user.boundary));
+  if (user.benchPhase != BENCH_OFF) PetscCall(PetscTime(&constructionStart));
+  PetscCall(BcDataReadExodus(PETSC_COMM_WORLD, bcSourceMesh, user.bc, user.boundary));
+  if (user.benchPhase != BENCH_OFF) {
+    PetscCall(BenchmarkConstructionStage(PETSC_COMM_WORLD, "bc_exodus_read_broadcast_index_combined", "root_read_allocation_broadcast_local_index", constructionStart));
+    PetscCall(PetscTime(&constructionStart));
+  }
   user.bc->inletScale  = user.inletScale;
   PetscCall(BcDataLoadTimeTables(PETSC_COMM_WORLD, user.bc, user.boundary, (PetscBool)(user.physics == PHYS_STEADY_NS)));
+  if (user.benchPhase != BENCH_OFF) PetscCall(BenchmarkConstructionStage(PETSC_COMM_WORLD, "bc_time_tables_combined", "load_broadcast_tables", constructionStart));
   if (audit) {
-    PetscCall(BcDataAudit(PETSC_COMM_WORLD, user.meshfile, user.bc));
+    PetscCall(BcDataAudit(PETSC_COMM_WORLD, bcSourceMesh, user.bc));
     PetscCall(WkAudit(PETSC_COMM_WORLD, &user));
     PetscCall(BcDataDestroy(&user.bc));
     PetscFunctionReturn(PETSC_SUCCESS);
@@ -4473,15 +5993,17 @@ static PetscErrorCode Run(int *status)
     g_app = NULL;
     PetscFunctionReturn(PETSC_SUCCESS);
   }
+  if (user.benchPhase != BENCH_OFF) PetscCall(PetscTime(&constructionStart));
   PetscCall(SetupDiscretization(dm, &user));
+  if (user.benchPhase != BENCH_OFF) PetscCall(BenchmarkConstructionStage(PETSC_COMM_WORLD, "discretization_boundaries_combined", "fe_ds_boundary_setup", constructionStart));
   if (user.meshInterpProbe) {
     DM  coarse = NULL;
     Mat I = NULL;
 
     PetscCall(DMGetCoarseDM(dm, &coarse));
     PetscCheck(coarse, PETSC_COMM_WORLD, PETSC_ERR_ARG_WRONGSTATE, "-mesh_interp_probe needs a coarse DM");
-    PetscCall(PetscPrintf(PETSC_COMM_WORLD, "interp_probe: DMCreateInterpolation ...\n"));
-    PetscCall(DMCreateInterpolation(coarse, dm, &I, NULL));
+    PetscCall(PetscPrintf(PETSC_COMM_WORLD, "interp_probe: MeshCreateInterpolation ...\n"));
+    PetscCall(MeshCreateInterpolation(coarse, dm, &I, NULL));
     {
       PetscInt m, n, M, N;
 
@@ -4490,12 +6012,14 @@ static PetscErrorCode Run(int *status)
       PetscCall(PetscPrintf(PETSC_COMM_WORLD, "interp_probe: interpolation OK  P is fine x coarse = %" PetscInt_FMT " x %" PetscInt_FMT " (global unconstrained dofs; wall/inlet velocity omitted)  local %" PetscInt_FMT " x %" PetscInt_FMT "\n", M, N, m, n));
     }
     PetscCall(InterpProbeTransfer(dm, coarse, I, &user));
+    if (user.ddconfTransferCheck) PetscCall(DdconfTransferCheck(dm, coarse, I, &user));
     PetscCall(PetscViewerFlush(PETSC_VIEWER_STDOUT_WORLD));
     PetscCall(MatDestroy(&I));
     PetscCall(WkDestroy(&user.wk));
     PetscCall(DMDestroy(&dm));
     PetscCall(BcDataDestroy(&user.bc));
     g_app = NULL;
+    *status = user.benchFailed ? 2 : 0;
     PetscFunctionReturn(PETSC_SUCCESS);
   }
 
@@ -4504,6 +6028,7 @@ static PetscErrorCode Run(int *status)
     DM coarse;
     PetscCall(DMGetCoarseDM(dm, &coarse));
     PetscCall(BenchMeshSignature(dm, coarse, &user));
+    PetscCheck(!coarse || user.benchCycle<0 || user.benchCycle>1,PETSC_COMM_WORLD,PETSC_ERR_ARG_INCOMP,"Local-only cycle found an unexpected coarse DM");
     if (coarse && user.benchPhase != BENCH_MESH) PetscCall(CoarseMeshPCCreate(dm, coarse, &user.centerlinePC));
   }
   if (user.centerlineFile[0] && user.benchPhase != BENCH_MESH) {
@@ -4526,12 +6051,14 @@ static PetscErrorCode Run(int *status)
   if (user.benchPhase != BENCH_OFF) {
     PetscCall(PetscTime(&ready));
     PetscCall(PetscPrintf(PETSC_COMM_WORLD, "BENCH ready setup_s=%.9f\n", (double)(ready - start)));
+    PetscCall(BenchmarkMemory(PETSC_COMM_WORLD,"ready"));
   }
   if (user.benchPhase != BENCH_SETUP && user.benchPhase != BENCH_MESH) {
     if (user.physics == PHYS_NS) PetscCall(SolveNS(dm, &user));
     else PetscCall(SolveSteadyFEM(dm, &user, "Steady NS"));
   }
 
+  if (user.benchPhase != BENCH_OFF) PetscCall(BenchmarkMemory(PETSC_COMM_WORLD,"complete"));
   PetscCall(CenterlinePCDestroy(&user.centerlinePC));
   PetscCall(WkDestroy(&user.wk));
   PetscCall(DMDestroy(&dm));

@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_pinned_hdf5_owner_copy_audit",
+  "passed": true,
+  "created_utc": "2026-11-19T19:59:03.868621+00:00",
+  "scope": "Pinned source review plus existing small Y30 P128/P256 rank metadata; no new MPI/scheduler/data-payload read",
+  "checks": {
+    "all384_existing_rank_manifests_hash_verified": true,
+    "all384_owner_copy_bytes_zero": true,
+    "original8MiB_buffers_observed": true,
+    "native_top_cell_balance_observed_on_tiny": true,
+    "pinned_PetscSFSetGraph_sorts_explicit_ilocal": true,
+    "storage3_final_pointSF_calls_SetGraph": true
+  },
+  "observations": [
+    {
+      "ranks": 128,
+      "job_id": "2183444",
+      "stream": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p128-001/reader/stream.json",
+        "bytes": 199415,
+        "sha256": "7f4e6d19ad19e98405cab2edbaa2e1aaec9b38a8449297c5db3b473c093f69f4"
+      },
+      "rank_manifest_count": 128,
+      "all_rank_manifest_fingerprints_verified": true,
+      "owner_copy_bytes_histogram": {
+        "0": 128
+      },
+      "stream_buffer_bytes_per_file_histogram": {
+        "8388608": 128
+      },
+      "owned_tets_histogram": {
+        "67": 29,
+        "66": 99
+      },
+      "owned_tets_sum": 8477,
+      "owned_entities_sum": 41195,
+      "rank_summary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-owner-copy-001/rank-summary-p128.json",
+        "bytes": 56341,
+        "sha256": "a7392dce593c6374bc65b1a5ebbced28d6e5da991685832410eeeb7de11ba9ac"
+      }
+    },
+    {
+      "ranks": 256,
+      "job_id": "2183445",
+      "stream": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p256-001/reader/stream.json",
+        "bytes": 391875,
+        "sha256": "ce6fc89744c28883a8fee34131204285ef3e49c393f5bc9f4c7c307eca90a8f7"
+      },
+      "rank_manifest_count": 256,
+      "all_rank_manifest_fingerprints_verified": true,
+      "owner_copy_bytes_histogram": {
+        "0": 256
+      },
+      "stream_buffer_bytes_per_file_histogram": {
+        "8388608": 256
+      },
+      "owned_tets_histogram": {
+        "34": 29,
+        "33": 227
+      },
+      "owned_tets_sum": 8477,
+      "owned_entities_sum": 41195,
+      "rank_summary": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-owner-copy-001/rank-summary-p256.json",
+        "bytes": 112734,
+        "sha256": "1926c58a32b617cbda148cfe1e5b6801930c66d655a032e58760e82b00072b56"
+      }
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/dm/impls/plex/hdf5/plexhdf5.c",
+      "bytes": 135094,
+      "sha256": "cd7139912c59fbffde9aa59a73391f681ec7403c06ccf01cbf438c3b58adcb59"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/is/sf/interface/sf.c",
+      "bytes": 109042,
+      "sha256": "8957e7b57f5c9c782f7791d4ae8a3814b5b2639079f473d1cbbd9464a5dd94c5"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/is/sf/utils/sfutils.c",
+      "bytes": 44242,
+      "sha256": "f8c680542c4ae6fe39603e24822c6db93316ed1a20e06d3ecf72650a6be79844"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/is/utils/isio.c",
+      "bytes": 4652,
+      "sha256": "92782a6051606f449d1a6034b8792b2c2ad7675c3c643016933f6123279c2135"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/is/utils/hdf5/hdf5io.c",
+      "bytes": 14862,
+      "sha256": "03bd48b2e25e9ffcea02c9d61d8de6d5949cb28a3218a5ba4698af14d2d9a0ff"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/vec/is/utils/pmap.c",
+      "bytes": 22486,
+      "sha256": "c704ad46aba413112721eabe77c7edf4283f5f477c42fb9f0b103aa43d915676"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/experiments/ddconf/mesh_cache.cxx",
+      "bytes": 41063,
+      "sha256": "e138f462be0de107bf7bf973183fbe195db5fdab366dae9d06cb74ccf80fd9a7"
+    }
+  ],
+  "source_paths": [
+    {
+      "file": "src/dm/impls/plex/hdf5/plexhdf5.c",
+      "lines": "2651-2667",
+      "finding": "Top layer uses default ISLoad layout; each lower layer is replaced by distribution onto unique cone references from upper layer."
+    },
+    {
+      "file": "src/dm/impls/plex/hdf5/plexhdf5.c",
+      "lines": "2425-2441",
+      "finding": "Each needed lower-point index is deduplicated via HSetI then sorted before SF construction."
+    },
+    {
+      "file": "src/dm/impls/plex/hdf5/plexhdf5.c",
+      "lines": "2465-2475;2590-2609",
+      "finding": "Top-cell overlap SF has no leaves; concatenated overall PointSF uses disjoint stratum offsets and LOCAL root-mode."
+    },
+    {
+      "file": "src/vec/is/sf/interface/sf.c",
+      "lines": "497-520;2610-2618",
+      "finding": "Concatenate invokes SetGraph, which sorts explicit ilocal, rejects duplicate leaves unless explicitly allowed, and uses NULL for contiguous 0..nleaves-1."
+    },
+    {
+      "file": "B61 mesh_cache.cxx",
+      "lines": "205-224",
+      "finding": "Owners borrows sorted/NULL ilocal; only unsorted explicit ilocal enters bounded vector copy/sort branch."
+    }
+  ],
+  "conditional_large_bounds": [
+    {
+      "ranks": 128,
+      "global_tets": 37563960,
+      "conditional_max_local_tets": 293469,
+      "conditional_max_final_chart_points_15C": 4402035,
+      "conditional_max_pointSF_leaves_14C": 4108566,
+      "conditional_unsorted_copy_bytes_14C_int32": 16434264,
+      "scope": "Analytic worst case for direct storage3 TET4 closure load, balanced top cells, no named distribution/repartition/added overlap; not measured large-reader chart or a necessary copy"
+    },
+    {
+      "ranks": 256,
+      "global_tets": 37563960,
+      "conditional_max_local_tets": 146735,
+      "conditional_max_final_chart_points_15C": 2201025,
+      "conditional_max_pointSF_leaves_14C": 2054290,
+      "conditional_unsorted_copy_bytes_14C_int32": 8217160,
+      "scope": "Analytic worst case for direct storage3 TET4 closure load, balanced top cells, no named distribution/repartition/added overlap; not measured large-reader chart or a necessary copy"
+    }
+  ],
+  "branch_logic": {
+    "no_leaves": "copy0, all chart points owned",
+    "ilocal_NULL": "implicit ghost leaf range [0,nleaves), copy0",
+    "explicit_sorted": "borrow PETSc pointer and binary_search, copy0",
+    "explicit_unsorted": "requires4*nleaves<=bufferBytes then copies/sorts; pinned native load SetGraph path already sorts"
+  },
+  "decision": "Keep original8MiB buffers; no64MiB change and no new preflight job for an unobserved branch risk. Actual large-reader evidence remains required.",
+  "limitations": [
+    "owner_copy_bytes0 alone cannot distinguish ilocal=NULL from sorted explicit ilocal; the existing manifests do not expose raw ilocal/nleaves/local chart.",
+    "The15C chart and14C leaf bounds are conditional upper bounds, not actual large-reader measurements or required copy sizes.",
+    "Native storage3 recursively keeps top-cell closures, not unrelated raw IO-stratum shards. Any globally unreferenced original entity loss would still have to fail exhaustive reader equivalence; this audit does not waive that gate.",
+    "No library, SDK, active campaign, old result, allocation or transport setting was changed."
+  ]
+}

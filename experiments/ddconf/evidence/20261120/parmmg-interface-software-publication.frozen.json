@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_parmmg_interface_probe_software_publication",
+  "passed": true,
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/source-index.json",
+    "bytes": 3945,
+    "sha256": "4af41ed24b899fc7bc9f6912d923aadface7e25fb9a3b85ddd0f45e031deac0c"
+  },
+  "build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/build.json",
+    "bytes": 87302,
+    "sha256": "95c9a7e87041ca8b6205b76d153603e6629f998ae0ae411ec2a4fe35eb63a19b"
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+    "bytes": 78616,
+    "sha256": "48e0c93d3d54df4a385b841476d671e49666041c3dbae75d9ba1e832ff857861"
+  },
+  "compiler_dependency_count": 314,
+  "actual_libraries": [
+    {
+      "soname": "libpetsc.so.3.025",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "soname": "libmpi.so.40",
+      "path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40.30.6",
+      "bytes": 1182008,
+      "sha256": "513fff0e27ff48a4d68dcfc8390333dc9a4ba3a81869a2ee658b8d3bccd31184"
+    },
+    {
+      "soname": "libstdc++.so.6",
+      "path": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6.0.30",
+      "bytes": 2239528,
+      "sha256": "dee572b4b9b108960270f1769aa739c7c6d040fe1037772b90626b29623cf5bd"
+    },
+    {
+      "soname": "libm.so.6",
+      "path": "/usr/lib64/libm.so.6",
+      "bytes": 591984,
+      "sha256": "a07c01ae23267a0951e7af5291553f3422a196072bd9a686eabfe04cfef0db60"
+    },
+    {
+      "soname": "libgomp.so.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgomp.so.1.0.0",
+      "bytes": 330360,
+      "sha256": "642029e630ff46a26f12343760e75c745354ada14ad7eab980e85e35eaa149a1"
+    },
+    {
+      "soname": "libgcc_s.so.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1",
+      "bytes": 132960,
+      "sha256": "8deda699d7e7b293072b0308aef99a4dd7e78068f23aa23d140b776db168b37f"
+    },
+    {
+      "soname": "libc.so.6",
+      "path": "/usr/lib64/libc.so.6",
+      "bytes": 1661256,
+      "sha256": "b1a2d5afee9ededcce206673aea3a5b4fbe6c790e10f956b6f934d51e0dca4fa"
+    },
+    {
+      "soname": "libHYPRE-3.1.0.so",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libHYPRE-3.1.0.so",
+      "bytes": 7500120,
+      "sha256": "59dc0b3d6f3c691063fffaafce76a9db2e7b22faf92b172a39e32a203c5c3d29"
+    },
+    {
+      "soname": "libkscalapack.so.25.2.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+      "bytes": 26677224,
+      "sha256": "869e6880c89965cb0b9e81a80545464572bb2f8410cdda642422519c16631b07"
+    },
+    {
+      "soname": "libkscalapack_full.so",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+      "bytes": 33371080,
+      "sha256": "a52612dd8a3eb16aee9fdadec5e2e32f7a04c23ac973a0f380ab5587841af12d"
+    },
+    {
+      "soname": "libp4est.so.4",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libp4est.so.4.0.0",
+      "bytes": 995784,
+      "sha256": "e580f4cc76866e9fdd98d64f745d6bcb698682938ebfc2f5efaaf5061cbdcf23"
+    },
+    {
+      "soname": "libsc.so.4",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libsc.so.4.0.0",
+      "bytes": 305424,
+      "sha256": "66e1b50fac670a9a8691acf78a4c25b8310d9f838cad1fccb5d9cad30cf380fb"
+    },
+    {
+      "soname": "libkblas.so.25.2.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+      "bytes": 11715768,
+      "sha256": "f030e103e89e0e28d4bd7a7b75a7bfeb77b34ce1bbddb7d7aaa3eee10a08cb4d"
+    },
+    {
+      "soname": "libklapack.so.25.2.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+      "bytes": 27530616,
+      "sha256": "c49f22b23986c296378b43d5229637a2cdc93c2f1096d78f55ef20b8c55f56c1"
+    },
+    {
+      "soname": "libklapack_full.so",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+      "bytes": 38229960,
+      "sha256": "b251663cbe1017e3ac4378cbbc769ef70b8c7410d75b92c0d25800cd9c6da467"
+    },
+    {
+      "soname": "libkservice.so.25.2.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+      "bytes": 67680,
+      "sha256": "382069d86d01953925b9b3f13585e160d63287b3a14ada2ecb368e7f05516173"
+    },
+    {
+      "soname": "libkm.so.25.2.1",
+      "path": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+      "bytes": 791064,
+      "sha256": "5c4adfc27c9c0e7f5ffbed619d02e221dddb28431c26ca035419a08d86dd4bde"
+    },
+    {
+      "soname": "libparmmg.so.1",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1.5.0",
+      "bytes": 931352,
+      "sha256": "a6368df99bcd00b838c9c04afeb56f4c92a17ff322c21865c7cd28d027e9953a"
+    },
+    {
+      "soname": "libmmg.so.5",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg.so.5.8.0",
+      "bytes": 1817920,
+      "sha256": "11125969a854573b0dbbc2d3c93a6bb9fc1f93d0929e78a546c895fe6550c985"
+    },
+    {
+      "soname": "libmmg3d.so.5",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5.8.0",
+      "bytes": 1142504,
+      "sha256": "e19998066d94df467a69a2b2141f3a5305c14dfc4c6d463a3fbc2f484e2d805e"
+    },
+    {
+      "soname": "libptesmumps.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptesmumps.so.7.0.12",
+      "bytes": 126976,
+      "sha256": "41b8ec214342b7b963a54a91b98227654c502e7d06bbec40ceab5f266f39b0e0"
+    },
+    {
+      "soname": "libptscotchparmetisv3.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotchparmetisv3.so.7.0.12",
+      "bytes": 74464,
+      "sha256": "079929f616061f8430aee1e46fc453faa0d6f94ff2e2ae20e5f101f01c231765"
+    },
+    {
+      "soname": "libptscotch.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotch.so.7.0.12",
+      "bytes": 411840,
+      "sha256": "f9252e17f4b6627a68f0b7e181ab1ea6a59ecabf27f27c85bea24b2e10c70763"
+    },
+    {
+      "soname": "libptscotcherr.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotcherr.so.7.0.12",
+      "bytes": 70464,
+      "sha256": "624137bac1e4d93c16d6be4d097868368f260cf85153b24d7c6d6420567915ee"
+    },
+    {
+      "soname": "libesmumps.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libesmumps.so.7.0.12",
+      "bytes": 126976,
+      "sha256": "aa81cb467ea99e8e071a900ec2a4e1834d881055393bf3c109c5699594bee604"
+    },
+    {
+      "soname": "libscotch.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotch.so.7.0.12",
+      "bytes": 814896,
+      "sha256": "89f73aea501bb75c26eef7d1a19e176718fea6f25260cbac715143de1be99607"
+    },
+    {
+      "soname": "libscotcherr.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherr.so.7.0.12",
+      "bytes": 70464,
+      "sha256": "01d15f66ba10259e60efa4ce0f4454e7df76ef6a1a45804eea65c7fa2d850275"
+    },
+    {
+      "soname": "libexodus.so.2",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libexodus.so.2.0",
+      "bytes": 533880,
+      "sha256": "40a49e39677d866aa262175b5fd85bb4f71643b0a95905cd6c4f6429cf26e4ee"
+    },
+    {
+      "soname": "libnetcdf.so.19",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+      "bytes": 1564448,
+      "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6"
+    },
+    {
+      "soname": "libhdf5_hl.so.310",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310.0.6",
+      "bytes": 154936,
+      "sha256": "6579458bbdc761d60d0d02b9e48e9d0aca8c0fa118776f5535722371a18a7aa4"
+    },
+    {
+      "soname": "libhdf5.so.310",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310.5.1",
+      "bytes": 6689136,
+      "sha256": "b24ff5328486ba0998bc3c266be2439d150bd51497a224db70560a59996e59ba"
+    },
+    {
+      "soname": "libparmetis.so",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmetis.so",
+      "bytes": 356968,
+      "sha256": "40321591dcfc40aea6784ae1ab2dac0ea667e3f2e52f57fdb10ebc484e3b0494"
+    },
+    {
+      "soname": "libmetis.so",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmetis.so",
+      "bytes": 513032,
+      "sha256": "1881995b3880e3ed9573b54b159eb41d18a4623f3b48c6bff1af8e7a00d19833"
+    },
+    {
+      "soname": "libpnetcdf.so.7",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7.0.0",
+      "bytes": 8328184,
+      "sha256": "de87e5862c57ce6e3fa15b8c2bea5e78f8ad95d0140c926988f8f7f302e8c5ac"
+    },
+    {
+      "soname": "libz.so.1",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1.3.2",
+      "bytes": 144544,
+      "sha256": "7e148cc50fb1c61c684e5407091204870fd6822e66efae478426e470f6c69f18"
+    },
+    {
+      "soname": "libmpi_usempif08.so.40",
+      "path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40.30.0",
+      "bytes": 265664,
+      "sha256": "eaec549cc65f83ef22788c9d801d0d027207dfa6c7305c0a256fa7fe9b4d3841"
+    },
+    {
+      "soname": "libmpi_usempi_ignore_tkr.so.40",
+      "path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40.30.0",
+      "bytes": 67568,
+      "sha256": "0939101d16e83f5bedf7377521b0387f010561ac26d815afce7b652d49d3dd20"
+    },
+    {
+      "soname": "libmpi_mpifh.so.40",
+      "path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40.30.0",
+      "bytes": 460992,
+      "sha256": "f89a38012e1a85ae6746e8094787e2b1719140c81ab390df7804214c7286dfa9"
+    },
+    {
+      "soname": "libgfortran.so.5",
+      "path": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5.0.0",
+      "bytes": 1575704,
+      "sha256": "1e4c69d2555f987c64241a53f8eb4f7ea64c2ff17a102a9a260f1c9a7eb94084"
+    },
+    {
+      "soname": "libopen-rte.so.40",
+      "path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40.30.3",
+      "bytes": 799584,
+      "sha256": "510c5501877b19cd679baeb930563e4f9a4861f21f116cfb9ec5991571de29f3"
+    },
+    {
+      "soname": "libopen-pal.so.40",
+      "path": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40.30.3",
+      "bytes": 1067176,
+      "sha256": "d34b67cafbec74daf662cc2e2578b0a3cf7df55a633e1e0e071f581d09c3bf83"
+    },
+    {
+      "soname": "libdl.so.2",
+      "path": "/usr/lib64/libdl.so.2",
+      "bytes": 67616,
+      "sha256": "76cbc71f1511a3d8264db9a869b294386897000c51a039ccd77b8cd917a61c88"
+    },
+    {
+      "soname": "libpthread.so.0",
+      "path": "/usr/lib64/libpthread.so.0",
+      "bytes": 67624,
+      "sha256": "1bd641be5a351759c6e222dd2835c7f8865a1cfc815bb9bc98034b3bbea75757"
+    },
+    {
+      "soname": "libscotcherrexit.so.7.0",
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherrexit.so.7.0.12",
+      "bytes": 70512,
+      "sha256": "b81fb5d9cac04d7cad628da479596d1c1f3a339db4b256add47ef20252763990"
+    },
+    {
+      "soname": "libbz2.so.1",
+      "path": "/usr/lib64/libbz2.so.1.0.8",
+      "bytes": 70624,
+      "sha256": "6cc53370db2dcca81e1681557e5b31b2c1ae4dc66f70cc9e9142491fe45dc6f4"
+    },
+    {
+      "soname": "liblzma.so.5",
+      "path": "/usr/lib64/liblzma.so.5.2.5",
+      "bytes": 198704,
+      "sha256": "443fd1da55ece7e9b1ebc1ffedde1b2d8787b1fa7cabe68c26deb77c9bd2524d"
+    },
+    {
+      "soname": "libzstd.so.1",
+      "path": "/usr/lib64/libzstd.so.1.5.0",
+      "bytes": 985064,
+      "sha256": "12a6be89887946a9d64e8ff8d9a9bd31642b40502eade88bbf5e6dc1d5b7ad3b"
+    }
+  ],
+  "small_controls": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/controls-arm-001.json",
+      "bytes": 10382,
+      "sha256": "eb3f03b5da05e7fb2d61d62fa51594e824726a4d1d4eb36cc4339a5b4d5353e5"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/source-controls-arm-001.json",
+      "bytes": 882,
+      "sha256": "8ad5960b74919636a9bc8dea1c253d3c50892c783aeaf4dd91e05ae5a22f2224"
+    }
+  ],
+  "original_replay": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/v6-original-replay-arm-001.json",
+    "bytes": 26914,
+    "sha256": "fada9229eab4bc998cbe41df2a78da8e71f1d62d0f3a2335d40b2e08085e9e4b"
+  },
+  "plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/plan.json",
+    "bytes": 14594,
+    "sha256": "de784eb465792da4786c62fa2267a65594cf95bb0b0b11f1ad870624051cf6fa"
+  },
+  "actual_mpi_executed": false,
+  "native_submission_preview": null,
+  "ready_for_native_submission": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "prebuild_failure_preserved": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/prebuild-attempt-001.json",
+    "bytes": 529,
+    "sha256": "a4c3ffe377736fc499cbbf8de90d5aff1b9c7e5762a7ff2b21dea6cb9f643b49"
+  },
+  "scope": "Software compilation/source/counter checks only;all9 adaptation cases remain unexecuted"
+}

@@ -1,0 +1,10 @@
+# Tumor case: steady inlet, 90.3 mL/min through the 0.150425 cm^2 inlet (10 cm/s mean).
+# u_inlet(t) = exo_profile * (-inlet_scale) * scale(t) ; negative = inflow along the stored normal.
+# The inlet area is the geometric area of side set inlet1 (id 64) on tumorFine_cm.e:
+#   A = 0.1504252694 cm^2  (equivalent diameter 0.4376 cm)
+#   Q = A * 10 cm/s = 1.5042527 mL/s = 90.255 mL/min, Re = v D / nu = 146 with -nu 0.03.
+# A steady table keeps the two coarse-space variants comparable; no ramp is applied, so
+# the first BDF2 step already sees the full inflow.
+
+0.0	-10.0
+1.0	-10.0

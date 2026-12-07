@@ -1,0 +1,8 @@
+# Branch case, second inlet amplitude: steady multiplier -20 (mean inlet speed 20 cm/s).
+# u_inlet(t) = exo_profile * inlet_scale * scale(t); negative = inflow along the stored normal.
+# The profile is a unit normal on the inlet, so the multiplier is a speed in cm/s.
+# Inlet area 10.109773 cm^2 -> Q ~ 202 mL/s at 20 cm/s, Re ~ 2400 with -nu 0.03
+# (equivalent inlet diameter 3.59 cm).  Everything else is identical to cases/branch.
+
+0.0	-20.0
+1.0	-20.0

@@ -1,0 +1,2030 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_global_containment_y30_small_closed_validation",
+  "passed": true,
+  "scope": "Closed ARM native indexed and no-bbox records independently checked by local full NumPy pairs and Fraction",
+  "native_source_commit": "2f25af228b826767ff72f2d5606ce8741e98e712",
+  "native_binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/global_containment",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/global_containment",
+    "exists": true,
+    "bytes": 154848,
+    "sha256": "11e2b4e0bde07aa266e6503ad31e9e51c230a682c1561219fa424708d956938a"
+  },
+  "native_build_file_sha256": "a45a6f26de68fd1ad2919dda15952a2e36cdc5ea72d592dbf66f1d651050c734",
+  "numpy": "2.4.4",
+  "netCDF4": "1.7.4",
+  "python_netcdf_library": "4.9.3 of Sep 15 2025 22:57:46 $",
+  "runs": [
+    {
+      "case": "coarse-off",
+      "fine_nodes": 2176,
+      "coarse_cells": 1598,
+      "numpy_full_pairs": 3477248,
+      "exact_sample_node_ids_one_based": [
+        38,
+        39,
+        40,
+        42,
+        41,
+        44,
+        52,
+        54,
+        1,
+        2,
+        3,
+        4
+      ],
+      "float_disagreements_resolved_exactly": [],
+      "records": {
+        "indexed": {
+          "raw_result": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-off-indexed/products/result.json",
+            "bytes": 7842,
+            "sha256": "ddb621ede264f40f273bb46800086223a97377b03dadb22777e5cf48456c3797"
+          },
+          "membership": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-off-indexed/products/membership.bin",
+            "bytes": 2176,
+            "sha256": "73fe19a3ac1c20526c6ce59e494ec7ee1ee2781318d8e3c499adc6d8a12c7334"
+          },
+          "containment": [
+            {
+              "barycentric_tolerance": 1e-10,
+              "inside": 876,
+              "outside": 1300,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 41,
+                  "xyz": [
+                    0.1466095015408631,
+                    0.36410808919727244,
+                    -0.20934493969212797
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 44,
+                  "xyz": [
+                    0.14660950176167825,
+                    0.3641080889278489,
+                    0.20934494001614057
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 52,
+                  "xyz": [
+                    0.18588974523335391,
+                    -0.40619158049230075,
+                    0.10681011325948331
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 54,
+                  "xyz": [
+                    0.1858897450672527,
+                    -0.4061915806342529,
+                    -0.10681011288084075
+                  ],
+                  "membership_mask": 6
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-08,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-06,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            }
+          ],
+          "work": {
+            "nodes_visited": 39279,
+            "leaf_cells_visited": 56194,
+            "bbox_pairs": 7638,
+            "predicate_pairs": 7638,
+            "interval_pairs": 7638,
+            "exact_pairs": 0,
+            "exact_pair_fraction": 0,
+            "exact_coarse_orientations": 0
+          },
+          "timing": {
+            "coarse_read_seconds": 0.003037603,
+            "index_prepare_seconds": 0.004477271,
+            "fine_read_classify_and_write_seconds": 0.006126356,
+            "total_seconds": 0.015025417
+          },
+          "max_rss_bytes": 17842176
+        },
+        "all-pairs": {
+          "raw_result": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-off-all-pairs/products/result.json",
+            "bytes": 7830,
+            "sha256": "be17b7d0481625116d24f90aba07b97974c5c304ca48e5f8efe0100fe6d1c447"
+          },
+          "membership": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-off-all-pairs/products/membership.bin",
+            "bytes": 2176,
+            "sha256": "73fe19a3ac1c20526c6ce59e494ec7ee1ee2781318d8e3c499adc6d8a12c7334"
+          },
+          "containment": [
+            {
+              "barycentric_tolerance": 1e-10,
+              "inside": 876,
+              "outside": 1300,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 41,
+                  "xyz": [
+                    0.1466095015408631,
+                    0.36410808919727244,
+                    -0.20934493969212797
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 44,
+                  "xyz": [
+                    0.14660950176167825,
+                    0.3641080889278489,
+                    0.20934494001614057
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 52,
+                  "xyz": [
+                    0.18588974523335391,
+                    -0.40619158049230075,
+                    0.10681011325948331
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 54,
+                  "xyz": [
+                    0.1858897450672527,
+                    -0.4061915806342529,
+                    -0.10681011288084075
+                  ],
+                  "membership_mask": 6
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-08,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-06,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            }
+          ],
+          "work": {
+            "nodes_visited": 0,
+            "leaf_cells_visited": 2696571,
+            "bbox_pairs": 0,
+            "predicate_pairs": 2696571,
+            "interval_pairs": 2696571,
+            "exact_pairs": 0,
+            "exact_pair_fraction": 0,
+            "exact_coarse_orientations": 0
+          },
+          "timing": {
+            "coarse_read_seconds": 0.003560982,
+            "index_prepare_seconds": 0.00444698,
+            "fine_read_classify_and_write_seconds": 1.418333022,
+            "total_seconds": 1.428023671
+          },
+          "max_rss_bytes": 17776640
+        }
+      }
+    },
+    {
+      "case": "coarse-on",
+      "fine_nodes": 2176,
+      "coarse_cells": 1432,
+      "numpy_full_pairs": 3116032,
+      "exact_sample_node_ids_one_based": [
+        38,
+        39,
+        40,
+        42,
+        41,
+        44,
+        52,
+        54,
+        1,
+        2,
+        3,
+        4
+      ],
+      "float_disagreements_resolved_exactly": [],
+      "records": {
+        "indexed": {
+          "raw_result": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-on-indexed/products/result.json",
+            "bytes": 7831,
+            "sha256": "4fb5782a11088efdce349adec0a97bdcd1be6e9ed578bb60e596ad6250828ea3"
+          },
+          "membership": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-on-indexed/products/membership.bin",
+            "bytes": 2176,
+            "sha256": "73fe19a3ac1c20526c6ce59e494ec7ee1ee2781318d8e3c499adc6d8a12c7334"
+          },
+          "containment": [
+            {
+              "barycentric_tolerance": 1e-10,
+              "inside": 876,
+              "outside": 1300,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 41,
+                  "xyz": [
+                    0.1466095015408631,
+                    0.36410808919727244,
+                    -0.20934493969212797
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 44,
+                  "xyz": [
+                    0.14660950176167825,
+                    0.3641080889278489,
+                    0.20934494001614057
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 52,
+                  "xyz": [
+                    0.18588974523335391,
+                    -0.40619158049230075,
+                    0.10681011325948331
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 54,
+                  "xyz": [
+                    0.1858897450672527,
+                    -0.4061915806342529,
+                    -0.10681011288084075
+                  ],
+                  "membership_mask": 6
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-08,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-06,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            }
+          ],
+          "work": {
+            "nodes_visited": 38156,
+            "leaf_cells_visited": 44228,
+            "bbox_pairs": 7902,
+            "predicate_pairs": 7902,
+            "interval_pairs": 7902,
+            "exact_pairs": 0,
+            "exact_pair_fraction": 0,
+            "exact_coarse_orientations": 0
+          },
+          "timing": {
+            "coarse_read_seconds": 0.003079594,
+            "index_prepare_seconds": 0.003972371,
+            "fine_read_classify_and_write_seconds": 0.006128818,
+            "total_seconds": 0.01457433
+          },
+          "max_rss_bytes": 18644992
+        },
+        "all-pairs": {
+          "raw_result": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-on-all-pairs/products/result.json",
+            "bytes": 7828,
+            "sha256": "6c8792918952c791a2ea6afc7530cc49e3d8efba2c33a3f68c0aa5d9ad873e00"
+          },
+          "membership": {
+            "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/y30-native-001/coarse-on-all-pairs/products/membership.bin",
+            "bytes": 2176,
+            "sha256": "73fe19a3ac1c20526c6ce59e494ec7ee1ee2781318d8e3c499adc6d8a12c7334"
+          },
+          "containment": [
+            {
+              "barycentric_tolerance": 1e-10,
+              "inside": 876,
+              "outside": 1300,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 41,
+                  "xyz": [
+                    0.1466095015408631,
+                    0.36410808919727244,
+                    -0.20934493969212797
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 44,
+                  "xyz": [
+                    0.14660950176167825,
+                    0.3641080889278489,
+                    0.20934494001614057
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 52,
+                  "xyz": [
+                    0.18588974523335391,
+                    -0.40619158049230075,
+                    0.10681011325948331
+                  ],
+                  "membership_mask": 6
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 54,
+                  "xyz": [
+                    0.1858897450672527,
+                    -0.4061915806342529,
+                    -0.10681011288084075
+                  ],
+                  "membership_mask": 6
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-08,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            },
+            {
+              "barycentric_tolerance": 1e-06,
+              "inside": 885,
+              "outside": 1291,
+              "outside_samples": [
+                {
+                  "node_id_one_based": 38,
+                  "xyz": [
+                    0.33,
+                    0.1993413381290451,
+                    -0.36967963280781607
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 39,
+                  "xyz": [
+                    0.33,
+                    0.10279726217345789,
+                    -0.4072256412477502
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 40,
+                  "xyz": [
+                    0.22543042329897955,
+                    0.3161373484644604,
+                    -0.27650890213693985
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 42,
+                  "xyz": [
+                    0.10170963354891153,
+                    0.4046774440173059,
+                    -0.11241072133406337
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 43,
+                  "xyz": [
+                    0.10170963348023039,
+                    0.4046774440320676,
+                    0.11241072109572453
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 45,
+                  "xyz": [
+                    0.2254304223821147,
+                    0.31613734839926594,
+                    0.27650890130379346
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 46,
+                  "xyz": [
+                    0.33,
+                    -0.25626568447751236,
+                    0.3327580186250544
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 47,
+                  "xyz": [
+                    0.33,
+                    -0.15447750772014568,
+                    0.39055947000242147
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 49,
+                  "xyz": [
+                    0.33,
+                    0.07625748887153017,
+                    0.4130191223067141
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 50,
+                  "xyz": [
+                    0.33,
+                    0.18728200615894539,
+                    0.37593277347031173
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 51,
+                  "xyz": [
+                    0.24174945221181557,
+                    -0.37233467446709,
+                    0.19433705339431856
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 53,
+                  "xyz": [
+                    0.16746133917892847,
+                    -0.42,
+                    -1.9421288777928055e-11
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 55,
+                  "xyz": [
+                    0.24174945284118615,
+                    -0.37233467417121713,
+                    -0.1943370536438208
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 56,
+                  "xyz": [
+                    0.33,
+                    -0.09737227126643964,
+                    -0.4085567779249475
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 58,
+                  "xyz": [
+                    0.33,
+                    -0.27118208633616653,
+                    -0.3207183749808606
+                  ],
+                  "membership_mask": 0
+                },
+                {
+                  "node_id_one_based": 59,
+                  "xyz": [
+                    -2.5,
+                    -0.11832767387340071,
+                    -0.40298704891808884
+                  ],
+                  "membership_mask": 0
+                }
+              ]
+            }
+          ],
+          "work": {
+            "nodes_visited": 0,
+            "leaf_cells_visited": 2496639,
+            "bbox_pairs": 0,
+            "predicate_pairs": 2496639,
+            "interval_pairs": 2496639,
+            "exact_pairs": 0,
+            "exact_pair_fraction": 0,
+            "exact_coarse_orientations": 0
+          },
+          "timing": {
+            "coarse_read_seconds": 0.003136304,
+            "index_prepare_seconds": 0.004039331,
+            "fine_read_classify_and_write_seconds": 1.30795865,
+            "total_seconds": 1.316663512
+          },
+          "max_rss_bytes": 18112512
+        }
+      }
+    }
+  ],
+  "archive_files": 355,
+  "archive_bytes": 5218572,
+  "wall_seconds": 2.463133999990532,
+  "actual_large_diagnostic": false,
+  "native_projection_point_identity_compared": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "source_scope": "Actual independent utility2f25af2; geometry input bytes only from original APP4c",
+  "exact_synthetic_ARM_controls": {
+    "checks": 209,
+    "points": 2674,
+    "passed": true,
+    "proof": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/geometry-controls-001.json",
+      "bytes": 199973,
+      "sha256": "86682cbc114cf21a930b813ebd39c22325b594ca937ef9cad74cf652775bf874"
+    }
+  },
+  "large_fine_payload_read": false,
+  "reference_environment_note": "System ARM Python lacked optional netCDF4; startup failure is retained. Native C++ +stdlib wrapper succeeded; independent local existing NumPy/netCDF4 replay installs nothing.",
+  "archive": {
+    "remote_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/small-closed-export-001",
+    "local_root": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-y30-native-001",
+    "files": 355,
+    "file_bytes": 5218572,
+    "index_sha256": "d2830a5a1a7ae143aab8ab01a25819373c56c1a7a9ffc87f9d9f8763c88d5eab",
+    "archive_sha256": "4cd839416a136d182c3921c33db5b26b3498ae9fe8bfc05049bd871fb6275163"
+  }
+}

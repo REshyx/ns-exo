@@ -1,0 +1,125 @@
+{
+  "kind": "ns_exo_patient_coarse_P1_velocity_support",
+  "schema_version": 1,
+  "mesh": {
+    "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+    "bytes": 13960420
+  },
+  "embedding_sha256": "658318f5a383f0792afbbd9b58de9e3dc55be9bd68b0c507c30620ca556829d4",
+  "formal_solver_job": "2187828",
+  "matched_free_dofs": 71611,
+  "pressure_dofs": 59863,
+  "velocity_dofs": 11748,
+  "velocity_nodes": 3916,
+  "velocity_nodes_on_graph": 3773,
+  "velocity_nodes_on_outlet_only": 143,
+  "wall_or_inlet_vertices": 55947,
+  "cells": 156679,
+  "volume_cm3": 9.43667828034925,
+  "surface_volume_crosscheck_cm3": 9.436678280349307,
+  "by_graph_and_free_outlet_vertices": [
+    {
+      "graph_vertices": 0,
+      "unconstrained_outlet_vertices": 0,
+      "cells": 9010,
+      "volume_cm3": 0.10213029317294083
+    },
+    {
+      "graph_vertices": 0,
+      "unconstrained_outlet_vertices": 1,
+      "cells": 799,
+      "volume_cm3": 0.007529129055718013
+    },
+    {
+      "graph_vertices": 0,
+      "unconstrained_outlet_vertices": 2,
+      "cells": 125,
+      "volume_cm3": 0.0013004072921560567
+    },
+    {
+      "graph_vertices": 0,
+      "unconstrained_outlet_vertices": 3,
+      "cells": 0,
+      "volume_cm3": 0.0
+    },
+    {
+      "graph_vertices": 0,
+      "unconstrained_outlet_vertices": 4,
+      "cells": 0,
+      "volume_cm3": 0.0
+    },
+    {
+      "graph_vertices": 1,
+      "unconstrained_outlet_vertices": 0,
+      "cells": 111808,
+      "volume_cm3": 6.227357662491142
+    },
+    {
+      "graph_vertices": 1,
+      "unconstrained_outlet_vertices": 1,
+      "cells": 464,
+      "volume_cm3": 0.006853461731817504
+    },
+    {
+      "graph_vertices": 1,
+      "unconstrained_outlet_vertices": 2,
+      "cells": 133,
+      "volume_cm3": 0.0022608445233454236
+    },
+    {
+      "graph_vertices": 1,
+      "unconstrained_outlet_vertices": 3,
+      "cells": 41,
+      "volume_cm3": 0.0006575979300317229
+    },
+    {
+      "graph_vertices": 2,
+      "unconstrained_outlet_vertices": 0,
+      "cells": 33736,
+      "volume_cm3": 3.051722559665102
+    },
+    {
+      "graph_vertices": 2,
+      "unconstrained_outlet_vertices": 1,
+      "cells": 0,
+      "volume_cm3": 0.0
+    },
+    {
+      "graph_vertices": 2,
+      "unconstrained_outlet_vertices": 2,
+      "cells": 0,
+      "volume_cm3": 0.0
+    },
+    {
+      "graph_vertices": 3,
+      "unconstrained_outlet_vertices": 0,
+      "cells": 518,
+      "volume_cm3": 0.03671352821146622
+    },
+    {
+      "graph_vertices": 3,
+      "unconstrained_outlet_vertices": 1,
+      "cells": 0,
+      "volume_cm3": 0.0
+    },
+    {
+      "graph_vertices": 4,
+      "unconstrained_outlet_vertices": 0,
+      "cells": 45,
+      "volume_cm3": 0.0001527962755292463
+    }
+  ],
+  "touches_graph": {
+    "cells": 146745,
+    "volume_cm3": 9.325718450828434
+  },
+  "has_free_velocity_support": {
+    "cells": 147669,
+    "volume_cm3": 9.33454798717631
+  },
+  "homogeneous_velocity_identically_zero": {
+    "cells": 9010,
+    "volume_cm3": 0.10213029317294083
+  },
+  "scope": "TET4 cells of the coarse geometry with at least one free P1 velocity basis function. A cell with four constrained nodes has identically zero homogeneous coarse velocity. Counts concern the coarse space and do not give zero rows of the fine-grid prolongation."
+}

@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_parmmg_interface_probe_plan",
+  "passed": true,
+  "scope": "small_geometry_measurement_plan_only",
+  "ready_for_native_submission": false,
+  "build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/build.json",
+    "bytes": 87302,
+    "sha256": "95c9a7e87041ca8b6205b76d153603e6629f998ae0ae411ec2a4fe35eb63a19b"
+  },
+  "driver": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+    "bytes": 78616,
+    "sha256": "48e0c93d3d54df4a385b841476d671e49666041c3dbae75d9ba1e832ff857861"
+  },
+  "source_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/experiments/ddconf/parmmg_interface_probe.py",
+      "bytes": 11526,
+      "sha256": "05177ee7ad295e2fa9087cbf50eed0f79c24bfef1215abb7ed337ddef235cfe5"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/experiments/ddconf/parmmg_interface_audit.py",
+      "bytes": 13832,
+      "sha256": "0c4a2725914fb0ae83953faa817c1c57b2e3ef9b94aa60eba6f0dda508250be9"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/verify/parmmg-interface-probe.cxx",
+      "bytes": 13002,
+      "sha256": "46dffddf840b621dcfb6e436ce13c29694681cc47f1f3272ddfb580b7e1c66b4"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/experiments/ddconf/global_containment.py",
+      "bytes": 15731,
+      "sha256": "8f60c6a749b9ee80ecba8604514f61cc3c935b43f3e03d3fb2de09e589bd1000"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/experiments/ddconf/runtime_probe_common.py",
+      "bytes": 23035,
+      "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+      "bytes": 5271,
+      "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+    }
+  ],
+  "inputs": {
+    "mesh": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+      "bytes": 265480,
+      "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+    },
+    "boundary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/cases/boundary/y30/boundary.json",
+      "bytes": 421,
+      "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+    }
+  },
+  "essential_face_ids": [
+    11,
+    21
+  ],
+  "rows": [
+    {
+      "id": "p1-niter1-nobal1",
+      "ranks": 1,
+      "backend": "serial-mmg-control",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p1-niter1-nobal1",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "1",
+        "-dm_plex_metric_nobalancing",
+        "true",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p2-niter1-nobal1",
+      "ranks": 2,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p2-niter1-nobal1",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "1",
+        "-dm_plex_metric_nobalancing",
+        "true",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p2-niter1-nobal0",
+      "ranks": 2,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p2-niter1-nobal0",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "1",
+        "-dm_plex_metric_nobalancing",
+        "false",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p2-niter3-nobal1",
+      "ranks": 2,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p2-niter3-nobal1",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "3",
+        "-dm_plex_metric_nobalancing",
+        "true",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p2-niter3-nobal0",
+      "ranks": 2,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p2-niter3-nobal0",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "3",
+        "-dm_plex_metric_nobalancing",
+        "false",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p4-niter1-nobal1",
+      "ranks": 4,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p4-niter1-nobal1",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "1",
+        "-dm_plex_metric_nobalancing",
+        "true",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p4-niter1-nobal0",
+      "ranks": 4,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p4-niter1-nobal0",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "1",
+        "-dm_plex_metric_nobalancing",
+        "false",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p4-niter3-nobal1",
+      "ranks": 4,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p4-niter3-nobal1",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "3",
+        "-dm_plex_metric_nobalancing",
+        "true",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    },
+    {
+      "id": "p4-niter3-nobal0",
+      "ranks": 4,
+      "backend": "parmmg",
+      "intended_program_argv": [
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/parmmg-interface-002/parmmg_interface_probe",
+        "-skip_petscrc",
+        "-probe_output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-parmmg-interface-audit-20261120/sdk-001/ns-exo/build/probe-plan-y30-001/intended-execution/p4-niter3-nobal0",
+        "-dm_plex_filename",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-v6-20261119/ns-exo/geometry/y30/fine.e",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-mesh_coarsen_hsiz",
+        "0.23",
+        "-mesh_coarsen_hmin_frac",
+        "0.8",
+        "-dm_plex_metric_num_iterations",
+        "3",
+        "-dm_plex_metric_nobalancing",
+        "false",
+        "-dm_plex_metric_no_surf",
+        "false",
+        "-probe_essential_ids",
+        "11,21"
+      ],
+      "status": "not_executed",
+      "child_timeout_seconds": 120,
+      "snapshots": [
+        "before",
+        "adapted",
+        "overlap"
+      ]
+    }
+  ],
+  "resource_proposal": {
+    "max_ranks": 4,
+    "max_nodes": 2,
+    "cores_per_rank": 1,
+    "memory_mb_per_rank": 2048,
+    "native_timeout_seconds": 1800,
+    "controller_timeout_seconds": 1500,
+    "postprocess_timeout_seconds": 120,
+    "child_timeout_seconds": 120,
+    "disk_cap_bytes": 4294967296,
+    "transport": "tcp,sm,self",
+    "scope": "proposal_requires_root_review"
+  },
+  "actual_mpi_executed": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "missing_execution_closure": [
+    "immutable launcher/owner/profile source publication",
+    "native resource review and submission preview",
+    "actual per-rank source/input/library before-after",
+    "original native terminal, child cleanup and all snapshot comparisons"
+  ],
+  "limitations": [
+    "P1 is serial MMG, not a one-rank ParMMG measurement.",
+    "Probe uses original coarsen body but a separate read-only snapshot/P1-DOF instrument.",
+    "A policy contrast need not change interfaces; observed counts decide."
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "kind": "ns_exo_closed_prescribed_patient_inlet_trace",
+  "schema_version": 1,
+  "job": "2193320",
+  "passed": true,
+  "native": {
+    "state": "SUCCEEDED",
+    "currentOperation": "EMPTY",
+    "exitCode": 0,
+    "jobExitCode": 0,
+    "startTime": "2026-11-20T13:48:14Z",
+    "endTime": "2026-11-20T13:48:39Z",
+    "taskExecNodes": "cn12038"
+  },
+  "resource": {
+    "ranks": 1,
+    "cpus": [
+      30
+    ],
+    "requested_memory_mib": 2048,
+    "wall_seconds": 900,
+    "shared": true
+  },
+  "source_commit": "3f2fa49652c021547561655166b10469f8504b6f",
+  "original_files": {
+    "observations/native-0012.stdout": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/observations/native-0012.stdout",
+      "bytes": 4055,
+      "sha256": "9454f0a13b06bc7e8fbdf16b20e22aa6adb4ccbcf894e196e2004e2e791bdd7d"
+    },
+    "native/submission.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/native/submission.json",
+      "bytes": 2461,
+      "sha256": "2660e558cb21e579d73e790d8aa728dcd9128780d13f7a90f9a0d8f51dea88c1"
+    },
+    "launch/launch-evidence.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/launch/launch-evidence.json",
+      "bytes": 19116,
+      "sha256": "8c434c5446a53d1694e4ae07f1d1e9700c840ecc196ea4504f728e995fcb8313"
+    },
+    "plan.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/plan.json",
+      "bytes": 3687,
+      "sha256": "b2c0b9a4a2e09571cafd5ca63e89d5edd4089f96c57a60c2390d407233cfd186"
+    },
+    "review.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/review.json",
+      "bytes": 1871,
+      "sha256": "adbaccf7053d3e48dc282b8d530a4e1fe4477b3c33baaed7566720b2148fc5f5"
+    },
+    "compute/small.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/small.json",
+      "bytes": 215,
+      "sha256": "9c1c4c905508004316c9687f56b1a24a3fafcd372efe098dd30d8d06b6419488"
+    },
+    "compute/small.stdout": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/small.stdout",
+      "bytes": 127,
+      "sha256": "3c041b2af38508b68c654a1703396326df12f010e615e743f38c77bd6ecefcc8"
+    },
+    "compute/large.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/large.json",
+      "bytes": 980,
+      "sha256": "170fc662d39955d72bfe428c1fbe81feb38d42f143eacc02ea327e989ae62fc3"
+    },
+    "compute/flux.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/flux.json",
+      "bytes": 6538,
+      "sha256": "3347051bc126e5ef2f45c0cab20a39287353b9a017f55149cdfb5447f88a7892"
+    },
+    "compute/surface.json.gz": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/surface.json.gz",
+      "bytes": 147054,
+      "sha256": "d1a97a18122b73fe7822b0aefcd384d5b715113b874d0326464cb4c77ca3a5e2"
+    },
+    "compute/result.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/result.json",
+      "bytes": 122,
+      "sha256": "b4f186722ee33972c1d5a3cae17d7665e627e90c19e4ed1ea3ab11e9126ac20e"
+    },
+    "compute/identity.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/identity.json",
+      "bytes": 152,
+      "sha256": "9f0aa299b7609f5c50bff77d5aa111fe8fece0de7dbdb76b68284571e10878d0"
+    }
+  },
+  "source_files": {
+    "experiments/ddconf/input_audit.py": {
+      "bytes": 30349,
+      "sha256": "a6df296d9807d6c49572675c61e2480938908662e860329cc1c0915acfd33899"
+    },
+    "experiments/ddconf/prescribed_inlet_flux.py": {
+      "bytes": 7392,
+      "sha256": "c447d31a86fab0facb743b23c8940439705a021679aeadee6153ccd39aaddace"
+    },
+    "tools/exodus_netcdf.py": {
+      "bytes": 893,
+      "sha256": "7b33c60111b5560698bea3027470eb3dcf25415b37d9af849fbab59830470580"
+    },
+    "verify/check-ddconf-red-refine.py": {
+      "bytes": 21832,
+      "sha256": "a130d9fd8240a6c05657b1e5380306c10a918c0e58f167618ae0666000828395"
+    },
+    "verify/check-prescribed-inlet-flux.py": {
+      "bytes": 2286,
+      "sha256": "5b81ad72bf54948af539e3b726c967f9505a5c251810b79943e1ce8b71ea7825"
+    }
+  },
+  "physical_integral": {
+    "kind": "ns_exo_prescribed_P1_inlet_flux",
+    "mesh": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "bytes": 975748264,
+      "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    },
+    "boundary_and_waves": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+        "bytes": 834,
+        "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+        "bytes": 3613,
+        "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+        "bytes": 3613,
+        "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+        "bytes": 2069,
+        "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+        "bytes": 2069,
+        "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+      }
+    ],
+    "mesh_nodes": 7183990,
+    "tetrahedra": 37563960,
+    "libnetcdf": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so",
+    "inlets": [
+      {
+        "face_set": 64,
+        "inlet": 1,
+        "faces": 888,
+        "vertices": 497,
+        "rim_vertices": 104,
+        "area": 0.19902283680716523,
+        "unit_scale_outward_flux": 0.14468509455778178,
+        "unit_scale_outward_flux_with_zero_rim": 0.14468509455778178,
+        "rim_nonzero_velocity_nodes": 0,
+        "samples": [
+          {
+            "time": 0.001,
+            "scale": -7.517016948472797,
+            "outward_flux": -1.087600307982235,
+            "outward_flux_with_zero_rim": -1.087600307982235
+          },
+          {
+            "time": 0.002,
+            "scale": -9.034033896945594,
+            "outward_flux": -1.3070900486177792,
+            "outward_flux_with_zero_rim": -1.3070900486177792
+          },
+          {
+            "time": 0.003,
+            "scale": -10.551050845418391,
+            "outward_flux": -1.5265797892533233,
+            "outward_flux_with_zero_rim": -1.5265797892533233
+          }
+        ]
+      },
+      {
+        "face_set": 65,
+        "inlet": 2,
+        "faces": 724,
+        "vertices": 406,
+        "rim_vertices": 86,
+        "area": 0.14682206191300667,
+        "unit_scale_outward_flux": 0.1062496120703883,
+        "unit_scale_outward_flux_with_zero_rim": 0.1062496120703883,
+        "rim_nonzero_velocity_nodes": 0,
+        "samples": [
+          {
+            "time": 0.001,
+            "scale": -7.517016948472797,
+            "outward_flux": -0.7986801347017687,
+            "outward_flux_with_zero_rim": -0.7986801347017687
+          },
+          {
+            "time": 0.002,
+            "scale": -9.034033896945594,
+            "outward_flux": -0.9598625969812077,
+            "outward_flux_with_zero_rim": -0.9598625969812077
+          },
+          {
+            "time": 0.003,
+            "scale": -10.551050845418391,
+            "outward_flux": -1.1210450592606467,
+            "outward_flux_with_zero_rim": -1.1210450592606467
+          }
+        ]
+      },
+      {
+        "face_set": 66,
+        "inlet": 3,
+        "faces": 708,
+        "vertices": 398,
+        "rim_vertices": 86,
+        "area": 0.12398991804419739,
+        "unit_scale_outward_flux": 0.08955567111751286,
+        "unit_scale_outward_flux_with_zero_rim": 0.08955567111751286,
+        "rim_nonzero_velocity_nodes": 0,
+        "samples": [
+          {
+            "time": 0.001,
+            "scale": -4.018192157416561,
+            "outward_flux": -0.359851895336567,
+            "outward_flux_with_zero_rim": -0.359851895336567
+          },
+          {
+            "time": 0.002,
+            "scale": -4.836384314833122,
+            "outward_flux": -0.4331256430970929,
+            "outward_flux_with_zero_rim": -0.4331256430970929
+          },
+          {
+            "time": 0.003,
+            "scale": -5.6545764722496825,
+            "outward_flux": -0.5063993908576186,
+            "outward_flux_with_zero_rim": -0.5063993908576186
+          }
+        ]
+      },
+      {
+        "face_set": 67,
+        "inlet": 4,
+        "faces": 592,
+        "vertices": 333,
+        "rim_vertices": 72,
+        "area": 0.08603874343475403,
+        "unit_scale_outward_flux": 0.06154847071869244,
+        "unit_scale_outward_flux_with_zero_rim": 0.06154847071869244,
+        "rim_nonzero_velocity_nodes": 0,
+        "samples": [
+          {
+            "time": 0.001,
+            "scale": -4.018192157416561,
+            "outward_flux": -0.2473135823428328,
+            "outward_flux_with_zero_rim": -0.2473135823428328
+          },
+          {
+            "time": 0.002,
+            "scale": -4.836384314833122,
+            "outward_flux": -0.2976720583858498,
+            "outward_flux_with_zero_rim": -0.2976720583858498
+          },
+          {
+            "time": 0.003,
+            "scale": -5.6545764722496825,
+            "outward_flux": -0.3480305344288668,
+            "outward_flux_with_zero_rim": -0.3480305344288668
+          }
+        ]
+      }
+    ],
+    "bounded_data_reads": {
+      "values": {
+        "ss_prop1": 61,
+        "ss_names": 2013,
+        "name_nod_var": 99,
+        "elem_ss2": 888,
+        "side_ss2": 888,
+        "connect1": 11648,
+        "elem_ss3": 724,
+        "side_ss3": 724,
+        "elem_ss4": 708,
+        "side_ss4": 708,
+        "elem_ss5": 592,
+        "side_ss5": 592,
+        "coordx": 3117,
+        "coordy": 3117,
+        "coordz": 3117,
+        "vals_nod_var1": 1634,
+        "vals_nod_var2": 1634,
+        "vals_nod_var3": 1634
+      },
+      "max_read_values": 2013
+    },
+    "surface_extract": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001/compute/surface.json.gz",
+      "bytes": 147054,
+      "sha256": "d1a97a18122b73fe7822b0aefcd384d5b715113b874d0326464cb4c77ca3a5e2"
+    },
+    "sign": "Outward area vector. Negative flux flows into the domain.",
+    "scope": "Direct integral of Exodus nodal P1 boundary data and prescribed waveform. Both possible rim assignments are reported."
+  },
+  "closed_archive": {
+    "files": 69,
+    "bytes": 297210,
+    "sha256": "1e6a3377c1a12f35af186f5cc1f41195e9de3e702d66d4f0486581d0db5e731c",
+    "receipt_sha256": "112db8991bc345389af04275759f4069d3d58be561fa62fd3e0590bc49a40c54",
+    "remote_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-prescribed-inlet-flux-20261120/attempt-001",
+    "collected_directory": "observe-012"
+  },
+  "readback": {
+    "signed_projection_and_cyclic_quadrature_decimal_precision": 70,
+    "inlets": {
+      "64": {
+        "area_cm2": 0.19902283680716523,
+        "unit_outward_flux": 0.14468509455778178,
+        "nodes": 497,
+        "rim_nodes": 104,
+        "nonzero_rim_nodes": 0
+      },
+      "65": {
+        "area_cm2": 0.14682206191300667,
+        "unit_outward_flux": 0.1062496120703883,
+        "nodes": 406,
+        "rim_nodes": 86,
+        "nonzero_rim_nodes": 0
+      },
+      "66": {
+        "area_cm2": 0.12398991804419739,
+        "unit_outward_flux": 0.08955567111751286,
+        "nodes": 398,
+        "rim_nodes": 86,
+        "nonzero_rim_nodes": 0
+      },
+      "67": {
+        "area_cm2": 0.08603874343475403,
+        "unit_outward_flux": 0.06154847071869244,
+        "nodes": 333,
+        "rim_nodes": 72,
+        "nonzero_rim_nodes": 0
+      }
+    }
+  },
+  "scope": "Direct integration of the prescribed P1 velocity vectors on the four patient inlet surfaces. CFD outputs are joined separately after verifying closed solve logs."
+}

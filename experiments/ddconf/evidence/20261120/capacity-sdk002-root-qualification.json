@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_mesh_capacity_sdk_qualification",
+  "passed": true,
+  "created_utc": "2026-11-20T00:29:51.950767+00:00",
+  "source_commit": "17afc722368c06499d05a2e3bfb60b339969db18",
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/source-index.json",
+    "bytes": 4190,
+    "sha256": "d9338aeec86990e64d2ec5d75918699169db3ac09235951600feb55e5ab70007"
+  },
+  "source_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/doc/ddconf-main-mesh-capacity-controller.md",
+      "bytes": 11616,
+      "sha256": "b7f7755bdeef6ad300fe169ac6477cccbf04e2163dcb82a842d873470bd0d812"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/mesh_capacity_gate.py",
+      "bytes": 68929,
+      "sha256": "31efa0b55d777c354a67d0e18307dc56ea7b60c25f0508eefca90f047cb95624"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/numerics/large_batch_audit.py",
+      "bytes": 11999,
+      "sha256": "818df15b402289fd8c0d74a8b78cc5fe9390e843e1040a39a42727345392f66a"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/numerics/large_run_audit.py",
+      "bytes": 64748,
+      "sha256": "46046cada2bdad803dca5d96b5ba4291d4a20125836e3afee6864bb0829e9e5c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/numerics/large_runtime_audit.py",
+      "bytes": 40982,
+      "sha256": "33fbb81e30dc4421e99c6ab3eed0f6c617227782723256556618642839aa4cb8"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/verify/check-capacity-closed-probe-replay.py",
+      "bytes": 7900,
+      "sha256": "6e2f367f89657b1ca9d22067a20c3b9c56b3323a36472a014c4c4f2ae4a8ab4c"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/verify/check-mesh-capacity-gate.py",
+      "bytes": 24277,
+      "sha256": "8d8cbcd1e927d10998430c4ff568cb786c1e44ac38c3012be2d440614b277364"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/verify/fixtures/capacity-native-terminal-006.json.b64",
+      "bytes": 5601,
+      "sha256": "d2998baf099aa2f06d9092be8c780193072bc1a0b8671be040897510e6d9ee96"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/verify/fixtures/capacity-small-cache-union-admission.json",
+      "bytes": 8940,
+      "sha256": "b3360e7cd7d2c1979e4733b65d4a1cf097431bf4481ce69e9d49b76969ded34a"
+    }
+  ],
+  "bounded_suite": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/evidence/bounded-suite-001.json",
+    "bytes": 11283,
+    "sha256": "22f9dac264f27fd3aa9e5311eed9576b223f56bb7a60e9178607fa698397fd04"
+  },
+  "closed_replay": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/evidence/actual-closed-replay-root-002.json",
+    "bytes": 12122,
+    "sha256": "522c9224bc8c4aa0ae13f2913603adf194409f3f47eaf5e05076ce458a278c72"
+  },
+  "closed_checks": 22,
+  "bounded_checks": 90,
+  "argv": [
+    "/usr/bin/python3.9",
+    "-B",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/verify/check-capacity-closed-probe-replay.py",
+    "--controller",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/experiments/ddconf/mesh_capacity_gate.py",
+    "--hardware-sdk",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-runtime-hardware-probe-sdk-20261120/sdk-002",
+    "--old-controller",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-001/experiments/ddconf/mesh_capacity_gate.py",
+    "--p4-probe",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-004",
+    "--p128-probe",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-001/execution/hardware-probe",
+    "--output",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/evidence/actual-closed-replay-root-002.json",
+    "--timeout-seconds",
+    "60"
+  ],
+  "stdout": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/evidence/actual-closed-replay-root-002.stdout",
+    "bytes": 372,
+    "sha256": "646b0fc343894b85fe1faaa910c6207375c28c56155d1bfb97c696241786d702"
+  },
+  "stderr": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/evidence/actual-closed-replay-root-002.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source_files_unchanged": true,
+  "initial_publication_receipt_preserved": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-main-mesh-capacity-sdk-20261120/sdk-002/publication-receipt.json",
+    "bytes": 7275,
+    "sha256": "4ddb0c57aa65c59b9c493efcd1ed6e52d53b6ad6229240f6582e627d2d4e1e7d"
+  },
+  "initial_review_failure": "Root cold-test argv used nonexistent p4-observation-004; original failure001 and publication false retained. Actual path p4-observe-004 used in a distinct test002. No source files changed.",
+  "new_MPI": 0,
+  "new_submissions": 0,
+  "new_native_queries": 0,
+  "new_large_input_reads": 0,
+  "original_capacity2186437_passed": false,
+  "large_pde_success": null
+}

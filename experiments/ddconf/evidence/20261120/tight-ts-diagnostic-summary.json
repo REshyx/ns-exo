@@ -1,0 +1,1021 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_tight_ts_diagnostic_summary",
+  "role": "diagnostic_validation",
+  "passed": true,
+  "scope": "two actual tiny tighter RAS three-step runs; original controlled remains unchanged",
+  "job_id": "2183754",
+  "scheduler": {
+    "jobId": "2183754",
+    "jobName": "ddconf-ts-tight-r3",
+    "user": "nsls_chenrl",
+    "state": "SUCCEEDED",
+    "queue": "q_hpcapp",
+    "assistJob": "DEFAULT",
+    "mpiType": "HMPI",
+    "jobType": "COSCHED:HMPI",
+    "pmiType": "OTHER",
+    "account": "common",
+    "startTime": "2026-11-19T19:11:58Z",
+    "endTime": "2026-11-19T19:12:51Z",
+    "createTime": "2026-11-19T19:11:56Z",
+    "submitNode": "login05",
+    "execNodes": "cn12107",
+    "execNodesCnt": 1,
+    "jobWallclockDuration": 41
+  },
+  "sdk_source": {
+    "commit": "c24fd648a6de65c33e09901f97a572c3253dc7fd",
+    "porcelain": "",
+    "tools_exodus_netcdf_present": true,
+    "sparse_patterns": "/*\n!/*/\n/geometry/\n!/geometry/*/\n/cases/\n/config/\n/doc/\n/experiments/\n/geometry/y30/\n/src/\n/tools/\n/verify/\n"
+  },
+  "profile": "diagnostic_tight_ts",
+  "only_solver_control_changes": {
+    "-ksp_rtol": "1e-8",
+    "-ksp_atol": "1e-10",
+    "-snes_rtol": "1e-8",
+    "-snes_atol": "1e-10"
+  },
+  "controlled_gate": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/validation-001/transient-gate.json",
+    "bytes": 163102,
+    "sha256": "19cddd7df562a47e5425d1aad33ba3e07679785f58943dcf24e0541b337fa645"
+  },
+  "diagnostic": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/diagnostic-tight-003/diagnostic.json",
+    "bytes": 59188,
+    "sha256": "6accc6ce4a5f97f68d42a4ddb60b755b1a72f3111e018b125d1e0d15f007a3ae"
+  },
+  "reviewed_preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/diagnostic-tight-prepare-003/preparation.json",
+    "bytes": 8814,
+    "sha256": "fb7a4cb3fe43151c838bc79322b2bdaf6e174b06332edcc5c12b2ae462b8ee3a"
+  },
+  "exact_command_previews": {
+    "command-exodus.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/diagnostic-tight-prepare-003/command-exodus.json",
+      "bytes": 815,
+      "sha256": "fdaebe33e199cdf5868f904658a9ad77015914a52af188874acf0428cb50a3f6"
+    },
+    "preview-exodus.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/diagnostic-tight-prepare-003/preview-exodus.json",
+      "bytes": 29550,
+      "sha256": "4c3a3d8bc868d50ecd423f2ea1c631b4c87a96553ba2b000c1a28d0043a167dd"
+    },
+    "command-cache.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/diagnostic-tight-prepare-003/command-cache.json",
+      "bytes": 813,
+      "sha256": "ff8e7857cd03c5b249afa9df80bc8c4e64926c63f0af813aaf967c3c0cd69ce4"
+    },
+    "preview-cache.json": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/diagnostic-tight-prepare-003/preview-cache.json",
+      "bytes": 35287,
+      "sha256": "a80594ecd2f2b402961aa5a60e383b6b0ec8299e06cfd56197f898abcea0837b"
+    }
+  },
+  "runs": [
+    {
+      "run_id": "cache-ras-tight-steps3-r3",
+      "passed": true,
+      "profile": "diagnostic_tight_ts",
+      "source_identity": {
+        "source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+        "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+        "binary_sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+        "build_receipt_sha256": "5dffaa9e4e75ace0db5f5545cdeac8f0c4bc11a37b3fe6fca832e775dd53da95",
+        "libraries": {
+          "petscconf": {
+            "bytes": 8561,
+            "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b"
+          },
+          "petscvariables": {
+            "bytes": 19896,
+            "sha256": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10"
+          },
+          "libpetsc": {
+            "bytes": 33054712,
+            "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+          },
+          "actual_libpetsc": {
+            "bytes": 33054712,
+            "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+          }
+        },
+        "linked_library_paths": {
+          "libpetsc.so.3.025": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "libHYPRE-3.1.0.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libHYPRE-3.1.0.so",
+          "libkscalapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+          "libkscalapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+          "libp4est.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libp4est.so.4",
+          "libsc.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libsc.so.4",
+          "libkblas.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+          "libklapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+          "libklapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+          "libkservice.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+          "libkm.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+          "libparmmg.so.1": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+          "libmmg.so.5": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg.so.5",
+          "libmmg3d.so.5": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5",
+          "libptesmumps.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptesmumps.so.7.0",
+          "libptscotchparmetisv3.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotchparmetisv3.so.7.0",
+          "libptscotch.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotch.so.7.0",
+          "libptscotcherr.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotcherr.so.7.0",
+          "libesmumps.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libesmumps.so.7.0",
+          "libscotch.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotch.so.7.0",
+          "libscotcherr.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherr.so.7.0",
+          "libexodus.so.2": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libexodus.so.2",
+          "libnetcdf.so.19": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19",
+          "libhdf5_hl.so.310": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310",
+          "libhdf5.so.310": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310",
+          "libparmetis.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmetis.so",
+          "libmetis.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmetis.so",
+          "libpnetcdf.so.7": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7",
+          "libz.so.1": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1",
+          "libmpi_usempif08.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40",
+          "libmpi_usempi_ignore_tkr.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40",
+          "libmpi_mpifh.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40",
+          "libmpi.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40",
+          "libgfortran.so.5": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5",
+          "libm.so.6": "/usr/lib64/libm.so.6",
+          "libgcc_s.so.1": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1",
+          "libstdc++.so.6": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6",
+          "libjansson.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib/libjansson.so.4",
+          "libc.so.6": "/usr/lib64/libc.so.6",
+          "libgomp.so.1": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgomp.so.1",
+          "libscotcherrexit.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherrexit.so.7.0",
+          "libbz2.so.1": "/usr/lib64/libbz2.so.1",
+          "liblzma.so.5": "/usr/lib64/liblzma.so.5",
+          "libzstd.so.1": "/usr/lib64/libzstd.so.1",
+          "libopen-rte.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40",
+          "libopen-pal.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40",
+          "libdl.so.2": "/usr/lib64/libdl.so.2",
+          "libpthread.so.0": "/usr/lib64/libpthread.so.0"
+        },
+        "mesh_format": "petsc_hdf5",
+        "fine_mesh": {
+          "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f",
+          "bytes": 1487636
+        },
+        "bc_source": {
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+          "bytes": 265480
+        },
+        "final_admission_sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe",
+        "boundary_inputs": [
+          [
+            "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f",
+            2048
+          ],
+          [
+            "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9",
+            96
+          ],
+          [
+            "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab",
+            421
+          ]
+        ],
+        "physics_options": {
+          "-dt": "0x1.0624dd2f1a9fcp-10",
+          "-inlet_scale": "0x1.0000000000000p+0",
+          "-nu": "0x1.eb851eb851eb8p-6",
+          "-outlet_bc": "rc",
+          "-outlet_wk_consistent_jacobian": true,
+          "-outlet_wk_pv": "0x0.0p+0",
+          "-physics": "ns",
+          "-pres_petscspace_degree": "0x1.0000000000000p+0",
+          "-stabilization": true,
+          "-ts_adapt_type": "none",
+          "-ts_bdf_order": "0x1.0000000000000p+1",
+          "-ts_converged_reason": true,
+          "-ts_max_snes_failures": "0x1.0000000000000p+0",
+          "-ts_max_step_rejections": "0x0.0p+0",
+          "-ts_max_steps": "0x1.8000000000000p+1",
+          "-ts_monitor": true,
+          "-ts_type": "bdf",
+          "-vel_petscspace_degree": "0x1.0000000000000p+0"
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "10",
+        "linear_iterations": "240",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.6751853729775",
+        "wall_s": "6.164881461"
+      },
+      "snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 3,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 3,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 10,
+      "minimum_original_target": 1e-10,
+      "maximum_original_target": 4.497457297117922e-06,
+      "maximum_actual_residual_over_original_target": 0.8288396701853515,
+      "fine_layout": "bf43b5e2d05bd6df",
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5519",
+          "inner_dofs": "4432",
+          "signature": "bc68f71c05187107"
+        }
+      ],
+      "runtime_identity": "0fca195512f8998349c8c107b97b03fd08ec2e7682b278b4c8013932b415cb63",
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/cache-ras-tight-steps3-r3/run.json",
+        "bytes": 48726,
+        "sha256": "3605b4371c75002ae5d50434a8a862c2f598597c55ba5bc56497f344241109a2"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/cache-ras-tight-steps3-r3/result.json",
+        "bytes": 82203,
+        "sha256": "7e23eeee405f94f1e6aa626ce8d73395d4766b01942e0d80123bd8ebcd516e23"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/cache-ras-tight-steps3-r3/launch-evidence.json",
+        "bytes": 52889,
+        "sha256": "5ce188245895aaeb54b01ae188b8035d91b07858b91216abed47283fee8a034b"
+      }
+    },
+    {
+      "run_id": "exodus-ras-tight-steps3-r3",
+      "passed": true,
+      "profile": "diagnostic_tight_ts",
+      "source_identity": {
+        "source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+        "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+        "binary_sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+        "build_receipt_sha256": "5dffaa9e4e75ace0db5f5545cdeac8f0c4bc11a37b3fe6fca832e775dd53da95",
+        "libraries": {
+          "petscconf": {
+            "bytes": 8561,
+            "sha256": "690162a194483c7a524c2df39cd3548c2e0b415e0ed705dedd8c78a9aca4ee9b"
+          },
+          "petscvariables": {
+            "bytes": 19896,
+            "sha256": "3ccc2ce8c503470f4c7571295091223f7bb6aef8eaf9c10a16e413836da1fd10"
+          },
+          "libpetsc": {
+            "bytes": 33054712,
+            "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+          },
+          "actual_libpetsc": {
+            "bytes": 33054712,
+            "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+          }
+        },
+        "linked_library_paths": {
+          "libpetsc.so.3.025": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+          "libHYPRE-3.1.0.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libHYPRE-3.1.0.so",
+          "libkscalapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+          "libkscalapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+          "libp4est.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libp4est.so.4",
+          "libsc.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libsc.so.4",
+          "libkblas.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+          "libklapack.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+          "libklapack_full.so": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+          "libkservice.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+          "libkm.so.25.2.1": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/noarch/libkm.so.25.2.1",
+          "libparmmg.so.1": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmmg.so.1",
+          "libmmg.so.5": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg.so.5",
+          "libmmg3d.so.5": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmmg3d.so.5",
+          "libptesmumps.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptesmumps.so.7.0",
+          "libptscotchparmetisv3.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotchparmetisv3.so.7.0",
+          "libptscotch.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotch.so.7.0",
+          "libptscotcherr.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libptscotcherr.so.7.0",
+          "libesmumps.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libesmumps.so.7.0",
+          "libscotch.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotch.so.7.0",
+          "libscotcherr.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherr.so.7.0",
+          "libexodus.so.2": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libexodus.so.2",
+          "libnetcdf.so.19": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19",
+          "libhdf5_hl.so.310": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5_hl.so.310",
+          "libhdf5.so.310": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libhdf5.so.310",
+          "libparmetis.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libparmetis.so",
+          "libmetis.so": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libmetis.so",
+          "libpnetcdf.so.7": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpnetcdf.so.7",
+          "libz.so.1": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libz.so.1",
+          "libmpi_usempif08.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempif08.so.40",
+          "libmpi_usempi_ignore_tkr.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_usempi_ignore_tkr.so.40",
+          "libmpi_mpifh.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi_mpifh.so.40",
+          "libmpi.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libmpi.so.40",
+          "libgfortran.so.5": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgfortran.so.5",
+          "libm.so.6": "/usr/lib64/libm.so.6",
+          "libgcc_s.so.1": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgcc_s.so.1",
+          "libstdc++.so.6": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libstdc++.so.6",
+          "libjansson.so.4": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/jansson/lib/libjansson.so.4",
+          "libc.so.6": "/usr/lib64/libc.so.6",
+          "libgomp.so.1": "/work_ssd/software/HPCKit/25.2.1/compiler/gcc/lib64/libgomp.so.1",
+          "libscotcherrexit.so.7.0": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libscotcherrexit.so.7.0",
+          "libbz2.so.1": "/usr/lib64/libbz2.so.1",
+          "liblzma.so.5": "/usr/lib64/liblzma.so.5",
+          "libzstd.so.1": "/usr/lib64/libzstd.so.1",
+          "libopen-rte.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-rte.so.40",
+          "libopen-pal.so.40": "/work_ssd/software/HPCKit/25.2.1/hmpi/gcc/release/hmpi/lib/libopen-pal.so.40",
+          "libdl.so.2": "/usr/lib64/libdl.so.2",
+          "libpthread.so.0": "/usr/lib64/libpthread.so.0"
+        },
+        "mesh_format": "exodus",
+        "fine_mesh": {
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+          "bytes": 265480
+        },
+        "bc_source": {
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5",
+          "bytes": 265480
+        },
+        "final_admission_sha256": null,
+        "boundary_inputs": [
+          [
+            "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f",
+            2048
+          ],
+          [
+            "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9",
+            96
+          ],
+          [
+            "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab",
+            421
+          ]
+        ],
+        "physics_options": {
+          "-dt": "0x1.0624dd2f1a9fcp-10",
+          "-inlet_scale": "0x1.0000000000000p+0",
+          "-nu": "0x1.eb851eb851eb8p-6",
+          "-outlet_bc": "rc",
+          "-outlet_wk_consistent_jacobian": true,
+          "-outlet_wk_pv": "0x0.0p+0",
+          "-physics": "ns",
+          "-pres_petscspace_degree": "0x1.0000000000000p+0",
+          "-stabilization": true,
+          "-ts_adapt_type": "none",
+          "-ts_bdf_order": "0x1.0000000000000p+1",
+          "-ts_converged_reason": true,
+          "-ts_max_snes_failures": "0x1.0000000000000p+0",
+          "-ts_max_step_rejections": "0x0.0p+0",
+          "-ts_max_steps": "0x1.8000000000000p+1",
+          "-ts_monitor": true,
+          "-ts_type": "bdf",
+          "-vel_petscspace_degree": "0x1.0000000000000p+0"
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "10",
+        "linear_iterations": "239",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.6751842708645",
+        "wall_s": "5.815615820"
+      },
+      "snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 3,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 3,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 10,
+      "minimum_original_target": 1e-10,
+      "maximum_original_target": 4.4974572972889375e-06,
+      "maximum_actual_residual_over_original_target": 0.9432300971151126,
+      "fine_layout": "211bf4a4a3dbf023",
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5513",
+          "inner_dofs": "4432",
+          "signature": "4f59bf58d1dac5c4"
+        }
+      ],
+      "runtime_identity": "0fca195512f8998349c8c107b97b03fd08ec2e7682b278b4c8013932b415cb63",
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/exodus-ras-tight-steps3-r3/run.json",
+        "bytes": 42990,
+        "sha256": "a1e3d35cb7944a6003ac28795873e8ddff2811c35920e2c33c2843341eced96f"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/exodus-ras-tight-steps3-r3/result.json",
+        "bytes": 81972,
+        "sha256": "fee66d3b01f4ce0effe857125c89d73bf6bc90b6947962a9688cc82f42f68c6d"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/exodus-ras-tight-steps3-r3/launch-evidence.json",
+        "bytes": 52695,
+        "sha256": "350d3e2c5ba05fa82524f0b31834654b36a40c4d334bb1f953a900223649b686"
+      }
+    }
+  ],
+  "controlled_norm_difference": 1.4133580174884628,
+  "tight_norm_difference": 1.1021129466826096e-06,
+  "tight_relative_norm_difference": 1.9326244452944887e-10,
+  "norm_difference_reduction_factor_diagnostic_only": 1282407.598733605,
+  "within_storage_actual_differences": [
+    {
+      "storage": "exodus",
+      "actual_option_delta": {
+        "-snes_rtol": {
+          "controlled": "1e-4",
+          "tight": "1e-8"
+        },
+        "-snes_atol": {
+          "controlled": "1e-6",
+          "tight": "1e-10"
+        },
+        "-ksp_atol": {
+          "controlled": "1e-6",
+          "tight": "1e-10"
+        },
+        "-options_view_file": {
+          "controlled": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-ras-steps3/options.txt",
+          "tight": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/exodus-ras-tight-steps3-r3/options.txt"
+        },
+        "-ksp_rtol": {
+          "controlled": "1e-4",
+          "tight": "1e-8"
+        },
+        "-log_view": {
+          "controlled": ":/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-ras-steps3/petsc.log",
+          "tight": ":/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/exodus-ras-tight-steps3-r3/petsc.log"
+        }
+      },
+      "source_binary_build_libs_inputs_physics_same": true,
+      "fine_layout_unchanged": true,
+      "asm_unchanged": true,
+      "fine_layout": "211bf4a4a3dbf023",
+      "asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5513",
+          "inner_dofs": "4432",
+          "signature": "4f59bf58d1dac5c4"
+        }
+      ],
+      "runtime_transport_shape_same": true,
+      "controlled_norm": 5703.784104342093,
+      "tight_norm": 5702.6751842708645,
+      "controlled_linear_iterations": "168",
+      "tight_linear_iterations": "239"
+    },
+    {
+      "storage": "cache",
+      "actual_option_delta": {
+        "-snes_rtol": {
+          "controlled": "1e-4",
+          "tight": "1e-8"
+        },
+        "-snes_atol": {
+          "controlled": "1e-6",
+          "tight": "1e-10"
+        },
+        "-ksp_atol": {
+          "controlled": "1e-6",
+          "tight": "1e-10"
+        },
+        "-options_view_file": {
+          "controlled": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-ras-steps3/options.txt",
+          "tight": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/cache-ras-tight-steps3-r3/options.txt"
+        },
+        "-ksp_rtol": {
+          "controlled": "1e-4",
+          "tight": "1e-8"
+        },
+        "-log_view": {
+          "controlled": ":/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-ras-steps3/petsc.log",
+          "tight": ":/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-tight-diagnostic-p4-20261120-r3/cache-ras-tight-steps3-r3/petsc.log"
+        }
+      },
+      "source_binary_build_libs_inputs_physics_same": true,
+      "fine_layout_unchanged": true,
+      "asm_unchanged": true,
+      "fine_layout": "bf43b5e2d05bd6df",
+      "asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5519",
+          "inner_dofs": "4432",
+          "signature": "bc68f71c05187107"
+        }
+      ],
+      "runtime_transport_shape_same": true,
+      "controlled_norm": 5702.370746324605,
+      "tight_norm": 5702.6751853729775,
+      "controlled_linear_iterations": "167",
+      "tight_linear_iterations": "240"
+    }
+  ],
+  "outlet_display_comparison": {
+    "controlled": {
+      "entries": [
+        {
+          "step": 1,
+          "time": 0.001,
+          "face_set": 101,
+          "exodus": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.143521,
+            "dQdt": -133.827,
+            "P": 0.0142807,
+            "Pd": 0.0142807
+          },
+          "cache": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.143521,
+            "dQdt": -133.827,
+            "P": 0.0142807,
+            "Pd": 0.0142807
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "time": 0.001,
+          "face_set": 102,
+          "exodus": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.123266,
+            "dQdt": -132.959,
+            "P": 0.0122856,
+            "Pd": 0.0122856
+          },
+          "cache": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.123266,
+            "dQdt": -132.959,
+            "P": 0.0122856,
+            "Pd": 0.0122856
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "face_set": 101,
+          "exodus": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144368,
+            "dQdt": -70.4891,
+            "P": 0.0285702,
+            "Pd": 0.0285702
+          },
+          "cache": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144359,
+            "dQdt": -70.5027,
+            "P": 0.0285697,
+            "Pd": 0.0285697
+          },
+          "absolute_displayed_difference": {
+            "Q": 9.000000000009e-06,
+            "dQdt": 0.013600000000010937,
+            "P": 5.000000000005e-07,
+            "Pd": 5.000000000005e-07
+          }
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "face_set": 102,
+          "exodus": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.122422,
+            "dQdt": -62.8983,
+            "P": 0.0244879,
+            "Pd": 0.0244879
+          },
+          "cache": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.122421,
+            "dQdt": -62.9008,
+            "P": 0.0244878,
+            "Pd": 0.0244878
+          },
+          "absolute_displayed_difference": {
+            "Q": 1.000000000001e-06,
+            "dQdt": 0.0024999999999977263,
+            "P": 9.999999999940612e-08,
+            "Pd": 9.999999999940612e-08
+          }
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "face_set": 101,
+          "exodus": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144006,
+            "dQdt": -0.967435,
+            "P": 0.0427912,
+            "Pd": 0.0427912
+          },
+          "cache": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144006,
+            "dQdt": -0.949774,
+            "P": 0.0427904,
+            "Pd": 0.0427904
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.017661000000000038,
+            "P": 8.000000000021878e-07,
+            "Pd": 8.000000000021878e-07
+          }
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "face_set": 102,
+          "exodus": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.122781,
+            "dQdt": 0.959833,
+            "P": 0.0366593,
+            "Pd": 0.0366593
+          },
+          "cache": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.122781,
+            "dQdt": 0.963338,
+            "P": 0.0366591,
+            "Pd": 0.0366591
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0035049999999999804,
+            "P": 1.9999999999881224e-07,
+            "Pd": 1.9999999999881224e-07
+          }
+        }
+      ],
+      "maximum_absolute_displayed_difference": {
+        "Q": 9.000000000009e-06,
+        "dQdt": 0.017661000000000038,
+        "P": 8.000000000021878e-07,
+        "Pd": 8.000000000021878e-07
+      },
+      "precision": "original %g logs only; zero means displayed equality, not exact/full field equality"
+    },
+    "tight": {
+      "entries": [
+        {
+          "step": 1,
+          "time": 0.001,
+          "face_set": 101,
+          "exodus": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.143521,
+            "dQdt": -133.827,
+            "P": 0.0142807,
+            "Pd": 0.0142807
+          },
+          "cache": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.143521,
+            "dQdt": -133.827,
+            "P": 0.0142807,
+            "Pd": 0.0142807
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "time": 0.001,
+          "face_set": 102,
+          "exodus": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.123266,
+            "dQdt": -132.959,
+            "P": 0.0122856,
+            "Pd": 0.0122856
+          },
+          "cache": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.123266,
+            "dQdt": -132.959,
+            "P": 0.0122856,
+            "Pd": 0.0122856
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "face_set": 101,
+          "exodus": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144367,
+            "dQdt": -70.4917,
+            "P": 0.0285701,
+            "Pd": 0.0285701
+          },
+          "cache": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144367,
+            "dQdt": -70.4917,
+            "P": 0.0285701,
+            "Pd": 0.0285701
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "time": 0.002,
+          "face_set": 102,
+          "exodus": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.12242,
+            "dQdt": -62.9015,
+            "P": 0.0244878,
+            "Pd": 0.0244878
+          },
+          "cache": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.12242,
+            "dQdt": -62.9015,
+            "P": 0.0244878,
+            "Pd": 0.0244878
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "face_set": 101,
+          "exodus": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144006,
+            "dQdt": -0.96417,
+            "P": 0.042791,
+            "Pd": 0.042791
+          },
+          "cache": {
+            "outlet": 1,
+            "face_set": 101,
+            "Q": 0.144006,
+            "dQdt": -0.96417,
+            "P": 0.042791,
+            "Pd": 0.042791
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        },
+        {
+          "step": 3,
+          "time": 0.003,
+          "face_set": 102,
+          "exodus": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.122781,
+            "dQdt": 0.9643,
+            "P": 0.0366591,
+            "Pd": 0.0366591
+          },
+          "cache": {
+            "outlet": 2,
+            "face_set": 102,
+            "Q": 0.122781,
+            "dQdt": 0.9643,
+            "P": 0.0366591,
+            "Pd": 0.0366591
+          },
+          "absolute_displayed_difference": {
+            "Q": 0.0,
+            "dQdt": 0.0,
+            "P": 0.0,
+            "Pd": 0.0
+          }
+        }
+      ],
+      "maximum_absolute_displayed_difference": {
+        "Q": 0.0,
+        "dQdt": 0.0,
+        "P": 0.0,
+        "Pd": 0.0
+      },
+      "precision": "original %g logs only; zero means displayed equality, not exact/full field equality"
+    }
+  },
+  "independent_local_audit": {
+    "passed": true,
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183754\\local-independent-diagnostic-audit.json",
+      "bytes": 59255,
+      "sha256": "fe5cfe1accc076ceca7df3852211537b06cbb061d6303a208a17b2f3e2c28feb"
+    },
+    "proof_resolution_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183754\\proof-resolution-index.json",
+      "bytes": 203077,
+      "sha256": "d91aaea389df1a8a24bf35cc89ffc11c090b0fd857ba20579da2e6ba2cd2d140"
+    },
+    "scope": "additive view of real absolute remote file paths only; derived scheduler/sdk keys are not proof paths; original indices unchanged",
+    "original_indices": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183754\\hash-index.json",
+        "bytes": 21118,
+        "sha256": "b9ff4b35ccd9d91f29b0858f668515dfe9cb926b29dcc7ceed83fde2ebaeac9d"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\hash-index.json",
+        "bytes": 44826,
+        "sha256": "e53c79e6f561212374391735d2098c47234f3b7efc836a157d0c54c1593de608"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\hash-index.json",
+        "bytes": 128784,
+        "sha256": "cdd6c51a20d227c6960948d4c052c04393657852aa180fb3e7ebc6f6cf4b6a38"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\options-hash-index.json",
+        "bytes": 11656,
+        "sha256": "ecf93931a3e012302c67752a3cea397fb86fda7f045cafa6ce5a93b88494c720"
+      }
+    ]
+  },
+  "archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183754",
+    "files": 46,
+    "bytes": 841205,
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183754\\hash-index.json",
+      "bytes": 21118,
+      "sha256": "b9ff4b35ccd9d91f29b0858f668515dfe9cb926b29dcc7ceed83fde2ebaeac9d"
+    }
+  },
+  "preserved_pre_mpi_failures": [
+    {
+      "job_id": "2183737",
+      "scheduler_state": "FAILED",
+      "passed": false,
+      "classification": "controller_startup_dependency_missing",
+      "mpi_solver_started": false,
+      "scope": "pre-MPI failure, not tight-tolerance PDE nonconvergence",
+      "archive": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183737",
+        "files": 14,
+        "bytes": 188837,
+        "hash_index": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183737\\hash-index.json",
+          "bytes": 5739,
+          "sha256": "6675c1f469772d6975c976c06a656b1e46e1fe11fcd5df2580d44b1b771f8b90"
+        }
+      },
+      "sdk": {
+        "commit": "633e230be5ddcdcb156218c7c67bea4353125f0b",
+        "porcelain": "",
+        "tools_exodus_netcdf_present": false,
+        "sparse_patterns": "/*\n!/*/\n/geometry/\n!/geometry/*/\n/cases/\n/config/\n/doc/\n/experiments/\n/geometry/y30/\n/src/\n/verify/\n"
+      }
+    },
+    {
+      "job_id": "2183739",
+      "scheduler_state": "FAILED",
+      "passed": false,
+      "classification": "public_cli_argument_rejected",
+      "mpi_solver_started": false,
+      "scope": "pre-MPI failure, not tight-tolerance PDE nonconvergence",
+      "archive": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183739",
+        "files": 19,
+        "bytes": 196411,
+        "hash_index": {
+          "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183739\\hash-index.json",
+          "bytes": 7850,
+          "sha256": "77eb38a732daa21ffe8beed6293ab1a7828943b5681fba9fe31c4c599f86b73d"
+        }
+      },
+      "sdk": {
+        "commit": "633e230be5ddcdcb156218c7c67bea4353125f0b",
+        "porcelain": "",
+        "tools_exodus_netcdf_present": true,
+        "sparse_patterns": "/*\n!/*/\n/geometry/\n!/geometry/*/\n/cases/\n/config/\n/doc/\n/experiments/\n/geometry/y30/\n/src/\n/tools/\n/verify/\n"
+      }
+    }
+  ],
+  "limitations": [
+    "Mixed velocity/pressure DOF-vector norm only.",
+    "Observed scalar sensitivity under four tighter tolerances; not unique causal attribution.",
+    "Original controlled data and time results retained.",
+    "No P128/P256 or long-time conclusion.",
+    "Original percent-g outlet logs have limited precision; zero displayed difference is not exact equality.",
+    "No further mathematical run, formal-tolerance change or replacement of controlled timings."
+  ]
+}

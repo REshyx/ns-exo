@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_global_tet_containment_closed_result",
+  "passed": true,
+  "scope": "Exhaustive original fine node queries against the complete coarse TET4 union",
+  "job_id": "2191760",
+  "native_state": "SUCCEEDED",
+  "native_exit_code": 0,
+  "native_job_exit_code": 0,
+  "host": "cn19545",
+  "native_start_utc": "2026-11-20T10:15:39Z",
+  "native_end_utc": "2026-11-20T10:16:40Z",
+  "resources": {
+    "nodes": 1,
+    "ranks": 1,
+    "cores_per_rank": 1,
+    "memory_mb_per_rank": 2048,
+    "exclusive": true,
+    "child_seconds": 1500,
+    "outer_alarm_seconds": 2100,
+    "native_seconds": 2400
+  },
+  "source": {
+    "commit": "2f25af228b826767ff72f2d5606ce8741e98e712",
+    "tracked_clean": true,
+    "status": ""
+  },
+  "driver": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/global_containment",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/global_containment",
+    "exists": true,
+    "bytes": 154848,
+    "sha256": "11e2b4e0bde07aa266e6503ad31e9e51c230a682c1561219fa424708d956938a"
+  },
+  "build": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/build.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/ns-exo/build/containment-001/build.json",
+    "exists": true,
+    "bytes": 107619,
+    "sha256": "a45a6f26de68fd1ad2919dda15952a2e36cdc5ea72d592dbf66f1d651050c734"
+  },
+  "inputs_before": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "exists": true,
+      "bytes": 975748264,
+      "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+      "exists": true,
+      "bytes": 13960420,
+      "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c"
+    }
+  ],
+  "inputs_after": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+      "exists": true,
+      "bytes": 975748264,
+      "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+      "exists": true,
+      "bytes": 13960420,
+      "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c"
+    }
+  ],
+  "fine_node_records": 7183990,
+  "fine_elements_header_only": 37563960,
+  "coarse_node_records": 59863,
+  "coarse_tetrahedra": 156679,
+  "coordinate_units": "cm",
+  "predicate": "outward_interval_inverse_then_exact_binary_dyadic_triple_products",
+  "bbox_policy": "coordinatewise_outward_rounding_of_min_minus_t_sum_v_minus_min_and_max_plus_t_sum_max_minus_v",
+  "containment": [
+    {
+      "barycentric_tolerance": 1e-10,
+      "inside": 5230710,
+      "outside": 1953280,
+      "outside_node_fraction": 0.27189347423924587
+    },
+    {
+      "barycentric_tolerance": 1e-08,
+      "inside": 5230727,
+      "outside": 1953263,
+      "outside_node_fraction": 0.2718911078662415
+    },
+    {
+      "barycentric_tolerance": 1e-06,
+      "inside": 5232025,
+      "outside": 1951965,
+      "outside_node_fraction": 0.27171042832743364
+    }
+  ],
+  "counts_by_mask": {
+    "0": 1951965,
+    "4": 1298,
+    "6": 17,
+    "7": 5230710
+  },
+  "membership": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/membership.bin",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/membership.bin",
+    "bytes": 7183990,
+    "sha256": "e3000e207c31c618b57953f4dde2146bf3ddb9efc148fc829f17add4b1e09e58"
+  },
+  "work": {
+    "nodes_visited": 222650755,
+    "leaf_cells_visited": 136732634,
+    "bbox_pairs": 27094455,
+    "predicate_pairs": 27094455,
+    "interval_pairs": 27094455,
+    "exact_pairs": 0,
+    "exact_pair_fraction": 0,
+    "exact_coarse_orientations": 0
+  },
+  "timing": {
+    "coarse_read_seconds": 0.072444304,
+    "index_prepare_seconds": 0.934733326,
+    "fine_read_classify_and_write_seconds": 38.766835955,
+    "total_seconds": 39.784475892
+  },
+  "max_rss_bytes": 80748544,
+  "native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/independent-monitor-2191760/native-000002.stdout",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/independent-monitor-2191760/native-000002.stdout",
+    "bytes": 4228,
+    "sha256": "d5161c654dedd9b9204ea29efdcdcba9b7ef8f6d1dff21364d437744a8852cc7"
+  },
+  "original_outer": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/controller-execution.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/controller-execution.json",
+    "bytes": 1697,
+    "sha256": "1446b78534a007fd61faa9920a44d9a5c76b7a6556142ef193b2352fe3022591"
+  },
+  "original_execution": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/execution.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/execution.json",
+    "bytes": 10736,
+    "sha256": "4bb7b3262ac3239dc05d9effc1825878d292cc2e059b4a3dbf30edcfa83585ac"
+  },
+  "original_raw": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/result.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/execution/diagnostic/products/result.json",
+    "bytes": 7892,
+    "sha256": "6fc50150837f6de8078c1e7a22a8981bbd0e3406806fecfeae21cf5697b7cf15"
+  },
+  "independent_terminal_audit": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/independent-monitor-2191760/audit-001/closed-audit-001.json",
+    "bytes": 17450,
+    "sha256": "4e15bfb113c9a04159c3c1369b0fd05fe51bde096d7f85378a0058fd491abdfc"
+  },
+  "original_profile_closure": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/native-bootstrap-closure.json",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-global-containment-dev-20261120/sdk-001/preparation-001/native-bootstrap-closure.json",
+    "bytes": 496,
+    "sha256": "294b59756c6865202db4c3b057b8715735f9065f4c80d50962dfff14cc340db7"
+  },
+  "actual_child_libnetcdf": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libnetcdf.so.19.2.2",
+    "bytes": 1564448,
+    "sha256": "7f7640b7bd357a2493a5b2e8ab514793b7f442ff16438b9f5daa201e64202ae6"
+  },
+  "sample_coordinate_check": {
+    "passed": true,
+    "distinct_original_node_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18
+    ],
+    "coordinate_scalars_read": 48,
+    "method": "Raw NetCDF C nc_get_var1_double, independent bounded ctypes reader; no scaling",
+    "reader_closed": true,
+    "full_large_payload_rehashed": false
+  },
+  "local_archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-2191760-closed-001\\index.json",
+      "bytes": 135361,
+      "sha256": "de57c7e98edf38b6b976e9af9c0efaac877079e05205c7ebcf5ebb6b3bbdace6"
+    },
+    "compressed": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-2191760-closed-001\\raw.tar.gz",
+      "bytes": 1198663,
+      "sha256": "55bf3493f8f5c6988e8f483b7a95906b757fbf0e457157ca78b9ea84535d2ba1"
+    },
+    "paths": 383,
+    "bytes": 12045786
+  },
+  "local_independent_replay": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\global-containment-2191760-closed-001\\independent-archive-replay-001.json",
+    "bytes": 480,
+    "sha256": "1815a300351290841bac11f6e5b8474b4754b1b815e04af6319274a6726adf55"
+  },
+  "native_projected_node_ids_compared": false,
+  "exact_geometric_difference_volume_measured": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "interpretation_limits": [
+    "Tolerance is dimensionless barycentric slack, not cm distance",
+    "Outside counts are not a node-by-node identity comparison with PETSc projected points",
+    "Geometric support alone does not measure transfer/operator error or PDE convergence",
+    "No boundary/internal or volume-weighted conclusion yet",
+    "Diagnostic time is outside formal PDE timing"
+  ]
+}

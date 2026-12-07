@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_first_linear_resource_budget_static_review",
+  "passed": true,
+  "scope": "static source/header/arithmetic review after actual P128 mesh; no new PDE, native job, MPI or large-input hash",
+  "document": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-first-linear-resource-budget.md",
+    "bytes": 14241,
+    "sha256": "c4dcdd87bd76217d52a5bc4981e343301f913fd9b44759f944e8c3cf17648430"
+  },
+  "actual_P128_capacity": {
+    "job_id": "2186480",
+    "final_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p128-002/independent-observation-001/capacity-final-001.json",
+    "final_sha256": "f1023ba290e979b0937288df68501b6973de2f630189618c08ea6be425c663d4",
+    "fine_cells": 37563960,
+    "free_dofs": 23151328,
+    "max_rank_hwm_bytes": 1310859264,
+    "ready_s": 821.586870749,
+    "public_s": 898.5840306400787,
+    "inner_launcher_s": 837.0341447789688,
+    "capacity_only": true,
+    "PDE_or_performance_success": false
+  },
+  "candidate_budgets": {
+    "primary_common_resources": {
+      "cores_per_rank": 1,
+      "ranks_per_node": 128,
+      "memory_mib_per_rank": 3072,
+      "exclusive": true,
+      "ucx_tls": "tcp,sm,self",
+      "KML_profile_sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+    },
+    "linear": {
+      "launcher_seconds": 7200,
+      "public_cli_seconds": 8400,
+      "native_seconds": 9600
+    },
+    "three_step_candidate": {
+      "launcher_seconds": 14400,
+      "public_cli_seconds": 15600,
+      "native_seconds": 16800
+    },
+    "status": "finite ceilings proposed for root review; not executed, not ETA or fit/convergence guarantees"
+  },
+  "static_byte_model": {
+    "free_dofs": 23151328,
+    "scalar_bytes": 8,
+    "index_bytes": 4,
+    "global_vector_bytes": 185210624,
+    "frozen_visible_six_vectors_bytes": 1111263744,
+    "gmres_default_initial_nlong_vectors": 9,
+    "gmres_default_initial_vector_bytes": 1666895616,
+    "gmres30_full_pointer_capacity_nlong_vectors": 34,
+    "gmres30_full_vector_capacity_bytes": 6297161216,
+    "gmres31_basis_subset_bytes": 5741529344,
+    "p1_full4_volume_structural_nnz_envelope": 1606642080,
+    "p1_full4_volume_CSR12byte_entries": 19279704960,
+    "outlet_count": 56,
+    "outlet_triangles": 14512,
+    "max_outlet_triangles": 440,
+    "sum_outlet_triangles_squared": 3947648,
+    "WK_free_support_bound_per_outlet": "nGamma <= 9*F (3 vertices/triangle, <=3 velocity components; constraints/zero normals reduce it)",
+    "WK_potential_dense_entries_upper": 319759488,
+    "WK_dense_entries_12byte_payload_upper": 3837113856,
+    "combined_volume_plus_WK_nnz_envelope": 1926401568,
+    "conditional_AIJacobian_coefficient_index_bytes": 23116818816,
+    "hand_nodes": 59863,
+    "hand_tets": 156679,
+    "hand_unconstrained_dofs_upper": 239452,
+    "hand_upper_dimension_dense_value_scale": 458698082432,
+    "one_dimensional_static_ncl": 7665,
+    "one_dimensional_dense_value_scale": 470017800,
+    "cl_two_nonzeros_per_row_per_transfer_payload_upper": 555631872,
+    "hand_four_nonzeros_per_row_P_payload_upper": 1111263744
+  },
+  "arithmetic_per_rank_gap": {
+    "bytes": 1910366208,
+    "GiB": 1.7791671752929688,
+    "scope": "3GiB minus observed process HWM, not guaranteed free memory/headroom for algebra"
+  },
+  "manual_coarse_metadata": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+    "file_bytes": 13960420,
+    "header_dimensions": {
+      "num_nodes": 59863,
+      "num_elem": 156679,
+      "num_side_sets": 61,
+      "num_node_sets": 61,
+      "num_el_blk": 1
+    },
+    "full_unconstrained_4field_dof_upper": 239452,
+    "actual_free_dofs_not_measured": true
+  },
+  "graph_source_derived_dimension": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+    "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+    "vertices": 3773,
+    "segments": 3772,
+    "terminals": 60,
+    "inlets": 4,
+    "outlets": 56,
+    "BFS_reached": 3773,
+    "degree_histogram": {
+      "1": 60,
+      "2": 3655,
+      "3": 58
+    },
+    "basin_bridges": 3,
+    "velocity_dofs_n_u": 3892,
+    "pressure_dofs": 3773,
+    "total_1d_dofs_ncl": 7665,
+    "scope": "pure parsed integer replication of pinned ClBuildDofs, no FE/MPI setup or factor measurement"
+  },
+  "pinned_gmres_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/impls/gmres/gmres.c",
+    "bytes": 38938,
+    "sha256": "db9a102247ee02c9f83c89709547ce7f4cabba89bc6e8a6589ed6765b3755ba2",
+    "selected_lines": [
+      {
+        "31": "#define GMRES_DEFAULT_MAXK     30"
+      },
+      {
+        "35": "PetscErrorCode KSPSetUp_GMRES(KSP ksp)"
+      },
+      {
+        "38": "  PetscInt   max_k, k;"
+      },
+      {
+        "42": "  max_k = gmres->max_k; /* restart size */"
+      },
+      {
+        "43": "  hh    = (max_k + 2) * (max_k + 1);"
+      },
+      {
+        "44": "  hes   = (max_k + 1) * (max_k + 1);"
+      },
+      {
+        "45": "  rs    = (max_k + 2);"
+      },
+      {
+        "46": "  cc    = (max_k + 1);"
+      },
+      {
+        "52": "    PetscCall(PetscMalloc1((max_k + 3) * (max_k + 9), &gmres->Rsvd));"
+      },
+      {
+        "53": "    PetscCall(PetscMalloc1(6 * (max_k + 2), &gmres->Dsvd));"
+      },
+      {
+        "57": "   4 + max_k + 1 (since we need it+1 vectors, and it <= max_k) */"
+      },
+      {
+        "58": "  gmres->vecs_allocated = VEC_OFFSET + 2 + max_k + gmres->nextra_vecs;"
+      },
+      {
+        "59": "  PetscCall(PetscMalloc1(gmres->vecs_allocated, &gmres->vecs));"
+      },
+      {
+        "60": "  PetscCall(PetscMalloc1(VEC_OFFSET + 2 + max_k, &gmres->user_work));"
+      },
+      {
+        "61": "  PetscCall(PetscMalloc1(VEC_OFFSET + 2 + max_k, &gmres->mwork_alloc));"
+      },
+      {
+        "62": "  if (gmres->q_preallocate || ksp->normtype == KSP_NORM_NONE) gmres->vv_allocated = VEC_OFFSET + 2 + PetscMin(max_k, ksp->max_it);"
+      },
+      {
+        "63": "  else gmres->vv_allocated = VEC_OFFSET + 2 + PetscMin(PetscMin(5, max_k), ksp->max_it);"
+      },
+      {
+        "64": "  PetscCall(KSPCreateVecs(ksp, gmres->vv_allocated, &gmres->user_work[0], 0, NULL));"
+      },
+      {
+        "65": "  gmres->mwork_alloc[0] = gmres->vv_allocated;"
+      },
+      {
+        "67": "  for (k = 0; k < gmres->vv_allocated; k++) gmres->vecs[k] = gmres->user_work[0][k];"
+      },
+      {
+        "92": "  PetscInt   it = 0, max_k = gmres->max_k;"
+      },
+      {
+        "125": "  while (!ksp->reason && it < max_k && ksp->its < ksp->max_it) {"
+      },
+      {
+        "132": "    if (gmres->vv_allocated <= it + VEC_OFFSET + 1) PetscCall(KSPGMRESGetNewVectors(ksp, it + 1));"
+      },
+      {
+        "201": "  PetscInt   N          = gmres->max_k + 1;"
+      },
+      {
+        "218": "    if (its == gmres->max_k) {"
+      },
+      {
+        "226": "        for (i = 0; i < gmres->max_k + 1; i++) PetscCall(VecCopy(VEC_VV(i), gmres->vecb[i]));"
+      },
+      {
+        "253": "  if (gmres->vecb) PetscCall(VecDestroyVecs(gmres->max_k + 1, &gmres->vecb));"
+      },
+      {
+        "263": "  gmres->vv_allocated   = 0;"
+      },
+      {
+        "264": "  gmres->vecs_allocated = 0;"
+      },
+      {
+        "405": "  nalloc = PetscMin(ksp->max_it, gmres->delta_allocate);"
+      },
+      {
+        "408": "  if (it + VEC_OFFSET + nalloc >= gmres->vecs_allocated) nalloc = gmres->vecs_allocated - it - VEC_OFFSET;"
+      },
+      {
+        "411": "  gmres->vv_allocated += nalloc;"
+      },
+      {
+        "416": "  for (k = 0; k < nalloc; k++) gmres->vecs[it + VEC_OFFSET + k] = gmres->user_work[nwork][k];"
+      },
+      {
+        "432": "    PetscCall(PetscMalloc1(gmres->max_k, &gmres->nrs));"
+      },
+      {
+        "469": "    PetscCall(PetscViewerASCIIPrintf(viewer, \"  restart=%\" PetscInt_FMT \", using %s\\n\", gmres->max_k, cstr));"
+      },
+      {
+        "472": "    PetscCall(PetscViewerStringSPrintf(viewer, \"%s restart %\" PetscInt_FMT, cstr, gmres->max_k));"
+      },
+      {
+        "527": "  PetscCall(PetscOptionsInt(\"-ksp_gmres_restart\", \"Number of Krylov search directions\", \"KSPGMRESSetRestart\", gmres->max_k, &restart, &flg));"
+      },
+      {
+        "578": "PetscErrorCode KSPGMRESGetRestart_GMRES(KSP ksp, PetscInt *max_k)"
+      },
+      {
+        "583": "  *max_k = gmres->max_k;"
+      },
+      {
+        "587": "PetscErrorCode KSPGMRESSetRestart_GMRES(KSP ksp, PetscInt max_k)"
+      },
+      {
+        "592": "  PetscCheck(max_k >= 1, PetscObjectComm((PetscObject)ksp), PETSC_ERR_ARG_OUTOFRANGE, \"Restart must be positive\");"
+      },
+      {
+        "594": "    gmres->max_k = max_k;"
+      },
+      {
+        "595": "  } else if (gmres->max_k != max_k) {"
+      },
+      {
+        "596": "    gmres->max_k    = max_k;"
+      },
+      {
+        "887": "  ksp->ops->setup                        = KSPSetUp_GMRES;"
+      },
+      {
+        "909": "  gmres->delta_allocate = GMRES_DELTA_DIRECTIONS;"
+      },
+      {
+        "913": "  gmres->max_k          = GMRES_DEFAULT_MAXK;"
+      }
+    ]
+  },
+  "pinned_gmres_header": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/impls/gmres/gmresimpl.h",
+    "bytes": 4966,
+    "sha256": "d901a7b6b59c51f121fd97cae03c7e347d323583aaa1be58b117522ab14388c5",
+    "selected": [
+      {
+        "line": 85,
+        "text": "  #define VEC_OFFSET     2"
+      },
+      {
+        "line": 88,
+        "text": "  #define VEC_VV(i)      gmres->vecs[VEC_OFFSET + i]"
+      }
+    ]
+  },
+  "coarse_factor_source_contract": {
+    "application_function": "ClSetCoarseSolver",
+    "application_line": 269,
+    "KSP": "preonly",
+    "PC": "lu",
+    "default_factor_solver": "mumps",
+    "hand_communicator": "full fine MPI communicator, no PCREDUNDANT or MatCreateRedundantMatrix",
+    "hand_input_matrix": "distributed coarse ownership inherited from interpolation columns via Galerkin",
+    "graph_input_matrix": "full communicator MPIAIJ, input rows on rank0; not proof of serial/root-only factor",
+    "pinned_implementation": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/mpi/mumps/impl/imumps.c",
+      "bytes": 213291,
+      "sha256": "ca9fec7f96687c936026d4b24d46f7f6f05793045e13838f0f6022416717fa7c"
+    },
+    "implementation_lines": {
+      "same_mumps_comm_without_explicit_omp_grouping": 2660,
+      "host_participates": 2679,
+      "MPI_distributed_input_ICNTL18_3": 2709,
+      "MPI_distributed_solution_ICNTL21_1": 2710,
+      "LU_sym_0": 3827,
+      "ICNTL28_package_default_then_options": 2859
+    },
+    "coarse_factor_measured": false,
+    "factor_replicated_on_every_rank_by_application": false,
+    "parallel_analysis_or_balanced_memory_confirmed": false,
+    "scope": "expected default under unchanged profile; actual coarse runtime factor/view/fill not yet measured"
+  },
+  "important_unknowns": [
+    "Fine AIJ actual nz_allocated/used, sparse stash/reallocation and any additional TS/SNES Jacobian allocation",
+    "ASM outer local DOFs/halo/submatrix and ILU1 symbolic/numeric fill",
+    "Actual per-outlet free velocity support nGamma and dense WK augmentation distribution",
+    "Hand constrained coarse DOF, interpolation remote buffers, RAP intermediate structure and MUMPS fronts/workspace/pivoting",
+    "P256 actual main capacity, ownership and strict actual runtime hardware/CPU coverage",
+    "Three-step nonlinear/line-search/Jacobian refresh counts and original-target convergence"
+  ],
+  "setup_scope_limit": {
+    "phase_setup_includes": [
+      "WK stencils",
+      "3D P or1D transfer/sparse operator",
+      "ready"
+    ],
+    "phase_setup_excludes": [
+      "SolveNS",
+      "fine J",
+      "ASM/ILU factors",
+      "Galerkin RAP",
+      "MUMPS coarse factor"
+    ],
+    "source_line": 5056,
+    "factor_capacity_admission": false
+  },
+  "resource_diagnostic_alternatives_not_executed": [
+    {
+      "name": "same-P128-one-node-small-memory-increase",
+      "ranks": 128,
+      "nodes": 1,
+      "ppn": 128,
+      "MiB_per_rank": 3456,
+      "MiB_per_node": 442368,
+      "requires_root_new_contract": true,
+      "guaranteed_fit": false
+    },
+    {
+      "name": "hand-P128-two-node-memory-layout-diagnostic",
+      "ranks": 128,
+      "nodes": 2,
+      "ppn": 64,
+      "MiB_per_rank": 6144,
+      "MiB_per_node": 393216,
+      "requires_new_capacity_hardware_layout_contract": true,
+      "pool_with_primary_12": false
+    },
+    {
+      "name": "planned-P256-after-actual-capacity",
+      "ranks": 256,
+      "nodes": 2,
+      "ppn": 128,
+      "MiB_per_rank": 3072,
+      "MiB_per_node": 393216,
+      "P256_capacity_measured": false
+    }
+  ],
+  "invalid_single_node_example": {
+    "ranks": 128,
+    "MiB_per_rank": 4096,
+    "MiB_per_node": 524288,
+    "ceiling": 450000,
+    "must_reject": true
+  },
+  "source_fingerprints": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\src\\fem\\ns_exo_overlap_test.cxx",
+      "bytes": 238205,
+      "sha256": "36d297eb717af8a4e3b279fd7ea0b8516c83778dc65a01a1fd0cfc95920f71cf"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\src\\fem\\centerline_pc.cxx",
+      "bytes": 59730,
+      "sha256": "a5b9f6c38df2f6462eec8ed689d913564a113e28032c15c81e108ce6fa91532c"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\src\\fem\\mesh_transfer.cxx",
+      "bytes": 18319,
+      "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\src\\fem\\mesh_transfer_remote.cxx",
+      "bytes": 14330,
+      "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\run.py",
+      "bytes": 79703,
+      "sha256": "69e4c85a0d316001c2cb4e94f48b7afad7e5f1804680b15ca6372c94fd2c74df"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\experiments\\ddconf\\manifest-large-v4.json",
+      "bytes": 3347,
+      "sha256": "64c9fa4989401b4d407cb03757a65044bb5217077d3bd3035e8b62f310c55593"
+    }
+  ],
+  "small_read_evidence": {
+    "mumps-default-source.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\mumps-default-source.json",
+      "bytes": 20313,
+      "sha256": "13dd6246d8584d02af42a6af1f39de825b413eaaadf0a1afc2f68b732005e8fe"
+    },
+    "mumps-default-source.stderr": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\mumps-default-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "mumps-implementation.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\mumps-implementation.json",
+      "bytes": 22693,
+      "sha256": "12bc60793d64b37c877eb828a08cb38ee98138aa995e0c5acf6b5a954a767afb"
+    },
+    "mumps-implementation.stderr": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\mumps-implementation.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "mumps-source.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\mumps-source.json",
+      "bytes": 847,
+      "sha256": "a6f52e1c730aa3875a49171c2f96e03fddea39663e7b4495f4388583ed1e8218"
+    },
+    "mumps-source.stderr": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\mumps-source.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "small-metadata.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\small-metadata.json",
+      "bytes": 14051,
+      "sha256": "b7d3f0bae6672aa9d3e3a0c26886f9809e0044d7547dd474dd3fa435f6eb3b35"
+    },
+    "small-metadata.stderr": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\small-metadata.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "small-metadata2.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\small-metadata2.json",
+      "bytes": 1380,
+      "sha256": "2cf4c3615f9c7abf72a968a8d3a261ae3b1fdeb9253a7132fb399059531d43d5"
+    },
+    "small-metadata2.stderr": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\small-metadata2.stderr",
+      "bytes": 276,
+      "sha256": "22be0038e2dcf9798f0e40235b475202655455f8db7657359dd25a6abf831e0e"
+    },
+    "static-byte-model.json": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\first-linear-resource-review-001\\static-byte-model.json",
+      "bytes": 1357,
+      "sha256": "6636010a5b09d509a4c4e542de0ee3f6f21c73e8c2cade438b8ac2fce9748547"
+    }
+  },
+  "new_scheduler_queries": 0,
+  "new_jobs_submitted": 0,
+  "new_MPI": 0,
+  "large_S_H_hashes": 0,
+  "production_source_changes": false,
+  "actual_new_linear_or_transient_result": false,
+  "P256_main_capacity": null,
+  "linear_success": null,
+  "transient_success": null,
+  "performance_qualified": false
+}

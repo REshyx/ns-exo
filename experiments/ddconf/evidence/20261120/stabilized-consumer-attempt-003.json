@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_stabilized_consumer_attempt_summary",
+  "attempt": 3,
+  "native_job_id": "2185741",
+  "passed": false,
+  "scope": "preserved strict library-cohort rejection despite explicit hostname selection; no large PDE or performance claim",
+  "native_terminal": {
+    "state": "FAILED",
+    "exit_code": 10001,
+    "job_exit_code": 1,
+    "create_time": "2026-11-19T22:06:35Z",
+    "start_time": "2026-11-19T22:13:47Z",
+    "end_time": "2026-11-19T22:15:24Z",
+    "exec_nodes": "cn12162",
+    "wallclock_seconds": 86,
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/native-consumer-003/terminal-djob-detailed-001.json",
+      "bytes": 4262,
+      "sha256": "3835d2f171786af7e7ca6484019dd04037573c7a2a11760c04cae3faa627dbb3"
+    }
+  },
+  "original_gate": {
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/prepare-003/execution/consumer-gate.json",
+      "bytes": 64195,
+      "sha256": "d10151ed49eafefe6ecd20b13b046733223bc7891dcb24bcb93542f9d05a36bf"
+    },
+    "passed": false,
+    "error": "ValueError: Independent original-profile frozen solve audit failed: exodus",
+    "classification": "runtime_library_cohort_mismatch",
+    "all_seven_mpi_children_exit_zero": true,
+    "compare_frozen_executed_by_original_controller": false,
+    "preserved_unchanged": true
+  },
+  "identities": {
+    "expected_cohort": {
+      "source_commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+      "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+      "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    "app_source": {
+      "commit": "4c6568e0f26e07753e51864671a60892e298b376",
+      "branch": "",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "controller_source": {
+      "commit": "8c78dca48c9eaddcbca920918e8464f9f0359da2",
+      "branch": "",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 20815,
+      "sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df"
+    },
+    "source_unchanged": true,
+    "input_closure_unchanged": true,
+    "actual_libpetsc_matches_build": true,
+    "complete_library_resolution_matches_build": false
+  },
+  "library_resolution": {
+    "receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/native-consumer-003/runtime-kml-resolution-difference.json",
+      "bytes": 2318,
+      "sha256": "d2ec8eba34b044472d3a846872bffb297dfbe8c35cc00f014feb8655fff23fca"
+    },
+    "path_differences": {
+      "libkservice.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkservice.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkservice.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkservice.so.25.2.1"
+      },
+      "libkblas.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/kblas/multi/libkblas.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi/libkblas.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sme/kblas/multi/libkblas.so.25.2.1"
+      },
+      "libklapack.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack.so.25.2.1"
+      },
+      "libkscalapack_full.so": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack_full.so",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack_full.so",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack_full.so"
+      },
+      "libklapack_full.so": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libklapack_full.so",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack_full.so",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libklapack_full.so"
+      },
+      "libkscalapack.so.25.2.1": {
+        "build": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/neon/libkscalapack.so.25.2.1",
+        "prelaunch": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack.so.25.2.1",
+        "runtime": "/work_ssd/software/HPCKit/25.2.1/kml/gcc/lib/sve512/libkscalapack.so.25.2.1"
+      }
+    },
+    "prelaunch_runtime_equal": true,
+    "historical_per_rank_kml_content_hashes_captured": false,
+    "scope": "captured ldd paths differ from build; hostname/model do not prove selected libraries or CPU class"
+  },
+  "fresh_numerical_observations": {
+    "three_models": [
+      {
+        "model": "traction",
+        "passed": true,
+        "original_rtol": 1e-10,
+        "original_atol": 1e-12,
+        "rhs_norm": 0.020687369298521118,
+        "true_residual": 2.4785870731150697e-14,
+        "independent_target": 2.068736929852112e-12,
+        "reason": "CONVERGED_ATOL",
+        "log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/e0-nullspace/products/traction.log",
+          "bytes": 13544,
+          "sha256": "29849c111a20d21a5ce93525978b9b52c9a59784d85264641c74a364aad47ccc"
+        },
+        "scope": "original explicit diagnostic target; no inferred iteration-cap claim"
+      },
+      {
+        "model": "dirichlet",
+        "passed": true,
+        "original_rtol": 1e-10,
+        "original_atol": 1e-12,
+        "rhs_norm": 0.020687369298521118,
+        "true_residual": 1.395145816246929e-12,
+        "independent_target": 2.068736929852112e-12,
+        "reason": "CONVERGED_RTOL",
+        "log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/e0-nullspace/products/dirichlet.log",
+          "bytes": 13533,
+          "sha256": "acbd9291d06da3d300c738cfec12e0b9d24a610b712b82246747f26e3277a15f"
+        },
+        "scope": "original explicit diagnostic target; no inferred iteration-cap claim"
+      },
+      {
+        "model": "rc",
+        "passed": true,
+        "original_rtol": 1e-10,
+        "original_atol": 1e-12,
+        "rhs_norm": 0.020687369298521118,
+        "true_residual": 2.4785870731150697e-14,
+        "independent_target": 2.068736929852112e-12,
+        "reason": "CONVERGED_ATOL",
+        "log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/e0-nullspace/products/rc.log",
+          "bytes": 13825,
+          "sha256": "983af6e024b847b4c872ecc46b565ad769bb06d2775082110fdf3f80bdf0563e"
+        },
+        "scope": "original explicit diagnostic target; no inferred iteration-cap claim"
+      }
+    ],
+    "complete_raw_inlet_coverage": {
+      "status": "passed",
+      "passed": true,
+      "scope": "all_target_inlet_nodes_exact_global_source_coordinate_and_finite_profile_coverage",
+      "inlets": [
+        {
+          "id": 11,
+          "name": "inlet1",
+          "source_nodes": 63,
+          "target_nodes": 63,
+          "target_rim_nodes": 22,
+          "exact_unambiguous_finite_nodes": 63,
+          "unmatched_count": 0,
+          "ambiguous_global_coordinate_count": 0,
+          "nonfinite_profile_count": 0,
+          "global_match_outside_inlet_count": 0,
+          "source_nonfinite_profile_count": 0,
+          "zero_vector_nodes": 22,
+          "unmatched_first_ids": [],
+          "ambiguous_first_ids": [],
+          "passed": true
+        }
+      ],
+      "nonfinite_source_coordinates": 0,
+      "source_bbox": {
+        "min": [
+          -2.5,
+          -1.3371881878481569,
+          -0.42
+        ],
+        "max": [
+          2.3223392054105214,
+          1.5271281292110201,
+          0.42
+        ]
+      },
+      "limitations": [
+        "Exact-match audit does not modify interpolation or prove physical inlet-profile accuracy.",
+        "Zero profiles are counted and not automatically called erroneous; inlet-rim zeros can be legitimate.",
+        "No nearest-node tolerance match is promoted to an exact coordinate match."
+      ]
+    },
+    "bc_source_equivalence": {
+      "passed": true,
+      "scope": "BC-source-only signatures; no topology load or global runtime sample claim",
+      "stores": [
+        {
+          "passed": true,
+          "signatures": [
+            "BC_AUDIT inlet id=11 inlet=1 faces=102 nodes=63 profile=5fad276b4c633bba times=101 waveform=d9d8adaed5c2f035 scale=1",
+            "BC_AUDIT wall id=21 inlet=0 faces=2714 nodes=1383 profile=cbf29ce484222325 times=0 waveform=cbf29ce484222325 scale=1",
+            "BC_AUDIT outlet id=101 inlet=0 faces=67 nodes=43 profile=a4952b21dfbbfc05 times=0 waveform=cbf29ce484222325 scale=1",
+            "BC_AUDIT outlet id=102 inlet=0 faces=53 nodes=35 profile=09bd80efa0653705 times=0 waveform=cbf29ce484222325 scale=1",
+            "BC_AUDIT outlet_model=rc consistent=1",
+            "BC_AUDIT wk id=101 Rp=0 Rd=20 C=0.01 L=0 Pv=0 Pd0=0",
+            "BC_AUDIT wk id=102 Rp=0 Rd=30 C=0.01 L=0 Pv=0 Pd0=0"
+          ],
+          "fields": [
+            {
+              "role": "inlet",
+              "id": 11,
+              "inlet": 1,
+              "faces": 102,
+              "nodes": 63,
+              "profile": "5fad276b4c633bba",
+              "times": 101,
+              "waveform": "d9d8adaed5c2f035",
+              "scale": 1.0
+            },
+            {
+              "role": "wall",
+              "id": 21,
+              "inlet": 0,
+              "faces": 2714,
+              "nodes": 1383,
+              "profile": "cbf29ce484222325",
+              "times": 0,
+              "waveform": "cbf29ce484222325",
+              "scale": 1.0
+            },
+            {
+              "role": "outlet",
+              "id": 101,
+              "inlet": 0,
+              "faces": 67,
+              "nodes": 43,
+              "profile": "a4952b21dfbbfc05",
+              "times": 0,
+              "waveform": "cbf29ce484222325",
+              "scale": 1.0
+            },
+            {
+              "role": "outlet",
+              "id": 102,
+              "inlet": 0,
+              "faces": 53,
+              "nodes": 35,
+              "profile": "09bd80efa0653705",
+              "times": 0,
+              "waveform": "cbf29ce484222325",
+              "scale": 1.0
+            }
+          ],
+          "wk": [
+            {
+              "id": 101,
+              "Rp": 0.0,
+              "Rd": 20.0,
+              "C": 0.01,
+              "L": 0.0,
+              "Pv": 0.0,
+              "Pd0": 0.0
+            },
+            {
+              "id": 102,
+              "Rp": 0.0,
+              "Rd": 30.0,
+              "C": 0.01,
+              "L": 0.0,
+              "Pv": 0.0,
+              "Pd0": 0.0
+            }
+          ],
+          "errors": []
+        },
+        {
+          "passed": true,
+          "signatures": [
+            "BC_AUDIT inlet id=11 inlet=1 faces=102 nodes=63 profile=5fad276b4c633bba times=101 waveform=d9d8adaed5c2f035 scale=1",
+            "BC_AUDIT wall id=21 inlet=0 faces=2714 nodes=1383 profile=cbf29ce484222325 times=0 waveform=cbf29ce484222325 scale=1",
+            "BC_AUDIT outlet id=101 inlet=0 faces=67 nodes=43 profile=a4952b21dfbbfc05 times=0 waveform=cbf29ce484222325 scale=1",
+            "BC_AUDIT outlet id=102 inlet=0 faces=53 nodes=35 profile=09bd80efa0653705 times=0 waveform=cbf29ce484222325 scale=1",
+            "BC_AUDIT outlet_model=rc consistent=1",
+            "BC_AUDIT wk id=101 Rp=0 Rd=20 C=0.01 L=0 Pv=0 Pd0=0",
+            "BC_AUDIT wk id=102 Rp=0 Rd=30 C=0.01 L=0 Pv=0 Pd0=0"
+          ],
+          "fields": [
+            {
+              "role": "inlet",
+              "id": 11,
+              "inlet": 1,
+              "faces": 102,
+              "nodes": 63,
+              "profile": "5fad276b4c633bba",
+              "times": 101,
+              "waveform": "d9d8adaed5c2f035",
+              "scale": 1.0
+            },
+            {
+              "role": "wall",
+              "id": 21,
+              "inlet": 0,
+              "faces": 2714,
+              "nodes": 1383,
+              "profile": "cbf29ce484222325",
+              "times": 0,
+              "waveform": "cbf29ce484222325",
+              "scale": 1.0
+            },
+            {
+              "role": "outlet",
+              "id": 101,
+              "inlet": 0,
+              "faces": 67,
+              "nodes": 43,
+              "profile": "a4952b21dfbbfc05",
+              "times": 0,
+              "waveform": "cbf29ce484222325",
+              "scale": 1.0
+            },
+            {
+              "role": "outlet",
+              "id": 102,
+              "inlet": 0,
+              "faces": 53,
+              "nodes": 35,
+              "profile": "09bd80efa0653705",
+              "times": 0,
+              "waveform": "cbf29ce484222325",
+              "scale": 1.0
+            }
+          ],
+          "wk": [
+            {
+              "id": 101,
+              "Rp": 0.0,
+              "Rd": 20.0,
+              "C": 0.01,
+              "L": 0.0,
+              "Pv": 0.0,
+              "Pd0": 0.0
+            },
+            {
+              "id": 102,
+              "Rp": 0.0,
+              "Rd": 30.0,
+              "C": 0.01,
+              "L": 0.0,
+              "Pv": 0.0,
+              "Pd0": 0.0
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "errors": []
+    },
+    "two_directions": [
+      {
+        "storage": "exodus",
+        "actual_line": "directional Jacobian check: shift=2000. ||FD||=2.61822 ||Jv-FD||=1.02908e-10 relative=3.93047e-11",
+        "passed": true,
+        "relative": 3.93047e-11,
+        "strict_limit": 1e-07,
+        "log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/frozen-exodus/solve.log",
+          "bytes": 13736,
+          "sha256": "56c7eb47591ab531a03291de375a74dcb921b12b8d4c034d57d09b6ca282af38"
+        }
+      },
+      {
+        "storage": "cache",
+        "actual_line": "directional Jacobian check: shift=2000. ||FD||=2.6511 ||Jv-FD||=1.15206e-10 relative=4.34559e-11",
+        "passed": true,
+        "relative": 4.34559e-11,
+        "strict_limit": 1e-07,
+        "log": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/frozen-cache/solve.log",
+          "bytes": 13977,
+          "sha256": "c9f61c0ec3aaeda77f17841574df2ddef524bbe8c2c139a32ad30814e41f2b3f"
+        }
+      }
+    ],
+    "direction_scope": "two first production y30 RC Jacobians; no FD request in three nullspace children",
+    "physical_jacobian_rhs_and_four_residuals": {
+      "passed": true,
+      "physical_dofs": 4432,
+      "matrix_max_error": 1.3322676295501878e-15,
+      "matrix_max_magnitude": 3.902045417405865,
+      "matrix_failing_entries": 0,
+      "rhs_max_error": 0.0,
+      "rhs_passed": true,
+      "step_max_difference_report_only": 0.0712710484440322,
+      "residuals": {
+        "reference_own": {
+          "true_residual": 2.7333526737253757e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_own": {
+          "true_residual": 1.848999105032426e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "reference_with_actual_step": {
+          "true_residual": 1.8489991050340313e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        },
+        "actual_with_reference_step": {
+          "true_residual": 2.7333526739699517e-05,
+          "rhs_norm": 0.34128732018213737,
+          "target": 3.412873201821374e-05,
+          "passed": true
+        }
+      }
+    }
+  },
+  "read_only_postprocessing": {
+    "passed": false,
+    "numerical_checks_passed": true,
+    "complete_provenance_passed": false,
+    "new_mpi_executions": 0,
+    "archived_independent_csr_provenance_recheck": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185741\\local-independent-recheck.json",
+      "bytes": 38836,
+      "sha256": "06b3ce9b1390bc966ef0ccb148de2d14d1ed8d317e82437f39afd98cd44af632"
+    },
+    "provenance_errors": [
+      [
+        "actual runtime dynamic-library resolution differs from the build/prelaunch capture"
+      ],
+      [
+        "actual runtime dynamic-library resolution differs from the build/prelaunch capture"
+      ]
+    ]
+  },
+  "actual_seven_launches": [
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/prepare-003/execution/bc-cache/launch-evidence.json",
+        "bytes": 52525,
+        "sha256": "f50d265cb1cbec055d6e5167422c4b9ead87aabeed30ddc25d04177d4e2e8968"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-stabilized-consumer/prepare-003/execution/bc-exodus/launch-evidence.json",
+        "bytes": 52301,
+        "sha256": "6a8a3f5ff5a2a1abb005c2c11c01ff9cf1b346717ccd654798c29cf58bb0c4d5"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/e0-nullspace/products/launch/dirichlet/launch-evidence.json",
+        "bytes": 51661,
+        "sha256": "c6381e4ae5867ac0e6f637989deae34f1b7fe47cec76d1747acd1319e8fe4a21"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/e0-nullspace/products/launch/rc/launch-evidence.json",
+        "bytes": 50642,
+        "sha256": "1850798fb1e81f08843883f63d5d7458accb271087470c4e529f0f3612dc526a"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/e0-nullspace/products/launch/traction/launch-evidence.json",
+        "bytes": 51657,
+        "sha256": "d0780913601058957b40864b2fc12ccff0757678965fbcb2866b1e65d74c1293"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/frozen-cache/launch-evidence.json",
+        "bytes": 53055,
+        "sha256": "2e7a2639f35f66a9d591d6d080689848bb8e81c4a18194079f5b69774d3b3c8b"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    },
+    {
+      "receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/metric-consumer-v3-p4-20261120/frozen-exodus/launch-evidence.json",
+        "bytes": 52838,
+        "sha256": "cce13c20e46bf475db8c1fc533e0346dfd892eb21c4bd8bffb391a7b6efa85fe"
+      },
+      "passed": true,
+      "actual_ranks": 4,
+      "hosts": [
+        "cn12162"
+      ],
+      "process_manager": "drun-pmix",
+      "runtime_petsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+    }
+  ],
+  "commands": [
+    {
+      "id": "input-audit",
+      "passed": true,
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "passed": true,
+        "remaining_running": [],
+        "tracking_errors": [],
+        "remote_process_exit_independently_verified": false
+      }
+    },
+    {
+      "id": "e0-nullspace",
+      "passed": true,
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "passed": true,
+        "remaining_running": [],
+        "tracking_errors": [],
+        "remote_process_exit_independently_verified": false
+      }
+    },
+    {
+      "id": "frozen-exodus",
+      "passed": true,
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "passed": true,
+        "remaining_running": [],
+        "tracking_errors": [],
+        "remote_process_exit_independently_verified": false
+      }
+    },
+    {
+      "id": "bc-exodus",
+      "passed": true,
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "passed": true,
+        "remaining_running": [],
+        "tracking_errors": [],
+        "remote_process_exit_independently_verified": false
+      }
+    },
+    {
+      "id": "frozen-cache",
+      "passed": true,
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "passed": true,
+        "remaining_running": [],
+        "tracking_errors": [],
+        "remote_process_exit_independently_verified": false
+      }
+    },
+    {
+      "id": "bc-cache",
+      "passed": true,
+      "exit_code": 0,
+      "error": null,
+      "cleanup": {
+        "passed": true,
+        "remaining_running": [],
+        "tracking_errors": [],
+        "remote_process_exit_independently_verified": false
+      }
+    }
+  ],
+  "raw_archive": {
+    "directory": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185741",
+    "files": 241,
+    "bytes": 14153049,
+    "archive": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185741\\raw.tar.gz",
+      "bytes": 5492838,
+      "sha256": "11b6e7387be41108fc4b47ead9f540e60c1453d0288e93028ea7cbf2c2208a48"
+    },
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stabilization-evidence\\2185741\\hash-index.json",
+      "bytes": 123485,
+      "sha256": "e380ee9e9775cdf04cfb285dec5177d04d1e0b48ca5a7cd4f90b0750d93ac0ec"
+    },
+    "all_file_hashes_verified": true,
+    "old_C5_indices_only_resolve_immutable_geometry_proof": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\hash-index.json",
+        "bytes": 128784,
+        "sha256": "cdd6c51a20d227c6960948d4c052c04393657852aa180fb3e7ebc6f6cf4b6a38"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\options-hash-index.json",
+        "bytes": 11656,
+        "sha256": "ecf93931a3e012302c67752a3cea397fb86fda7f045cafa6ce5a93b88494c720"
+      }
+    ]
+  },
+  "next_attempt": {
+    "status": "root separately authorized fixed-NEON profile004; no claim of its outcome in this failed003 summary",
+    "sdk_and_application_unchanged": true,
+    "runtime_environment_is_new_configuration": true
+  },
+  "limitations": [
+    "Explicit hostname cn12162 did not establish selected NEON libraries or a homogeneous CPU class.",
+    "Same PETSc content is not the same complete linked-library cohort.",
+    "Current full-field equality and performance equivalence are not claimed.",
+    "Original001 and002 remain independent failures."
+  ]
+}

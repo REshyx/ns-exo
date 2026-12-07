@@ -1,0 +1,851 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_runtime_probe_sdk001_actual_failure_independent_audit",
+  "audit_completed": true,
+  "attempt_passed": false,
+  "scope": "Independent terminal raw reconciliation. Four original rank placements are valid; CPU classes and per-host runtime library contents were never observed by this failed worker. No SDK001/APP files changed.",
+  "native": {
+    "jobId": "2186117",
+    "state": "FAILED",
+    "exitCode": 10001,
+    "jobExitCode": 2,
+    "startTime": "2026-11-19T22:54:18Z",
+    "endTime": "2026-11-19T22:54:37Z",
+    "exclusive": true,
+    "jobWallClockLimit": 360,
+    "resGroups": [
+      {
+        "taskGroupName": "rg0",
+        "minReplica": 4,
+        "replica": 4,
+        "nnodes": "1",
+        "ntasksPerNode": 4,
+        "preferNodes": "!cn12062",
+        "nodeSelectPolicyReq": "-",
+        "nodeSelectPolicyEff": "SEQUENCE",
+        "affinityRequest": [
+          "core[count=1]"
+        ],
+        "taskLabels": "queue_q_hpcapp aarch64",
+        "resReq": {
+          "mem": 1024,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "resAlloc": {
+          "cpu": 1,
+          "mem": 1024,
+          "gpu": {
+            "amount": 0,
+            "type": "gpu"
+          },
+          "npu": {
+            "count": 0,
+            "name": "npu"
+          },
+          "license": {}
+        },
+        "nodeResUsages": [
+          {
+            "tPreCheckRunTime": 0,
+            "execNode": "cn12104",
+            "resIndex": "0/4",
+            "userCpuTime": 0,
+            "systemCpuTime": 4,
+            "memswMax": 214,
+            "memMax": 214,
+            "memAvg": 41,
+            "memReal": 0,
+            "rss": 0,
+            "cache": 164,
+            "preHookRunTime": 0,
+            "postHookRunTime": 0,
+            "hostPreHookRunTime": 10,
+            "hostPostHookRunTime": 0,
+            "swap": 0,
+            "swapMax": 0,
+            "wallclockDuration": 8,
+            "sstoppedTime": 0,
+            "cpuUtilAvg": 75,
+            "cpuUtilRecent": 75,
+            "gpuUtilAvg": [],
+            "gpuUtilRecent": [],
+            "npuUtilRecent": [],
+            "pids": "-",
+            "hwThreads": "0-3",
+            "gpuIds": "-",
+            "npuIds": "-"
+          }
+        ]
+      }
+    ]
+  },
+  "original_launch": {
+    "passed": false,
+    "status": "failed",
+    "launcher_exit": 255,
+    "actual_ranks": 4,
+    "hosts": [
+      "cn12104"
+    ],
+    "binding_check": {
+      "errors": [],
+      "observed_hosts": [
+        "cn12104"
+      ],
+      "passed": true,
+      "physical_cores_unique": true,
+      "runtime_observed_ranks": [
+        3
+      ]
+    },
+    "transport_environment_check": {
+      "errors": [],
+      "passed": true,
+      "scope": "Actual rank process environment before exec; not proof of internally selected UCX wire transport."
+    },
+    "scheduler_containment": {
+      "all_observed_ranks_in_job_cgroup": true,
+      "interpretation": "Job ID membership is an observed path check, not proof of exclusive cores. Inspect effective cpuset masks and submission exclusivity.",
+      "rank_job_cgroup_membership": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true
+      }
+    }
+  },
+  "joined_startup_original_pid_evidence": [
+    {
+      "rank": 0,
+      "pid": 314501,
+      "host": "cn12104",
+      "original_cpus": [
+        0
+      ],
+      "original_topology": [
+        {
+          "core": 0,
+          "cpu": 0,
+          "socket": 0
+        }
+      ],
+      "local_rank": null,
+      "actual_rank_environment": {
+        "PMIX_RANK": "0"
+      },
+      "startup_error": "ValueError: missing or conflicting rank variables: {}",
+      "status_masks": {
+        "Cpus_allowed_list": "0",
+        "Mems_allowed_list": "0-31"
+      },
+      "cgroup": "13:files:/\n12:memory:/batch/container_2186117_rg0_00000000_e01\n11:net_cls,net_prio:/\n10:pids:/system.slice/batch-agent.service\n9:perf_event:/\n8:freezer:/batch/container_2186117_rg0_00000000_e01/step_0\n7:cpu,cpuacct:/batch/container_2186117_rg0_00000000_e01\n6:rdma:/\n5:cpuset:/batch/container_2186117_rg0_00000000_e01\n4:devices:/system.slice/batch-agent.service\n3:hugetlb:/\n2:blkio:/\n1:name=systemd:/system.slice/batch-agent.service\n",
+      "kernel_cpuset_files": {},
+      "kernel_cpuset_read_errors": {
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective'"
+      }
+    },
+    {
+      "rank": 1,
+      "pid": 314502,
+      "host": "cn12104",
+      "original_cpus": [
+        1
+      ],
+      "original_topology": [
+        {
+          "core": 1,
+          "cpu": 1,
+          "socket": 0
+        }
+      ],
+      "local_rank": null,
+      "actual_rank_environment": {
+        "PMIX_RANK": "1"
+      },
+      "startup_error": "ValueError: missing or conflicting rank variables: {}",
+      "status_masks": {
+        "Cpus_allowed_list": "1",
+        "Mems_allowed_list": "0-31"
+      },
+      "cgroup": "13:files:/\n12:memory:/batch/container_2186117_rg0_00000000_e01\n11:net_cls,net_prio:/\n10:pids:/system.slice/batch-agent.service\n9:perf_event:/\n8:freezer:/batch/container_2186117_rg0_00000000_e01/step_0\n7:cpu,cpuacct:/batch/container_2186117_rg0_00000000_e01\n6:rdma:/\n5:cpuset:/batch/container_2186117_rg0_00000000_e01\n4:devices:/system.slice/batch-agent.service\n3:hugetlb:/\n2:blkio:/\n1:name=systemd:/system.slice/batch-agent.service\n",
+      "kernel_cpuset_files": {},
+      "kernel_cpuset_read_errors": {
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective'"
+      }
+    },
+    {
+      "rank": 2,
+      "pid": 314503,
+      "host": "cn12104",
+      "original_cpus": [
+        2
+      ],
+      "original_topology": [
+        {
+          "core": 2,
+          "cpu": 2,
+          "socket": 0
+        }
+      ],
+      "local_rank": null,
+      "actual_rank_environment": {
+        "PMIX_RANK": "2"
+      },
+      "startup_error": "ValueError: missing or conflicting rank variables: {}",
+      "status_masks": {
+        "Cpus_allowed_list": "2",
+        "Mems_allowed_list": "0-31"
+      },
+      "cgroup": "13:files:/\n12:memory:/batch/container_2186117_rg0_00000000_e01\n11:net_cls,net_prio:/\n10:pids:/system.slice/batch-agent.service\n9:perf_event:/\n8:freezer:/batch/container_2186117_rg0_00000000_e01/step_0\n7:cpu,cpuacct:/batch/container_2186117_rg0_00000000_e01\n6:rdma:/\n5:cpuset:/batch/container_2186117_rg0_00000000_e01\n4:devices:/system.slice/batch-agent.service\n3:hugetlb:/\n2:blkio:/\n1:name=systemd:/system.slice/batch-agent.service\n",
+      "kernel_cpuset_files": {},
+      "kernel_cpuset_read_errors": {
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective'"
+      }
+    },
+    {
+      "rank": 3,
+      "pid": 314504,
+      "host": "cn12104",
+      "original_cpus": [
+        3
+      ],
+      "original_topology": [
+        {
+          "core": 3,
+          "cpu": 3,
+          "socket": 0
+        }
+      ],
+      "local_rank": null,
+      "actual_rank_environment": {
+        "PMIX_RANK": "3"
+      },
+      "startup_error": "ValueError: missing or conflicting rank variables: {}",
+      "status_masks": {
+        "Cpus_allowed_list": "3",
+        "Mems_allowed_list": "0-31"
+      },
+      "cgroup": "13:files:/\n12:memory:/batch/container_2186117_rg0_00000000_e01\n11:net_cls,net_prio:/\n10:pids:/system.slice/batch-agent.service\n9:perf_event:/\n8:freezer:/batch/container_2186117_rg0_00000000_e01/step_0\n7:cpu,cpuacct:/batch/container_2186117_rg0_00000000_e01\n6:rdma:/\n5:cpuset:/batch/container_2186117_rg0_00000000_e01\n4:devices:/system.slice/batch-agent.service\n3:hugetlb:/\n2:blkio:/\n1:name=systemd:/system.slice/batch-agent.service\n",
+      "kernel_cpuset_files": {},
+      "kernel_cpuset_read_errors": {
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.cpus.effective'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_cpus'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.effective_mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems'",
+        "/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective": "[Errno 13] Permission denied: '/sys/fs/cgroup/cpuset/batch/container_2186117_rg0_00000000_e01/cpuset.mems.effective'"
+      }
+    }
+  ],
+  "root_cause": {
+    "stage": "worker LOCAL_KEYS lookup, before CPU capture and host library capture",
+    "evidence": "The pinned SDK001 calls mandatory global lookup then mandatory local lookup. Original PMIX_RANK and identical worker PID are present for all four; no local variable was recorded.",
+    "not_a_cpu_mixed_or_library_failure": true
+  },
+  "source_inputs_unchanged": true,
+  "source_checks": [
+    {
+      "source": "app/dawn-env.sh",
+      "sha256": "215a2294b3f21d5d7b833b725a782f455242ab085a857626eda2cf80113ac885",
+      "bytes": 1751
+    },
+    {
+      "source": "app/experiments/ddconf/platforms/launch.py",
+      "sha256": "f4d8daf025619fa14735cf50fdd499023c003ec5dbe640698931a018074bad4b",
+      "bytes": 15457
+    },
+    {
+      "source": "app/experiments/ddconf/platforms/launch.sh",
+      "sha256": "5616b2a2b8e88f493746d83d7075f742ece180b599e4280af9e82fdb0d17e491",
+      "bytes": 1452
+    },
+    {
+      "source": "app/experiments/ddconf/platforms/rank_wrapper.py",
+      "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165",
+      "bytes": 5360
+    },
+    {
+      "source": "app/experiments/ddconf/platforms/runtime_affinity.py",
+      "sha256": "36af46bcc6673060119045de632130dc6cfd580df163efab7953ba5e35303fd4",
+      "bytes": 1844
+    },
+    {
+      "source": "app/experiments/ddconf/platforms/transport_env.py",
+      "sha256": "69066c17ac9ccc231d5d4fe03cc76848eab482ab264190bf6f11319d5af08bda",
+      "bytes": 3068
+    },
+    {
+      "source": "runtime_probe.py",
+      "sha256": "39ad918a7a36070a641f9a5137401928eb79a1fda1eacdf5940a06e6ca02abbb",
+      "bytes": 14732
+    },
+    {
+      "source": "runtime_probe_common.py",
+      "sha256": "9cd76b4b8b496c38ac045cf5e6ee70a13ccbb37e15f8dee2930a90f2df0a7c5e",
+      "bytes": 19223
+    },
+    {
+      "source": "runtime_probe_processes.py",
+      "sha256": "c8783666f3f634b9b59bcbeb78e7a5443a912518f4ee1ef994b083ca52bef391",
+      "bytes": 5230
+    },
+    {
+      "source": "runtime_probe_worker.py",
+      "sha256": "5c8a4fcdfc5eda2c676db9aeee1a803086d27b41be6d340a4f0f2c39cdc2ece5",
+      "bytes": 6697
+    }
+  ],
+  "owned_cleanup": {
+    "before": [],
+    "known": [
+      {
+        "depth": 0,
+        "pid": 314007,
+        "ppid": 313726,
+        "session": 314007,
+        "start_ticks": 128263784,
+        "state": "S"
+      },
+      {
+        "depth": 1,
+        "pid": 314027,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263794,
+        "state": "S"
+      },
+      {
+        "depth": 2,
+        "pid": 314029,
+        "ppid": 314027,
+        "session": 314007,
+        "start_ticks": 128263794,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314049,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263804,
+        "state": "S"
+      },
+      {
+        "depth": 2,
+        "pid": 314050,
+        "ppid": 314049,
+        "session": 314007,
+        "start_ticks": 128263804,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314056,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263809,
+        "state": "S"
+      },
+      {
+        "depth": 2,
+        "pid": 314057,
+        "ppid": 314056,
+        "session": 314007,
+        "start_ticks": 128263809,
+        "state": "S"
+      },
+      {
+        "depth": 3,
+        "pid": 314058,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263815,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314059,
+        "ppid": 314058,
+        "session": 314007,
+        "start_ticks": 128263820,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314060,
+        "ppid": 314058,
+        "session": 314007,
+        "start_ticks": 128263820,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314061,
+        "ppid": 314058,
+        "session": 314007,
+        "start_ticks": 128263820,
+        "state": "R"
+      },
+      {
+        "depth": 3,
+        "pid": 314062,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263832,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314064,
+        "ppid": 314062,
+        "session": 314007,
+        "start_ticks": 128263837,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314065,
+        "ppid": 314062,
+        "session": 314007,
+        "start_ticks": 128263837,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314066,
+        "ppid": 314062,
+        "session": 314007,
+        "start_ticks": 128263837,
+        "state": "R"
+      },
+      {
+        "depth": 3,
+        "pid": 314067,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263847,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314068,
+        "ppid": 314067,
+        "session": 314007,
+        "start_ticks": 128263853,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314069,
+        "ppid": 314067,
+        "session": 314007,
+        "start_ticks": 128263853,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314070,
+        "ppid": 314067,
+        "session": 314007,
+        "start_ticks": 128263853,
+        "state": "R"
+      },
+      {
+        "depth": 3,
+        "pid": 314071,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263863,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314072,
+        "ppid": 314071,
+        "session": 314007,
+        "start_ticks": 128263867,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314073,
+        "ppid": 314071,
+        "session": 314007,
+        "start_ticks": 128263868,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314074,
+        "ppid": 314071,
+        "session": 314007,
+        "start_ticks": 128263868,
+        "state": "R"
+      },
+      {
+        "depth": 3,
+        "pid": 314076,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263880,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314077,
+        "ppid": 314076,
+        "session": 314007,
+        "start_ticks": 128263885,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314078,
+        "ppid": 314076,
+        "session": 314007,
+        "start_ticks": 128263885,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314079,
+        "ppid": 314076,
+        "session": 314007,
+        "start_ticks": 128263885,
+        "state": "R"
+      },
+      {
+        "depth": 3,
+        "pid": 314080,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263897,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314088,
+        "ppid": 314080,
+        "session": 314007,
+        "start_ticks": 128263901,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314086,
+        "ppid": 314080,
+        "session": 314007,
+        "start_ticks": 128263901,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314087,
+        "ppid": 314080,
+        "session": 314007,
+        "start_ticks": 128263901,
+        "state": "R"
+      },
+      {
+        "depth": 3,
+        "pid": 314117,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263912,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314120,
+        "ppid": 314117,
+        "session": 314007,
+        "start_ticks": 128263917,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314118,
+        "ppid": 314117,
+        "session": 314007,
+        "start_ticks": 128263917,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314119,
+        "ppid": 314117,
+        "session": 314007,
+        "start_ticks": 128263917,
+        "state": "S"
+      },
+      {
+        "depth": 3,
+        "pid": 314121,
+        "ppid": 314057,
+        "session": 314007,
+        "start_ticks": 128263927,
+        "state": "S"
+      },
+      {
+        "depth": 4,
+        "pid": 314122,
+        "ppid": 314121,
+        "session": 314007,
+        "start_ticks": 128263932,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314123,
+        "ppid": 314121,
+        "session": 314007,
+        "start_ticks": 128263932,
+        "state": "R"
+      },
+      {
+        "depth": 4,
+        "pid": 314124,
+        "ppid": 314121,
+        "session": 314007,
+        "start_ticks": 128263932,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314127,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263944,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314129,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263950,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314130,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263960,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314151,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128263986,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314216,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128264017,
+        "state": "S"
+      },
+      {
+        "depth": 2,
+        "pid": 314217,
+        "ppid": 314216,
+        "session": 314007,
+        "start_ticks": 128264017,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314222,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128264022,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314230,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128264056,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314233,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128264078,
+        "state": "R"
+      },
+      {
+        "depth": 1,
+        "pid": 314244,
+        "ppid": 314007,
+        "session": 314007,
+        "start_ticks": 128264108,
+        "state": "S"
+      }
+    ],
+    "passed": true,
+    "remaining_running": [],
+    "remote_process_exit_independently_verified": false,
+    "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+    "signals": [],
+    "tracking_errors": []
+  },
+  "hardware_observed": false,
+  "runtime_libraries_match": false,
+  "cpu_class_status": "not_observed",
+  "kernel_cpuset_status": "unknown_unreadable",
+  "host_library_witness_count": 0,
+  "cpu_rank_record_count": 0,
+  "library_scope": "launcher executable was Python; absent actual_libpetsc is expected and is not a production solver dependency gate.",
+  "raw_files": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/config.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/config.json",
+      "bytes": 9925,
+      "sha256": "9366a1e69d03d7f139dfcacf4759853bb040e09943802fa56356745bfaba598a"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/execution.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/execution.json",
+      "bytes": 9356,
+      "sha256": "d23f71823ff605982873efc2cd9b6c58065a8bdad8c40cd3d2332aafb7131f72"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/launch-evidence.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/launch-evidence.json",
+      "bytes": 29082,
+      "sha256": "8aba7238d3404fa98ccaff14e37225a6d119898c84902358a5cb54e9987d0643"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/monitor-cn12104-897564437.lock",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/monitor-cn12104-897564437.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000000.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000000.json",
+      "bytes": 3115,
+      "sha256": "d027c841ef0ef4aaaf292acd7bd7e9105bff2b0eaeee6231aae163101065e6d7"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000001.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000001.json",
+      "bytes": 3115,
+      "sha256": "abf570d259510fb09a61401640a1c568a46a818ea2919e460153031c065beb98"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000002.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000002.json",
+      "bytes": 3115,
+      "sha256": "ff08cb0af183255a18ea28383a6f0dbf453b478ee01f2938f74b546f8bb7cebc"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000003.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/rank-placement/rank-000003.json",
+      "bytes": 3115,
+      "sha256": "1d88087074bceb5a2f8f7586bc4781c81d1f3d8404e7f6f312b50baa545834b8"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/runtime-affinity-cn12104-897564437.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/launch/runtime-affinity-cn12104-897564437.json",
+      "bytes": 2085,
+      "sha256": "f77249422b7a4f65619968f3f053380812750710cc7831559ecce1947b143a57"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/plan.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/plan.json",
+      "bytes": 11626,
+      "sha256": "7274e05670eb687e0e8b771c614bc7531d31bbbe6923d16581308aaaf2a40206"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/process.log",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/process.log",
+      "bytes": 3414,
+      "sha256": "a516681c2c3bbc8297e6644e4cdaae6b6fb61319e903e365f218e1070e3894ba"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/result.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/result.json",
+      "bytes": 27154,
+      "sha256": "65c0d025ad0776fcda8f9318b7cf99d04ef736b7b1cfcc06207304960356e603"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314501.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314501.json",
+      "bytes": 151,
+      "sha256": "98ffccf18367647aa40ecee89a8de9ed0c1b9a3a98220aa4115ea8a9b422b0d2"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314502.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314502.json",
+      "bytes": 151,
+      "sha256": "f69fb839f934684155f36a7a8414f949236d1d422eb9d547f0cc310975467e7f"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314503.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314503.json",
+      "bytes": 151,
+      "sha256": "a7ea0a47a83a340a2565857b600794257ad353464e8f4f2d5e47b2cd68cae6de"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314504.json",
+      "relative_path": "runs/ddconf-runtime-hardware-probe/p4-observe-001/worker-records/startup-29b73a5029c4afb5-314504.json",
+      "bytes": 151,
+      "sha256": "ac668bf15a65f9fec6b2cf0671abb8a2dc41d82adf494baf800de5c06b3e3519"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-001/root-observation-001/native.stderr",
+      "relative_path": "runs/ddconf/controls/runtime-hardware-p4-001/root-observation-001/native.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/runtime-hardware-p4-001/root-observation-001/native.stdout",
+      "relative_path": "runs/ddconf/controls/runtime-hardware-p4-001/root-observation-001/native.stdout",
+      "bytes": 4231,
+      "sha256": "2d6a1b12ff1588b1f5d38cbf56991d6980b39df22eb77c9039d00bb08688ad75"
+    }
+  ],
+  "raw_result": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk001-actual-p4-failure-001\\runs\\ddconf-runtime-hardware-probe\\p4-observe-001\\result.json",
+    "bytes": 27154,
+    "sha256": "65c0d025ad0776fcda8f9318b7cf99d04ef736b7b1cfcc06207304960356e603"
+  },
+  "raw_execution": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\runtime-probe-sdk001-actual-p4-failure-001\\runs\\ddconf-runtime-hardware-probe\\p4-observe-001\\execution.json",
+    "bytes": 9356,
+    "sha256": "d23f71823ff605982873efc2cd9b6c58065a8bdad8c40cd3d2332aafb7131f72"
+  }
+}

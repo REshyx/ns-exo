@@ -1,0 +1,168 @@
+{
+  "kind": "ns_exo_integrated_cycle_controller_failed_after_unit",
+  "original_status": "FAILED",
+  "native": {
+    "job": "23296365",
+    "state": "FAILED",
+    "terminal": true,
+    "native_rows": [
+      [
+        "23296365",
+        "FAILED",
+        "1:0",
+        "6",
+        "h02r4n06"
+      ],
+      [
+        "23296365.batch",
+        "FAILED",
+        "1:0",
+        "6",
+        "h02r4n06"
+      ],
+      [
+        "23296365.extern",
+        "COMPLETED",
+        "0:0",
+        "6",
+        "h02r4n06"
+      ],
+      [
+        "23296365.0",
+        "COMPLETED",
+        "0:0",
+        "1",
+        "h02r4n06"
+      ]
+    ],
+    "archive": {
+      "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-merged-rc-cycle-20261120/attempt-002/closed-raw.tar.gz",
+      "bytes": 760752,
+      "sha256": "78758c02dce9d0e5d3012d5fa7d8012c6657906a67e8eebefbdd100c63018f59"
+    },
+    "files": 67
+  },
+  "job": "23296365",
+  "original_files": 67,
+  "source": "d132a1ab996138f4f1a0b4151a4b0738eeab52ac",
+  "public_PDE_runs": 0,
+  "closed_unit_replay": {
+    "passed": true,
+    "scope": "Actual one-rank/explicit SELF four-DOF ASM(ILU0) action and counts; not geometric-domain/coarse/PDE qualification",
+    "checks": [
+      {
+        "cycle": "ras",
+        "counts": {
+          "passed": true,
+          "errors": [],
+          "cycle": "ras",
+          "scope": "Actual successful action calls; setup requests are not factor event counts"
+        },
+        "maximum_action_error": 0.0,
+        "difference_from_2B": 0.3276190476190476,
+        "difference_from_B": 0.0,
+        "operators": [
+          {
+            "phase": "bound",
+            "cycle": "ras",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "1",
+            "A_id": "1",
+            "P_id": "1",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "1",
+            "A_id": "1",
+            "P_id": "1",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          }
+        ],
+        "operator_flags": [
+          {
+            "phase": "bound",
+            "cycle": "ras",
+            "before_A": "0",
+            "before_P": "0",
+            "after_A": "1",
+            "after_P": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras",
+            "after_A": "1",
+            "after_P": "1"
+          }
+        ]
+      },
+      {
+        "cycle": "ras2",
+        "counts": {
+          "passed": true,
+          "errors": [],
+          "cycle": "ras2",
+          "scope": "Actual successful action calls; setup requests are not factor event counts"
+        },
+        "maximum_action_error": 5.551115123125783e-17,
+        "difference_from_2B": 0.32761904761904753,
+        "difference_from_B": 0.022857142857142864,
+        "operators": [
+          {
+            "phase": "bound",
+            "cycle": "ras2",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "43",
+            "A_id": "43",
+            "P_id": "43",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras2",
+            "after_A": "1",
+            "after_P": "1",
+            "rows": "4",
+            "cols": "4",
+            "J_id": "43",
+            "A_id": "43",
+            "P_id": "43",
+            "bound_same_J": "1",
+            "dm_compute_explicitly_disabled": "1"
+          }
+        ],
+        "operator_flags": [
+          {
+            "phase": "bound",
+            "cycle": "ras2",
+            "before_A": "0",
+            "before_P": "0",
+            "after_A": "1",
+            "after_P": "1"
+          },
+          {
+            "phase": "setup_done",
+            "cycle": "ras2",
+            "after_A": "1",
+            "after_P": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "reason": "Controller tested an incorrect output label after the actual SELF action returned zero. All nine PDE launches were skipped."
+}

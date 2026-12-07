@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_reader_stage_boundary",
+  "scope": "Complete producer/launcher stage at actual P128; external canonical sort, byte comparison and admission still pending. No PDE or assembled DOF claim.",
+  "passed_reader_stage": true,
+  "job_id": "2185618",
+  "attempt": 3,
+  "frozen_APP_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+  "producer": {
+    "source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+    "probe_binary_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+    "sha256_backend": "openssl-evp",
+    "sha256_provider_version": "OpenSSL 1.1.1wa  16 Nov 2023",
+    "actual_libcrypto": {
+      "exists": true,
+      "path": "/usr/lib64/libcrypto.so.1.1",
+      "resolved_path": "/usr/lib64/libcrypto.so.1.1.1wa",
+      "bytes": 2832848,
+      "sha256": "8a117f63d660700ae23f3b429325a507d068b2325fbc9a87f0045158c27ccbc0",
+      "source": "dladdr",
+      "provider_version": "OpenSSL 1.1.1wa  16 Nov 2023"
+    },
+    "actual_libpetsc": {
+      "exists": true,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+      "bytes": 33054712,
+      "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+      "source": "ldd"
+    },
+    "build_receipt": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-cache-evp-path-dev-20261120/ns-exo/build/cache-evp-002/build.json",
+      "sha256": "c01178a63461c48cd4e7c0d2f324bc7a2bbd116967060b41ad14e33446c3aa0c",
+      "bytes": 24259
+    }
+  },
+  "cache_input": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "bytes": 5650099066
+  },
+  "cache_input_after": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+    "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+    "bytes": 5650099066
+  },
+  "ranks": 128,
+  "actual_hosts": [
+    "cn12060"
+  ],
+  "launcher_checks": {
+    "binding_passed": true,
+    "launcher_exit_zero": true,
+    "rank_count_matches": true,
+    "transport_environment_delivered": true
+  },
+  "binding_passed": true,
+  "transport_environment_delivered": true,
+  "transport_observation_scope": "Actual rank process environment before exec; not proof of internally selected UCX wire transport.",
+  "wall_seconds": 763.5437602479942,
+  "stage_deadline_seconds": 3600,
+  "rank0_hdf5_load_seconds": 672.142691394,
+  "rank0_stream_seconds": 17.129071086,
+  "timing_scope": "Stage marker timings are rank0 wall measurements; end-to-end reader-execution wall includes the public wrapper and complete MPI exit.",
+  "records": {
+    "E": 168359060,
+    "I": 150255840,
+    "L": 381752560
+  },
+  "owned_tets_checked": 37563960,
+  "payload_bytes": 82552396960,
+  "max_individual_rank_hwm_bytes": 557486080,
+  "individual_rank_rss_scope": "Producer process high-water mark through load and stream; excludes FEM/BC/matrix assembly and later standalone sorting.",
+  "minimum_PETSc_cell_detJ": 6.693395892932424e-10,
+  "positive_geometry_checked_owned_tets": 37563960,
+  "checks": {
+    "all_128_rank_manifests_passed": true,
+    "all_owned_filters_full_interpolation_cones_finite_positive": true,
+    "exact_expected_global_record_counts": true,
+    "all_128_actual_child_crypto_identities_match": true,
+    "cache_before_after_hash_matches": true,
+    "all_archived_small_files_rehashed_locally": true
+  },
+  "buffer_limits": {
+    "binary_max_bytes_per_rank": 8589934592,
+    "aggregate_binary_max_bytes": 845179899691,
+    "sum_individual_rank_caps": 1099511627776,
+    "buffer_bytes_per_file": 8388608,
+    "explicit_buffers_and_owner_copy_bound_bytes": 33554432,
+    "label_index_cap_bytes": 536870912,
+    "scope": "Bounds additional stream buffers/ownership copy and individual PETSc label index materializations, not the pre-existing DMPlex memory."
+  },
+  "primary_files": [
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/resource-guard.json",
+      "relative_path": "resource-guard.json",
+      "bytes": 2350,
+      "sha256": "ad12385ef1489b16a5901ede3fd0ed9ecee0c9517089e4c213b6d18849eec55e"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-command.json",
+      "relative_path": "reader-command.json",
+      "bytes": 1122,
+      "sha256": "c1ae8d47dcb158b62664aff24e9cc204ce1e579b7c4f981dac0fb699282ee03d"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader-execution.json",
+      "relative_path": "reader-execution.json",
+      "bytes": 4511,
+      "sha256": "baebeb89760474bcd972e4c12dc87879c88d084194117bf4ee5a6ba46ea5ff36"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/stream.json",
+      "relative_path": "reader/stream.json",
+      "bytes": 209018,
+      "sha256": "a9ed4ea43ae64befe4407dc1499b52f6b506c5b2eac17101e88fce07ba65ff0b"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/launch/launch-evidence.json",
+      "relative_path": "reader/launch/launch-evidence.json",
+      "bytes": 880536,
+      "sha256": "64fc904707b18ce259c9d2c5d8add948883420f8e0245e1017ab27e9ce12c8da"
+    },
+    {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/stream-proof/fine1-reader-p128-tcp-003/reader/process.log",
+      "relative_path": "reader/process.log",
+      "bytes": 11302,
+      "sha256": "45cde2676159122df984cf010d58e557b8e9553a561d16c340cb7b45b8e72341"
+    }
+  ],
+  "complete_small_metadata_archive": {
+    "path": "C:/Users/18490/Documents/Codex/2026-11-19/ns-exo-ddconf/work/stream-evidence/2185618-reader-closed",
+    "manifest_bytes": 302474,
+    "manifest_sha256": "ccf96bbeaf7f08a70cd4187db456fa26c362c3455f64ec0f749c334bb5fb7c42",
+    "file_count": 522,
+    "bytes": 2679725,
+    "canonical_source_cache_or_stream_payloads_rehashed_or_copied": false
+  },
+  "not_completed_here": [
+    "external canonical sorting and geometric incidence/label validation",
+    "two-pair exhaustive comparison against raw oracle and prewrite",
+    "P128-specific schema2 admission",
+    "PDE or actual free DOF assembly"
+  ]
+}

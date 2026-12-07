@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_final_solver_sdk_publication",
+  "passed": true,
+  "created_utc": "2026-11-20T03:30:45.569454+00:00",
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/source-index.json",
+    "bytes": 215272,
+    "sha256": "87bcac75820c391d678796246b552a2ec8e6e25b7175efaef37e4e92b06b0fab"
+  },
+  "source_commit": "01804c23b533adcbf507b4f838f9cce82b5f547b",
+  "reviewed_change_commit": "01804c23b533adcbf507b4f838f9cce82b5f547b",
+  "predecessor_code_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/predecessor-code-review.json",
+    "bytes": 925,
+    "sha256": "51ee80005cf09e2b000d01ef40e1f632d4c78c972f2ffe50d175cdb05b7393b5"
+  },
+  "executions": [
+    {
+      "name": "check-native-host-summary",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-native-host-summary.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-native-host-summary.json",
+        "--actual-native",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/native-allocation/native.stdout",
+        "--actual-submission",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/linear-p256-ras-001/submission.json",
+        "--actual-observation",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/hardware-probe/native-allocation/observation.json",
+        "--actual-allocation",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/allocation.txt",
+        "--actual-failed-terminal",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/independent-monitor-2187551/native-000001.stdout",
+        "--actual-failed-execution",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-ras-001/execution/solver-execution.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-native-host-summary.json",
+        "bytes": 7087,
+        "sha256": "0e8c4567ba66232452f2b886c0fdc1577a8b14feda6335844256acee3b3645a1"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-native-host-summary.stdout",
+        "bytes": 61,
+        "sha256": "ffd4244cf6e6232550351d76c024e7a5f61689fe7f358cc308dbbd0c5f70202d"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-native-host-summary.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-runtime-multiwindow",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-runtime-multiwindow.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-runtime-multiwindow.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-runtime-multiwindow.json",
+        "bytes": 2486,
+        "sha256": "c017c998cbb3891038ff09b7e127ffa5273c8ef3cd37b6bce2f8b526c086f282"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-runtime-multiwindow.stdout",
+        "bytes": 104,
+        "sha256": "02bfe5e7c52b85053475bcc3ed6915b963af44426aba628805031346e535c428"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-runtime-multiwindow.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-final-solver-gate",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-final-solver-gate.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-final-solver-gate.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-final-solver-gate.json",
+        "bytes": 5965,
+        "sha256": "1767b8ef552bc95f22ce66aaaf7b3bd47c29e4fa05f67d7726f21e594b3ba1d1"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-final-solver-gate.stdout",
+        "bytes": 68,
+        "sha256": "cdd466102134dd4a161a82bd12082f5690b113694b101d1593a9abc73d322399"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-final-solver-gate.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-large-final-audit-plan",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-large-final-audit-plan.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-final-audit-plan.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-final-audit-plan.json",
+        "bytes": 3969,
+        "sha256": "5fa7e76afa627bb50b749abde751a2e0bdf80f7a760d528ea9cb37e55f35a880"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-final-audit-plan.stdout",
+        "bytes": 49,
+        "sha256": "7cad9735a02a81a24b566e8709eea9a61b3f968899271da48844d9f334c3653e"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-final-audit-plan.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-sdk004-runtime-audit",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-sdk004-runtime-audit.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-sdk004-runtime-audit.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-sdk004-runtime-audit.json",
+        "bytes": 4177,
+        "sha256": "a874da08b55199dc0fdc353c958c00404d34cda0c0d510f1c589d9366e8d2859"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-sdk004-runtime-audit.stdout",
+        "bytes": 64,
+        "sha256": "bd244a6977db85215bec9073fcfb4e52216d7875972f3a31b153aee225f9cda1"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-sdk004-runtime-audit.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-large-runtime-audit",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-large-runtime-audit.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-runtime-audit.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-runtime-audit.json",
+        "bytes": 11286,
+        "sha256": "f73c39c39e47bd1b2547a33075f8711b0e82de9d06905dee25c40a6976229e1c"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-runtime-audit.stdout",
+        "bytes": 60,
+        "sha256": "bda1df7ed5063707ae42862750663ff426842b00e18138bd6f2f3419e1e32e72"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-large-runtime-audit.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-small-runtime-pilot",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/ns-exo/verify/check-small-runtime-pilot.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-small-runtime-pilot.json"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "report": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-small-runtime-pilot.json",
+        "bytes": 2843,
+        "sha256": "5c55908018ad8680818f5394d412a522bb41dc34b19cdd758e3db8e0b3b21351"
+      },
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-small-runtime-pilot.stdout",
+        "bytes": 57,
+        "sha256": "67d62dc55ee88ae01dbf7cc14e96d7e81e6c4074ec82ba8b4db86a8d1fdc3bfa"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-003/evidence/check-small-runtime-pilot.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "source_files_unchanged": true,
+  "original_sdk_and_failed_jobs_unchanged": true,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0,
+  "actual_formal_preparation_passed": false,
+  "actual_large_solver_success": false,
+  "scope": "Software publication and original failed-job native-only reconstruction. Host count/list/resources/allocation/probe/main checks retained, unknown syntax or contradictions refused. Original three P256 jobs remain FAILED before main, never promoted."
+}

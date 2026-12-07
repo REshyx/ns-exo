@@ -1,0 +1,229 @@
+{
+  "kind": "independent_decimal_inlet_quadrature_and_outlet_log_readback",
+  "mesh_sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+  "surface_sha256": "d1a97a18122b73fe7822b0aefcd384d5b715113b874d0326464cb4c77ca3a5e2",
+  "inlets": {
+    "64": {
+      "area_cm2": 0.19902283680716523,
+      "unit_outward_flux": 0.14468509455778178,
+      "nodes": 497,
+      "rim_nodes": 104,
+      "nonzero_rim_nodes": 0
+    },
+    "65": {
+      "area_cm2": 0.14682206191300667,
+      "unit_outward_flux": 0.1062496120703883,
+      "nodes": 406,
+      "rim_nodes": 86,
+      "nonzero_rim_nodes": 0
+    },
+    "66": {
+      "area_cm2": 0.12398991804419739,
+      "unit_outward_flux": 0.08955567111751286,
+      "nodes": 398,
+      "rim_nodes": 86,
+      "nonzero_rim_nodes": 0
+    },
+    "67": {
+      "area_cm2": 0.08603874343475403,
+      "unit_outward_flux": 0.06154847071869244,
+      "nodes": 333,
+      "rim_nodes": 72,
+      "nonzero_rim_nodes": 0
+    }
+  },
+  "runs": [
+    {
+      "job": "2188282",
+      "method": "hand",
+      "ranks": 256,
+      "steps": [
+        {
+          "time": 0.001,
+          "outflow": 2.493444572,
+          "inflow_interval": [
+            2.493445920363403,
+            2.493445920363403
+          ],
+          "outgoing_display_halfwidth": 5.4955e-06,
+          "signed_defect_interval": [
+            -6.843863403311462e-06,
+            4.1471365966885385e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.7447410619252627e-06
+        },
+        {
+          "time": 0.002,
+          "outflow": 2.997749856,
+          "inflow_interval": [
+            2.9977503470819293,
+            2.9977503470819293
+          ],
+          "outgoing_display_halfwidth": 7.3405e-06,
+          "signed_defect_interval": [
+            -7.831581929169262e-06,
+            6.849418070830737e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.612486372253341e-06
+        },
+        {
+          "time": 0.003,
+          "outflow": 3.502053675,
+          "inflow_interval": [
+            3.502054773800455,
+            3.502054773800455
+          ],
+          "outgoing_display_halfwidth": 9.2755e-06,
+          "signed_defect_interval": [
+            -1.0374300455027065e-05,
+            8.176699544972936e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.962346715031187e-06
+        }
+      ],
+      "public_run": {
+        "bytes": 50998,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001/run.json",
+        "sha256": "bf4a6436f870696124bc8bbf9f532eb5b4b24d91a47a8be30b53d325d6eb0f92"
+      },
+      "solver_log": {
+        "bytes": 185102,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001/solve.log",
+        "sha256": "8ed5a3cd920ecb170edd382025dcbe2f793d820582dc3f2067f06d743cee9b90"
+      }
+    },
+    {
+      "job": "2189132",
+      "method": "centerline",
+      "ranks": 256,
+      "steps": [
+        {
+          "time": 0.001,
+          "outflow": 2.493445701,
+          "inflow_interval": [
+            2.493445920363403,
+            2.493445920363403
+          ],
+          "outgoing_display_halfwidth": 5.4955e-06,
+          "signed_defect_interval": [
+            -5.714863403311462e-06,
+            5.276136596688538e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.291954020995393e-06
+        },
+        {
+          "time": 0.002,
+          "outflow": 2.997750385,
+          "inflow_interval": [
+            2.9977503470819293,
+            2.9977503470819293
+          ],
+          "outgoing_display_halfwidth": 7.3405e-06,
+          "signed_defect_interval": [
+            -7.302581929169263e-06,
+            7.378418070830737e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.4613183943129347e-06
+        },
+        {
+          "time": 0.003,
+          "outflow": 3.502053883,
+          "inflow_interval": [
+            3.502054773800455,
+            3.502054773800455
+          ],
+          "outgoing_display_halfwidth": 9.2755e-06,
+          "signed_defect_interval": [
+            -1.0166300455027064e-05,
+            8.384699544972936e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.9029530123523803e-06
+        }
+      ],
+      "public_run": {
+        "bytes": 51021,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001/run.json",
+        "sha256": "a79877569821b9a58cdebb6eb44e1c9020e74dc2a1e39f84c5cac93fddf57159"
+      },
+      "solver_log": {
+        "bytes": 116411,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001/solve.log",
+        "sha256": "247afc190ec186f0945431485101749fcb929c7268a1879fbdd95b9660cb7e61"
+      }
+    },
+    {
+      "job": "2192038",
+      "method": "hand",
+      "ranks": 128,
+      "steps": [
+        {
+          "time": 0.001,
+          "outflow": 2.493444572,
+          "inflow_interval": [
+            2.493445920363403,
+            2.493445920363403
+          ],
+          "outgoing_display_halfwidth": 5.4955e-06,
+          "signed_defect_interval": [
+            -6.843863403311462e-06,
+            4.1471365966885385e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.7447410619252627e-06
+        },
+        {
+          "time": 0.002,
+          "outflow": 2.997749856,
+          "inflow_interval": [
+            2.9977503470819293,
+            2.9977503470819293
+          ],
+          "outgoing_display_halfwidth": 7.3405e-06,
+          "signed_defect_interval": [
+            -7.831581929169262e-06,
+            6.849418070830737e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.612486372253341e-06
+        },
+        {
+          "time": 0.003,
+          "outflow": 3.502053775,
+          "inflow_interval": [
+            3.502054773800455,
+            3.502054773800455
+          ],
+          "outgoing_display_halfwidth": 9.2755e-06,
+          "signed_defect_interval": [
+            -1.0274300455027064e-05,
+            8.276699544972935e-06
+          ],
+          "relative_abs_defect_upper_bound": 2.9337920502817608e-06
+        }
+      ],
+      "public_run": {
+        "bytes": 49460,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-hand-001/run.json",
+        "sha256": "07fd72e39afff1f251a2a27be8602105af345ffbddc30624082a6c0bbe835d14"
+      },
+      "solver_log": {
+        "bytes": 120294,
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p128-hand-001/solve.log",
+        "sha256": "39b45a843bd80578196e4dead77c98d3513f5495492264ae05d510685ad53883"
+      }
+    }
+  ],
+  "native_inlet_job": "2193320",
+  "coupled_inputs": {
+    "patient-inlet-2193320-closed.json": {
+      "bytes": 13060,
+      "sha256": "a31c14e4dab82321ff33825e425632e1dde3a6bd9ec7e437a5a1d443b4109101"
+    },
+    "baseline-poststep-56-outlets-including-2192038.json": {
+      "bytes": 145713,
+      "sha256": "ae6d897f91b1ba0b1f218382f6448d753067a189cdd7d06dd53265831cdaa86d"
+    }
+  },
+  "max_difference_decimal_vs_binary_outflow_sums": 4.440892098500626e-16,
+  "physical_endpoints": 9,
+  "max_observed_relative_defect_upper_bound": 2.962346715031187e-06,
+  "scope": "Signed integral of prescribed P1 boundary velocity against the three accepted post-step, 56-outlet flow sums in each independently closed trajectory. Every rim nodal vector is exactly zero. The interval propagates the six-digit outlet print resolution. It measures global balance at the reported instants."
+}

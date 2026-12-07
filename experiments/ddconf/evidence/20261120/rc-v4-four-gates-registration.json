@@ -1,0 +1,97 @@
+{
+  "cohort": {
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797",
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "source_contract": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-source-contract-001.json",
+    "bytes": 8216,
+    "sha256": "aed3be17e28a8989c128a9706e0095d9f2240490f701d7a8df7e01c9caba6443"
+  },
+  "owned_processes_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_processes.py",
+    "bytes": 5271,
+    "sha256": "5d12a9ae02b1ab7c3dea5715331e216ee844547f95e39c3b66cde7ab653f7df2"
+  },
+  "owned_processes_common": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/runtime_probe_common.py",
+    "bytes": 23035,
+    "sha256": "4a5fd7ef65749b50a92b9ce48ec3c5eeb4f0ed01c7a45809dcf090862c17006d"
+  },
+  "owned_processes_regression": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/owned-process-race-check.json",
+    "bytes": 4147,
+    "sha256": "68ae8002f841090063b66a0a7036ddb2979512fa092b15ee1b8b8449e9462f5b"
+  },
+  "gate_contracts": {
+    "generic_lifecycle": {
+      "kind": "ns_exo_rc_registered_generic_admission",
+      "scope": "Matched-reference standalone direct CPU-AIJ PC lifecycle with one deduplicated ASM; actual P1/P2/P4, not FEM/coarse/PDE/performance qualification",
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/root-independent-terminal-002/generic-admission.json",
+        "bytes": 2383,
+        "sha256": "8b73194c175934c7b3f0aeb8cd10186352a0cada4751a297035840da815ffaba"
+      },
+      "native_terminal": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-009/controls-registered-generic-001/terminal-json-001/native.stdout",
+        "bytes": 4229,
+        "sha256": "e9f941bfac16cec0385c27b88e24649edce3b8fa80c9d9da10339ecee0253e37"
+      },
+      "native_job_id": "2189764"
+    },
+    "production_pair": {
+      "kind": "ns_exo_wk_rc_production_pair_gate",
+      "scope": "One small production RAS on/off graph union, complete stored CSR and physical J/RHS/constraints/true residuals; no old4c or transient equivalence inferred",
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/agent-terminal-001/production-pair-gate.json",
+        "bytes": 26546,
+        "sha256": "1dd339aa243ff6db7c20d74a819be31632e7877a6dd1e3dcc9ff6757e691741d"
+      },
+      "native_terminal": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/wk-rc-production-pair-v4-001/terminal-json-001/native.stdout",
+        "bytes": 4226,
+        "sha256": "890fb4523514f9fb64468bf554ee46104f7ce849288d890d0019568194102b1c"
+      },
+      "native_job_id": "2190280"
+    },
+    "six_ts": {
+      "kind": "ns_exo_small_transient_validation",
+      "scope": "six tiny three-step storage/method executions, not P128/P256 or complete-field equality",
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-six-ts-v4-001/execution/controller/transient-gate.json",
+        "bytes": 235634,
+        "sha256": "c83ad91274f6e1510f201cf5685f439309e0dbefbafccc039a3bb7bad1485d52"
+      },
+      "native_terminal": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-six-ts-v4-001/terminal-json-001/native.stdout",
+        "bytes": 4202,
+        "sha256": "4420f34cc8d41a71e89cdb5e33705b6c5e28e210eaf84e1b658802bbb1a67640"
+      },
+      "native_job_id": "2190606"
+    },
+    "coarse_cache": {
+      "kind": "ns_exo_coarse_cache_lifecycle_validation",
+      "scope": "synthetic_centerline_cache_api_lifecycle_only",
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/execution/batch/validation.json",
+        "bytes": 1332,
+        "sha256": "44050b33e2e533ac140d1bc7eded43757f46fe77fd614cf55e9c77f64aac47b7"
+      },
+      "native_terminal": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-004/preparation-004/independent-observation-2190956/native-002.stdout",
+        "bytes": 4232,
+        "sha256": "8b3ddbf2f92e8076f160067996d12f8287cb963a33d75ab8341c858d36859c46"
+      },
+      "native_job_id": "2190956"
+    }
+  },
+  "qualification_bundle": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/controls/root-four-gates-2190956/qualification-bundle.json",
+    "bytes": 5903,
+    "sha256": "4e0cad5cc69406cb9d3cc0468366c84afbd455b6d11902a637cdabe779ce1e8a"
+  },
+  "capacity_finalizer_sha256": "c1498b238180bc5bb30144513603e10f26c5111bc2ee86f9be5c1009188f9b98"
+}

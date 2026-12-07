@@ -1,0 +1,695 @@
+{
+  "kind": "ns_exo_e6_retreat_closed_independent_replay",
+  "schema_version": 1,
+  "review_completed": true,
+  "original_native_state": "FAILED",
+  "original_native_exit_code": 10001,
+  "original_job_exit_code": 1,
+  "original_controller_passed": false,
+  "original_batch_promoted": false,
+  "archive": {
+    "index_sha256": "dca382f6512ac44c59d6c3fc0af0426cd62ebac4f51eb5f2bdbeea00d66ef7f4",
+    "files": 324,
+    "bytes": 24241993
+  },
+  "original_Dawn_archive": {
+    "index_sha256": "4956be6cc046e9f06e78dd9217eee36f01fb1aefe4177e1e9b966c097804df57",
+    "files": 1274,
+    "bytes": 70155257,
+    "native_failed_preserved": true
+  },
+  "native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/independent-monitor-2193525/native-000006.stdout",
+    "bytes": 4112,
+    "sha256": "87caaf12a13ed611bdc1ebe40410055cef19776a61d363d1c96c7b5d4728c58e"
+  },
+  "actual_source_APP": {
+    "binary": {
+      "bytes": 714920,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/ns_fem",
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "build": {
+      "bytes": 22165,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "numerical_sources": {
+      "files": [
+        {
+          "bytes": 1539,
+          "path": "Makefile",
+          "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7"
+        },
+        {
+          "bytes": 41,
+          "path": "config/petsc/commit.txt",
+          "sha256": "6e64632a8f52e57f340e9c178e04603849e5e7f97b738be3af8aa0d855b66eaa"
+        },
+        {
+          "bytes": 2371,
+          "path": "config/petsc/configure-options.txt",
+          "sha256": "304b0bfbfc1244763d953af795fe90d79df52024ecab25315ebbb029d2473322"
+        },
+        {
+          "bytes": 271,
+          "path": "config/petsc/source-status.txt",
+          "sha256": "5ce3449f5310191724cdd885c755c601103d16a676da502f9ac22b19f5acc55e"
+        },
+        {
+          "bytes": 34178,
+          "path": "config/petsc/source.patch",
+          "sha256": "ad61acff521a539aea9f84cf0d46b8761c04602c74e1caa0ce003ad8a92dcea5"
+        },
+        {
+          "bytes": 13379,
+          "path": "src/common/bc_config.cxx",
+          "sha256": "8a7a1b7b033f5d9651cf585d7c710a0fbe7a70f2f2a844fd8a1f7bcffd980fb3"
+        },
+        {
+          "bytes": 1039,
+          "path": "src/common/bc_config.hxx",
+          "sha256": "7fb90dc0902b6bbe195c7b89cecb40ca37e7f227f5ddb009b90e42ca31c78ea2"
+        },
+        {
+          "bytes": 30508,
+          "path": "src/common/bc_data.cxx",
+          "sha256": "b8688215180bee4ace9252ec865ca8f94df9b4b97e30a27bf38b06675d5e3348"
+        },
+        {
+          "bytes": 2840,
+          "path": "src/common/bc_data.hxx",
+          "sha256": "704b6c801b639c0e1da1530d8ea9b72814de2d3666fac1baa6cff7b45b1bb654"
+        },
+        {
+          "bytes": 5408,
+          "path": "src/common/mesh_serial.cxx",
+          "sha256": "4201f0855b057b91a27520a30f9ac20423cb2840b0236a3298132201089382bf"
+        },
+        {
+          "bytes": 89,
+          "path": "src/common/mesh_serial.hxx",
+          "sha256": "34f217c4757f4687fdc370b5c61da0f372a9c47abc663a5530433222b068a4a3"
+        },
+        {
+          "bytes": 5108,
+          "path": "src/common/solver_options.cxx",
+          "sha256": "03c680c522f39dfc46136baf1135ba3198f21180f122c5f9b0fa4a8eae6c52bf"
+        },
+        {
+          "bytes": 138,
+          "path": "src/common/solver_options.hxx",
+          "sha256": "cc0f4cdb06d995651fb89b78cbf83a06b5f05f97c482645824170042508b584d"
+        },
+        {
+          "bytes": 4296,
+          "path": "src/fem/bench_ijacobian_stages.hxx",
+          "sha256": "52896382313ee5652ffa6d07bbcffc8d16d7d2316f986a321f99b5be99e9b15e"
+        },
+        {
+          "bytes": 72297,
+          "path": "src/fem/centerline_pc.cxx",
+          "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8"
+        },
+        {
+          "bytes": 3285,
+          "path": "src/fem/centerline_pc.hxx",
+          "sha256": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7"
+        },
+        {
+          "bytes": 13452,
+          "path": "src/fem/fine_pattern_pc.hxx",
+          "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+        },
+        {
+          "bytes": 18319,
+          "path": "src/fem/mesh_transfer.cxx",
+          "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+        },
+        {
+          "bytes": 356,
+          "path": "src/fem/mesh_transfer.hxx",
+          "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea"
+        },
+        {
+          "bytes": 14330,
+          "path": "src/fem/mesh_transfer_remote.cxx",
+          "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+        },
+        {
+          "bytes": 1103,
+          "path": "src/fem/mesh_transfer_remote.hxx",
+          "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480"
+        },
+        {
+          "bytes": 246747,
+          "path": "src/fem/ns_exo_overlap_test.cxx",
+          "sha256": "c99cb8dcf0787e2e154c5b6755e1652735b0eb0fab788744dbed99050b2847fc"
+        },
+        {
+          "bytes": 28025,
+          "path": "src/fem/wk_rc_graph_preallocation.hxx",
+          "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+        },
+        {
+          "bytes": 74140,
+          "path": "src/fvm/ns_exo.cxx",
+          "sha256": "78680b0e3c3ea1ba778ce4bfa04b80f285bc7b3b182a7fded27247af86f46158"
+        }
+      ],
+      "sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70"
+    },
+    "state": {
+      "branch": "codex/ddconf-rc-integrated-build-v4",
+      "clean": true,
+      "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "status_porcelain": ""
+    }
+  },
+  "actual_resource_probe": {
+    "execution": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/resource-probe/child/execution.json",
+      "bytes": 10460,
+      "sha256": "e7db95ba9b0cb711f8115e98b7f0ba60f916aaccfc3fa7b66809bc1f1cfa3a36"
+    },
+    "wall_s": 5.434922328000539,
+    "cleanup_passed": true
+  },
+  "actual_MPI_children": 4,
+  "actual_new_TetGen_children": 2,
+  "source_input_library_recorded_closure_passed": true,
+  "rows": [
+    {
+      "label": "025",
+      "factor": 0.25,
+      "original_row_passed": false,
+      "original_error": "ValueError: Original quarter point-support calibration differs;retain actual failure",
+      "actual_fine_dofs": 5705,
+      "actual_coarse_dofs": 2145,
+      "exact_empty_columns": 3,
+      "diagnostic_columns_without_coefficient_above_1e_12": 4,
+      "diagnostic_threshold_changes_no_gate": true,
+      "endpoint": {
+        "ordered_point_index": 1773,
+        "xyz_cm": [
+          -2.395,
+          0.0,
+          0.0
+        ],
+        "source": "interior",
+        "components": {
+          "0": {
+            "nonzero_rows": 0,
+            "coefficient_l1": 0.0,
+            "coefficient_l2": 0.0
+          },
+          "1": {
+            "nonzero_rows": 0,
+            "coefficient_l1": 0.0,
+            "coefficient_l2": 0.0
+          },
+          "3": {
+            "nonzero_rows": 2,
+            "coefficient_l1": 6.594931162542104e-17,
+            "coefficient_l2": 5.5368373163506104e-17
+          },
+          "2": {
+            "nonzero_rows": 0,
+            "coefficient_l1": 0.0,
+            "coefficient_l2": 0.0
+          }
+        }
+      },
+      "quality": {
+        "determinant_tolerance": 2.1465148571362498e-12,
+        "distributions": {
+          "maximum_dihedral_degrees": {
+            "max": 179.11621787674494,
+            "median": 93.14533533359194,
+            "min": 83.51860853770458,
+            "p05": 86.53540695185443,
+            "p95": 138.14477224880454
+          },
+          "mean_ratio": {
+            "max": 0.9503883645701736,
+            "median": 0.37893954778478034,
+            "min": 0.027057101481903326,
+            "p05": 0.19703757113965778,
+            "p95": 0.6390950447546759
+          },
+          "minimum_dihedral_degrees": {
+            "max": 62.67551508373454,
+            "median": 47.681618893856765,
+            "min": 0.3274774675799961,
+            "p05": 9.95639878599849,
+            "p95": 60.34335995128973
+          },
+          "minimum_edge": {
+            "max": 0.14077115913889243,
+            "median": 0.10238671480065366,
+            "min": 0.008096657883001696,
+            "p05": 0.057948911017882035,
+            "p95": 0.11564495833205407
+          },
+          "minimum_height": {
+            "max": 0.12943713925516365,
+            "median": 0.08462844650653062,
+            "min": 0.0008870494740815504,
+            "p05": 0.03527117273777986,
+            "p95": 0.10119362167823613
+          },
+          "radius_edge": {
+            "max": 20.360022853273996,
+            "median": 1.8254844819236444,
+            "min": 0.6516810232000944,
+            "p05": 1.1184662657732352,
+            "p95": 3.252781769148554
+          },
+          "volume": {
+            "max": 0.0020956745227206537,
+            "median": 0.0005324479141928348,
+            "min": 4.566533857594372e-07,
+            "p05": 0.00011111113985889543,
+            "p95": 0.0008261747049034693
+          }
+        },
+        "sliver_counts": {
+          "mean_ratio_below_0.01": 0,
+          "minimum_dihedral_below_1_degree": 8
+        },
+        "tetrahedra": 5230,
+        "volume": 2.6638230783601213
+      },
+      "mesh": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/coarse.e",
+        "bytes": 200768,
+        "sha256": "2229604b61e5cc5f77be9b853b2f4bfe4200eabf5e627882c477bbbc72dc3dab"
+      },
+      "FE": {
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/fe/execution.json",
+          "bytes": 11070,
+          "sha256": "d49bf44d724934ea6860762e440cf29fff5dbe0ed1c9667d60662a77e642800b"
+        },
+        "wall_s": 17.05765999600044,
+        "cleanup_passed": true
+      },
+      "native_rank_pid": 3228752
+    },
+    {
+      "label": "050",
+      "factor": 0.5,
+      "original_row_passed": true,
+      "original_error": null,
+      "actual_fine_dofs": 5705,
+      "actual_coarse_dofs": 2145,
+      "exact_empty_columns": 0,
+      "diagnostic_columns_without_coefficient_above_1e_12": 0,
+      "diagnostic_threshold_changes_no_gate": true,
+      "endpoint": {
+        "ordered_point_index": 1773,
+        "xyz_cm": [
+          -2.29,
+          0.0,
+          0.0
+        ],
+        "source": "interior",
+        "components": {
+          "3": {
+            "nonzero_rows": 53,
+            "coefficient_l1": 9.02680109556517,
+            "coefficient_l2": 1.8888396350181793
+          },
+          "1": {
+            "nonzero_rows": 33,
+            "coefficient_l1": 9.02680109556517,
+            "coefficient_l2": 1.8888396350181793
+          },
+          "2": {
+            "nonzero_rows": 33,
+            "coefficient_l1": 9.02680109556517,
+            "coefficient_l2": 1.8888396350181793
+          },
+          "0": {
+            "nonzero_rows": 33,
+            "coefficient_l1": 9.02680109556517,
+            "coefficient_l2": 1.8888396350181793
+          }
+        }
+      },
+      "quality": {
+        "determinant_tolerance": 2.1465148571362498e-12,
+        "distributions": {
+          "maximum_dihedral_degrees": {
+            "max": 178.7182200922825,
+            "median": 93.02685929664372,
+            "min": 78.25086481450957,
+            "p05": 86.623496750236,
+            "p95": 139.92455369124903
+          },
+          "mean_ratio": {
+            "max": 0.9503883645701736,
+            "median": 0.3747528406609548,
+            "min": 0.03006560261395285,
+            "p05": 0.1921365397225883,
+            "p95": 0.6357535501043237
+          },
+          "minimum_dihedral_degrees": {
+            "max": 63.39042745675624,
+            "median": 47.768063249601994,
+            "min": 0.6323998183434867,
+            "p05": 9.841218256792423,
+            "p95": 60.3425242396923
+          },
+          "minimum_edge": {
+            "max": 0.14077115913889243,
+            "median": 0.1026528320418591,
+            "min": 0.008096657883001696,
+            "p05": 0.05796615047881873,
+            "p95": 0.11564474781337811
+          },
+          "minimum_height": {
+            "max": 0.12971506455388043,
+            "median": 0.0838369914175479,
+            "min": 0.0008870494740815504,
+            "p05": 0.035589098235726924,
+            "p95": 0.10052315358660614
+          },
+          "radius_edge": {
+            "max": 20.2195634895514,
+            "median": 1.8311498668571076,
+            "min": 0.6516810232000944,
+            "p05": 1.136061166535401,
+            "p95": 3.2661848317926476
+          },
+          "volume": {
+            "max": 0.0021028560131799864,
+            "median": 0.0005259299843981057,
+            "min": 4.566533857594372e-07,
+            "p05": 0.00011077207175863005,
+            "p95": 0.000817013260117397
+          }
+        },
+        "sliver_counts": {
+          "mean_ratio_below_0.01": 0,
+          "minimum_dihedral_below_1_degree": 5
+        },
+        "tetrahedra": 5282,
+        "volume": 2.6638230783601298
+      },
+      "mesh": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/050/coarse.e",
+        "bytes": 201600,
+        "sha256": "c55197c53c8c5fe2075997f6a53bfd7c6b766a2e1a4b34d4e1fc97e68cefdd3d"
+      },
+      "FE": {
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/050/fe/execution.json",
+          "bytes": 11416,
+          "sha256": "dd5bdcaabd291855df62c2545174123b5dd7884b338b89fb9e09beb4e750e547"
+        },
+        "wall_s": 16.482355173997348,
+        "cleanup_passed": true
+      },
+      "native_rank_pid": 3242926
+    },
+    {
+      "label": "100",
+      "factor": 1.0,
+      "original_row_passed": true,
+      "original_error": null,
+      "actual_fine_dofs": 5705,
+      "actual_coarse_dofs": 2145,
+      "exact_empty_columns": 0,
+      "diagnostic_columns_without_coefficient_above_1e_12": 0,
+      "diagnostic_threshold_changes_no_gate": true,
+      "endpoint": {
+        "ordered_point_index": 1773,
+        "xyz_cm": [
+          -2.08,
+          0.0,
+          0.0
+        ],
+        "source": "interior",
+        "components": {
+          "0": {
+            "nonzero_rows": 61,
+            "coefficient_l1": 20.05856666358038,
+            "coefficient_l2": 2.925497881552967
+          },
+          "1": {
+            "nonzero_rows": 61,
+            "coefficient_l1": 20.05856666358038,
+            "coefficient_l2": 2.925497881552967
+          },
+          "3": {
+            "nonzero_rows": 86,
+            "coefficient_l1": 20.05856666358038,
+            "coefficient_l2": 2.925497881552967
+          },
+          "2": {
+            "nonzero_rows": 61,
+            "coefficient_l1": 20.05856666358038,
+            "coefficient_l2": 2.925497881552967
+          }
+        }
+      },
+      "quality": {
+        "determinant_tolerance": 2.1465148571362498e-12,
+        "distributions": {
+          "maximum_dihedral_degrees": {
+            "max": 179.1530879273441,
+            "median": 93.06787808186415,
+            "min": 82.16797241684266,
+            "p05": 86.32007534746988,
+            "p95": 136.73377585199913
+          },
+          "mean_ratio": {
+            "max": 0.9503883645701736,
+            "median": 0.36960923956962977,
+            "min": 0.016356243813572167,
+            "p05": 0.18692617048859675,
+            "p95": 0.616971607603913
+          },
+          "minimum_dihedral_degrees": {
+            "max": 62.41328238994872,
+            "median": 47.13747430277371,
+            "min": 0.18499370706106788,
+            "p05": 9.60931427501749,
+            "p95": 60.413658591591016
+          },
+          "minimum_edge": {
+            "max": 0.1548273328644571,
+            "median": 0.09718151630443803,
+            "min": 0.008096657883001696,
+            "p05": 0.057590815149162033,
+            "p95": 0.11575237333595097
+          },
+          "minimum_height": {
+            "max": 0.13239764153309744,
+            "median": 0.08125158443852108,
+            "min": 0.0008870494740815504,
+            "p05": 0.034199154410340486,
+            "p95": 0.09883439110763925
+          },
+          "radius_edge": {
+            "max": 20.072419012433173,
+            "median": 1.866800287189991,
+            "min": 0.6516810232000944,
+            "p05": 1.2370149407124873,
+            "p95": 3.309734654116017
+          },
+          "volume": {
+            "max": 0.003185790330262872,
+            "median": 0.0005109349511182202,
+            "min": 4.566533857594372e-07,
+            "p05": 0.0001095322660058458,
+            "p95": 0.0008276582264415078
+          }
+        },
+        "sliver_counts": {
+          "mean_ratio_below_0.01": 0,
+          "minimum_dihedral_below_1_degree": 4
+        },
+        "tetrahedra": 5295,
+        "volume": 2.663823078360112
+      },
+      "mesh": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/100/coarse.e",
+        "bytes": 201808,
+        "sha256": "9e8b948c45f821f988e0da0523f1b86b0c96e20acdc30b74f5bcec250834e0c5"
+      },
+      "FE": {
+        "execution": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/100/fe/execution.json",
+          "bytes": 11583,
+          "sha256": "1a5e4cc0291ef13944232fcde1abdb7f0a7146a00c48992423eaaf4ddfa11ad4"
+        },
+        "wall_s": 16.140623629999027,
+        "cleanup_passed": true
+      },
+      "native_rank_pid": 3256413
+    }
+  ],
+  "quarter_physical_E_comparison": {
+    "kind": "ns_exo_e6_retreat_physical_E_comparison",
+    "passed": true,
+    "actual_fine_dofs": 5705,
+    "actual_coarse_dofs": 2145,
+    "compared_union_entries": 15302,
+    "failing_entries": 0,
+    "storage_pattern_changed_rows": 0,
+    "same_physical_stored_graph": true,
+    "max_entry_difference": 8.667796515234982e-15,
+    "rtol": 1e-11,
+    "atol": 1e-12,
+    "coordinate_decimals": 12,
+    "reference_stored_entries": 15302,
+    "actual_stored_entries": 15302,
+    "reference_files": [
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-P.bin",
+        "bytes": 206460,
+        "sha256": "8c5b57902802dea5ce2c44518317bb36e300fbd6df637d98d5bb1ef899f97b22"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-coarse-sample-solution.bin",
+        "bytes": 17168,
+        "sha256": "7cc667c01b8dd70125157284446bc909ade3018b2d7012174ea53870fb87ac53"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-coarse-sample-x.bin",
+        "bytes": 17168,
+        "sha256": "8acc233d83fe415cd68121c8431023c0050a4f01e76930ac67693e4ee36f2987"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-coarse-sample-y.bin",
+        "bytes": 17168,
+        "sha256": "868e1e0f02e88bc103003784a4fdee9e6fe4c8abd1fcb928ec34e0ec697d9ab7"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-coarse-sample-z.bin",
+        "bytes": 17168,
+        "sha256": "008630f5415dfde2076123bdd32ac5992bb207f689f426a3cc2db9cbe2614ecc"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-coarse-sample-component.bin",
+        "bytes": 17168,
+        "sha256": "9cd72a2b6517bc425a02c5c7ac620faf9d6e6a17ac98f80fa6ab45c582a78d2a"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-nonaffine-solution.bin",
+        "bytes": 45648,
+        "sha256": "83dd187fc7e31a071093907cd1c87e40dcfce596ddc33bbe8968aacb32efe301"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-nonaffine-x.bin",
+        "bytes": 45648,
+        "sha256": "15ceb188f9a85394d4440d32af9b6b62ccfa84a9a839c2fd4a5a93c6a1f20a41"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-nonaffine-y.bin",
+        "bytes": 45648,
+        "sha256": "78a9401ce5b317f57f81536b38a7f796c68abeb2fb22d0c22841ba3c6e2b68dd"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-nonaffine-z.bin",
+        "bytes": 45648,
+        "sha256": "29265ea9474cd0c5b69eaf4f6f77eac3d6511681e8b5067e96e1cf019402282e"
+      },
+      {
+        "path": "/work1/siat_crl_2/SHYX/SoftWare/petsc/ns-exo-ddconf-e6-fe-20261120/y65-k64-001/execution-001/transfer-P-p1/transfer-nonaffine-component.bin",
+        "bytes": 45648,
+        "sha256": "8b94f12eb5443d28e9ab8dcf4af271e53db3243d862ca8ab6814faa87dd62607"
+      }
+    ],
+    "actual_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-P.bin",
+        "bytes": 206460,
+        "sha256": "4f0573d726170740fdda5365713a39913c496cdeb1a35167b015fd83d759c74a"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-coarse-sample-solution.bin",
+        "bytes": 17168,
+        "sha256": "4624735c818b4b2df4a3628e0011b800db6b2aa6ac1ffc123696a2088a679967"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-coarse-sample-x.bin",
+        "bytes": 17168,
+        "sha256": "e92b761a8492da114ba27377bd6bc999f7b41b4ce43d66b6d135dd7087c53b6a"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-coarse-sample-y.bin",
+        "bytes": 17168,
+        "sha256": "0e337772c3bd653612fc7c966c8743b7dbdfe4a0a31f3ec236fc2aa5f6876941"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-coarse-sample-z.bin",
+        "bytes": 17168,
+        "sha256": "1e37d77c4ca8cf1ff06d5ea0fc855588b81fe03d82d019f43de5fd489f2c1dc0"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-coarse-sample-component.bin",
+        "bytes": 17168,
+        "sha256": "9cd72a2b6517bc425a02c5c7ac620faf9d6e6a17ac98f80fa6ab45c582a78d2a"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-nonaffine-solution.bin",
+        "bytes": 45648,
+        "sha256": "e5017efe11a8658c57799cca16ccfd388e22bfaea9d4156be443266fa7d6d5ad"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-nonaffine-x.bin",
+        "bytes": 45648,
+        "sha256": "a150aa4732de4c2e93b60bf912052981a12fe09decd6fbd25a644825fb3aee0e"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-nonaffine-y.bin",
+        "bytes": 45648,
+        "sha256": "ea7c14fbe9adc7e6f30c15b6a0ad0b58455066e561eb3b7ec8f7b07c651ad892"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-nonaffine-z.bin",
+        "bytes": 45648,
+        "sha256": "2fb48199eb7a9511980a2c6c70e7cbcd3037022d81d6923c171f4a47236b8eb9"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-e6-terminal-retreat-20261120/sdk-003/preparation-001/execution/025/transfer-nonaffine-component.bin",
+        "bytes": 45648,
+        "sha256": "8b94f12eb5443d28e9ab8dcf4af271e53db3243d862ca8ab6814faa87dd62607"
+      }
+    ],
+    "scope": "Every captured E entry compared by physical row/column;not a PDE or performance test"
+  },
+  "tool_sources": [
+    {
+      "relative_path": "experiments/ddconf/numerics/e6_retreat_closed_replay.py",
+      "bytes": 14380,
+      "sha256": "70628f1645a27c53633743f58dc1d2a9d8568474abebe8b85a7bc921ca0d149a"
+    },
+    {
+      "relative_path": "experiments/ddconf/numerics/e6_retreat_transfer_replay.py",
+      "bytes": 8914,
+      "sha256": "dfb5baf7e903d883175e267d4afb71451abf7e3409cd6da62b60eac3743abff2"
+    },
+    {
+      "relative_path": "experiments/ddconf/numerics/e6_terminal_retreat.py",
+      "bytes": 8059,
+      "sha256": "ca8c6aea86fc2fbfa850ceb6500c5018a18b1f0734fd509d872c448c226622ad"
+    },
+    {
+      "relative_path": "experiments/ddconf/numerics/compare_dofs.py",
+      "bytes": 5081,
+      "sha256": "66ff783b6a7981ef21a5c77a5bda0f4148c746d28b5d4665f3578fc878c6a685"
+    },
+    {
+      "relative_path": "experiments/ddconf/numerics/compare_frozen.py",
+      "bytes": 9258,
+      "sha256": "62aa690fd8bba3889874ce9c9c72e13a9b717f31bc1ea63b0cd41c8818a88586"
+    }
+  ],
+  "limitation": "Exact-nonzero calibration still failed;raw pressure tails and tolerance-checked E equivalence are separately observed. No PDE/conditioning/performance conclusion.",
+  "PDE_qualified": false,
+  "performance_qualified": false
+}

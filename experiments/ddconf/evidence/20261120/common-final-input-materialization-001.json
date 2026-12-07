@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_actual_common_solver_input_materialization",
+  "passed": true,
+  "created_utc": "2026-11-20T02:18:06.771932+00:00",
+  "native_geometry_job": "2186458",
+  "admission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+    "bytes": 23478,
+    "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34"
+  },
+  "manifest": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json",
+    "bytes": 4803,
+    "sha256": "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6"
+  },
+  "manifest_provenance": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json.provenance.json",
+    "bytes": 6313,
+    "sha256": "a67a58c102fda01996439d4fc27345b9d0bedf165e774a3da3c307d6a772c7c1"
+  },
+  "declaration": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-declaration.json",
+    "bytes": 32837,
+    "sha256": "ade651b4dab8e44b20b6e87078536878f582ddcbd83adbada9dfb91aa28a05bc"
+  },
+  "runtime_contract": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/runtime-contract.json",
+    "bytes": 7784,
+    "sha256": "eb49846af20cb94109f75ca89e70e4ba48ef423969ee915eb4eb6a8dcc29956d"
+  },
+  "final_plan": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-audit-plan.json",
+    "bytes": 34886,
+    "sha256": "118ae6ac1c39cbe6fd20c75b6aedddc3ef47984e19c94a17d252527ce56f8d22"
+  },
+  "root_budget": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/first-linear-resource-root-review-001.json",
+    "bytes": 2161,
+    "sha256": "8eeac56c397870dbdb736ccc1075e59dc8a3687d3ae40f26c54ccbffaaef2c35"
+  },
+  "formal_sdk_source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/source-index.json",
+    "bytes": 126767,
+    "sha256": "6f668754479d6150a3c69d2df0dced643586e5320f7bada4fd0bf1178e39b6dd"
+  },
+  "stages": [
+    {
+      "command": [
+        "bash",
+        "-c",
+        "set -euo pipefail\nprintf \"%s  %s\\n\" \"$2\" \"$1\" | sha256sum --check --status -\nexport NS_EXO_PLATFORM_ENV=\"$1\"\nsource \"$1\"\nshift 2\nunset PETSC_OPTIONS PETSC_OPTIONS_YAML\nexport BENCH_PYTHON=\"$1\" UCX_TLS=tcp,sm,self OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1\nexport BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nexec \"$@\"",
+        "ddconf-capacity-profile",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/experiments/ddconf/cache_case.py",
+        "--root",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+        "--base-manifest",
+        "experiments/ddconf/manifest-large-v4.json",
+        "--case",
+        "fine1-red1",
+        "--new-case",
+        "fine1-red1-cache",
+        "--admission",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+        "--cache",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json"
+      ],
+      "timeout_seconds": 1800,
+      "passed": true,
+      "exit_code": 0,
+      "owned_cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 1832524,
+            "ppid": 1832511,
+            "session": 1832524,
+            "start_ticks": 165363031,
+            "state": "R",
+            "depth": 0
+          },
+          {
+            "pid": 1832545,
+            "ppid": 1832524,
+            "session": 1832524,
+            "start_ticks": 165363041,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 1832546,
+            "ppid": 1832545,
+            "session": 1832524,
+            "start_ticks": 165363041,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 1832559,
+            "ppid": 1832546,
+            "session": 1832524,
+            "start_ticks": 165363050,
+            "state": "D",
+            "depth": 3
+          },
+          {
+            "pid": 1832578,
+            "ppid": 1832546,
+            "session": 1832524,
+            "start_ticks": 165363060,
+            "state": "R",
+            "depth": 3
+          },
+          {
+            "pid": 1832597,
+            "ppid": 1832546,
+            "session": 1832524,
+            "start_ticks": 165363071,
+            "state": "D",
+            "depth": 3
+          },
+          {
+            "pid": 1832604,
+            "ppid": 1832546,
+            "session": 1832524,
+            "start_ticks": 165363077,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 1832639,
+            "ppid": 1832604,
+            "session": 1832524,
+            "start_ticks": 165363079,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 1832719,
+            "ppid": 1832524,
+            "session": 1832524,
+            "start_ticks": 165363091,
+            "state": "D",
+            "depth": 1
+          },
+          {
+            "pid": 1832735,
+            "ppid": 1832524,
+            "session": 1832524,
+            "start_ticks": 165363096,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 1832745,
+            "ppid": 1832524,
+            "session": 1832524,
+            "start_ticks": 165363104,
+            "state": "R",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "wall_seconds": 19.56137678399682,
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-create.stdout",
+        "bytes": 229,
+        "sha256": "fd641d57a596357eb1197d8c052da1404e2ae2361b519ed402bbe6a989f24400"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-create.stdout.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "command": [
+        "bash",
+        "-c",
+        "set -euo pipefail\nprintf \"%s  %s\\n\" \"$2\" \"$1\" | sha256sum --check --status -\nexport NS_EXO_PLATFORM_ENV=\"$1\"\nsource \"$1\"\nshift 2\nunset PETSC_OPTIONS PETSC_OPTIONS_YAML\nexport BENCH_PYTHON=\"$1\" UCX_TLS=tcp,sm,self OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1\nexport BLIS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1\nexec \"$@\"",
+        "ddconf-capacity-profile",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+        "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948",
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/ns-exo/experiments/ddconf/numerics/large_final_audit_plan.py",
+        "create",
+        "--declaration",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-declaration.json",
+        "--manifest",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/manifest-common.json",
+        "--manifest-sha256",
+        "25602855011b8fcaedac110587804d15348d8c4e622b963df2fce3d8e3358ae6",
+        "--admission-sha256",
+        "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+        "--runtime-contract",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/runtime-contract.json",
+        "--runtime-contract-sha256",
+        "eb49846af20cb94109f75ca89e70e4ba48ef423969ee915eb4eb6a8dcc29956d",
+        "--linear-repeats",
+        "002",
+        "003",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-audit-plan.json"
+      ],
+      "timeout_seconds": 1200,
+      "passed": true,
+      "exit_code": 0,
+      "owned_cleanup": {
+        "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+        "before": [],
+        "signals": [],
+        "remaining_running": [],
+        "known": [
+          {
+            "pid": 1835867,
+            "ppid": 1832511,
+            "session": 1835867,
+            "start_ticks": 165364988,
+            "state": "R",
+            "depth": 0
+          },
+          {
+            "pid": 1835883,
+            "ppid": 1835867,
+            "session": 1835867,
+            "start_ticks": 165364998,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 1835884,
+            "ppid": 1835883,
+            "session": 1835867,
+            "start_ticks": 165364998,
+            "state": "S",
+            "depth": 2
+          },
+          {
+            "pid": 1835906,
+            "ppid": 1835884,
+            "session": 1835867,
+            "start_ticks": 165365006,
+            "state": "R",
+            "depth": 3
+          },
+          {
+            "pid": 1835957,
+            "ppid": 1835884,
+            "session": 1835867,
+            "start_ticks": 165365018,
+            "state": "R",
+            "depth": 3
+          },
+          {
+            "pid": 1835972,
+            "ppid": 1835884,
+            "session": 1835867,
+            "start_ticks": 165365024,
+            "state": "S",
+            "depth": 3
+          },
+          {
+            "pid": 1835973,
+            "ppid": 1835972,
+            "session": 1835867,
+            "start_ticks": 165365027,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 1835974,
+            "ppid": 1835972,
+            "session": 1835867,
+            "start_ticks": 165365027,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 1835975,
+            "ppid": 1835972,
+            "session": 1835867,
+            "start_ticks": 165365027,
+            "state": "D",
+            "depth": 4
+          },
+          {
+            "pid": 1836013,
+            "ppid": 1835884,
+            "session": 1835867,
+            "start_ticks": 165365037,
+            "state": "D",
+            "depth": 3
+          },
+          {
+            "pid": 1836023,
+            "ppid": 1835867,
+            "session": 1835867,
+            "start_ticks": 165365048,
+            "state": "S",
+            "depth": 1
+          },
+          {
+            "pid": 1836024,
+            "ppid": 1836023,
+            "session": 1835867,
+            "start_ticks": 165365048,
+            "state": "D",
+            "depth": 2
+          },
+          {
+            "pid": 1836026,
+            "ppid": 1835867,
+            "session": 1835867,
+            "start_ticks": 165365055,
+            "state": "R",
+            "depth": 1
+          },
+          {
+            "pid": 1836029,
+            "ppid": 1835867,
+            "session": 1835867,
+            "start_ticks": 165365062,
+            "state": "R",
+            "depth": 1
+          }
+        ],
+        "tracking_errors": [],
+        "passed": true,
+        "remote_process_exit_independently_verified": false
+      },
+      "wall_seconds": 1.222041514934972,
+      "log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-plan-create.stdout",
+        "bytes": 236,
+        "sha256": "8af6ece752b464271199c39ce39e2d118014a70d2fdb24553dc202cacf47dff0"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/final-plan-create.stdout.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "prospective_rows": 24,
+  "first_pass_rows": 12,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0,
+  "future_PDE_executions_accepted": 0,
+  "P256_main_capacity_accepted": false,
+  "scope": "Actual common geometry inputs and immutable prospective solver plan only; no future solve or per-P capacity inferred."
+}

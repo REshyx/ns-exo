@@ -1,0 +1,21 @@
+# Inlet multiplier: 15-step ramp from 20 %% to 100 %% of the systolic peak, then constant.
+# The arterial tree needs ~0.15 s to fill; a step jump from rest makes the second
+# Newton solve singular in practice (measured on the coarse mesh).
+# u = exo_profile * inlet_scale * scale(t)
+
+0.00	-2.255605
+0.01	-2.819506
+0.02	-3.383407
+0.03	-4.060089
+0.04	-4.736770
+0.05	-5.526232
+0.06	-6.315693
+0.07	-7.105155
+0.08	-7.894617
+0.09	-8.684078
+0.10	-9.473540
+0.11	-10.150222
+0.12	-10.714123
+0.13	-11.052464
+0.14	-11.278024
+1.00	-11.278024

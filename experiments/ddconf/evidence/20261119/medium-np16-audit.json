@@ -1,0 +1,688 @@
+{
+  "schema_version": 1,
+  "kind": "formal_frozen_linear_batch_audit",
+  "observed_utc": "2026-11-19T13:54:41.732536+00:00",
+  "campaign": "foundation-v3-szcs-e3-medium-np16-r1",
+  "batch_id": "controlled-linear-medium-np16-r1",
+  "stage": "e3-medium",
+  "passed": false,
+  "batch_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/batch.json",
+    "sha256": "8aa99c5712154aee823e2243a8deeef1d2b215c1c53f31c7ba0b6034934b91ad",
+    "bytes": 3346
+  },
+  "summary_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/summary.json",
+    "sha256": "e37967d304316c2f9f6852ce5ca619a84d8ea306875a1b7edc98941ceca535ee",
+    "bytes": 13199
+  },
+  "plan_fingerprint": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/plan.json",
+    "sha256": "32dbab146b88e6cf12ef973e7b03f24561f70c9aab55e3732a865229584dc8b2",
+    "bytes": 15537
+  },
+  "scheduler": {
+    "job_id": "2180832",
+    "state": "FAILED",
+    "exit_code": "1",
+    "exclusive_requested": true,
+    "exclusive_reported": "true",
+    "exec_nodes": "cn12078",
+    "start_time": "2026/11/19 21:34:29",
+    "end_time": "2026/11/19 21:46:42",
+    "requested_ranks": 16,
+    "requested_nodes": 1,
+    "memory_mb_per_rank": 2048,
+    "time_limit_seconds": 3000,
+    "submission": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-medium-np16-r1/submission.json",
+      "sha256": "e6c9a8694b4e4d88d2cd71cea57e38322cdd9663e25d0e6bf023a5cf6b435f87",
+      "bytes": 2495
+    },
+    "raw": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-medium-np16-r1/djob-final.txt",
+      "sha256": "64c4452a0f466bb33b9ae092f9027938b7e0b91d5ce5ce99d61c055e9492acc9",
+      "bytes": 8272
+    }
+  },
+  "resources": {
+    "before": {
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-medium-np16-r1/resource-before.json",
+        "sha256": "c10e45dd64bceb3ca9197b20a523decc1019ec5883c987e93b95188824fbbec5",
+        "bytes": 77477
+      },
+      "host": "cn12078",
+      "memory_kb": {
+        "MemTotal": 592446004,
+        "MemAvailable": 481045320
+      },
+      "initial_cpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "after": {
+      "fingerprint": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/submissions/e3-medium-np16-r1/resource-after.json",
+        "sha256": "7d2741c368325fc845072e2828ff11a479a401c2f1706e612d7b609b68127cd7",
+        "bytes": 77472
+      },
+      "host": "cn12078",
+      "memory_kb": {
+        "MemTotal": 592446004,
+        "MemAvailable": 480917780
+      },
+      "initial_cpus": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "rows": [
+    {
+      "method": "ras",
+      "role": "formal",
+      "formal_accepted": false,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "d655fa343014533c23562dc81c378dcf5a58c6d0c1e50f27a8e6930c927d6471",
+      "composition": "multiplicative",
+      "ranks": 16,
+      "requested_ranks": 16,
+      "actual_hosts": [
+        "cn12078"
+      ],
+      "launch_passed": false,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-ras-controlled-linear-np16-rep1/run.json",
+        "sha256": "57eba11bb60c6b8e9fd4ee261a149cb56514f95eec5dc138fe18f8c01f82bd5d",
+        "bytes": 40173
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-ras-controlled-linear-np16-rep1/result.json",
+        "sha256": "a0a7a03d047d7a114db5d60a1a3267102a399410e416d1dba4f117c53e402124",
+        "bytes": 148445
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-ras-controlled-linear-np16-rep1/solve.log",
+        "sha256": "57e0659bd36753f1349e5eafdd9b80dc3742ccef22f6d5f20e246756537d4201",
+        "bytes": 25237
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-ras-controlled-linear-np16-rep1/launch-evidence.json",
+        "sha256": "3c835ffaaf4baf9dcfa3d307b13b6d6a1e0df7c7bbe0651d5487f8c7856802d0",
+        "bytes": 126127
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemesh_petsc_cm.e",
+          "bytes": 79267764,
+          "sha256": "06432a9865263cd9ff80b82f3d2f8ff48e972d11fbfa34dbc30ec7f8fe02974d"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 1668027,
+      "fine_dofs": 899569,
+      "coarse_cells": 0.0,
+      "coarse_dofs": 0,
+      "iterations": 600,
+      "converged_reason": "DIVERGED_ITS",
+      "true_residual": 0.019439376630922076,
+      "true_relative": 0.018223000881100515,
+      "target": 0.00010667494754435914,
+      "setup_seconds": 55.967968357,
+      "system_assembly_seconds": 54.410361873,
+      "transfer_seconds": null,
+      "coarse_rap_factor_seconds": null,
+      "pc_setup_and_solve_seconds": 31.95095347,
+      "iteration_solve_seconds": 26.754658594,
+      "process_seconds": 161.42555304896086,
+      "owned_vertices": null,
+      "snapped_vertices": null,
+      "max_snap_cm": null,
+      "remote_moved_vertices": null,
+      "remote_queries": null,
+      "remote_repaired": null,
+      "remote_unresolved": null,
+      "remote_payload_bytes": null,
+      "remote_comm_max_seconds": null,
+      "max_rank_hwm_bytes": 1212620800.0,
+      "sum_rank_hwm_bytes": 11667206144.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "42acf6305fd05b2e",
+      "asm_signature": "dffed257801efccd",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "1.0667494754435913",
+        "jacobian_probe_norm": "49.055887567215507",
+        "assembly_s": "54.410361873"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "48.350196757",
+        "coarse_generate_load_s": "0.000000400",
+        "overlap_wrap_s": "2.513662085"
+      },
+      "effective_composition": "none",
+      "numerical_errors": [
+        "process exit 255",
+        "a linear solve failed the explicit residual acceptance"
+      ],
+      "execution": {
+        "exit_code": 255,
+        "error": null,
+        "wall_seconds": 161.42555304896086
+      },
+      "failure_class": "ksp_iteration_limit",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 142.3292837
+    },
+    {
+      "method": "hand",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "d655fa343014533c23562dc81c378dcf5a58c6d0c1e50f27a8e6930c927d6471",
+      "composition": "multiplicative",
+      "ranks": 16,
+      "requested_ranks": 16,
+      "actual_hosts": [
+        "cn12078"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-hand-controlled-linear-np16-rep1/run.json",
+        "sha256": "64f3218e8fce430348ea9cf034195665dcf56094fa80645c920e3c85a9fd3d7c",
+        "bytes": 40846
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-hand-controlled-linear-np16-rep1/result.json",
+        "sha256": "ae022da59647f892463b82d278d553f02e7fdb9a95a0701bff91a6a0bf4e6fbe",
+        "bytes": 149612
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-hand-controlled-linear-np16-rep1/solve.log",
+        "sha256": "c53ba7cdce0c8013d9666fdd23b393a8041df73532b0183ff67b954acfffd0c1",
+        "bytes": 31660
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-hand-controlled-linear-np16-rep1/launch-evidence.json",
+        "sha256": "4153e0e61418d408e047407937c108dff38a71192746f6a3690b90893c6b7c83",
+        "bytes": 126387
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+          "bytes": 13960420,
+          "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemesh_petsc_cm.e",
+          "bytes": 79267764,
+          "sha256": "06432a9865263cd9ff80b82f3d2f8ff48e972d11fbfa34dbc30ec7f8fe02974d"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 1668027,
+      "fine_dofs": 899569,
+      "coarse_cells": 156679.0,
+      "coarse_dofs": 71611.0,
+      "iterations": 6,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 2.084000495627531e-05,
+      "true_relative": 1.953598800468996e-05,
+      "target": 0.00010667494754435914,
+      "setup_seconds": 156.781837802,
+      "system_assembly_seconds": 54.533028403,
+      "transfer_seconds": 5.956546437,
+      "coarse_rap_factor_seconds": 2.098305966,
+      "pc_setup_and_solve_seconds": 10.111536603,
+      "iteration_solve_seconds": 4.200826781,
+      "process_seconds": 239.24542204895988,
+      "owned_vertices": 397294.0,
+      "snapped_vertices": 228167.0,
+      "max_snap_cm": 0.27403373408567105,
+      "remote_moved_vertices": 228214.0,
+      "remote_queries": 185174.0,
+      "remote_repaired": 47.0,
+      "remote_unresolved": 228167.0,
+      "remote_payload_bytes": 25183664.0,
+      "remote_comm_max_seconds": 1.19140095,
+      "max_rank_hwm_bytes": 1211035648.0,
+      "sum_rank_hwm_bytes": 12140752896.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "42acf6305fd05b2e",
+      "asm_signature": "dffed257801efccd",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "1.0667494754435913",
+        "jacobian_probe_norm": "49.055887567215507",
+        "assembly_s": "54.533028403"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "48.842505902",
+        "coarse_generate_load_s": "3.091765512",
+        "overlap_wrap_s": "93.340061290"
+      },
+      "effective_composition": "multiplicative",
+      "numerical_errors": [],
+      "execution": {
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 239.24542204895988
+      },
+      "failure_class": "passed",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 221.426402808
+    },
+    {
+      "method": "centerline",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "d655fa343014533c23562dc81c378dcf5a58c6d0c1e50f27a8e6930c927d6471",
+      "composition": "multiplicative",
+      "ranks": 16,
+      "requested_ranks": 16,
+      "actual_hosts": [
+        "cn12078"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-centerline-controlled-linear-np16-rep1/run.json",
+        "sha256": "d17fd841bc9e2c2ac9bc762152ab966defec500a1679cf42c8599fc7da2425a8",
+        "bytes": 40869
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-centerline-controlled-linear-np16-rep1/result.json",
+        "sha256": "7b2b821bbb7a4a4ba0da50cda955ccac24c0ffea99a7396fe6ac02bcadfecaf3",
+        "bytes": 148943
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-centerline-controlled-linear-np16-rep1/solve.log",
+        "sha256": "888236b8b4ae1901a4e6be4250b7e75e3dcc4861dec4f96466857dca93e9ba63",
+        "bytes": 29799
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-centerline-controlled-linear-np16-rep1/launch-evidence.json",
+        "sha256": "589a4699495bbefbef03fb8d6817eca40273c23a8e867a3054f8ae107698900d",
+        "bytes": 126500
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/centerline_graph.txt",
+          "bytes": 203482,
+          "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemesh_petsc_cm.e",
+          "bytes": 79267764,
+          "sha256": "06432a9865263cd9ff80b82f3d2f8ff48e972d11fbfa34dbc30ec7f8fe02974d"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 1668027,
+      "fine_dofs": 899569,
+      "coarse_cells": 0.0,
+      "coarse_dofs": 7665.0,
+      "iterations": 15,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 7.087554171006454e-05,
+      "true_relative": 6.644066235007243e-05,
+      "target": 0.00010667494754435914,
+      "setup_seconds": 56.417655515,
+      "system_assembly_seconds": 54.336026323,
+      "transfer_seconds": 0.05279091,
+      "coarse_rap_factor_seconds": 0.166459809,
+      "pc_setup_and_solve_seconds": 8.693487311,
+      "iteration_solve_seconds": 4.887342097,
+      "process_seconds": 137.05632972205058,
+      "owned_vertices": null,
+      "snapped_vertices": null,
+      "max_snap_cm": null,
+      "remote_moved_vertices": null,
+      "remote_queries": null,
+      "remote_repaired": null,
+      "remote_unresolved": null,
+      "remote_payload_bytes": null,
+      "remote_comm_max_seconds": null,
+      "max_rank_hwm_bytes": 1212833792.0,
+      "sum_rank_hwm_bytes": 11744882688.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "42acf6305fd05b2e",
+      "asm_signature": "dffed257801efccd",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "1.0667494754435913",
+        "jacobian_probe_norm": "49.055887567215507",
+        "assembly_s": "54.336026323"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "48.700606650",
+        "coarse_generate_load_s": "0.000000720",
+        "overlap_wrap_s": "2.503838101"
+      },
+      "effective_composition": "multiplicative",
+      "numerical_errors": [],
+      "execution": {
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 137.05632972205058
+      },
+      "failure_class": "passed",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 119.447169149
+    },
+    {
+      "method": "parmmg",
+      "role": "formal",
+      "formal_accepted": true,
+      "source": {
+        "commit": "b153f7cb7358898c12251fc0b66db2f6dcf1e01a",
+        "branch": "",
+        "clean": true,
+        "status_porcelain": ""
+      },
+      "binary_sha256": "87812fb4516ab60b97a1f014ca95d2d63129ff9958418138212e1df6991df3df",
+      "build_id": "20261119T131749.080456Z-3799773",
+      "profile": "controlled",
+      "shared_configuration_sha256": "d655fa343014533c23562dc81c378dcf5a58c6d0c1e50f27a8e6930c927d6471",
+      "composition": "multiplicative",
+      "ranks": 16,
+      "requested_ranks": 16,
+      "actual_hosts": [
+        "cn12078"
+      ],
+      "launch_passed": true,
+      "parent_run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-parmmg-controlled-linear-np16-rep1/run.json",
+        "sha256": "8eac7a017eb70bcfcb5d372e1008b6cdd1631eaddb8947d490d10fd2cdba8ffb",
+        "bytes": 40702
+      },
+      "parent_result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-parmmg-controlled-linear-np16-rep1/result.json",
+        "sha256": "bebe53488a68667def2445c0824457c5ad64ba8bbffcfba3abc3cebaa7d610fd",
+        "bytes": 149711
+      },
+      "solve_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-parmmg-controlled-linear-np16-rep1/solve.log",
+        "sha256": "6d890db2d7862a525fe62d256f3bd33ed74fe5c5e4c199461e5d48f58eb5d266",
+        "bytes": 29358
+      },
+      "launch_evidence": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/e3-medium-medium-parmmg-controlled-linear-np16-rep1/launch-evidence.json",
+        "sha256": "67765bba6015dfbc6d9eb70a22d7df33c443a6f4948e03c3f4e02adc1a8a69cd",
+        "bytes": 126441
+      },
+      "input_fingerprints": [
+        {
+          "path": "cases/boundary/cl-paper/boundary.json",
+          "bytes": 834,
+          "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_1.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_2.dat",
+          "bytes": 3613,
+          "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_3.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/cl-paper/inlet_4.dat",
+          "bytes": 2069,
+          "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad"
+        },
+        {
+          "path": "cases/boundary/outlets.csv",
+          "bytes": 3694,
+          "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72"
+        },
+        {
+          "path": "geometry/patient/cm/clipAndRemesh_petsc_cm.e",
+          "bytes": 79267764,
+          "sha256": "06432a9865263cd9ff80b82f3d2f8ff48e972d11fbfa34dbc30ec7f8fe02974d"
+        },
+        {
+          "path": "runs/ddconf/foundation-v3-szcs-e3-medium-np16-r1/batches/controlled-linear-medium-np16-r1/resolved-manifest.json",
+          "bytes": 6882,
+          "sha256": "1d100ded4ccc32fb6a58c1ca625c39ac946780dda8220dc3f54e12c95ede213f"
+        }
+      ],
+      "fine_cells": 1668027,
+      "fine_dofs": 899569,
+      "coarse_cells": 128149.0,
+      "coarse_dofs": 71616.0,
+      "iterations": 58,
+      "converged_reason": "CONVERGED_RTOL",
+      "true_residual": 9.392505654032665e-05,
+      "true_relative": 8.804790506343523e-05,
+      "target": 0.00010667494754435914,
+      "setup_seconds": 76.133928924,
+      "system_assembly_seconds": 55.507774213,
+      "transfer_seconds": 3.921586358,
+      "coarse_rap_factor_seconds": 2.942629322,
+      "pc_setup_and_solve_seconds": 16.946657423,
+      "iteration_solve_seconds": 10.286662648,
+      "process_seconds": 166.19458342902362,
+      "owned_vertices": 397294.0,
+      "snapped_vertices": 211221.0,
+      "max_snap_cm": 0.14198614788324174,
+      "remote_moved_vertices": 211221.0,
+      "remote_queries": 155474.0,
+      "remote_repaired": 0.0,
+      "remote_unresolved": 211221.0,
+      "remote_payload_bytes": 21144464.0,
+      "remote_comm_max_seconds": 0.343508441,
+      "max_rank_hwm_bytes": 1252589568.0,
+      "sum_rank_hwm_bytes": 16793722880.0,
+      "ras_comparability": "yes",
+      "comparison_errors": [],
+      "fine_layout": "42acf6305fd05b2e",
+      "asm_signature": "dffed257801efccd",
+      "system": {
+        "t": "0.00050000000000000001",
+        "shift": "2000",
+        "rhs_norm": "1.0667494754435913",
+        "jacobian_probe_norm": "49.055887567215507",
+        "assembly_s": "55.507774213"
+      },
+      "mesh_time": {
+        "fine_load_partition_s": "48.637122574",
+        "coarse_generate_load_s": "15.239032650",
+        "overlap_wrap_s": "2.700931966"
+      },
+      "effective_composition": "multiplicative",
+      "numerical_errors": [],
+      "execution": {
+        "exit_code": 0,
+        "error": null,
+        "wall_seconds": 166.19458342902362
+      },
+      "failure_class": "passed",
+      "first_transport_fatal": null,
+      "accounted_phase_seconds": 148.58836056
+    }
+  ],
+  "time_definitions": {
+    "setup_seconds": "BENCH ready setup_s: mesh/partition/overlap/BC/discretization/transfer preparation.",
+    "system_assembly_seconds": "BENCH system assembly_s: frozen residual and Jacobian assembly.",
+    "transfer_seconds": "BENCH transfer wall_s: P/transfer construction; excludes later RAP/factor.",
+    "coarse_rap_factor_seconds": "BENCH coarse_factor wall_s: coarse operator formation and coarse solver setup together; these parts are not separately instrumented.",
+    "pc_setup_and_solve_seconds": "BENCH frozen wall_s: KSPSolve including initial PC setup.",
+    "iteration_solve_seconds": "BENCH linear wall_s: monitor-measured solve interval; excludes initial PC setup.",
+    "process_seconds": "Public runner elapsed launch interval; includes MPI startup and platform evidence collection, excludes some driver preparation.",
+    "accounted_phase_seconds": "Sum of setup+system assembly+PC setup and solve; partial accounted phases, not a separately measured end-to-end timer."
+  },
+  "limitations": [
+    "One repetition; frozen BDF startup linear system, not a completed transient run.",
+    "Packaged coarse-on/off are different coarse meshes, not a matched-point edge-constraint ablation.",
+    "A true-residual pass does not assert zero geometric projection. Snap/unresolved counts remain explicit."
+  ]
+}

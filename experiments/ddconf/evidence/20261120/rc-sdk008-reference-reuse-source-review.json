@@ -1,0 +1,989 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_sdk008_mpiaij_reuse_source_review",
+  "scope": "closed original metadata plus primary source; no newly measured child-state trace or admission",
+  "passed": true,
+  "created_utc": "2026-11-20T07:07:13.170003+00:00",
+  "source_review_complete": true,
+  "job_id": 2189313,
+  "original_native_state": "FAILED",
+  "original_native_job_exit": 1,
+  "original_native_system_exit": 10001,
+  "original_registered_generic_qualified": false,
+  "new_qualification_granted": false,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "submatrix_state_observed_in_original": false,
+  "archive": {
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\archive-index.json",
+      "bytes": 198302,
+      "sha256": "247840512a0ea6b4b756a1ebdf2ee75ccaa1f7e911f6ccf262f20b8262db5678"
+    },
+    "files": 497,
+    "bytes": 3337378,
+    "all_sha_verified": true
+  },
+  "original_closed_audit": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\0020--terminal-audit.json",
+    "bytes": 40067,
+    "sha256": "4bc016e250892c6b438f00314f6581b5a9d0fdbc559ebb843d2927cadb57478f"
+  },
+  "original_factor_table": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\0019--factor-event-table.json",
+    "bytes": 39164,
+    "sha256": "328485bedc1ecfd9558a5bc7f70771679fad7d0fabd9348fad8057bdb3935a80"
+  },
+  "original_rank_json": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\0485--rank-000000.json",
+      "bytes": 234449,
+      "sha256": "60af3e7bdaa0908ec3f9ec3575742e8f89f53a234d3ff2e2e632db2b21aa030d"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\0486--rank-000001.json",
+      "bytes": 217695,
+      "sha256": "ff03329a2d8bcebafc57854265b5a0d4c52cb1cc12838cf994ad4abd0576167a"
+    }
+  ],
+  "original_native_terminal": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/controls-registered-generic-001/agent-observations-001/native-20261120T065153Z.stdout",
+    "bytes": 8478,
+    "sha256": "a2fe788046919e9c692c0ade1d2963a03aae58b2705450723be8987ad4a08ae3"
+  },
+  "build": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\0030--build.json",
+    "bytes": 86594,
+    "sha256": "54891a646730cfaf05b2baef2886a6b4b8f87993e266419e97cdeacf27e9af4e"
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-lifecycle-driver-dev-20261120/sdk-008/ns-exo/build/rc-registered-001/rc_graph_lifecycle",
+    "bytes": 224904,
+    "sha256": "1ce7c9300cb4ddcaedf7e5c5ba70191c8339462dcc3967f45cdc593ec8c184ca"
+  },
+  "actual_PETSc_from_original": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "candidate_headers": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-symmetry-4728735-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 28025,
+      "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-symmetry-4728735-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+      "bytes": 13247,
+      "sha256": "5a486afa8ea28d22c588e4cd3f46690016297885e00b2f1d411786ec457d2d25"
+    }
+  ],
+  "driver_source": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-registered-2189313-terminal\\0058--rc_graph_lifecycle.cxx",
+    "bytes": 55476,
+    "sha256": "3ff1798cc8c7e779280a03601c24b24ac4b2bcbcdc8823d5064d0002d478b875"
+  },
+  "source_capture_receipt": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-mpiaij-reuse-primary-source-002\\receipt.json",
+    "bytes": 1566,
+    "sha256": "016da90cf2dc3a57142726749aeb05c1bee1ec42bca3530fc77d1af6f2c161a6"
+  },
+  "primary_sources": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/mat/impls/aij/mpi/mpiov.c",
+      "relative_path": "src/mat/impls/aij/mpi/mpiov.c",
+      "bytes": 124023,
+      "sha256": "b00355be1aa70deb803a3774b5eae807c6dbf642e456782c438d5e16cd3205e0",
+      "local": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-mpiaij-reuse-primary-source-002\\raw\\src\\mat\\impls\\aij\\mpi\\mpiov.c",
+        "bytes": 124023,
+        "sha256": "b00355be1aa70deb803a3774b5eae807c6dbf642e456782c438d5e16cd3205e0"
+      }
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/factor/ilu/ilu.c",
+      "relative_path": "src/ksp/pc/impls/factor/ilu/ilu.c",
+      "bytes": 13941,
+      "sha256": "d0ed5d78eed3623a382fead3eec3df64c7eaab6207d89dd4c01db955f36a0bdf",
+      "local": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-mpiaij-reuse-primary-source-002\\raw\\src\\ksp\\pc\\impls\\factor\\ilu\\ilu.c",
+        "bytes": 13941,
+        "sha256": "d0ed5d78eed3623a382fead3eec3df64c7eaab6207d89dd4c01db955f36a0bdf"
+      }
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/interface/itfunc.c",
+      "relative_path": "src/ksp/ksp/interface/itfunc.c",
+      "bytes": 120506,
+      "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834",
+      "local": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-mpiaij-reuse-primary-source-002\\raw\\src\\ksp\\ksp\\interface\\itfunc.c",
+        "bytes": 120506,
+        "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834"
+      }
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/asm/asm.c",
+      "relative_path": "src/ksp/pc/impls/asm/asm.c",
+      "bytes": 76651,
+      "sha256": "301f3ba7ef6fc713d175721d36e2d380384d41d1771abc832eb08e194b4b446b",
+      "local": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-mpiaij-reuse-primary-source-002\\raw\\src\\ksp\\pc\\impls\\asm\\asm.c",
+        "bytes": 76651,
+        "sha256": "301f3ba7ef6fc713d175721d36e2d380384d41d1771abc832eb08e194b4b446b"
+      }
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/interface/precon.c",
+      "relative_path": "src/ksp/pc/interface/precon.c",
+      "bytes": 72542,
+      "sha256": "372439e11191e9d46703997205f88ec774772ccf6ceec4d0f0bc762099c51b91",
+      "local": {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-mpiaij-reuse-primary-source-002\\raw\\src\\ksp\\pc\\interface\\precon.c",
+        "bytes": 72542,
+        "sha256": "372439e11191e9d46703997205f88ec774772ccf6ceec4d0f0bc762099c51b91"
+      }
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-symmetry-layout-primary-source-001\\raw\\src\\mat\\interface\\matrix.c",
+      "bytes": 469995,
+      "sha256": "2c2dae1167e3a678bd25f1a8b572897b04ce08ee181167e22df79b2e42ca0766"
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cold-ts-primary-source-001\\raw\\src\\ksp\\ksp\\interface\\itcreate.c",
+      "bytes": 39637,
+      "sha256": "aeaae80c438e262828a84d905391c05956074fdc1af6b640d4579a879cfe02e2"
+    }
+  ],
+  "actual_P2_parent_sequences": [
+    {
+      "rank": 0,
+      "role": "reference",
+      "parent_id": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        312
+      ],
+      "parent_state": [
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        4
+      ],
+      "parent_NZstate": [
+        10,
+        17,
+        17,
+        22,
+        22,
+        22,
+        17
+      ]
+    },
+    {
+      "rank": 0,
+      "role": "candidate",
+      "parent_id": [
+        81,
+        201,
+        201,
+        257,
+        257,
+        257,
+        339
+      ],
+      "parent_state": [
+        4,
+        8,
+        11,
+        15,
+        18,
+        21,
+        5
+      ],
+      "parent_NZstate": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "rank": 1,
+      "role": "reference",
+      "parent_id": [
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        304
+      ],
+      "parent_state": [
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        4
+      ],
+      "parent_NZstate": [
+        10,
+        17,
+        17,
+        22,
+        22,
+        22,
+        17
+      ]
+    },
+    {
+      "rank": 1,
+      "role": "candidate",
+      "parent_id": [
+        73,
+        193,
+        193,
+        249,
+        249,
+        249,
+        331
+      ],
+      "parent_state": [
+        4,
+        8,
+        11,
+        15,
+        18,
+        21,
+        5
+      ],
+      "parent_NZstate": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  ],
+  "actual_P2_same_graph_observations": [
+    {
+      "rank": 0,
+      "callback": 3,
+      "case": "same_graph_new_values",
+      "role": "reference",
+      "parent_states_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "parent_NZstates_six_phases": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "factor_before": [
+        4,
+        4
+      ],
+      "factor_after_setup": [
+        4,
+        4
+      ],
+      "factor_after_solve": [
+        4,
+        4
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "iterations": 6,
+      "reason": 3,
+      "own_true_residual": 2.664535259100376e-15,
+      "own_true_target": 1.5933501336609915e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 0,
+      "callback": 3,
+      "case": "same_graph_new_values",
+      "role": "candidate",
+      "parent_states_six_phases": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "parent_NZstates_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "factor_before": [
+        4,
+        4
+      ],
+      "factor_after_setup": [
+        4,
+        4
+      ],
+      "factor_after_solve": [
+        4,
+        5
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "iterations": 3,
+      "reason": 3,
+      "own_true_residual": 2.220446049250313e-15,
+      "own_true_target": 1.5933501336609915e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 0,
+      "callback": 5,
+      "case": "both_inactive",
+      "role": "reference",
+      "parent_states_six_phases": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "parent_NZstates_six_phases": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "factor_before": [
+        6,
+        7
+      ],
+      "factor_after_setup": [
+        6,
+        7
+      ],
+      "factor_after_solve": [
+        6,
+        7
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "iterations": 6,
+      "reason": 3,
+      "own_true_residual": 4.118313910115614e-15,
+      "own_true_target": 1.8164746290892695e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 0,
+      "callback": 5,
+      "case": "both_inactive",
+      "role": "candidate",
+      "parent_states_six_phases": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "parent_NZstates_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "factor_before": [
+        6,
+        7
+      ],
+      "factor_after_setup": [
+        6,
+        7
+      ],
+      "factor_after_solve": [
+        6,
+        8
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "iterations": 1,
+      "reason": 3,
+      "own_true_residual": 3.794299872214038e-15,
+      "own_true_target": 1.8164746290892695e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 0,
+      "callback": 6,
+      "case": "reactivate_same_graph",
+      "role": "reference",
+      "parent_states_six_phases": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "parent_NZstates_six_phases": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "factor_before": [
+        6,
+        8
+      ],
+      "factor_after_setup": [
+        6,
+        8
+      ],
+      "factor_after_solve": [
+        6,
+        8
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "iterations": 6,
+      "reason": 3,
+      "own_true_residual": 6.0890444689940935e-15,
+      "own_true_target": 1.8978400551679794e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 0,
+      "callback": 6,
+      "case": "reactivate_same_graph",
+      "role": "candidate",
+      "parent_states_six_phases": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "parent_NZstates_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "factor_before": [
+        6,
+        8
+      ],
+      "factor_after_setup": [
+        6,
+        8
+      ],
+      "factor_after_solve": [
+        6,
+        9
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "iterations": 4,
+      "reason": 2,
+      "own_true_residual": 5.798310422446044e-13,
+      "own_true_target": 1.8978400551679794e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rank": 1,
+      "callback": 3,
+      "case": "same_graph_new_values",
+      "role": "reference",
+      "parent_states_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "parent_NZstates_six_phases": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "factor_before": [
+        4,
+        4
+      ],
+      "factor_after_setup": [
+        4,
+        4
+      ],
+      "factor_after_solve": [
+        4,
+        4
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "iterations": 6,
+      "reason": 3,
+      "own_true_residual": 2.664535259100376e-15,
+      "own_true_target": 1.5933501336609915e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 1,
+      "callback": 3,
+      "case": "same_graph_new_values",
+      "role": "candidate",
+      "parent_states_six_phases": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "parent_NZstates_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "factor_before": [
+        4,
+        4
+      ],
+      "factor_after_setup": [
+        4,
+        4
+      ],
+      "factor_after_solve": [
+        4,
+        5
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "iterations": 3,
+      "reason": 3,
+      "own_true_residual": 2.220446049250313e-15,
+      "own_true_target": 1.5933501336609915e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 1,
+      "callback": 5,
+      "case": "both_inactive",
+      "role": "reference",
+      "parent_states_six_phases": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "parent_NZstates_six_phases": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "factor_before": [
+        6,
+        7
+      ],
+      "factor_after_setup": [
+        6,
+        7
+      ],
+      "factor_after_solve": [
+        6,
+        7
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "iterations": 6,
+      "reason": 3,
+      "own_true_residual": 4.118313910115614e-15,
+      "own_true_target": 1.8164746290892695e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 1,
+      "callback": 5,
+      "case": "both_inactive",
+      "role": "candidate",
+      "parent_states_six_phases": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "parent_NZstates_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "factor_before": [
+        6,
+        7
+      ],
+      "factor_after_setup": [
+        6,
+        7
+      ],
+      "factor_after_solve": [
+        6,
+        8
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "iterations": 1,
+      "reason": 3,
+      "own_true_residual": 3.794299872214038e-15,
+      "own_true_target": 1.8164746290892695e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 1,
+      "callback": 6,
+      "case": "reactivate_same_graph",
+      "role": "reference",
+      "parent_states_six_phases": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "parent_NZstates_six_phases": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "factor_before": [
+        6,
+        8
+      ],
+      "factor_after_setup": [
+        6,
+        8
+      ],
+      "factor_after_solve": [
+        6,
+        8
+      ],
+      "delta": [
+        0,
+        0
+      ],
+      "iterations": 6,
+      "reason": 3,
+      "own_true_residual": 6.0890444689940935e-15,
+      "own_true_target": 1.8978400551679794e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 1,
+      "callback": 6,
+      "case": "reactivate_same_graph",
+      "role": "candidate",
+      "parent_states_six_phases": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "parent_NZstates_six_phases": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "factor_before": [
+        6,
+        8
+      ],
+      "factor_after_setup": [
+        6,
+        8
+      ],
+      "factor_after_solve": [
+        6,
+        9
+      ],
+      "delta": [
+        0,
+        1
+      ],
+      "iterations": 4,
+      "reason": 2,
+      "own_true_residual": 5.798310422446044e-13,
+      "own_true_target": 1.8978400551679794e-10,
+      "outer_IS": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "inner_IS": [
+        4,
+        5
+      ]
+    }
+  ],
+  "source_mechanism": {
+    "initial_ASM_singleIS": "asm168-214 applies even with explicit domains",
+    "consumed_hint": "mpiov1945-1949 clears the one-shot flag",
+    "later_graph_change": "asm273-294 destroys child and INITIAL without repeating initial hint setter",
+    "full_identity_extraction": "mpiov1957-2004 selects All-fast INITIAL then smat-null REUSE",
+    "All_fast_reuse": "mpiov1083-1210 directly overwrites child values with no child assembly/state increase on reuse",
+    "cached_PC": "matrix7628-7666 wrapper adds no state; precon1097 unchanged child state exits; same-pointer SetOperators1288 retains cached state",
+    "expected_numeric_path": "ilu163 numeric-factors whenever noninplace type setup is entered",
+    "candidate_hint": "wk472 lines462-464 restore hint at graph union; singleIS reuse mpiov1891-1892 assembles child",
+    "status": "source mechanism consistent with actual measured parent states/factor events; original child state remains unknown"
+  },
+  "next_proposed_contract": {
+    "scope": "persistent_candidate_vs_policy_matched_persistent_reference",
+    "reference_policy": "explicit_one_local_subdomain_singleis_v1",
+    "setter": "reference MatSetOption(MAT_SUBMAT_SINGLEIS,true) after original KSPSetOperators and before original KSPSetUp on every callback including fresh",
+    "candidate_external_setter_added": false,
+    "candidate_headers_changed": false,
+    "original_numeric_insertion_changed": false,
+    "original_factor_acceptance_relaxed": false,
+    "new_setup_for_observation": false,
+    "child_witness": "materialized one-subKSP A/P: OperatorsSet guard, borrowed public Id/state/NZ/full small CSR; no private PC cache",
+    "cold_getter_boundary": "actual asm884-897 can return ORDER for unknown domains or SUCCESS+1+NULL for explicit domain; neither is materialized; first_local NULL avoids Scan",
+    "old_unhinted_failure_preserved": true,
+    "new_actual_gate_required": true
+  },
+  "document": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\szcs\\doc\\ddconf-rc-mpiaij-submatrix-reuse-review.md",
+    "bytes": 5775,
+    "sha256": "ddeddc5020b2450e50e44916205cf4234bbba0dc1bc523d89653c26c05218ea9"
+  },
+  "new_MPI_launches": 0,
+  "new_scheduler_queries": 0,
+  "new_native_submissions": 0,
+  "installation_or_frozen_sdk_changes": 0,
+  "limitations": [
+    "Old child Id/state/NZ and actual fast-route execution were not instrumented; no retroactive trace is invented.",
+    "P2 C++ completion/own residuals do not override the original failed Python factor-freshness gate.",
+    "Matched reference extraction is a new explicit scope, not modification or promotion of SDK008.",
+    "No inference about large PDE speed or memory follows from this generic N6 source audit."
+  ]
+}

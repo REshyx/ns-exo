@@ -1,0 +1,978 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_small_transient_validation_summary",
+  "role": "validation",
+  "passed": true,
+  "scope": "six actual y30 controlled three-step storage/method runs, not a large or complete-field equivalence result",
+  "job_id": "2183685",
+  "scheduler": {
+    "jobId": "2183685",
+    "jobName": "ddconf-small-ts-v9",
+    "user": "nsls_chenrl",
+    "state": "SUCCEEDED",
+    "queue": "q_hpcapp",
+    "assistJob": "DEFAULT",
+    "mpiType": "HMPI",
+    "jobType": "COSCHED:HMPI",
+    "pmiType": "OTHER",
+    "account": "common",
+    "startTime": "2026-11-19T18:49:42Z",
+    "endTime": "2026-11-19T18:51:41Z",
+    "createTime": "2026-11-19T18:49:42Z",
+    "submitNode": "login05",
+    "execNodes": "cn12122",
+    "execNodesCnt": 1,
+    "jobWallclockDuration": 107
+  },
+  "application": {
+    "source": {
+      "commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+      "branch": "",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+    "binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/ns_fem",
+      "bytes": 578200,
+      "sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce"
+    },
+    "build": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 20778,
+      "sha256": "5dffaa9e4e75ace0db5f5545cdeac8f0c4bc11a37b3fe6fca832e775dd53da95"
+    },
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502"
+  },
+  "controller": {
+    "source": {
+      "commit": "c31964c8757ec18016e5022d36cd1cdb56e4c265",
+      "porcelain": ""
+    },
+    "script": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-audit-dev-20261120/ns-exo/experiments/ddconf/numerics/small_transient_validation.py",
+      "bytes": 13270,
+      "sha256": "5b378c97cdf6a728ee74a411bc0640d481b3f65b31fb2090b936e10c09352184"
+    }
+  },
+  "transport": "actual per-rank tcp,sm,self; onehost P4, PM drun-pmix",
+  "preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/prepare-001/preparation.json",
+    "bytes": 8980,
+    "sha256": "f0f5861101da281cbbd2b5d1199b8745a88d20b4d8c499ab209fc999dd9393f9"
+  },
+  "copied_cache": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/prepare-001/topology.h5",
+    "bytes": 1487636,
+    "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+  },
+  "copied_admission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/prepare-001/admission-c5-copy.json",
+    "bytes": 9731,
+    "sha256": "b5a02d449bb7f201d3f93cb15311a79042430f711d4e43cc05ef62eab46d31fe"
+  },
+  "gate": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf-small-ts/validation-001/transient-gate.json",
+    "bytes": 163102,
+    "sha256": "19cddd7df562a47e5425d1aad33ba3e07679785f58943dcf24e0541b337fa645"
+  },
+  "bc_source_and_waveform_identity": {
+    "source": {
+      "bytes": 265480,
+      "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+    },
+    "boundary_inputs": [
+      {
+        "path": "cases/boundary/y30/boundary.json",
+        "bytes": 421,
+        "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+      },
+      {
+        "path": "cases/boundary/y30/inlet.dat",
+        "bytes": 2048,
+        "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+      },
+      {
+        "path": "cases/boundary/y30/outlets.csv",
+        "bytes": 96,
+        "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+      }
+    ]
+  },
+  "shared_physics_options": {
+    "-physics": "ns",
+    "-nu": "0x1.eb851eb851eb8p-6",
+    "-dt": "0x1.0624dd2f1a9fcp-10",
+    "-outlet_bc": "rc",
+    "-outlet_wk_consistent_jacobian": true,
+    "-outlet_wk_pv": "0x0.0p+0",
+    "-vel_petscspace_degree": "0x1.0000000000000p+0",
+    "-pres_petscspace_degree": "0x1.0000000000000p+0",
+    "-stabilization": true,
+    "-ts_type": "bdf",
+    "-ts_bdf_order": "0x1.0000000000000p+1",
+    "-ts_adapt_type": "none",
+    "-ts_max_steps": "0x1.8000000000000p+1",
+    "-ts_max_snes_failures": "0x1.0000000000000p+0",
+    "-ts_max_step_rejections": "0x0.0p+0",
+    "-ts_monitor": true,
+    "-ts_converged_reason": true
+  },
+  "runs": [
+    {
+      "run_id": "exodus-ras-steps3",
+      "case": "y30-ts-exodus",
+      "method": "ras",
+      "passed": true,
+      "actual_ranks": 4,
+      "actual_hosts": [
+        "cn12122"
+      ],
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "coarse_workload": {
+        "cells": 0,
+        "dofs": 0,
+        "counts_kind": "none",
+        "count_source": "BENCH mesh",
+        "geometry": {
+          "status": "not_applicable",
+          "identity": "no-coarse-space"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 0,
+          "coarse_dofs": 0
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "168",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5703.7841043420931",
+        "wall_s": "5.138279620"
+      },
+      "outer_snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 8,
+      "maximum_actual_residual_to_original_target": 0.8550020623258594,
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5513",
+          "inner_dofs": "4432",
+          "signature": "4f59bf58d1dac5c4"
+        }
+      ],
+      "transfer_diagnostics": {
+        "applicable": false,
+        "complete": true,
+        "scope": "no 3D nonnested transfer in this method/phase"
+      },
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-ras-steps3/run.json",
+        "bytes": 42677,
+        "sha256": "98fc8b6377b1a9ae6d4e72a60975070901c4b661403207c1f2edcf1ff328bf23"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-ras-steps3/result.json",
+        "bytes": 79854,
+        "sha256": "8f7df4105aa16327001c615078f370880a0e6ff8f2c69961b5caf63cd745c478"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-ras-steps3/launch-evidence.json",
+        "bytes": 52431,
+        "sha256": "5d9384efbd0591dc77e527cd415ca66c01f63609166bbe215778920d89bba6f4"
+      }
+    },
+    {
+      "run_id": "exodus-hand-steps3",
+      "case": "y30-ts-exodus",
+      "method": "hand",
+      "passed": true,
+      "actual_ranks": 4,
+      "actual_hosts": [
+        "cn12122"
+      ],
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "1432",
+        "coarse_dofs": "670",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "coarse_workload": {
+        "cells": 1432,
+        "dofs": 670,
+        "counts_kind": "tetrahedra_and_3d_free_dofs",
+        "count_source": "BENCH mesh",
+        "geometry": {
+          "status": "known_input_geometry",
+          "identity": "4c778821030cb151f6bdc47e2550e5fb76902fd415a4f019224dfd551e32557e",
+          "scope": "provided manual coarse mesh bytes"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 1432,
+          "coarse_dofs": 670
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "19",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.8131323104626",
+        "wall_s": "4.734329282"
+      },
+      "outer_snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 8,
+      "maximum_actual_residual_to_original_target": 0.8036896532556028,
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5513",
+          "inner_dofs": "4432",
+          "signature": "4f59bf58d1dac5c4"
+        }
+      ],
+      "transfer_diagnostics": {
+        "applicable": true,
+        "complete": true,
+        "errors": [],
+        "remote": [
+          {
+            "moved_vertices": "1291",
+            "queries": "677",
+            "repaired": "0",
+            "unresolved": "1291",
+            "request_bytes": "18956",
+            "response_bytes": "73116",
+            "bytes": "92072",
+            "bbox_logical_bytes": "576",
+            "counts_logical_bytes": "48",
+            "comm_max_seconds": "0.003363152",
+            "total_max_seconds": "0.004681768",
+            "bbox_ranks": "4"
+          }
+        ],
+        "assembly": [
+          {
+            "owner_rows": "1",
+            "vertex_p1": "1",
+            "owned_vertices": "2176",
+            "snapped_vertices": "1291",
+            "max_snap": "0.03201302261814426",
+            "min_weight": "-5.859289522551589e-09"
+          }
+        ],
+        "transfer": [
+          {
+            "coarse_dofs": "670",
+            "uncorrected_fine_rows": "0",
+            "wall_s": "0.051114298",
+            "weight": "1"
+          }
+        ],
+        "wrap_centroid_exact": [
+          {
+            "exact": 1432,
+            "total": 1432,
+            "remaining": 0
+          }
+        ],
+        "wrap_centroid_after_nearest_unassigned": [
+          0
+        ],
+        "scope": "local/halo nearest support, global exact repair, then remaining local projection; no global coarse-domain membership proof",
+        "limitations": [
+          "Unresolved exact repairs retain local nearest projection when a support exists; this can depend on partition.",
+          "Nonzero projection is reported, not a new zero-projection acceptance threshold.",
+          "These are interpolation-build statistics, not per-Krylov-iteration timings."
+        ]
+      },
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-hand-steps3/run.json",
+        "bytes": 43274,
+        "sha256": "c880941b8223f29666b42c05e8bf535c2693b33b7e730abe4697d86567ae7cac"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-hand-steps3/result.json",
+        "bytes": 82206,
+        "sha256": "2f32fadad1648b2c1a3b484103526864a9baf48379ada595a6c0ee09ccc8339e"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-hand-steps3/launch-evidence.json",
+        "bytes": 52656,
+        "sha256": "4d9313c0f0dd74646323835b1b070c9aabed209001d02f9d09b95f78d0ae60ec"
+      }
+    },
+    {
+      "run_id": "exodus-centerline-steps3",
+      "case": "y30-ts-exodus",
+      "method": "centerline",
+      "passed": true,
+      "actual_ranks": 4,
+      "actual_hosts": [
+        "cn12122"
+      ],
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "211bf4a4a3dbf023"
+      },
+      "coarse_workload": {
+        "cells": 75,
+        "dofs": 154,
+        "counts_kind": "graph_segments_and_1d_dofs",
+        "count_source": "actual graph and BENCH transfer prints",
+        "geometry": {
+          "status": "known_input_graph_basis",
+          "identity": "d77de13dd18228587fd8a5ce9647ff3a5bba5ed59ba4bc7baad52f44aef5d3f1",
+          "definition": {
+            "kind": "graph_1d_coarse_space",
+            "graph": {
+              "bytes": 3233,
+              "sha256": "f7b9e24ab76c330d71331c7ae99e9df9649c23b232284afbbc1cbbe5bf87e959"
+            },
+            "actual_modes": {
+              "search": "bvh",
+              "velocity_basis": "nodal",
+              "operator": "1D Stokes beta=0",
+              "pressure_support": "lumen",
+              "gamma_printed": "0x1.0000000000000p+0"
+            },
+            "effective_parameters": {
+              "-centerline_full_pressure": true
+            },
+            "actual_graph_counts": {
+              "nodes": 76,
+              "segments": 75,
+              "terminals": 3,
+              "inlets": 1,
+              "outlets": 2,
+              "dofs": 154
+            }
+          },
+          "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 0,
+          "coarse_dofs": 0
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "41",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5701.295172867779",
+        "wall_s": "4.754292985"
+      },
+      "outer_snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 8,
+      "maximum_actual_residual_to_original_target": 0.9951657410921073,
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5513",
+          "inner_dofs": "4432",
+          "signature": "4f59bf58d1dac5c4"
+        }
+      ],
+      "transfer_diagnostics": {
+        "applicable": false,
+        "complete": true,
+        "scope": "no 3D nonnested transfer in this method/phase"
+      },
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-centerline-steps3/run.json",
+        "bytes": 43307,
+        "sha256": "eb05182d8e660b5f0acc83a2f3a75375400afaa78449e8b863abc83083d57ef0"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-centerline-steps3/result.json",
+        "bytes": 80552,
+        "sha256": "b52d00ad512f82e7356a29bd0d5ad51d4118f49f54c7279cfbcce6fb5bd3cb9e"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/exodus-centerline-steps3/launch-evidence.json",
+        "bytes": 52700,
+        "sha256": "0ff4b2ace712a0c8de3ba23e97438c4fb0d6643fd4229e89d6df47ad7ba0f3b1"
+      }
+    },
+    {
+      "run_id": "cache-ras-steps3",
+      "case": "y30-ts-cache",
+      "method": "ras",
+      "passed": true,
+      "actual_ranks": 4,
+      "actual_hosts": [
+        "cn12122"
+      ],
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "bf43b5e2d05bd6df"
+      },
+      "coarse_workload": {
+        "cells": 0,
+        "dofs": 0,
+        "counts_kind": "none",
+        "count_source": "BENCH mesh",
+        "geometry": {
+          "status": "not_applicable",
+          "identity": "no-coarse-space"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 0,
+          "coarse_dofs": 0
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "167",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.3707463246046",
+        "wall_s": "4.826700580"
+      },
+      "outer_snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 8,
+      "maximum_actual_residual_to_original_target": 0.8234398657533085,
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5519",
+          "inner_dofs": "4432",
+          "signature": "bc68f71c05187107"
+        }
+      ],
+      "transfer_diagnostics": {
+        "applicable": false,
+        "complete": true,
+        "scope": "no 3D nonnested transfer in this method/phase"
+      },
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-ras-steps3/run.json",
+        "bytes": 48413,
+        "sha256": "bce1650a3bf83f16f326021587f57088812d8380e7b22200e3fcdfd1bfac610f"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-ras-steps3/result.json",
+        "bytes": 80077,
+        "sha256": "187d32ee77db06d6a2bc871b1678c4f2b259bbb209142c93cc23cefde14b9c16"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-ras-steps3/launch-evidence.json",
+        "bytes": 52626,
+        "sha256": "cacaf4e3cddab2ee4c62f5a1c0cdf3950f5659fe5301f34c6dd5f3e498cdd754"
+      }
+    },
+    {
+      "run_id": "cache-hand-steps3",
+      "case": "y30-ts-cache",
+      "method": "hand",
+      "passed": true,
+      "actual_ranks": 4,
+      "actual_hosts": [
+        "cn12122"
+      ],
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "1432",
+        "coarse_dofs": "670",
+        "fine_layout": "bf43b5e2d05bd6df"
+      },
+      "coarse_workload": {
+        "cells": 1432,
+        "dofs": 670,
+        "counts_kind": "tetrahedra_and_3d_free_dofs",
+        "count_source": "BENCH mesh",
+        "geometry": {
+          "status": "known_input_geometry",
+          "identity": "4c778821030cb151f6bdc47e2550e5fb76902fd415a4f019224dfd551e32557e",
+          "scope": "provided manual coarse mesh bytes"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 1432,
+          "coarse_dofs": 670
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "21",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.807885293706",
+        "wall_s": "4.857428461"
+      },
+      "outer_snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 8,
+      "maximum_actual_residual_to_original_target": 0.9713735837290655,
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5519",
+          "inner_dofs": "4432",
+          "signature": "bc68f71c05187107"
+        }
+      ],
+      "transfer_diagnostics": {
+        "applicable": true,
+        "complete": true,
+        "errors": [],
+        "remote": [
+          {
+            "moved_vertices": "1291",
+            "queries": "670",
+            "repaired": "0",
+            "unresolved": "1291",
+            "request_bytes": "18760",
+            "response_bytes": "72360",
+            "bytes": "91120",
+            "bbox_logical_bytes": "576",
+            "counts_logical_bytes": "48",
+            "comm_max_seconds": "0.004873901",
+            "total_max_seconds": "0.005887412",
+            "bbox_ranks": "4"
+          }
+        ],
+        "assembly": [
+          {
+            "owner_rows": "1",
+            "vertex_p1": "1",
+            "owned_vertices": "2176",
+            "snapped_vertices": "1291",
+            "max_snap": "0.03201302261814426",
+            "min_weight": "-5.859289522551589e-09"
+          }
+        ],
+        "transfer": [
+          {
+            "coarse_dofs": "670",
+            "uncorrected_fine_rows": "0",
+            "wall_s": "0.051726675",
+            "weight": "1"
+          }
+        ],
+        "wrap_centroid_exact": [
+          {
+            "exact": 1432,
+            "total": 1432,
+            "remaining": 0
+          }
+        ],
+        "wrap_centroid_after_nearest_unassigned": [
+          0
+        ],
+        "scope": "local/halo nearest support, global exact repair, then remaining local projection; no global coarse-domain membership proof",
+        "limitations": [
+          "Unresolved exact repairs retain local nearest projection when a support exists; this can depend on partition.",
+          "Nonzero projection is reported, not a new zero-projection acceptance threshold.",
+          "These are interpolation-build statistics, not per-Krylov-iteration timings."
+        ]
+      },
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-hand-steps3/run.json",
+        "bytes": 49010,
+        "sha256": "ecb556c1847783d894a63645479c0b3b9d9525b60ebf4c393e8e49298576caf4"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-hand-steps3/result.json",
+        "bytes": 82424,
+        "sha256": "3c795283bfd91e6f4cfbc92c2934201ef5159125b7f635bc52b52e8b8c4c44f3"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-hand-steps3/launch-evidence.json",
+        "bytes": 52848,
+        "sha256": "fa7bca6b02adeed266f61035a3ee79e267b9707f679d1f481e39466b14e38fe3"
+      }
+    },
+    {
+      "run_id": "cache-centerline-steps3",
+      "case": "y30-ts-cache",
+      "method": "centerline",
+      "passed": true,
+      "actual_ranks": 4,
+      "actual_hosts": [
+        "cn12122"
+      ],
+      "fine_mesh": {
+        "fine_cells": "8477",
+        "fine_dofs": "4432",
+        "coarse_cells": "0",
+        "coarse_dofs": "0",
+        "fine_layout": "bf43b5e2d05bd6df"
+      },
+      "coarse_workload": {
+        "cells": 75,
+        "dofs": 154,
+        "counts_kind": "graph_segments_and_1d_dofs",
+        "count_source": "actual graph and BENCH transfer prints",
+        "geometry": {
+          "status": "known_input_graph_basis",
+          "identity": "d77de13dd18228587fd8a5ce9647ff3a5bba5ed59ba4bc7baad52f44aef5d3f1",
+          "definition": {
+            "kind": "graph_1d_coarse_space",
+            "graph": {
+              "bytes": 3233,
+              "sha256": "f7b9e24ab76c330d71331c7ae99e9df9649c23b232284afbbc1cbbe5bf87e959"
+            },
+            "actual_modes": {
+              "search": "bvh",
+              "velocity_basis": "nodal",
+              "operator": "1D Stokes beta=0",
+              "pressure_support": "lumen",
+              "gamma_printed": "0x1.0000000000000p+0"
+            },
+            "effective_parameters": {
+              "-centerline_full_pressure": true
+            },
+            "actual_graph_counts": {
+              "nodes": 76,
+              "segments": 75,
+              "terminals": 3,
+              "inlets": 1,
+              "outlets": 2,
+              "dofs": 154
+            }
+          },
+          "scope": "recorded graph bytes and actual 1D operator/transfer basis; no Steiner tetrahedral generation"
+        },
+        "mesh_record_counts_diagnostic": {
+          "coarse_cells": 0,
+          "coarse_dofs": 0
+        }
+      },
+      "transient": {
+        "reason": "CONVERGED_ITS",
+        "accepted": "3",
+        "rejected": "0",
+        "newton_iterations": "8",
+        "linear_iterations": "40",
+        "time": "0.0030000000000000001",
+        "solution_norm": "5702.0349435074058",
+        "wall_s": "4.836659887"
+      },
+      "outer_snes_reasons": [
+        {
+          "solve": 1,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 2,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 3,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_RELATIVE",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        },
+        {
+          "solve": 4,
+          "prefix": null,
+          "reason": "CONVERGED_FNORM_ABS",
+          "iterations": 2,
+          "passed": true,
+          "errors": []
+        }
+      ],
+      "outer_ksp_solve_count": 8,
+      "maximum_actual_residual_to_original_target": 0.9696241303250429,
+      "actual_asm": [
+        {
+          "subdomains": "4",
+          "outer_dofs": "5519",
+          "inner_dofs": "4432",
+          "signature": "bc68f71c05187107"
+        }
+      ],
+      "transfer_diagnostics": {
+        "applicable": false,
+        "complete": true,
+        "scope": "no 3D nonnested transfer in this method/phase"
+      },
+      "run": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-centerline-steps3/run.json",
+        "bytes": 49043,
+        "sha256": "33a07a15a7c4f1d9aac044d366473187f6b44e038518a7d8062d5e5ba1142855"
+      },
+      "result": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-centerline-steps3/result.json",
+        "bytes": 80775,
+        "sha256": "ed1c26a77640765d172effd6781184ac50ef512945667b58b987a7e9e00b2365"
+      },
+      "launch": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-small-ts-app-v9-20261120/ns-exo/runs/ddconf/small-ts-v9-p4-20261120/cache-centerline-steps3/launch-evidence.json",
+        "bytes": 52893,
+        "sha256": "53bea7a779c7ec6720eff83e369454c0c4d78266696920ba961e002cfa5e69a5"
+      }
+    }
+  ],
+  "end_norm_pairs_diagnostic_only": [
+    {
+      "method": "ras",
+      "exodus_passed": true,
+      "cache_passed": true,
+      "end_norm_exodus": 5703.784104342093,
+      "end_norm_cache": 5702.370746324605,
+      "absolute_norm_difference_diagnostic_only": 1.4133580174884628,
+      "scope": "no full physical-field or tight solution-equality claim"
+    },
+    {
+      "method": "hand",
+      "exodus_passed": true,
+      "cache_passed": true,
+      "end_norm_exodus": 5702.813132310463,
+      "end_norm_cache": 5702.807885293706,
+      "absolute_norm_difference_diagnostic_only": 0.005247016756584344,
+      "scope": "no full physical-field or tight solution-equality claim"
+    },
+    {
+      "method": "centerline",
+      "exodus_passed": true,
+      "cache_passed": true,
+      "end_norm_exodus": 5701.295172867779,
+      "end_norm_cache": 5702.034943507406,
+      "absolute_norm_difference_diagnostic_only": 0.7397706396268404,
+      "scope": "no full physical-field or tight solution-equality claim"
+    }
+  ],
+  "local_replay": {
+    "passed": true,
+    "result": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\local-strict-audit.json",
+      "bytes": 138459,
+      "sha256": "272fdffe78fa606c34b31482ce2f4c93c2a5012388f5d64dcf8f5870c871aa31"
+    },
+    "archive_indices": [
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\hash-index.json",
+        "bytes": 44826,
+        "sha256": "e53c79e6f561212374391735d2098c47234f3b7efc836a157d0c54c1593de608"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\hash-index.json",
+        "bytes": 128784,
+        "sha256": "cdd6c51a20d227c6960948d4c052c04393657852aa180fb3e7ebc6f6cf4b6a38"
+      },
+      {
+        "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-evidence\\2183332\\options-hash-index.json",
+        "bytes": 11656,
+        "sha256": "ecf93931a3e012302c67752a3cea397fb86fda7f045cafa6ce5a93b88494c720"
+      }
+    ]
+  },
+  "archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685",
+    "files": 100,
+    "bytes": 4173084,
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\small-ts-evidence\\2183685\\hash-index.json",
+      "bytes": 44826,
+      "sha256": "e53c79e6f561212374391735d2098c47234f3b7efc836a157d0c54c1593de608"
+    }
+  },
+  "limitations": [
+    "Final norms are diagnostics, not a physical-field equality test.",
+    "3D hand uses the packaged y30 coarse-on input.",
+    "Original controlled inputs/tolerances retained; tighter diagnostics must be separately named.",
+    "Only small y30 three-step semantics and raw acceptance are established; no 37M/P128/P256/long-time conclusion.",
+    "Fine layout hashes and ASM workload differ between Exodus/cache; endpoint norm agreement is not complete physical-field equality."
+  ]
+}

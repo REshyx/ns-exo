@@ -1,0 +1,145 @@
+{
+  "job": "2191708",
+  "terminal": "SUCCEEDED",
+  "exits": [
+    0,
+    0
+  ],
+  "geometry_passed": true,
+  "large_pde_success": null,
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/independent-observation-2191708/native-20261120T102717624950Z.stdout",
+    "bytes": 4278,
+    "sha256": "c7c9e8a107144869b7d72ae96dd6f9475b6f0ea984b39368bac437e832379ae1"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/independent-observation-2191708/capacity-final.json",
+    "bytes": 212641,
+    "sha256": "c792a6075197b7fba1a4f28a0f29395cff3cf9912637b6c50f03922ceab13bad"
+  },
+  "preparation": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/preparation.json",
+    "bytes": 58679,
+    "sha256": "90efd6278b68ac6c8a496782ec95f1d38a55f8daae469c3367c7552adb4cdb53"
+  },
+  "archive": {
+    "files": 496,
+    "bytes": 12099277,
+    "archive_sha256": "3207e5616a8b86cad1825c0f1d38896e9ae667aadd977e1a0c4349c7cb7f8223",
+    "index_sha256": "daae65327c80e25de7198fdbcf4fb780b95145e60af063dd864cb470c0d0e1eb"
+  },
+  "stages": {
+    "job": "2191708",
+    "ranks": 128,
+    "hosts": {
+      "cn12057": 128
+    },
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "fine_tetrahedra": 37563960,
+    "free_dofs": 23151328,
+    "ready_seconds": 807.995725916,
+    "max_rank_hwm_bytes_at_completion": 1310986240,
+    "stages": [
+      {
+        "stage": "bc_exodus_read_broadcast_index_combined",
+        "scope": "root_read_allocation_broadcast_local_index",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 3.144161477,
+        "max_rank_seconds": 3.555186043,
+        "fraction_of_ready_time": 0.0044000060012317444,
+        "max_rank_hwm_bytes": 792875008
+      },
+      {
+        "stage": "bc_time_tables_combined",
+        "scope": "load_broadcast_tables",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 0.007301262,
+        "max_rank_seconds": 0.007370464,
+        "fraction_of_ready_time": 9.121909638376282e-06,
+        "max_rank_hwm_bytes": 792875008
+      },
+      {
+        "stage": "fine_load_build_partition_combined",
+        "scope": "petsc_options_load_build_partition",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 766.541836871,
+        "max_rank_seconds": 766.544319128,
+        "fraction_of_ready_time": 0.9486984826052046,
+        "max_rank_hwm_bytes": 1310986240
+      },
+      {
+        "stage": "coarse_generate_load_combined",
+        "scope": "optional_generate_or_load",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 2.2e-07,
+        "max_rank_seconds": 4.15e-06,
+        "fraction_of_ready_time": 5.13616578267821e-09,
+        "max_rank_hwm_bytes": 1310986240
+      },
+      {
+        "stage": "fine_overlap_request",
+        "scope": "overlap_call_dm_replacement",
+        "level": 0,
+        "parent": "hierarchy_partition_overlap_combined",
+        "min_rank_seconds": 21.857434002,
+        "max_rank_seconds": 21.86981401,
+        "fraction_of_ready_time": 0.02706674467269844,
+        "max_rank_hwm_bytes": 1310986240
+      },
+      {
+        "stage": "hierarchy_partition_overlap_combined",
+        "scope": "partition_wrap_overlap_nested",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 21.870249716,
+        "max_rank_seconds": 21.899178745,
+        "fraction_of_ready_time": 0.027103087358752515,
+        "max_rank_hwm_bytes": 1310986240
+      },
+      {
+        "stage": "mesh_diagnostics_bc_verify_combined",
+        "scope": "quality_labels_views_bc_verify",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 4.038283583,
+        "max_rank_seconds": 4.065771111,
+        "fraction_of_ready_time": 0.0050319215567517514,
+        "max_rank_hwm_bytes": 1310986240
+      },
+      {
+        "stage": "discretization_boundaries_combined",
+        "scope": "fe_ds_boundary_setup",
+        "level": -1,
+        "parent": "none",
+        "min_rank_seconds": 8.495758486,
+        "max_rank_seconds": 11.027278088,
+        "fraction_of_ready_time": 0.013647693588352479,
+        "max_rank_hwm_bytes": 1310986240
+      }
+    ],
+    "final": {
+      "bytes": 212641,
+      "sha256": "c792a6075197b7fba1a4f28a0f29395cff3cf9912637b6c50f03922ceab13bad"
+    },
+    "execution": {
+      "bytes": 145892,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/execution/capacity-execution.json",
+      "sha256": "daed30c3f521b45584539e929597feb3c6502d9917558bb0cbf778b5eba278c6"
+    },
+    "preparation": {
+      "bytes": 58679,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/preparation.json",
+      "sha256": "90efd6278b68ac6c8a496782ec95f1d38a55f8daae469c3367c7552adb4cdb53"
+    },
+    "log": {
+      "bytes": 55711,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/rc-v4-capacity-p128-003/ras-mesh/solve.log",
+      "sha256": "f5a6fd975feb2e40587d907a13ab0c42eb3844d146e81916413dfbef3a5f2f60"
+    }
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "boundary_areas_cm2": {
+    "coarse_all_variants": {
+      "inlet": 0.13581781,
+      "side2": 0.09844808,
+      "wall": 23.71126896
+    },
+    "fine": {
+      "inlet": 0.15042527,
+      "side2": 0.10829331,
+      "wall": 24.36266353
+    },
+    "side_set_closure": "every boundary face claimed exactly once; no duplicate, no unclaimed"
+  },
+  "case": {
+    "boundary": "cases/boundary/tumor/boundary.json",
+    "fine_bbox_cm": [
+      2.431223,
+      3.256376,
+      4.242828
+    ],
+    "fine_free_dofs": 74820,
+    "fine_mesh": "geometry/tumor/tumorFine_cm.e",
+    "fine_nodes": 26154,
+    "fine_tets": 129003,
+    "fine_volume_cm3": 5.83056,
+    "side_sets": {
+      "inlet": 6,
+      "side2": 7,
+      "wall": 5
+    },
+    "tumour_centre_cm": [
+      3.02360001,
+      -0.34725702,
+      -1.7350975
+    ]
+  },
+  "coarse_variants": [
+    {
+      "case": "tumor",
+      "coarse_dofs": 1281,
+      "id": "add0",
+      "interior_points": 0,
+      "interpolation_zero_rows": 9114,
+      "mesh": "geometry/tumor/tumorCoarse_cm.e",
+      "nodes": 1008,
+      "tets": 3095,
+      "tets_below_1deg": 2,
+      "tets_below_5deg": 31,
+      "tumour_core": {
+        "max_aspect": 25.9,
+        "median_min_dihedral_deg": 8.16,
+        "radius_cm": 0.5,
+        "tets": 11
+      },
+      "volume_cm3": 5.599743,
+      "worst_dihedral_deg": 0.3597
+    },
+    {
+      "case": "tumor-add1",
+      "coarse_dofs": 1285,
+      "id": "add1",
+      "interior_point_position": "tumour centre",
+      "interior_points": 1,
+      "interpolation_zero_rows": 834,
+      "mesh": "geometry/tumor/tumorCoarseAdd1Point_cm.e",
+      "nodes": 1009,
+      "tets": 2965,
+      "tets_below_1deg": 1,
+      "tets_below_5deg": 22,
+      "tumour_core": {
+        "median_min_dihedral_deg": 49.56,
+        "radius_cm": 0.75,
+        "tets": 193
+      },
+      "volume_cm3": 5.599743,
+      "worst_dihedral_deg": 0.9387
+    },
+    {
+      "case": "tumor-add17",
+      "coarse_dofs": 1349,
+      "id": "add17",
+      "interior_point_position": "sphere of radius 0.5000 cm about the tumour centre",
+      "interior_points": 17,
+      "interpolation_zero_rows": 447,
+      "mesh": "geometry/tumor/tumorCoarseAdd17Point_cm.e",
+      "nodes": 1025,
+      "tets": 3093,
+      "tets_below_1deg": 1,
+      "tets_below_5deg": 18,
+      "tumour_core": {
+        "inner": {
+          "median_min_dihedral_deg": 19.4,
+          "radius_cm": 0.3,
+          "tets": 14
+        },
+        "median_min_dihedral_deg": 22.67,
+        "radius_cm": 0.75,
+        "tets": 165
+      },
+      "volume_cm3": 5.599743,
+      "worst_dihedral_deg": 0.9387
+    }
+  ],
+  "date": "2026-11-23",
+  "flow_calibration": {
+    "calibrated_on": "the accepted v1 run at multiplier -10, which reported Q = 0.107479 mL/s",
+    "effective_inlet_area_cm2": 0.0107479,
+    "geometric_inlet_area_cm2": 0.15042527,
+    "q_per_unit_multiplier_mLs": 0.0107479,
+    "ratio": 14.0,
+    "why": "the supplied BoundaryRadialValueNormal is not a unit normal; its integral over the inlet is 14x smaller than the geometric area"
+  },
+  "kind": "ns_exo_tumour_interior_point_validation",
+  "limitations": [
+    "single sample per configuration; no repeats",
+    "frozen linear system is t=0.0005 with shift=2000, not a physical time step",
+    "transient is 3 BDF2 steps at dt=0.005, T=0.015 s",
+    "wall times unqualified because jobs shared nodes; no --exclusive",
+    "the coarse-space velocity itself is not exported, so 'interior velocity not pinned' is not observed directly",
+    "the executable was rebuilt by another session between the v1 and v4 campaigns (df6b27f74267 -> c3f8909dff13) with no src/ change"
+  ],
+  "outlet": {
+    "law": "Rp = 391.69111/A, Rd = 4*Rp, C = 6.3826084e-4*A identified from the 56 patient outlets on clipAndRemeshFine1_cm.e, where Rp*A and C/A are constant to 0.21% and Rd*C = 1 s and Rp/Rd = 0.25 hold exactly",
+    "model": "rc",
+    "note": "-outlet_bc rc zeroes Rp at run time; only Rd and C act",
+    "parameters": {
+      "C": 6.911938e-05,
+      "L": 0.0,
+      "Rd": 14467.79,
+      "Rp": 3616.947
+    }
+  },
+  "platform": "szcs",
+  "request": {
+    "coarse_weight": 1.0,
+    "composition": "multiplicative",
+    "nodes": 1,
+    "profile": "controlled",
+    "ranks": 32,
+    "ranks_per_node": 32,
+    "threads_per_rank": 1
+  },
+  "runs": {
+    "baseline_q6_45": {
+      "campaign": "tumor-v4",
+      "flow_mLmin": 6.45,
+      "flow_mLs": 0.107479,
+      "frozen_linear": {
+        "add0": {
+          "iterations": 8,
+          "passed": true,
+          "reason": "CONVERGED_RTOL",
+          "true_relative": 1.8248634581213717e-05
+        },
+        "add1": {
+          "iterations": 7,
+          "passed": true,
+          "reason": "CONVERGED_RTOL",
+          "true_relative": 1.8924697690649425e-05
+        },
+        "add17": {
+          "iterations": 6,
+          "passed": true,
+          "reason": "CONVERGED_ATOL",
+          "true_relative": 1.4821369716963595e-05
+        },
+        "ras": {
+          "iterations": 600,
+          "passed": false,
+          "reason": "DIVERGED_ITS",
+          "true_relative": 0.279378245118538
+        }
+      },
+      "inlet_multiplier": -10,
+      "jobs": {
+        "linear_add0": 2229515,
+        "linear_add1": 2229516,
+        "linear_add17": 2229517,
+        "linear_ras": 2229518,
+        "transient_add0": 2229519,
+        "transient_add1": 2229520,
+        "transient_add17": 2229521
+      },
+      "solution_agreement_relative_l2": {
+        "add0_vs_add1": 2.7503296798642033e-07,
+        "add0_vs_add17": 1.4030962822999714e-08
+      },
+      "transient_3step_bdf2": {
+        "T": 0.015,
+        "add0": {
+          "accepted": 3,
+          "linear": 43,
+          "newton": 10,
+          "passed": true,
+          "rejected": 0,
+          "setup_s": 6.19,
+          "tsolve_s": 18.47
+        },
+        "add1": {
+          "accepted": 3,
+          "linear": 39,
+          "newton": 10,
+          "passed": true,
+          "rejected": 0,
+          "setup_s": 6.34,
+          "tsolve_s": 17.68
+        },
+        "add17": {
+          "accepted": 3,
+          "linear": 37,
+          "newton": 10,
+          "passed": true,
+          "rejected": 0,
+          "setup_s": 6.71,
+          "tsolve_s": 17.63
+        },
+        "dt": 0.005,
+        "outlet_flow_mLs": 0.107479,
+        "outlet_p_step1_mmHg": 7.73622
+      }
+    },
+    "normal_scale_defect": {
+      "campaign": "tumor-v2",
+      "defect": "mm-to-cm conversion left the normal field 10x too large",
+      "effect": {
+        "frozen_rhs_norm": 0.906496,
+        "frozen_rhs_norm_correct": 0.0630975,
+        "outlet_flow_mLs": 1.0748,
+        "outlet_p_step1_mmHg": 154.466,
+        "transients": "all three DIVERGED_NONLINEAR_SOLVE at SNES it 20"
+      },
+      "evidence": {
+        "coordinate_difference": "1e-9",
+        "max_deviation_from_10x": 1.1e-16,
+        "normal_ratio_node_by_node": 10.0
+      },
+      "fix": "tools/scale_exo_coords.py --field-scale BoundaryRadialValueNormal_{x,y,z}"
+    },
+    "sweep": {
+      "campaign": "tumor-sweep2",
+      "frozen_linear_at_q100": {
+        "add0": {
+          "iterations": 7,
+          "true_relative": 9.12436000377893e-05
+        },
+        "add1": {
+          "iterations": 7,
+          "true_relative": 1.3172859616556448e-05
+        },
+        "add17": {
+          "iterations": 6,
+          "true_relative": 1.0317496291368714e-05
+        },
+        "jobs": {
+          "add0": 2232362,
+          "add1": 2232363,
+          "add17": 2232364
+        }
+      },
+      "node_placement": {
+        "alone": {
+          "tr-q25-add0": "cn12038",
+          "tr-q50-add0": "cn12040"
+        },
+        "co_located": [
+          "tr-q25-add1",
+          "tr-q25-add17",
+          "tr-q50-add1",
+          "tr-q50-add17"
+        ],
+        "conclusion": "wall and TSSolve times are not comparable: the observed 1.8-2x spread exceeds the 8-18% iteration difference and does not follow which job was co-located",
+        "shared_node": "cn12039"
+      },
+      "points": [
+        {
+          "add0": {
+            "linear": 50,
+            "newton": 11,
+            "passed": true,
+            "tsolve_s": 44.22
+          },
+          "add1": {
+            "linear": 46,
+            "newton": 11,
+            "passed": true,
+            "tsolve_s": 21.57
+          },
+          "add17": {
+            "linear": 43,
+            "newton": 11,
+            "passed": true,
+            "tsolve_s": 21.5
+          },
+          "flow_mLmin": 16.1,
+          "flow_mLs": 0.268698,
+          "inlet_multiplier": -25,
+          "jobs": {
+            "add0": 2232333,
+            "add1": 2232334,
+            "add17": 2232335
+          }
+        },
+        {
+          "add0": {
+            "linear": 80,
+            "newton": 18,
+            "passed": true,
+            "tsolve_s": 55.49
+          },
+          "add1": {
+            "linear": 70,
+            "newton": 18,
+            "passed": true,
+            "tsolve_s": 33.87
+          },
+          "add17": {
+            "linear": 68,
+            "newton": 18,
+            "passed": true,
+            "tsolve_s": 30.37
+          },
+          "flow_mLmin": 32.2,
+          "flow_mLs": 0.537395,
+          "inlet_multiplier": -50,
+          "jobs": {
+            "add0": 2232336,
+            "add1": 2232337,
+            "add17": 2232357
+          }
+        },
+        {
+          "add0": {
+            "accepted": 1,
+            "linear": 262,
+            "newton": 31,
+            "passed": false,
+            "reason": "DIVERGED_NONLINEAR_SOLVE",
+            "rejected": 1
+          },
+          "add1": {
+            "accepted": 1,
+            "linear": 250,
+            "newton": 31,
+            "passed": false,
+            "reason": "DIVERGED_NONLINEAR_SOLVE",
+            "rejected": 1
+          },
+          "add17": {
+            "accepted": 1,
+            "linear": 246,
+            "newton": 31,
+            "passed": false,
+            "reason": "DIVERGED_NONLINEAR_SOLVE",
+            "rejected": 1
+          },
+          "flow_mLmin": 64.5,
+          "flow_mLs": 1.07479,
+          "inlet_multiplier": -100,
+          "jobs": {
+            "add0": 2232359,
+            "add1": 2232360,
+            "add17": 2232361
+          }
+        }
+      ]
+    }
+  },
+  "schema_version": 1,
+  "scope": "Exploratory validation on szcs with role=validation. Not a formal PDE acceptance: the experiment checklist and the results document are not updated from this record, and the timings are not qualified because the jobs were not run exclusively.",
+  "velocity_profiles": {
+    "add0": {
+      "core_max_abs_u": 0.024320289244583532,
+      "core_mean_abs_u": 0.013386589294218008,
+      "core_nodes": 120,
+      "domain_max_abs_u": 2.724111087934405,
+      "domain_median_abs_u": 0.5981345435348593,
+      "profile": [
+        {
+          "hi": 0.05,
+          "lo": 0,
+          "mean_abs_u": 0.01241433096439773,
+          "nodes": 1
+        },
+        {
+          "hi": 0.1,
+          "lo": 0.05,
+          "mean_abs_u": 0.010931242936929979,
+          "nodes": 2
+        },
+        {
+          "hi": 0.15,
+          "lo": 0.1,
+          "mean_abs_u": 0.012361728636510737,
+          "nodes": 12
+        },
+        {
+          "hi": 0.2,
+          "lo": 0.15,
+          "mean_abs_u": 0.013030532267404082,
+          "nodes": 19
+        },
+        {
+          "hi": 0.25,
+          "lo": 0.2,
+          "mean_abs_u": 0.013668791146960027,
+          "nodes": 36
+        },
+        {
+          "hi": 0.3,
+          "lo": 0.25,
+          "mean_abs_u": 0.013682331209170718,
+          "nodes": 50
+        },
+        {
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_abs_u": 0.014286846331628356,
+          "nodes": 174
+        },
+        {
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_abs_u": 0.016298746370257085,
+          "nodes": 290
+        },
+        {
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_abs_u": 0.01865793942916621,
+          "nodes": 436
+        },
+        {
+          "hi": 0.75,
+          "lo": 0.6,
+          "mean_abs_u": 0.023859711824436945,
+          "nodes": 1084
+        },
+        {
+          "hi": 0.9,
+          "lo": 0.75,
+          "mean_abs_u": 0.037297428540592655,
+          "nodes": 1788
+        },
+        {
+          "hi": 1.1,
+          "lo": 0.9,
+          "mean_abs_u": 0.18014137898246277,
+          "nodes": 2698
+        }
+      ],
+      "solution_vector_norm": 1400285.3092019383,
+      "velocity_nodes": 16222
+    },
+    "add1": {
+      "core_max_abs_u": 0.024320230779008727,
+      "core_mean_abs_u": 0.013386507519117583,
+      "core_nodes": 120,
+      "domain_max_abs_u": 2.724109410396719,
+      "domain_median_abs_u": 0.5981342501686067,
+      "profile": [
+        {
+          "hi": 0.05,
+          "lo": 0,
+          "mean_abs_u": 0.012414230122970625,
+          "nodes": 1
+        },
+        {
+          "hi": 0.1,
+          "lo": 0.05,
+          "mean_abs_u": 0.010931156934057199,
+          "nodes": 2
+        },
+        {
+          "hi": 0.15,
+          "lo": 0.1,
+          "mean_abs_u": 0.012361636359762502,
+          "nodes": 12
+        },
+        {
+          "hi": 0.2,
+          "lo": 0.15,
+          "mean_abs_u": 0.013030449645706836,
+          "nodes": 19
+        },
+        {
+          "hi": 0.25,
+          "lo": 0.2,
+          "mean_abs_u": 0.013668709407852385,
+          "nodes": 36
+        },
+        {
+          "hi": 0.3,
+          "lo": 0.25,
+          "mean_abs_u": 0.013682252800695184,
+          "nodes": 50
+        },
+        {
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_abs_u": 0.014286778570083227,
+          "nodes": 174
+        },
+        {
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_abs_u": 0.01629869424824294,
+          "nodes": 290
+        },
+        {
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_abs_u": 0.018657902571668217,
+          "nodes": 436
+        },
+        {
+          "hi": 0.75,
+          "lo": 0.6,
+          "mean_abs_u": 0.02385969213111645,
+          "nodes": 1084
+        },
+        {
+          "hi": 0.9,
+          "lo": 0.75,
+          "mean_abs_u": 0.03729741957495664,
+          "nodes": 1788
+        },
+        {
+          "hi": 1.1,
+          "lo": 0.9,
+          "mean_abs_u": 0.18014135944418985,
+          "nodes": 2698
+        }
+      ],
+      "solution_vector_norm": 1400284.9244133136,
+      "velocity_nodes": 16222
+    },
+    "add17": {
+      "core_max_abs_u": 0.024320335797505515,
+      "core_mean_abs_u": 0.013386609031794196,
+      "core_nodes": 120,
+      "domain_max_abs_u": 2.724107796502377,
+      "domain_median_abs_u": 0.5981344985988211,
+      "profile": [
+        {
+          "hi": 0.05,
+          "lo": 0,
+          "mean_abs_u": 0.01241437653218388,
+          "nodes": 1
+        },
+        {
+          "hi": 0.1,
+          "lo": 0.05,
+          "mean_abs_u": 0.010931289235022637,
+          "nodes": 2
+        },
+        {
+          "hi": 0.15,
+          "lo": 0.1,
+          "mean_abs_u": 0.012361770516867416,
+          "nodes": 12
+        },
+        {
+          "hi": 0.2,
+          "lo": 0.15,
+          "mean_abs_u": 0.013030567392148069,
+          "nodes": 19
+        },
+        {
+          "hi": 0.25,
+          "lo": 0.2,
+          "mean_abs_u": 0.013668810033737686,
+          "nodes": 36
+        },
+        {
+          "hi": 0.3,
+          "lo": 0.25,
+          "mean_abs_u": 0.013682338818905905,
+          "nodes": 50
+        },
+        {
+          "hi": 0.4,
+          "lo": 0.3,
+          "mean_abs_u": 0.014286846090486183,
+          "nodes": 174
+        },
+        {
+          "hi": 0.5,
+          "lo": 0.4,
+          "mean_abs_u": 0.016298735980572337,
+          "nodes": 290
+        },
+        {
+          "hi": 0.6,
+          "lo": 0.5,
+          "mean_abs_u": 0.01865793038811461,
+          "nodes": 436
+        },
+        {
+          "hi": 0.75,
+          "lo": 0.6,
+          "mean_abs_u": 0.0238597062682364,
+          "nodes": 1084
+        },
+        {
+          "hi": 0.9,
+          "lo": 0.75,
+          "mean_abs_u": 0.03729743348526513,
+          "nodes": 1788
+        },
+        {
+          "hi": 1.1,
+          "lo": 0.9,
+          "mean_abs_u": 0.1801414045578711,
+          "nodes": 2698
+        }
+      ],
+      "solution_vector_norm": 1400285.3036626934,
+      "velocity_nodes": 16222
+    }
+  }
+}

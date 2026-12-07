@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_final_solver_sdk_publication",
+  "passed": true,
+  "created_utc": "2026-11-20T01:07:03.134535+00:00",
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/source-index.json",
+    "bytes": 126767,
+    "sha256": "6f668754479d6150a3c69d2df0dced643586e5320f7bada4fd0bf1178e39b6dd"
+  },
+  "executions": [
+    {
+      "name": "check-final-solver-gate",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/ns-exo/verify/check-final-solver-gate.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-final-solver-gate.json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-final-solver-gate.stdout",
+        "bytes": 68,
+        "sha256": "cdd466102134dd4a161a82bd12082f5690b113694b101d1593a9abc73d322399"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-final-solver-gate.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-large-final-audit-plan",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/ns-exo/verify/check-large-final-audit-plan.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-large-final-audit-plan.json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-large-final-audit-plan.stdout",
+        "bytes": 49,
+        "sha256": "7cad9735a02a81a24b566e8709eea9a61b3f968899271da48844d9f334c3653e"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-large-final-audit-plan.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-sdk004-runtime-audit",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/ns-exo/verify/check-sdk004-runtime-audit.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-sdk004-runtime-audit.json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-sdk004-runtime-audit.stdout",
+        "bytes": 64,
+        "sha256": "bd244a6977db85215bec9073fcfb4e52216d7875972f3a31b153aee225f9cda1"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-sdk004-runtime-audit.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "check-small-runtime-pilot",
+      "argv": [
+        "/usr/bin/python3.9",
+        "-B",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/ns-exo/verify/check-small-runtime-pilot.py",
+        "--output",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-small-runtime-pilot.json"
+      ],
+      "returncode": 0,
+      "stdout": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-small-runtime-pilot.stdout",
+        "bytes": 57,
+        "sha256": "67d62dc55ee88ae01dbf7cc14e96d7e81e6c4074ec82ba8b4db86a8d1fdc3bfa"
+      },
+      "stderr": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/sdk-001/evidence/check-small-runtime-pilot.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "source_files_unchanged": true,
+  "source_commit": "9abef3ef07d227abe09bfab4c384e8ac0bcda4dc",
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_native_submissions": 0,
+  "actual_formal_preparation_passed": false,
+  "actual_large_solver_success": false,
+  "initial_missing_parent_failure_preserved": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-final-solver-sdk-20261120/root-publication-preflight-001.json",
+    "bytes": 282,
+    "sha256": "93a1534aeab5db28ab502176feea330ffda397858bc0c27664cdc1f870e2e801"
+  },
+  "scope": "Software publication and bounded tests only. Passed small P4 pilot supplies no missing large-input/capacity proof."
+}

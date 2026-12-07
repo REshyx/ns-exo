@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-11-19T13:48:08.622227+00:00",
+  "source_command": [
+    "dnode",
+    "-J",
+    "cn12067"
+  ],
+  "node": {
+    "nodeName": "cn12067",
+    "exclusiveStatus": "job",
+    "runningJobs": null,
+    "runningJobsCount": 1,
+    "nativeResources": {
+      "mCpu": 608,
+      "mGpu": 0,
+      "mNpu": 0,
+      "mem": 514380,
+      "hugePages": 64180,
+      "empty": false,
+      "loadResources": {
+        "cpuFree": 0,
+        "gpuFree": 0,
+        "npuFree": 0,
+        "memFree": 340638,
+        "hugePagesFree": 64040,
+        "memSched": 387404,
+        "q1m": 0.017236842,
+        "swapTotal": 0,
+        "swpFree": 0,
+        "tmpTotal": 289280,
+        "tmpFree": 278488,
+        "util": 0.12303039
+      },
+      "osReservedResources": {
+        "cpu": 16,
+        "mem": 61440,
+        "cpuIds": "37,75,113,151,189,227,265,303,341,379,417,455,493,531,569,607"
+      },
+      "availableResources": {
+        "cpu": 592,
+        "mem": 452940
+      }
+    },
+    "numaInfo": {
+      "architecture": "aarch64",
+      "cpuClockSpeed": "2000MHz;2000MHz;",
+      "modelName": "72F5;72F5;",
+      "nCoresPerNode": 304,
+      "nNumaNodes": 16,
+      "nSockets": 2,
+      "nThreadsPerCore": 1
+    }
+  },
+  "limitation": "Scheduler ordinary available memory excludes OS reserve and separately managed huge pages; current free memory is a transient observation."
+}

@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_metadata_only_union_admission_audit",
+  "passed": true,
+  "scope": "Metadata-only derived joint P128/P256 admission and public input selection; no new MPI, main mesh or PDE execution",
+  "public_entry": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/experiments/ddconf/run.py",
+    "bytes": 79703,
+    "sha256": "69e4c85a0d316001c2cb4e94f48b7afad7e5f1804680b15ca6372c94fd2c74df"
+  },
+  "comparison": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/comparison.json",
+    "bytes": 3296,
+    "sha256": "6186462bfa225a99c4cdeccaa02fc47cac3217c0ff2e5d616d4540edf63a6d6e"
+  },
+  "admission": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/admission.json",
+    "bytes": 8940,
+    "sha256": "b3360e7cd7d2c1979e4733b65d4a1cf097431bf4481ce69e9d49b76969ded34a"
+  },
+  "expected_reader_ranks": [
+    128,
+    256
+  ],
+  "bytes_compared": 60699552,
+  "checks": {
+    "public_p128_accepted": true,
+    "public_p256_accepted": true,
+    "public_unproven_p512_rejected": true,
+    "union_compare_passed": true,
+    "union_admission_passed": true,
+    "expected_reader_ranks_exact": true,
+    "actual_reader_ranks_exact": true,
+    "copy_bytes_identical": true
+  },
+  "isolated_project": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project",
+  "copies": [
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/runs/ddconf/stream-y30-p4-pilot-005/generated/topology.h5",
+        "bytes": 1487636,
+        "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+      },
+      "copy": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/topology.h5",
+        "bytes": 1487636,
+        "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+      }
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/geometry/y30/fine.e",
+        "bytes": 265480,
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+      },
+      "copy": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/fine.e",
+        "bytes": 265480,
+        "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+      }
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/admission.json",
+        "bytes": 8940,
+        "sha256": "b3360e7cd7d2c1979e4733b65d4a1cf097431bf4481ce69e9d49b76969ded34a"
+      },
+      "copy": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/admission.json",
+        "bytes": 8940,
+        "sha256": "b3360e7cd7d2c1979e4733b65d4a1cf097431bf4481ce69e9d49b76969ded34a"
+      }
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/cases/boundary/y30/boundary.json",
+        "bytes": 421,
+        "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+      },
+      "copy": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/boundary.json",
+        "bytes": 421,
+        "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+      }
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/cases/boundary/y30/outlets.csv",
+        "bytes": 96,
+        "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+      },
+      "copy": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/outlets.csv",
+        "bytes": 96,
+        "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+      }
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-stream-validation-evp-dev-20261120/ns-exo/cases/boundary/y30/inlet.dat",
+        "bytes": 2048,
+        "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+      },
+      "copy": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/inlet.dat",
+        "bytes": 2048,
+        "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+      }
+    }
+  ],
+  "selections": [
+    {
+      "ranks": 128,
+      "accepted": true,
+      "selected_reader_proof": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p128-001/reader/stream.json",
+        "bytes": 199415,
+        "sha256": "7f4e6d19ad19e98405cab2edbaa2e1aaec9b38a8449297c5db3b473c093f69f4",
+        "ranks": 128,
+        "format": "hdf5"
+      },
+      "shared_options_sha256": "afb791e181d52b3902c0de73d9279b48f379496c21a6a8bc89f371047ff958a9",
+      "argv": [
+        "-skip_petscrc",
+        "-physics",
+        "ns",
+        "-nu",
+        "0.03",
+        "-dt",
+        "0.001",
+        "-outlet_bc",
+        "rc",
+        "-outlet_wk_consistent_jacobian",
+        "-outlet_wk_pv",
+        "0",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-dm_plex_hash_location",
+        "-mesh_fine_overlap",
+        "1",
+        "-mesh_coarse_overlap",
+        "1",
+        "-vel_petscspace_degree",
+        "1",
+        "-pres_petscspace_degree",
+        "1",
+        "-stabilization",
+        "-ts_type",
+        "bdf",
+        "-ts_bdf_order",
+        "2",
+        "-ts_adapt_type",
+        "none",
+        "-ts_max_steps",
+        "1",
+        "-ts_max_snes_failures",
+        "1",
+        "-ts_max_step_rejections",
+        "0",
+        "-ts_monitor",
+        "-ts_converged_reason",
+        "-snes_type",
+        "newtonls",
+        "-snes_rtol",
+        "1e-4",
+        "-snes_atol",
+        "1e-6",
+        "-snes_stol",
+        "0",
+        "-snes_max_it",
+        "20",
+        "-snes_monitor_short",
+        "-snes_converged_reason",
+        "-ksp_type",
+        "gmres",
+        "-ksp_pc_side",
+        "right",
+        "-ksp_gmres_restart",
+        "30",
+        "-ksp_rtol",
+        "1e-4",
+        "-ksp_atol",
+        "1e-6",
+        "-ksp_max_it",
+        "600",
+        "-ksp_converged_reason",
+        "-pc_type",
+        "asm",
+        "-pc_asm_type",
+        "restrict",
+        "-pc_asm_dm_subdomains",
+        "-sub_ksp_type",
+        "preonly",
+        "-sub_pc_type",
+        "ilu",
+        "-sub_pc_factor_levels",
+        "1",
+        "-sub_pc_factor_shift_type",
+        "nonzero",
+        "-mesh",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/topology.h5",
+        "-bc_config",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/boundary.json",
+        "-bench_phase",
+        "mesh",
+        "-bench_composition",
+        "multiplicative",
+        "-bc_source_mesh",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/fine.e",
+        "-dm_plex_name",
+        "ns_exo_topology",
+        "-options_view_file",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/run-p128/options.txt",
+        "-log_view",
+        ":/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/run-p128/petsc.log"
+      ],
+      "closure": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/admission.json",
+          "bytes": 8940,
+          "sha256": "b3360e7cd7d2c1979e4733b65d4a1cf097431bf4481ce69e9d49b76969ded34a"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/topology.h5",
+          "bytes": 1487636,
+          "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+        }
+      ]
+    },
+    {
+      "ranks": 256,
+      "accepted": true,
+      "selected_reader_proof": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/reader-p256-001/reader/stream.json",
+        "bytes": 391875,
+        "sha256": "ce6fc89744c28883a8fee34131204285ef3e49c393f5bc9f4c7c307eca90a8f7",
+        "ranks": 256,
+        "format": "hdf5"
+      },
+      "shared_options_sha256": "afb791e181d52b3902c0de73d9279b48f379496c21a6a8bc89f371047ff958a9",
+      "argv": [
+        "-skip_petscrc",
+        "-physics",
+        "ns",
+        "-nu",
+        "0.03",
+        "-dt",
+        "0.001",
+        "-outlet_bc",
+        "rc",
+        "-outlet_wk_consistent_jacobian",
+        "-outlet_wk_pv",
+        "0",
+        "-petscpartitioner_type",
+        "parmetis",
+        "-dm_plex_hash_location",
+        "-mesh_fine_overlap",
+        "1",
+        "-mesh_coarse_overlap",
+        "1",
+        "-vel_petscspace_degree",
+        "1",
+        "-pres_petscspace_degree",
+        "1",
+        "-stabilization",
+        "-ts_type",
+        "bdf",
+        "-ts_bdf_order",
+        "2",
+        "-ts_adapt_type",
+        "none",
+        "-ts_max_steps",
+        "1",
+        "-ts_max_snes_failures",
+        "1",
+        "-ts_max_step_rejections",
+        "0",
+        "-ts_monitor",
+        "-ts_converged_reason",
+        "-snes_type",
+        "newtonls",
+        "-snes_rtol",
+        "1e-4",
+        "-snes_atol",
+        "1e-6",
+        "-snes_stol",
+        "0",
+        "-snes_max_it",
+        "20",
+        "-snes_monitor_short",
+        "-snes_converged_reason",
+        "-ksp_type",
+        "gmres",
+        "-ksp_pc_side",
+        "right",
+        "-ksp_gmres_restart",
+        "30",
+        "-ksp_rtol",
+        "1e-4",
+        "-ksp_atol",
+        "1e-6",
+        "-ksp_max_it",
+        "600",
+        "-ksp_converged_reason",
+        "-pc_type",
+        "asm",
+        "-pc_asm_type",
+        "restrict",
+        "-pc_asm_dm_subdomains",
+        "-sub_ksp_type",
+        "preonly",
+        "-sub_pc_type",
+        "ilu",
+        "-sub_pc_factor_levels",
+        "1",
+        "-sub_pc_factor_shift_type",
+        "nonzero",
+        "-mesh",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/topology.h5",
+        "-bc_config",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/boundary.json",
+        "-bench_phase",
+        "mesh",
+        "-bench_composition",
+        "multiplicative",
+        "-bc_source_mesh",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/fine.e",
+        "-dm_plex_name",
+        "ns_exo_topology",
+        "-options_view_file",
+        "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/run-p256/options.txt",
+        "-log_view",
+        ":/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/run-p256/petsc.log"
+      ],
+      "closure": [
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/admission.json",
+          "bytes": 8940,
+          "sha256": "b3360e7cd7d2c1979e4733b65d4a1cf097431bf4481ce69e9d49b76969ded34a"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/boundary.json",
+          "bytes": 421,
+          "sha256": "d069327e13042e789f44d1c2976f1788bfdd099a8180365ecfe76613283288ab"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/inlet.dat",
+          "bytes": 2048,
+          "sha256": "3cb20a7e686b70e7b2afa6037ebf7a28655da4d8624bb6ddd5f3d4c0b1565a2f"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/cases/boundary/y30/outlets.csv",
+          "bytes": 96,
+          "sha256": "690bb2941b40c370fa62f60b6060028a19545e2d3c1acdebb44f0c8b73e948f9"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/fine.e",
+          "bytes": 265480,
+          "sha256": "53db875f354bdc01ffe1258b5ac4452e421d26d119289ff862aa89df0ac702e5"
+        },
+        {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-y30-layout-preflight-v9-20261120/derived-union-001/metadata-project/inputs/topology.h5",
+          "bytes": 1487636,
+          "sha256": "4c29137a99b801e02d35de0822a49762ef827529086e4fd74c4c002027d95d5f"
+        }
+      ]
+    },
+    {
+      "ranks": 512,
+      "accepted": false,
+      "exception": "Invalid",
+      "reason": "Schema2 cache has no actual reader proof for requested ranks=512"
+    }
+  ],
+  "limitations": [
+    "This reuses existing small Y30 reader proofs and does not certify the 37M cache.",
+    "No scheduler submission or solver process was executed.",
+    "P-specific proof admission is separate from main mesh/BC/DOF/memory and linear/transient acceptance."
+  ]
+}

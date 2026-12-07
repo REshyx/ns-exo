@@ -1,0 +1,899 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_v4_input_copy_closed_evidence",
+  "status": "input-materialization-pass",
+  "source_copy_tool_commit": "212c375f90094090a1053ce7d69034be02289200",
+  "source_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo",
+  "project": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+  "qualification": {
+    "input_bytes_materialized": true,
+    "new_capacity": false,
+    "new_PDE": false,
+    "new_performance": false
+  },
+  "new_MPI": 0,
+  "native_queries": 0,
+  "submissions": 0,
+  "original_attempt": {
+    "status": "failed-preserved",
+    "receipt": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-input-copy-v4-001/attempt-001/copy-receipt.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\copy\\attempt-001\\copy-receipt.json",
+      "bytes": 5706,
+      "sha256": "fc3fc45a1912d950e3842b7677a33f36e3e81d86c0640f54c6a62365dde8ac2d"
+    },
+    "execution": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-v4-input-copy-sdk-20261120/sdk-001/execution-001/execution.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\tool\\sdk-001\\execution-001\\execution.json",
+      "bytes": 2508,
+      "sha256": "37db1a8a82eb5e8fedef2bd5e30ffd86c8268c412928bf0143611c739f5a1968"
+    },
+    "error": "ValueError: File metadata changed during verification",
+    "published_files": 0,
+    "retained_partial": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-input-copy-v4-001/attempt-001/source.partial",
+      "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-input-copy-v4-001/attempt-001/source.partial",
+      "device": 67,
+      "inode": 36029039916401920,
+      "bytes": 975748264,
+      "mtime_ns": 1795165846036326000,
+      "ctime_ns": 1795165846036330000,
+      "atime_ns": 1795165845180387430,
+      "nlink": 1
+    },
+    "precise_drifting_metadata_field": "unknown; original failed checker did not persist paired verification snapshots",
+    "retry_did_not_modify_original_attempt": true
+  },
+  "fresh_attempt": {
+    "receipt": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-input-copy-v4-001/attempt-002/copy-receipt.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\copy\\attempt-002\\copy-receipt.json",
+      "bytes": 29538,
+      "sha256": "5f27f94030890601685ac589f7bb1458e3e8c3d01662bf9549e843098a72b895"
+    },
+    "execution": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-v4-input-copy-sdk-20261120/sdk-002/execution-001/execution.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\tool\\sdk-002\\execution-001\\execution.json",
+      "bytes": 2508,
+      "sha256": "3c56a4bc8e6655101cce9e4ab77949c8c77b1c69a54c5fbd54657c044da65a69"
+    },
+    "started_utc": "2026-11-20T09:17:17.054390+00:00",
+    "finished_utc": "2026-11-20T09:17:29.538621+00:00",
+    "copy_wall_seconds": 12.481989484047517,
+    "owned_execution_wall_seconds": 12.645826425869018,
+    "owned_cleanup_passed": true,
+    "large_asset_bytes": 6639807750,
+    "all_asset_bytes": 6639831228,
+    "original_bytes_read": 6639831228,
+    "new_bytes_read_back": 6639831228,
+    "assets": [
+      {
+        "name": "source",
+        "source": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+        "target": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+        "bytes": 975748264,
+        "sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+        "original_payload_read_once": 975748264,
+        "independent_target_complete_readback": 975748264,
+        "new_target_metadata": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshFine1_red1_cm.e",
+          "device": 67,
+          "inode": 108086633966634560,
+          "bytes": 975748264,
+          "mtime_ns": 1795166238087089980,
+          "ctime_ns": 1795166239195095460,
+          "atime_ns": 1795166237002443930,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "original_identity_unchanged": true,
+        "private_descriptor_identity_and_length_unchanged": true,
+        "observed_new_private_time_drift": {},
+        "publication": {
+          "backend": "own_verified_stage_link_noreplace",
+          "private_stage_removed": false,
+          "scope": "Temporary alias of new output only; no baseline inode is linked"
+        }
+      },
+      {
+        "name": "coarse",
+        "source": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+        "target": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+        "bytes": 13960420,
+        "sha256": "e7bc50d6fc0a9740ab7a42ebfe4a4da70e5cd3fa19bd1f06c60b4e9e9b41333c",
+        "original_payload_read_once": 13960420,
+        "independent_target_complete_readback": 13960420,
+        "new_target_metadata": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/clipAndRemeshCoarse1_cm.e",
+          "device": 67,
+          "inode": 108086633966634688,
+          "bytes": 13960420,
+          "mtime_ns": 1795166239251543970,
+          "ctime_ns": 1795166239276422920,
+          "atime_ns": 1795166239091861660,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "original_identity_unchanged": true,
+        "private_descriptor_identity_and_length_unchanged": true,
+        "observed_new_private_time_drift": {},
+        "publication": {
+          "backend": "own_verified_stage_link_noreplace",
+          "private_stage_removed": false,
+          "scope": "Temporary alias of new output only; no baseline inode is linked"
+        }
+      },
+      {
+        "name": "cache",
+        "source": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-cache-v9/topology.h5",
+        "target": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+        "bytes": 5650099066,
+        "sha256": "5c05a4cb88362596ccba67b52e931b70e97ecb1f723f977599d433bc1099212b",
+        "original_payload_read_once": 5650099066,
+        "independent_target_complete_readback": 5650099066,
+        "new_target_metadata": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/mesh-inputs/fine1-rc-v4-001/topology.h5",
+          "device": 67,
+          "inode": 242909742912,
+          "bytes": 5650099066,
+          "mtime_ns": 1795166245180990000,
+          "ctime_ns": 1795166249557519370,
+          "atime_ns": 1795166239180160220,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "original_identity_unchanged": true,
+        "private_descriptor_identity_and_length_unchanged": true,
+        "observed_new_private_time_drift": {
+          "mtime_ns": {
+            "before": 1795166245154774000,
+            "after": 1795166245180990000
+          },
+          "ctime_ns": {
+            "before": 1795166245180381000,
+            "after": 1795166245180990000
+          }
+        },
+        "publication": {
+          "backend": "own_verified_stage_link_noreplace",
+          "private_stage_removed": false,
+          "scope": "Temporary alias of new output only; no baseline inode is linked"
+        }
+      },
+      {
+        "name": "admission",
+        "source": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-001/admission.json",
+        "target": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-large-inputs-v4-001/admission.json",
+        "bytes": 23478,
+        "sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+        "original_payload_read_once": 23478,
+        "independent_target_complete_readback": 23478,
+        "new_target_metadata": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-large-inputs-v4-001/admission.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-large-inputs-v4-001/admission.json",
+          "device": 67,
+          "inode": 242909743040,
+          "bytes": 23478,
+          "mtime_ns": 1795166249545171000,
+          "ctime_ns": 1795166249549118360,
+          "atime_ns": 1795166249468851000,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "original_identity_unchanged": true,
+        "private_descriptor_identity_and_length_unchanged": true,
+        "observed_new_private_time_drift": {},
+        "publication": {
+          "backend": "own_verified_stage_link_noreplace",
+          "private_stage_removed": false,
+          "scope": "Temporary alias of new output only; no baseline inode is linked"
+        }
+      }
+    ]
+  },
+  "small_BC_CL_inputs": [
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+        "device": 67,
+        "inode": 72057836151040960,
+        "bytes": 834,
+        "mtime_ns": 1795123214729529000,
+        "ctime_ns": 1795123214729529000,
+        "atime_ns": 1795123214728787590,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f",
+        "payload_bytes_read": 834,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 72057836151040960,
+          "bytes": 834,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214729529000,
+          "ctime_ns": 1795123214729529000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 72057836151040960,
+          "bytes": 834,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214729529000,
+          "ctime_ns": 1795123214729529000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+          "device": 67,
+          "inode": 72057836151040960,
+          "bytes": 834,
+          "mtime_ns": 1795123214729529000,
+          "ctime_ns": 1795123214729529000,
+          "atime_ns": 1795123214728787590,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+        "device": 67,
+        "inode": 99079434332529152,
+        "bytes": 834,
+        "mtime_ns": 1795159996131411000,
+        "ctime_ns": 1795159996131411000,
+        "atime_ns": 1795159996130623540,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "3633dab4e578dafe80d9910fbd2abcc6eefb065fece3e41b5c2f7eaabb71ab9f",
+        "payload_bytes_read": 834,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 99079434332529152,
+          "bytes": 834,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996131411000,
+          "ctime_ns": 1795159996131411000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 99079434332529152,
+          "bytes": 834,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996131411000,
+          "ctime_ns": 1795159996131411000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/boundary.json",
+          "device": 67,
+          "inode": 99079434332529152,
+          "bytes": 834,
+          "mtime_ns": 1795159996131411000,
+          "ctime_ns": 1795159996131411000,
+          "atime_ns": 1795159996130623540,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+        "device": 67,
+        "inode": 99079433574507200,
+        "bytes": 203482,
+        "mtime_ns": 1795123215224904000,
+        "ctime_ns": 1795123215224904000,
+        "atime_ns": 1795123215223383250,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+        "payload_bytes_read": 203482,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 99079433574507200,
+          "bytes": 203482,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123215224904000,
+          "ctime_ns": 1795123215224904000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 99079433574507200,
+          "bytes": 203482,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123215224904000,
+          "ctime_ns": 1795123215224904000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "device": 67,
+          "inode": 99079433574507200,
+          "bytes": 203482,
+          "mtime_ns": 1795123215224904000,
+          "ctime_ns": 1795123215224904000,
+          "atime_ns": 1795123215223383250,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+        "device": 67,
+        "inode": 72057836528595968,
+        "bytes": 203482,
+        "mtime_ns": 1795159997219856000,
+        "ctime_ns": 1795159997219856000,
+        "atime_ns": 1795159997218330430,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "1540a07867d2e91c3e802ae343acfe984dbc9681ee4776f9e468264a03fe0eb1",
+        "payload_bytes_read": 203482,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 72057836528595968,
+          "bytes": 203482,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159997219856000,
+          "ctime_ns": 1795159997219856000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 72057836528595968,
+          "bytes": 203482,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159997219856000,
+          "ctime_ns": 1795159997219856000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/geometry/patient/cm/centerline_graph.txt",
+          "device": 67,
+          "inode": 72057836528595968,
+          "bytes": 203482,
+          "mtime_ns": 1795159997219856000,
+          "ctime_ns": 1795159997219856000,
+          "atime_ns": 1795159997218330430,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+        "device": 67,
+        "inode": 72057836151041024,
+        "bytes": 3613,
+        "mtime_ns": 1795123214730077440,
+        "ctime_ns": 1795123214730077440,
+        "atime_ns": 1795123214730076440,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+        "payload_bytes_read": 3613,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 72057836151041024,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214730077440,
+          "ctime_ns": 1795123214730077440
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 72057836151041024,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214730077440,
+          "ctime_ns": 1795123214730077440
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+          "device": 67,
+          "inode": 72057836151041024,
+          "bytes": 3613,
+          "mtime_ns": 1795123214730077440,
+          "ctime_ns": 1795123214730077440,
+          "atime_ns": 1795123214730076440,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+        "device": 67,
+        "inode": 99079434332529216,
+        "bytes": 3613,
+        "mtime_ns": 1795159996131975570,
+        "ctime_ns": 1795159996131975570,
+        "atime_ns": 1795159996131974570,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+        "payload_bytes_read": 3613,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 99079434332529216,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996131975570,
+          "ctime_ns": 1795159996131975570
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 99079434332529216,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996131975570,
+          "ctime_ns": 1795159996131975570
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_1.dat",
+          "device": 67,
+          "inode": 99079434332529216,
+          "bytes": 3613,
+          "mtime_ns": 1795159996131975570,
+          "ctime_ns": 1795159996131975570,
+          "atime_ns": 1795159996131974570,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+        "device": 67,
+        "inode": 72057836151041088,
+        "bytes": 3613,
+        "mtime_ns": 1795123214732537240,
+        "ctime_ns": 1795123214732537240,
+        "atime_ns": 1795123214732536240,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+        "payload_bytes_read": 3613,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 72057836151041088,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214732537240,
+          "ctime_ns": 1795123214732537240
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 72057836151041088,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214732537240,
+          "ctime_ns": 1795123214732537240
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+          "device": 67,
+          "inode": 72057836151041088,
+          "bytes": 3613,
+          "mtime_ns": 1795123214732537240,
+          "ctime_ns": 1795123214732537240,
+          "atime_ns": 1795123214732536240,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+        "device": 67,
+        "inode": 99079434332529280,
+        "bytes": 3613,
+        "mtime_ns": 1795159996134348970,
+        "ctime_ns": 1795159996134348970,
+        "atime_ns": 1795159996134347970,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "c2e1002c19fc0400a2d3b6728b31c927a0d0cbc878c1249938e37cb65de3d605",
+        "payload_bytes_read": 3613,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 99079434332529280,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996134348970,
+          "ctime_ns": 1795159996134348970
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 99079434332529280,
+          "bytes": 3613,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996134348970,
+          "ctime_ns": 1795159996134348970
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_2.dat",
+          "device": 67,
+          "inode": 99079434332529280,
+          "bytes": 3613,
+          "mtime_ns": 1795159996134348970,
+          "ctime_ns": 1795159996134348970,
+          "atime_ns": 1795159996134347970,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+        "device": 67,
+        "inode": 72057836151041152,
+        "bytes": 2069,
+        "mtime_ns": 1795123214739753000,
+        "ctime_ns": 1795123214739753000,
+        "atime_ns": 1795123214735130190,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+        "payload_bytes_read": 2069,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 72057836151041152,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214739753000,
+          "ctime_ns": 1795123214739753000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 72057836151041152,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214739753000,
+          "ctime_ns": 1795123214739753000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+          "device": 67,
+          "inode": 72057836151041152,
+          "bytes": 2069,
+          "mtime_ns": 1795123214739753000,
+          "ctime_ns": 1795123214739753000,
+          "atime_ns": 1795123214735130190,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+        "device": 67,
+        "inode": 99079434332529344,
+        "bytes": 2069,
+        "mtime_ns": 1795159996136980530,
+        "ctime_ns": 1795159996136980530,
+        "atime_ns": 1795159996136979530,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+        "payload_bytes_read": 2069,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 99079434332529344,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996136980530,
+          "ctime_ns": 1795159996136980530
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 99079434332529344,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996136980530,
+          "ctime_ns": 1795159996136980530
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_3.dat",
+          "device": 67,
+          "inode": 99079434332529344,
+          "bytes": 2069,
+          "mtime_ns": 1795159996136980530,
+          "ctime_ns": 1795159996136980530,
+          "atime_ns": 1795159996136979530,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+        "device": 67,
+        "inode": 72057836151041216,
+        "bytes": 2069,
+        "mtime_ns": 1795123214737792030,
+        "ctime_ns": 1795123214737792030,
+        "atime_ns": 1795123214737791030,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+        "payload_bytes_read": 2069,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 72057836151041216,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214737792030,
+          "ctime_ns": 1795123214737792030
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 72057836151041216,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214737792030,
+          "ctime_ns": 1795123214737792030
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+          "device": 67,
+          "inode": 72057836151041216,
+          "bytes": 2069,
+          "mtime_ns": 1795123214737792030,
+          "ctime_ns": 1795123214737792030,
+          "atime_ns": 1795123214737791030,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+        "device": 67,
+        "inode": 99079434332529408,
+        "bytes": 2069,
+        "mtime_ns": 1795159996139325860,
+        "ctime_ns": 1795159996139325860,
+        "atime_ns": 1795159996139324860,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "73678c331e115ea9ae856904117d9779524aadec70405b07a16e218f933ab0ad",
+        "payload_bytes_read": 2069,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 99079434332529408,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996139325860,
+          "ctime_ns": 1795159996139325860
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 99079434332529408,
+          "bytes": 2069,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996139325860,
+          "ctime_ns": 1795159996139325860
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/inlet_4.dat",
+          "device": 67,
+          "inode": 99079434332529408,
+          "bytes": 2069,
+          "mtime_ns": 1795159996139325860,
+          "ctime_ns": 1795159996139325860,
+          "atime_ns": 1795159996139324860,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    },
+    {
+      "source": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/outlets.csv",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/outlets.csv",
+        "device": 67,
+        "inode": 126101030453753344,
+        "bytes": 3694,
+        "mtime_ns": 1795123214662927000,
+        "ctime_ns": 1795123214662927000,
+        "atime_ns": 1795123214662472730,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72",
+        "payload_bytes_read": 3694,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 126101030453753344,
+          "bytes": 3694,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214662927000,
+          "ctime_ns": 1795123214662927000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 126101030453753344,
+          "bytes": 3694,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795123214662927000,
+          "ctime_ns": 1795123214662927000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/cl-paper/outlets.csv",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/cases/boundary/outlets.csv",
+          "device": 67,
+          "inode": 126101030453753344,
+          "bytes": 3694,
+          "mtime_ns": 1795123214662927000,
+          "ctime_ns": 1795123214662927000,
+          "atime_ns": 1795123214662472730,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "target": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/outlets.csv",
+        "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/outlets.csv",
+        "device": 67,
+        "inode": 9007441263193216,
+        "bytes": 3694,
+        "mtime_ns": 1795159996124050000,
+        "ctime_ns": 1795159996124050000,
+        "atime_ns": 1795159996123547810,
+        "nlink": 1,
+        "mode": 32768,
+        "sha256": "2ab136ad3d4cca25c2f7bcf6141299aea0a7f59ce953770f39e36e67fa2ffc72",
+        "payload_bytes_read": 3694,
+        "readback_descriptor_before": {
+          "device": 67,
+          "inode": 9007441263193216,
+          "bytes": 3694,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996124050000,
+          "ctime_ns": 1795159996124050000
+        },
+        "readback_descriptor_after": {
+          "device": 67,
+          "inode": 9007441263193216,
+          "bytes": 3694,
+          "nlink": 1,
+          "mode": 32768,
+          "mtime_ns": 1795159996124050000,
+          "ctime_ns": 1795159996124050000
+        },
+        "path_metadata_before": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/cl-paper/outlets.csv",
+          "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/cases/boundary/outlets.csv",
+          "device": 67,
+          "inode": 9007441263193216,
+          "bytes": 3694,
+          "mtime_ns": 1795159996124050000,
+          "ctime_ns": 1795159996124050000,
+          "atime_ns": 1795159996123547810,
+          "nlink": 1,
+          "mode": 32768
+        },
+        "private_target_timestamp_policy": "strict existing-file metadata",
+        "observed_time_drift": {}
+      },
+      "same_bytes_SHA256": true
+    }
+  ],
+  "publication": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-v4-input-copy-sdk-20261120/sdk-002/publication-001/publication.json",
+    "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\tool\\sdk-002\\publication-001\\publication.json",
+    "bytes": 1246,
+    "sha256": "a70ae83d64625e6cb2e4cba3d0e7099924fce3f49dea94a3ca2ee23b2204cbe8"
+  },
+  "source_index": {
+    "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-v4-input-copy-sdk-20261120/sdk-002/source-index.json",
+    "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\tool\\sdk-002\\source-index.json",
+    "bytes": 1106,
+    "sha256": "8c9d37616d0924d525332e70de61767d350b1039e1db5771ea1300b26d51d6a6"
+  },
+  "controls": {
+    "Windows18": "rc-copy-v4-controls-win-003.json",
+    "WSL18": "rc-copy-v4-controls-wsl-003.json",
+    "actual_DTFS18": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-v4-input-copy-sdk-20261120/sdk-002/publication-001/controls.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\originals\\tool\\sdk-002\\publication-001\\controls.json",
+      "bytes": 2131,
+      "sha256": "4c467b67a0b68815ff7576c581ba182e705bc6fdabca0f6cc9111387a6a32ddd"
+    }
+  },
+  "raw_archive": {
+    "files": 41,
+    "bytes": 187590,
+    "index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-input-copy-closed-002\\proof-resolution-index.json",
+      "bytes": 19316,
+      "sha256": "54bb471188ee21b4bc815b9a83cba25207a7500ed1401109a76cb7dc15c55c72"
+    },
+    "all_original_SHA256_verified": true,
+    "large_payloads_rehashed_or_downloaded_during_archiving": false,
+    "initial_local_archive_failure": "Preserved rc-v4-input-copy-closed-001 Windows path-length failure; original transfer reused without further remote payload reads"
+  },
+  "scope": "Same APP4c fine/source/coarse/cache and BC/CL bytes materialized into independent v4 inodes. Admission copy preserves geometry-only proof; no old application capacity/PDE results are promoted. No isolated copy-throughput claim."
+}

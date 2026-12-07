@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_P256_accepted_BDF2_work_by_step",
+  "runs": [
+    {
+      "method": "hand",
+      "job_id": "2188282",
+      "run": "transient-p256-hand-001",
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-hand-001/independent-observation-001/transient-final-001.json",
+        "bytes": 39039,
+        "sha256": "cb0652dc1c6b49d004932cd52bbf8a3c1671d108a32f398afa9579429d9d3358"
+      },
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-hand-001/solve.log",
+        "bytes": 185102,
+        "sha256": "8ed5a3cd920ecb170edd382025dcbe2f793d820582dc3f2067f06d743cee9b90"
+      },
+      "TSSolve_seconds": 2869.562233678,
+      "steps": [
+        {
+          "accepted_step": 1,
+          "physical_start": 0.0,
+          "start_marker_line": 2037,
+          "ksp_iterations": [
+            15,
+            16,
+            10,
+            7,
+            8,
+            9
+          ],
+          "newton_iterations": 6,
+          "snes_reasons": [
+            "CONVERGED_FNORM_ABS",
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "coarse_setup_windows_seconds": [
+            7.820773217,
+            3.87296807,
+            4.400040035,
+            2.337958347,
+            2.194721887,
+            2.502371876
+          ],
+          "physical_end": 0.001,
+          "end_marker_line": 2183,
+          "between_monitor_callbacks_seconds": 2211.942,
+          "total_ksp_iterations": 65
+        },
+        {
+          "accepted_step": 2,
+          "physical_start": 0.001,
+          "start_marker_line": 2183,
+          "ksp_iterations": [
+            10,
+            10,
+            8,
+            7,
+            8
+          ],
+          "newton_iterations": 5,
+          "snes_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "coarse_setup_windows_seconds": [
+            2.27853713,
+            2.060807764,
+            1.985796959,
+            1.895858753,
+            2.999329907
+          ],
+          "physical_end": 0.002,
+          "end_marker_line": 2308,
+          "between_monitor_callbacks_seconds": 404.982,
+          "total_ksp_iterations": 43
+        },
+        {
+          "accepted_step": 3,
+          "physical_start": 0.002,
+          "start_marker_line": 2308,
+          "ksp_iterations": [
+            7,
+            11,
+            11
+          ],
+          "newton_iterations": 3,
+          "snes_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "coarse_setup_windows_seconds": [
+            2.058444691,
+            2.012367403,
+            1.988989292
+          ],
+          "physical_end": 0.003,
+          "end_marker_line": 2409,
+          "between_monitor_callbacks_seconds": 252.625,
+          "total_ksp_iterations": 29
+        }
+      ]
+    },
+    {
+      "method": "centerline",
+      "job_id": "2189132",
+      "run": "transient-p256-centerline-001",
+      "original_final": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/submissions/transient-p256-centerline-001/independent-observation-002/transient-final-001.json",
+        "bytes": 37750,
+        "sha256": "7447e26fae7af028b6abfe8a57dd73ea4ce862e71c02e2cd849c37f7498a9ce4"
+      },
+      "original_log": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/transient-p256-centerline-001/solve.log",
+        "bytes": 116411,
+        "sha256": "247afc190ec186f0945431485101749fcb929c7268a1879fbdd95b9660cb7e61"
+      },
+      "TSSolve_seconds": 4062.121685062,
+      "steps": [
+        {
+          "accepted_step": 1,
+          "physical_start": 0.0,
+          "start_marker_line": 1069,
+          "ksp_iterations": [
+            48,
+            48,
+            26,
+            21,
+            26,
+            28
+          ],
+          "newton_iterations": 6,
+          "snes_reasons": [
+            "CONVERGED_FNORM_ABS",
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "coarse_setup_windows_seconds": [
+            2.816406933
+          ],
+          "physical_end": 0.001,
+          "end_marker_line": 1223,
+          "between_monitor_callbacks_seconds": 2984.756,
+          "total_ksp_iterations": 197
+        },
+        {
+          "accepted_step": 2,
+          "physical_start": 0.001,
+          "start_marker_line": 1223,
+          "ksp_iterations": [
+            28,
+            26,
+            19,
+            19,
+            20
+          ],
+          "newton_iterations": 5,
+          "snes_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "coarse_setup_windows_seconds": [
+            2.706472176
+          ],
+          "physical_end": 0.002,
+          "end_marker_line": 1352,
+          "between_monitor_callbacks_seconds": 649.504,
+          "total_ksp_iterations": 112
+        },
+        {
+          "accepted_step": 3,
+          "physical_start": 0.002,
+          "start_marker_line": 1352,
+          "ksp_iterations": [
+            19,
+            29,
+            30
+          ],
+          "newton_iterations": 3,
+          "snes_reasons": [
+            "CONVERGED_FNORM_RELATIVE"
+          ],
+          "coarse_setup_windows_seconds": [],
+          "physical_end": 0.003,
+          "end_marker_line": 1454,
+          "between_monitor_callbacks_seconds": 427.852,
+          "total_ksp_iterations": 78
+        }
+      ]
+    }
+  ],
+  "scope": "Three accepted physical steps per method, one run per method. The first interval includes the BDF startup. Elapsed intervals are differences between printed step-monitor times (0.001 s precision). The full original TSSolve duration is recorded separately. Coarse setup windows can contain several operations."
+}

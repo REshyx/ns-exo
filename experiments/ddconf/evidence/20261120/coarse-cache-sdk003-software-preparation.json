@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_coarse_cache_sdk003_software_preparation",
+  "scope": "Actual ARM build and P1/P2/P4/native previews only; no completed API/PDE qualification",
+  "software_passed": true,
+  "prepared_to_root_review": true,
+  "actual_MPI": false,
+  "actual_native_queries": 0,
+  "actual_submissions": 0,
+  "pde_qualified": false,
+  "performance_qualified": false,
+  "utility_source": {
+    "commit": "bf7cb14427129b986d8d3fdd426dfec3e621f392",
+    "branch": "",
+    "clean": true,
+    "status_porcelain": ""
+  },
+  "candidate": {
+    "root": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo",
+    "source": {
+      "commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+      "branch": "codex/ddconf-rc-integrated-build-v4",
+      "clean": true,
+      "status_porcelain": ""
+    },
+    "numerical_sources_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "fem_binary": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/ns_fem",
+      "bytes": 714920,
+      "sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83"
+    },
+    "fem_build": {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+      "bytes": 22165,
+      "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+    },
+    "source_files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/centerline_pc.cxx",
+        "bytes": 72297,
+        "sha256": "3f7d8845559d8f942ac4d9f4357c18129b2f6f055e53e11da162052c85e263a8"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/centerline_pc.hxx",
+        "bytes": 3285,
+        "sha256": "cf6210cde294e825abebac66b34114ad345c345e365a29c0568f9f23425852c7"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/fine_pattern_pc.hxx",
+        "bytes": 13452,
+        "sha256": "602e136c4731675760992ff780eed8d05ce2ee2f9c0bff3b4227f9c18f8eb50c"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/wk_rc_graph_preallocation.hxx",
+        "bytes": 28025,
+        "sha256": "eda03ce68c19a5a345bcce210d9d20f29dedd0fd1299634ef708bb7d670f197d"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer.cxx",
+        "bytes": 18319,
+        "sha256": "704736b9859a67926bf4257618760eb9329162614e65a67cecd830faa236a4d8"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer.hxx",
+        "bytes": 356,
+        "sha256": "ac7c20123c5c447e240e2d12f66e585db0437fe2c39d60d602dc8064a1d042ea"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer_remote.cxx",
+        "bytes": 14330,
+        "sha256": "241e1420a343642408b00b5abc6b72cbe180588465226ee8cecdb1a9a9f9be16"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/src/fem/mesh_transfer_remote.hxx",
+        "bytes": 1103,
+        "sha256": "ee4ad6f5acf5ac36336f25157837ebac8342afee24a1a0d066f024db81da5480"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/Makefile",
+        "bytes": 1539,
+        "sha256": "f1536fbed5943754cdcaeca4e60823dbf48e04df8e2615dd561d924444658ed7"
+      }
+    ]
+  },
+  "build_receipt": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo/build/coarse-cache-003/build.json",
+    "bytes": 104748,
+    "sha256": "5b0eede3b6f67d31b7216e61461b25ee9a8408d2f96242ff05cd27732af56605"
+  },
+  "binary": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo/build/coarse-cache-003/coarse_cache_lifecycle",
+    "bytes": 366976,
+    "sha256": "28a36da8c585e4dde003682567ce5edc3102555a6a99e5d77a7cc85897f57e61"
+  },
+  "driver_source": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo/verify/coarse-cache-lifecycle.cxx",
+    "bytes": 61775,
+    "sha256": "94e52bfabe97e2d3b02e30cd82768a762e741ccab9f17a3c04f664b179e6e6a2"
+  },
+  "compiler_header_count": 411,
+  "compiler_dependency_scope": "Own fixture CPP plus exact frozen v4 production CXX, headers and transfer implementations; no new FEM/NUM",
+  "compilation": {
+    "argv": [
+      "make",
+      "-f",
+      "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo/build/coarse-cache-003/build.mk",
+      "-j2",
+      "all"
+    ],
+    "exit_code": 0,
+    "error": null,
+    "wall_seconds": 13.519989172928035,
+    "timeout_seconds": 180,
+    "cleanup": {
+      "scope": "Observed owned local descendants, matched by PID and start ticks; remote ranks are delegated to the owned launcher/scheduler",
+      "before": [],
+      "signals": [],
+      "remaining_running": [],
+      "known": [
+        {
+          "pid": 1095157,
+          "ppid": 1095118,
+          "session": 1095157,
+          "start_ticks": 167738504,
+          "state": "S",
+          "depth": 0
+        },
+        {
+          "pid": 1095161,
+          "ppid": 1095157,
+          "session": 1095157,
+          "start_ticks": 167738509,
+          "state": "S",
+          "depth": 1
+        },
+        {
+          "pid": 1095162,
+          "ppid": 1095157,
+          "session": 1095157,
+          "start_ticks": 167738509,
+          "state": "S",
+          "depth": 1
+        },
+        {
+          "pid": 1095170,
+          "ppid": 1095162,
+          "session": 1095157,
+          "start_ticks": 167738514,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 1095178,
+          "ppid": 1095170,
+          "session": 1095157,
+          "start_ticks": 167738517,
+          "state": "R",
+          "depth": 3
+        },
+        {
+          "pid": 1095176,
+          "ppid": 1095161,
+          "session": 1095157,
+          "start_ticks": 167738515,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 1095179,
+          "ppid": 1095176,
+          "session": 1095157,
+          "start_ticks": 167738518,
+          "state": "R",
+          "depth": 3
+        },
+        {
+          "pid": 1095474,
+          "ppid": 1095170,
+          "session": 1095157,
+          "start_ticks": 167738754,
+          "state": "R",
+          "depth": 3
+        },
+        {
+          "pid": 1095475,
+          "ppid": 1095157,
+          "session": 1095157,
+          "start_ticks": 167738760,
+          "state": "S",
+          "depth": 1
+        },
+        {
+          "pid": 1095477,
+          "ppid": 1095475,
+          "session": 1095157,
+          "start_ticks": 167738765,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 1095479,
+          "ppid": 1095477,
+          "session": 1095157,
+          "start_ticks": 167738768,
+          "state": "R",
+          "depth": 3
+        },
+        {
+          "pid": 1095955,
+          "ppid": 1095477,
+          "session": 1095157,
+          "start_ticks": 167739042,
+          "state": "D",
+          "depth": 3
+        },
+        {
+          "pid": 1096867,
+          "ppid": 1095176,
+          "session": 1095157,
+          "start_ticks": 167739751,
+          "state": "D",
+          "depth": 3
+        },
+        {
+          "pid": 1096956,
+          "ppid": 1095157,
+          "session": 1095157,
+          "start_ticks": 167739800,
+          "state": "S",
+          "depth": 1
+        },
+        {
+          "pid": 1096966,
+          "ppid": 1096956,
+          "session": 1095157,
+          "start_ticks": 167739805,
+          "state": "S",
+          "depth": 2
+        },
+        {
+          "pid": 1097003,
+          "ppid": 1096966,
+          "session": 1095157,
+          "start_ticks": 167739810,
+          "state": "S",
+          "depth": 3
+        },
+        {
+          "pid": 1097029,
+          "ppid": 1097003,
+          "session": 1095157,
+          "start_ticks": 167739813,
+          "state": "D",
+          "depth": 4
+        }
+      ],
+      "tracking_errors": [],
+      "passed": true,
+      "remote_process_exit_independently_verified": false
+    },
+    "passed": true
+  },
+  "actual_libpetsc": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025",
+    "resolved_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc-arm64-opt/lib/libpetsc.so.3.025.3",
+    "exists": true,
+    "sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "bytes": 33054712,
+    "source": "ldd"
+  },
+  "root_review_request": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/root-review-request.json",
+    "bytes": 14258,
+    "sha256": "798e69175072e3b0c8fe3a046284aa5b39f465f6c77e0cbf5c6e8aff8e71c940"
+  },
+  "source_index": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/source-index.json",
+    "bytes": 178336,
+    "sha256": "655d20a3336395ac01d787e9068921bc7db149527a3634a0d0bce2c53a68b9cd"
+  },
+  "publication": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/publication.json",
+    "bytes": 5887,
+    "sha256": "6546eee0d0972fa8e6e056329a21bd9c94c199198a6d6d0b3a7029c9afcc4d5a"
+  },
+  "profile": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "bytes": 3602,
+    "sha256": "a0c1b98c91187aaa24785ccb28c02143dee0826a1ce5e15f584ca988a4ba2948"
+  },
+  "plans": [
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/plans/p1.json",
+      "bytes": 8874,
+      "sha256": "c83944a5abe327cb666088b8f05b0ff5516d22006933de1c8b23f23140df97ec"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/plans/p2.json",
+      "bytes": 8874,
+      "sha256": "08d97033d225111c744420a0513482dd3518656afd73eb7b32f3cb513608134d"
+    },
+    {
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/plans/p4.json",
+      "bytes": 8874,
+      "sha256": "3c6a8b0dee1cac7fb040f225c7555e50898712e99b5b2365cde5fe8d80eec379"
+    }
+  ],
+  "native_preview": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/native-preview.json",
+    "bytes": 2762,
+    "sha256": "a40e4707a7c03c2201bd80d71ff516e5679c4af00318facdbea593d4b53bc4e3"
+  },
+  "config": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/config.json",
+    "bytes": 13475,
+    "sha256": "fa35cb5a6724a42680ffafdc7dfe3f74c96335f36d288d3ead6ecb89e41a54a1"
+  },
+  "bootstrap": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/bootstrap.sh",
+    "bytes": 1280,
+    "sha256": "3f2e57b3c561a7f7493237713b601c2e4f7c51543738f406b16350a129d5acff"
+  },
+  "native_submit_command": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/native-submit-command.json",
+    "bytes": 1195,
+    "sha256": "92b765a8f399da2758b879c9973547785346003e303f3bd5b68e6ebc9f10e1e5"
+  },
+  "root_only_submit_argv": [
+    "/usr/bin/python3.9",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo/experiments/ddconf/platforms/submit.py",
+    "--platform",
+    "szcs",
+    "--ranks",
+    "4",
+    "--nodes",
+    "1",
+    "--ranks-per-node",
+    "4",
+    "--cores-per-rank",
+    "1",
+    "--memory-mb-per-rank",
+    "2048",
+    "--timeout-seconds",
+    "900",
+    "--exclusive",
+    "--node-list",
+    "!cn12062",
+    "--name",
+    "ddconf-coarse-cache-p124",
+    "--project",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo",
+    "--submission-dir",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/ns-exo/runs/ddconf/submissions/coarse-cache-lifecycle-003",
+    "--platform-env",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-20261120/profile-001/szcs-neon.sh",
+    "--",
+    "bash",
+    "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/preparation-003/bootstrap.sh"
+  ],
+  "resources": {
+    "ranks": 4,
+    "nodes": 1,
+    "ranks_per_node": 4,
+    "cores_per_rank": 1,
+    "memory_mb_per_rank": 2048,
+    "exclusive": true,
+    "node_list": "!cn12062"
+  },
+  "deadlines": {
+    "child": 180,
+    "controller": 780,
+    "native": 900
+  },
+  "controls": [
+    {
+      "platform": "ARM",
+      "kind": "ns_exo_coarse_cache_checker_controls",
+      "checks": 96,
+      "passed": true,
+      "proof": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/dense-controls.json",
+        "bytes": 7950,
+        "sha256": "8d96b84f9cf22cec5bf237ef1f2c00044cbcee1574919d903b6e6ad1bd0b79cf"
+      }
+    },
+    {
+      "platform": "ARM",
+      "kind": "ns_exo_coarse_cache_controller_controls",
+      "checks": 29,
+      "passed": true,
+      "proof": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-coarse-cache-lifecycle-sdk-20261120/sdk-003/controller-controls.json",
+        "bytes": 2277,
+        "sha256": "3e9ca35716ed634a1abc40452638713838be49b622bfc49726619fbf34a35e0a"
+      }
+    }
+  ]
+}

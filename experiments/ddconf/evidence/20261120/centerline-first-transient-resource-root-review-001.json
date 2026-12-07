@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_root_first_large_transient_resource_review",
+  "passed": true,
+  "reviewed_utc": "2026-11-20T06:12:56.867341+00:00",
+  "candidate_run_id": "transient-p256-centerline-001",
+  "phase": "transient",
+  "method": "centerline",
+  "ranks": 256,
+  "nodes": 2,
+  "required_actual_strict_linear_id": "linear-p256-centerline-005",
+  "required_actual_strict_linear_review": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-005/root-independent-accepted-linear-001.json",
+    "bytes": 51436,
+    "sha256": "f469070c371790635eba4cecdda454b807cde6ba4bdf9e47830a73a77cce3de7"
+  },
+  "original_linear_final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-centerline-005/independent-monitor-2188216/finalize-001.json",
+    "bytes": 32317,
+    "sha256": "6f5fd91f65143ee435b19d99e2c33d35213d8b0267ea3ee39d29a64c74aed511"
+  },
+  "same_P_capacity": {
+    "bytes": 412100,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/capacity-p256-001/independent-observation-001/capacity-final-001.json",
+    "sha256": "16f1e9824c8c8de8b81a032927d4ec6423e87228ed54e2f544c842274d9fb3ed"
+  },
+  "source_cohort": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "final_plan": {
+    "bytes": 59073,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-centerline005-001/final-audit-plan.json",
+    "sha256": "778982261478190ad93b0d26fac5603d0a590a3589a9b84561049d0303241b22"
+  },
+  "resources": {
+    "cores_per_rank": 1,
+    "ranks_per_node": 128,
+    "memory_mib_per_rank": 3072,
+    "exclusive": true,
+    "ucx_tls": "tcp,sm,self"
+  },
+  "deadlines": {
+    "prepare": 1800,
+    "hardware_child": 120,
+    "hardware_postprocess": 90,
+    "hardware_wrapper": 390,
+    "solver_child": 14400,
+    "public_cli": 15600,
+    "postprocess": 120,
+    "native": 16800
+  },
+  "mathematical_options_unchanged": true,
+  "extra_argv": [
+    "-ts_max_steps",
+    "3"
+  ],
+  "expected_acceptance": "Exactly three accepted full steps to .003, zero rejected, normal TS, every original SNES/KSP reason and true-residual target, original evidence and strict actual runtime gates.",
+  "resource_basis": [
+    "Same-P mesh capacity and actual original controlled CL005 frozen linear have strict numerical/runtime/native acceptance. Full linear max-rank process HWM1695952896B is below unchanged3072MiB/rank; it is not a bound on TS peak.",
+    "Actual coarse space is physical1D with7665DOF, rather than3D Galerkin. Full frozen KSPSolve178.979194292s and first system assembly1670.691842187s are separate observed windows, not a prediction of total Newton/Jacobian counts.",
+    "The actual old-source hand TS completed3 accepted/0 rejected with14 linear solves and four SNES completions. Its trajectory, counts and memory do not qualify the different CL method or replace this real TS attempt.",
+    "This new CL integration retains all old source/physical/solver controls and finite14400/15600/16800 limits. It does not enable the RC graph candidate, extend any failed attempt or replace nonlinear/linear acceptance.",
+    "Pre-submit broker must be verified live READY before unique native submission. Every current allocation still needs its own SDK004 original observer, class/7libs/native and complete main coverage.",
+    "Any timeout, numerical failure, OOM or provenance failure remains a separate complete retained result. No automatic retry or change of physics, solver tolerances, composition or coarse weight."
+  ],
+  "actual_transient_executed": false,
+  "actual_transient_passed": null,
+  "new_MPI": 0,
+  "new_native_queries": 0,
+  "new_submissions": 0
+}

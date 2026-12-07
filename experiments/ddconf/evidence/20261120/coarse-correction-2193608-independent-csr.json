@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "source_hashes_identical": true,
+  "all_original_numerical_rows_identical": true,
+  "source_path_note": "Original root postcheck compared absolute checkout paths for equality. Both source objects have the same length and hash.",
+  "sha256": [
+    "e37f66e4c03fec68003394fabeb4c23389c67595d3ca4d984cfbf7455452e843",
+    "4531d16db6a6fb7bc383143330acb8e309e240d6fde95166950bd294edb410e6"
+  ],
+  "cases": [
+    {
+      "geometry": "y30",
+      "step": 0,
+      "method": "centerline",
+      "unconstrained_alpha": 0.0025867129836466187,
+      "unit_interval_alpha": 0.0025867129836466187,
+      "trials": 7,
+      "max_abs_L2_difference": 3.552713678800501e-15
+    },
+    {
+      "geometry": "y30",
+      "step": 0,
+      "method": "hand",
+      "unconstrained_alpha": -0.004000491645019826,
+      "unit_interval_alpha": 0.0,
+      "trials": 7,
+      "max_abs_L2_difference": 3.552713678800501e-15
+    },
+    {
+      "geometry": "y30",
+      "step": 2,
+      "method": "centerline",
+      "unconstrained_alpha": 0.007733886044194153,
+      "unit_interval_alpha": 0.007733886044194153,
+      "trials": 7,
+      "max_abs_L2_difference": 2.220446049250313e-16
+    },
+    {
+      "geometry": "y30",
+      "step": 2,
+      "method": "hand",
+      "unconstrained_alpha": -0.0031457996065000758,
+      "unit_interval_alpha": 0.0,
+      "trials": 7,
+      "max_abs_L2_difference": 1.7763568394002505e-15
+    },
+    {
+      "geometry": "y65",
+      "step": 0,
+      "method": "centerline",
+      "unconstrained_alpha": 0.0025131633068676573,
+      "unit_interval_alpha": 0.0025131633068676573,
+      "trials": 7,
+      "max_abs_L2_difference": 7.105427357601002e-15
+    },
+    {
+      "geometry": "y65",
+      "step": 0,
+      "method": "hand",
+      "unconstrained_alpha": -0.004302006374337935,
+      "unit_interval_alpha": 0.0,
+      "trials": 7,
+      "max_abs_L2_difference": 3.552713678800501e-15
+    },
+    {
+      "geometry": "y65",
+      "step": 2,
+      "method": "centerline",
+      "unconstrained_alpha": 0.0014754807384549777,
+      "unit_interval_alpha": 0.0014754807384549777,
+      "trials": 7,
+      "max_abs_L2_difference": 3.552713678800501e-15
+    },
+    {
+      "geometry": "y65",
+      "step": 2,
+      "method": "hand",
+      "unconstrained_alpha": -0.00701972812054359,
+      "unit_interval_alpha": 0.0,
+      "trials": 7,
+      "max_abs_L2_difference": 1.7763568394002505e-15
+    }
+  ],
+  "kind": "ns_exo_closed_coarse_correction_independent_CSR_readback",
+  "job": "2193608",
+  "software": {
+    "numpy": "2.4.4",
+    "scipy": "1.18.0"
+  },
+  "calculation": "Read original big-endian PETSc CSR/Vec bytes independently. Check b-J(x_RAS+alpha*c) using scipy.sparse.csr_matrix and the signed dot product with numpy.dot.",
+  "source_archive_sha256": "826dbc7176a02b137639a6b48fd84afa7f44e00b69fda6c4f3f9330c44823c93",
+  "new_MPI": 0,
+  "new_PDE": 0
+}

@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_current_app_runtime_and_common_plan_closed_metadata",
+  "status": "metadata_only_closed",
+  "scope": "Current-v4 strict contract and 24-row common plan, original001 preserved; not actual capacity, runtime, PDE or performance qualification",
+  "new_MPI": 0,
+  "native_queries": 0,
+  "submissions": 0,
+  "large_mesh_cache_hashes": 0,
+  "actual_application_cohort": {
+    "source_commit": "9d1c360ad75324da1ac157012a55f5d5de7ab115",
+    "numerical_source_sha256": "183999c89bb0135435937ab1f4de83db1acdb5a5e6732aa448e5dfe2b683ad70",
+    "binary_sha256": "21498cfc3c8f7166749f20d435e4c6c8385ec975671acce761140fef8ccdbf83",
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "mesh_format": "petsc_hdf5",
+    "final_admission_sha256": "2d76d741db81fe8b43ed0af6d638aa0516e22172e66ad0f6604a0eef9ba4bc34",
+    "manifest_sha256": "b13609e77cbca9cc8f8a30371706dc2fa2e3367297bc9be855e54e176a1bc2d1",
+    "build_receipt_sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+  },
+  "SDK003": {
+    "source_commit": "bc23281b77ee36ed8bbcbd6a3550e8a819ec559b",
+    "source_index": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-003/source-index.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0027--source-index.json",
+      "bytes": 304353,
+      "sha256": "15e029440548922cecd19681b68a3505fb8fba66b4c106dec5cca8daee7cafbb"
+    },
+    "publication": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-main-gates-sdk-20261120/sdk-003/publication.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0028--publication.json",
+      "bytes": 62471,
+      "sha256": "4dded1c89ffe7b3f6eefc8fff68dd3446d65a3ab50b308f7310c1506dab67bb8"
+    }
+  },
+  "previous001": {
+    "original_metadata_passed": true,
+    "result": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-001/materialize-001/result.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common-plan001-preserved-001\\0005--result.json",
+      "bytes": 10007,
+      "sha256": "ecfba4066f15aa89e032567b145b8c723d4d65faaa559d46875458aa775d36b2"
+    },
+    "plan": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-001/final-audit-plan.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common-plan001-preserved-001\\0003--final-audit-plan.json",
+      "bytes": 39162,
+      "sha256": "a3af218f7bf8cd2866060f5cf73939bd7d0eec63779d17ae856e2d3153e19bb5"
+    },
+    "unchanged_original_contract_sha256": "eb49846af20cb94109f75ca89e70e4ba48ef423969ee915eb4eb6a8dcc29956d",
+    "hold_reason": "ROOT actual candidate capacity2191259 rejected old APP4c loader review at frozen make_plan. Original metadata success remains true within its original limited scope; it never qualified the current APP runtime.",
+    "old_files_overwritten": false,
+    "native_failure_scope": "ROOT archives the original capacity/native failure independently; this packet does not add a native query or relabel that job."
+  },
+  "current_runtime": {
+    "contract": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-runtime-v4-001/runtime-contract.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0015--runtime-contract.json",
+      "bytes": 7810,
+      "sha256": "898039772e50069067319cf7bfc9e7b84d888decdd0587b79856e7d1ad6104df"
+    },
+    "construction": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-runtime-v4-001/construction.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0016--construction.json",
+      "bytes": 5495,
+      "sha256": "b78353ef7a5050611c659957fe1bc1b532a3a54877ea08bccb833a1462a24ac0"
+    },
+    "owned_execution": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-runtime-v4-construction-001/execution.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0017--execution.json",
+      "bytes": 3168,
+      "sha256": "1c337a3adb3b50353685e77a9256b61bcd815666a38047ee7b702074a03d4aaa"
+    },
+    "actual_review": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-review.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0035--loader-review.json",
+      "bytes": 8210,
+      "sha256": "ce459175af2188d482bb737bb3fe1eb7d7ca0494b9f9b033b82e4bfcf439c780"
+    },
+    "actual_sdk004_plans": [
+      {
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/plan-sdk-004-p128.stdout",
+        "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0036--plan-sdk-004-p128.stdout",
+        "bytes": 14799,
+        "sha256": "39b07a5d5559fdd0eda02aa7a4dad31ca0c0aec094e282578ba9789d55cc4a22"
+      },
+      {
+        "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/controls/plan-sdk-004-p256.stdout",
+        "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0037--plan-sdk-004-p256.stdout",
+        "bytes": 14799,
+        "sha256": "5451713dff93b19389de61fb3c3b850161e99bf9ba214e861167f1ae463e8edc"
+      }
+    ],
+    "changes_from_original_contract": [
+      "loader_review",
+      "probe_source_fingerprints"
+    ],
+    "unchanged_protocol": "Fixed NEONa0c seven-library policy, original CPU declaration939, SDK004 observer/CLI/external native/exclusive/TCP/threads1/compute wait90. Per-allocation actual evidence is still mandatory.",
+    "binding": {
+      "scope": "current RC APP/build/binary and source-path metadata binding; not actual runtime or performance qualification",
+      "loader_review": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/runtime-profiles/szcs-neon-v4-20261120/review-003/loader-review.json",
+        "bytes": 8210,
+        "sha256": "ce459175af2188d482bb737bb3fe1eb7d7ca0494b9f9b033b82e4bfcf439c780"
+      },
+      "build": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/build/ddconf-build.json",
+        "bytes": 22165,
+        "sha256": "231a00aa8e4fdf8a637cc7094743f35466427d8d2b740d0d8717b4aef1500797"
+      },
+      "actual_app_source_fingerprints": {
+        "app/dawn-env.sh": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/dawn-env.sh",
+          "bytes": 1751,
+          "sha256": "215a2294b3f21d5d7b833b725a782f455242ab085a857626eda2cf80113ac885"
+        },
+        "app/experiments/ddconf/platforms/launch.py": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.py",
+          "bytes": 15457,
+          "sha256": "f4d8daf025619fa14735cf50fdd499023c003ec5dbe640698931a018074bad4b"
+        },
+        "app/experiments/ddconf/platforms/launch.sh": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/launch.sh",
+          "bytes": 1452,
+          "sha256": "5616b2a2b8e88f493746d83d7075f742ece180b599e4280af9e82fdb0d17e491"
+        },
+        "app/experiments/ddconf/platforms/rank_wrapper.py": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/rank_wrapper.py",
+          "bytes": 5360,
+          "sha256": "b8a594291dc460653b87a74702b897417def0945b9c6ecec678541f8ea2a7165"
+        },
+        "app/experiments/ddconf/platforms/runtime_affinity.py": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/runtime_affinity.py",
+          "bytes": 1844,
+          "sha256": "36af46bcc6673060119045de632130dc6cfd580df163efab7953ba5e35303fd4"
+        },
+        "app/experiments/ddconf/platforms/transport_env.py": {
+          "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/experiments/ddconf/platforms/transport_env.py",
+          "bytes": 3068,
+          "sha256": "69066c17ac9ccc231d5d4fe03cc76848eab482ab264190bf6f11319d5af08bda"
+        }
+      },
+      "payloads_rehashed": false,
+      "new_MPI": 0
+    }
+  },
+  "common002": {
+    "manifest": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/manifest.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0000--manifest.json",
+      "bytes": 8680,
+      "sha256": "b13609e77cbca9cc8f8a30371706dc2fa2e3367297bc9be855e54e176a1bc2d1"
+    },
+    "manifest_provenance": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/manifest.json.provenance.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0001--manifest.json.provenance.json",
+      "bytes": 6340,
+      "sha256": "0c6fa6fd1d1c2aef8a3be20ebd196f510add0dc24b766df88de27661f3ec9d7a"
+    },
+    "declaration": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/first-pass-declaration.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0002--first-pass-declaration.json",
+      "bytes": 27541,
+      "sha256": "1e3392fe9e11374edafe3a33983334dd18c50cef5ed55c4ba3335766b6ace118"
+    },
+    "plan": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/final-audit-plan.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0003--final-audit-plan.json",
+      "bytes": 42041,
+      "sha256": "d4e344f0a6c179397f016eab7bbd9312d76e86395050f22be79c128b0ec6d40b"
+    },
+    "preview": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/preview-001/result.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0004--result.json",
+      "bytes": 7217,
+      "sha256": "7e2f949d2e43c2b37fea1d125b4c7f288b3fde6871261851638ec0f1babdb8b1"
+    },
+    "materialization": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/materialize-001/result.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0005--result.json",
+      "bytes": 10046,
+      "sha256": "3cb0d92bdd768b8f5b7de28c065e0bf2adc922f0209880bad700a9958476defb"
+    },
+    "owned_execution": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/launcher-001/execution.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0006--execution.json",
+      "bytes": 7623,
+      "sha256": "e67d1065b0b123f4af132079ecfd104122c895343325aef692e8ca88def4bd65"
+    },
+    "source_capacity_preparation": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/preparation.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0023--preparation.json",
+      "bytes": 58679,
+      "sha256": "90efd6278b68ac6c8a496782ec95f1d38a55f8daae469c3367c7552adb4cdb53"
+    },
+    "source_capacity_root_review": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-v4-capacity-p128-003/root-review.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0026--root-review.json",
+      "bytes": 6910,
+      "sha256": "e9b97d026454691dc0b8bfcbd7c3655bc05eea0c59bd900fcd8b0527b67decc0"
+    },
+    "independent_replay": {
+      "remote_path": "/home/share/nsls_chenrl/ns-exo-port-20261119/ddconf-rc-registered-integrated-v4-dev-20261120/ns-exo/runs/ddconf/controls/rc-final-inputs-v4-002/independent-replay-001.json",
+      "archive_path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\0040--independent-replay-001.json",
+      "bytes": 3389,
+      "sha256": "078100ca8dc202d119ee4bd983480d69192cd242c934eabda7801937e029f380"
+    },
+    "exact_dict_reproduced": true,
+    "rows": 24,
+    "first_pass_rows": 12,
+    "additional_linear_repeat_rows": 12,
+    "old_and_new_manifests_identical_bytes": true,
+    "all_run_declarations_unchanged": true,
+    "complete_SDK_before_after_equal": true,
+    "source_reuse_policy": "Copied actual current-SDK capacity003 manifest/provenance bytes into fresh independent common files; no extra cache_case or S/H payload scan."
+  },
+  "raw_archives": [
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common-plan001-preserved-001\\proof-resolution-index.json",
+      "bytes": 17621,
+      "sha256": "f50feb960a44aad8d16ea4cda7621eede56d73b2ed5513d9e3c48aa518be6417",
+      "files": 25,
+      "raw_bytes": 585563
+    },
+    {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\rc-v4-common002-runtime-closed-001\\proof-resolution-index.json",
+      "bytes": 19171,
+      "sha256": "4cf12625821a95c0f1be8f89d6c4f2971e5cac4fcc8fa594b28fcf2b31d71579",
+      "files": 41,
+      "raw_bytes": 760945
+    }
+  ],
+  "all_66_primary_original_SHA_verified": true,
+  "limitations": [
+    "The primary archive preserves this construction and original001. Existing immutable geometry and four numerical-gate closures remain referenced rather than redownloaded.",
+    "No future run, same-P capacity or native terminal is accepted by a declaration/metadata plan.",
+    "Actual raw RC switch and first/subsequent callback growth observations remain required after real candidate execution."
+  ]
+}

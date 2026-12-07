@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rc_cold_ts_source_review",
+  "scope": "source-only control-flow review and prospective fixed gate design; no numeric/runtime/performance qualification",
+  "created_utc": "2026-11-20T06:18:07.221320+00:00",
+  "candidate_source_commit": "0076dd957d7ef1f40cf4e5c7c400a57f6d765478",
+  "candidate_source_files": [
+    {
+      "path": "src/fem/ns_exo_overlap_test.cxx",
+      "bytes": 246747,
+      "sha256": "c99cb8dcf0787e2e154c5b6755e1652735b0eb0fab788744dbed99050b2847fc"
+    },
+    {
+      "path": "src/fem/centerline_pc.cxx",
+      "bytes": 71408,
+      "sha256": "74fb3fc59e5b566b8a75293d4950f78ef3fec81f87f0c110e8734c4e9b7002d2"
+    },
+    {
+      "path": "src/fem/centerline_pc.hxx",
+      "bytes": 2918,
+      "sha256": "e5dc22c4594ab04115529eb607eb99043cf0c18385a78b3b61138d84b24b8241"
+    },
+    {
+      "path": "src/fem/wk_rc_graph_preallocation.hxx",
+      "bytes": 27089,
+      "sha256": "9b4245deb8aa88b0f2cadfdd58eae107faf81cda356468d7b4c82d653fa824d1"
+    },
+    {
+      "path": "src/fem/fine_pattern_pc.hxx",
+      "bytes": 13247,
+      "sha256": "5a486afa8ea28d22c588e4cd3f46690016297885e00b2f1d411786ec457d2d25"
+    }
+  ],
+  "primary_source_archive": {
+    "payload": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cold-ts-primary-source-001\\raw.tar.gz",
+      "bytes": 170283,
+      "sha256": "b7a320702b3084bf38404ff202bd894c93403c511b7e852dc796f4cf72cdba28"
+    },
+    "hash_index": {
+      "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\performance-evidence\\rc-cold-ts-primary-source-001\\raw\\hash-index.json",
+      "bytes": 2971,
+      "sha256": "ffecc9dbb4f8d67131db6fc4cf73475e3de1f5b0c2cd1b3f427afdb9963d59ab"
+    },
+    "files": [
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/snes/interface/snes.c",
+        "relative_path": "src/snes/interface/snes.c",
+        "bytes": 244038,
+        "sha256": "c4514beb4091c87aef7c9fc126dd153264ea056676e4d91e126f0ebceb90d989"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/snes/impls/ls/ls.c",
+        "relative_path": "src/snes/impls/ls/ls.c",
+        "bytes": 14853,
+        "sha256": "e144f09a46c46150840adb61e1791704b1924dea064655d526325f06b2bef8f3"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/interface/ts.c",
+        "relative_path": "src/ts/interface/ts.c",
+        "bytes": 225427,
+        "sha256": "6fb3fb2dd2627c61b6bdc656b8e1f2395754ee8c157e11703ae2b3ed3906d1d6"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/impls/bdf/bdf.c",
+        "relative_path": "src/ts/impls/bdf/bdf.c",
+        "bytes": 19643,
+        "sha256": "b5cd4f61fd7015784811165c07c07bbe0194df0c14d81a06aa2324436db93fd4"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/utils/dmlocalts.c",
+        "relative_path": "src/ts/utils/dmlocalts.c",
+        "bytes": 23016,
+        "sha256": "8b6316e3ba32b40d9f18ee73cf6b8fbfe7d40d6a44684f9787ad22718f301f51"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ts/utils/dmplexts.c",
+        "relative_path": "src/ts/utils/dmplexts.c",
+        "bytes": 17709,
+        "sha256": "d46c031e135a3b582acbe9cf9846b6672bd135130aec414ce3a94a66fdc6790b"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/interface/itfunc.c",
+        "relative_path": "src/ksp/ksp/interface/itfunc.c",
+        "bytes": 120506,
+        "sha256": "3212f74aad6ec0241e3298ca368aa831d0eb1719da81edf41904b2268818d834"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/ksp/interface/itcreate.c",
+        "relative_path": "src/ksp/ksp/interface/itcreate.c",
+        "bytes": 39637,
+        "sha256": "aeaae80c438e262828a84d905391c05956074fdc1af6b640d4579a879cfe02e2"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/impls/asm/asm.c",
+        "relative_path": "src/ksp/pc/impls/asm/asm.c",
+        "bytes": 76651,
+        "sha256": "301f3ba7ef6fc713d175721d36e2d380384d41d1771abc832eb08e194b4b446b"
+      },
+      {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/software/petsc/src/ksp/pc/interface/precon.c",
+        "relative_path": "src/ksp/pc/interface/precon.c",
+        "bytes": 72542,
+        "sha256": "372439e11191e9d46703997205f88ec774772ccf6ceec4d0f0bc762099c51b91"
+      }
+    ],
+    "raw_bytes": 854022,
+    "all_SHA_verified": true
+  },
+  "source_prediction": {
+    "controlled_default_first_TS_outer_operators": "unset",
+    "controlled_default_first_TS_saved_CL_inner_operators": "unset",
+    "controlled_default_first_TS_new_CL_shell_operators": "unset",
+    "associated_unsetup_refusal_on_controlled_default_first_callback": false,
+    "callback_precedes_NewtonLS_KSPSetOperators": true,
+    "qualification": "not_actual_compute"
+  },
+  "strict_refusals_retained": [
+    "associated_unsetup_ASM",
+    "unknown_registry_type_even_unset_or_unassociated",
+    "private_options",
+    "factor_inplace_or_reuse",
+    "multiple_or_unreviewed_domains",
+    "external_published_pattern_change"
+  ],
+  "current_header_modified_for_this_review": false,
+  "known_source_limits": [
+    "Default current SolveNS/newtonls/controlled flow only; no explicit J prebinding, matrix-free, NPC or user-update variants.",
+    "No public GetSubKSP ORDER/NULL/domain absence is promoted to proof of an arbitrary virgin lifecycle.",
+    "Frozen and TS first-use are different source paths; actual six TS gate remains required."
+  ],
+  "fixed_registry_draft": {
+    "cohort": null,
+    "source_contract": null,
+    "capacity_finalizer_sha256": null,
+    "qualified_profiles": {
+      "controlled_rc_graph": null,
+      "controlled_rc_graph_off": null
+    },
+    "QUAL": {
+      "generic_lifecycle": null,
+      "production_pair": null,
+      "six_ts": null
+    },
+    "ready_to_execute": false
+  },
+  "legacy_APP_SDK_and_failed_results_unchanged": true,
+  "actual_compute_execution": false,
+  "new_MPI_launches": 0,
+  "new_native_submissions": 0,
+  "new_scheduler_queries": 0,
+  "new_large_payload_hashes": 0
+}

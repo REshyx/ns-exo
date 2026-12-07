@@ -1,0 +1,147 @@
+{
+  "kind": "ns_exo_independent_accepted_solver_record",
+  "job": "2192933",
+  "run": "linear-p256-hand-005",
+  "scope": "linear",
+  "accepted": true,
+  "ranks": 256,
+  "hosts": [
+    "cn12053",
+    "cn12056"
+  ],
+  "app": {
+    "actual_libpetsc_sha256": "48cd4c9e53dd07ab7ce12f45778f8401d704bd65349b492e5fff6288fa0c4502",
+    "binary_sha256": "923322974d3cf6a69b560334d68a3c0d6e27a1c1feeb2602b6b8a3af1d6e035b",
+    "build_receipt_sha256": "fb1c18f75aae05084990d77c26e7768953dbd6d115a3f7736513781384f974df",
+    "numerical_source_sha256": "f623735c2cf65f4f2ef41fa40f12265afd29e04089b8c041fe6ac945d6f374c6",
+    "source_commit": "4c6568e0f26e07753e51864671a60892e298b376"
+  },
+  "plan": {
+    "bytes": 70863,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/final-inputs-hand005-runtime10-001/final-audit-plan.json",
+    "sha256": "7ac51cb8a2bb1beca63261b399923985b989d711ca391dd17ed9059acbf24960"
+  },
+  "final": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/independent-observation-2192933/formal-final.json",
+    "bytes": 33261,
+    "sha256": "dcbb73bbbf706635f7036f96aaaa79585bf4d8c14925f06a5c7add24adaa4be7"
+  },
+  "native": {
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/independent-observation-2192933/native-20261120T164048955463Z.stdout",
+    "bytes": 4756,
+    "sha256": "56eb2bb87f45e561ff41fc6f95e78e5d92951f605940fac2a9f17628a5a31276"
+  },
+  "full_batch": {
+    "bytes": 1172483,
+    "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/controls/linear-p256-hand-005/independent-observation-2192933/formal-final-batch.json",
+    "sha256": "25002e0f89bbe5b7eaf2e26008a9961b52fed28ef2dd35437a9b834b35cd8c6e"
+  },
+  "physical_mesh": {
+    "coarse_cells": "156679",
+    "coarse_dofs": "71611",
+    "fine_cells": "37563960",
+    "fine_dofs": "23151328",
+    "fine_layout": "807af72d70e48512"
+  },
+  "coarse_space": {
+    "counts_kind": "tetrahedra_and_3d_free_dofs",
+    "cells": 156679,
+    "dofs": 71611
+  },
+  "elapsed": {
+    "complete_phase_seconds": 73.910338511,
+    "monitor_window_sum_seconds_diagnostic_only": 39.799841543,
+    "process_seconds_diagnostic_only": 3259.573982230155,
+    "scope": "frozen KSPSolve including PC/setup-on-blocks"
+  },
+  "ready_seconds": 1424.426522027,
+  "system": {
+    "assembly_s": "1711.541208153",
+    "jacobian_probe_norm": "11.855368265105138",
+    "rhs_norm": "0.4058848352590062",
+    "shift": "2000",
+    "t": "0.00050000000000000001"
+  },
+  "complete_rank_memory": {
+    "stage": "complete",
+    "available": "1",
+    "min_rank_hwm_bytes": "1486131200",
+    "max_rank_hwm_bytes": "1722294272",
+    "sum_rank_hwm_bytes": "412907151360"
+  },
+  "linear_iterations": [
+    15
+  ],
+  "true_residual_checks": [
+    {
+      "displayed_target": 4.0588483525900625e-05,
+      "errors": [],
+      "independent_target": 4.0588483525900625e-05,
+      "passed": true,
+      "reason": "CONVERGED_RTOL",
+      "rhs_norm": 0.4058848352590062,
+      "solve": 1,
+      "true_residual": 3.990838941345962e-05
+    }
+  ],
+  "transient": null,
+  "original_public": "solver_linear",
+  "original_inputs_outputs": [
+    {
+      "bytes": 50905,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-005/run.json",
+      "sha256": "99953502ddd9422fe1809ed12bef74488e0dfe922497d3dd4d48d0865f23fd34"
+    },
+    {
+      "bytes": 2420355,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-005/result.json",
+      "sha256": "af99d62b40df74ed63589f1d2060b8c80642ae3c7cbd32330008d7cc528e6159"
+    },
+    {
+      "bytes": 158791,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-005/solve.log",
+      "sha256": "99ae30dd15ddb5218f328f446800e9375ff1fe62a6795bd382e3a6250adace0a"
+    },
+    {
+      "bytes": 3620,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-005/options.txt",
+      "sha256": "798f5000f613a13c287a86be12a72f059222087aae225661551207d9c29b1584"
+    },
+    {
+      "bytes": 2080122,
+      "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stabmetric-v1-20261120/ns-exo/runs/ddconf/large-stabmetric-v1-tcp-001/linear-p256-hand-005/launch-evidence.json",
+      "sha256": "19a646e455334a95d778304ed66655a9bdba82a5c385447917d0c5608af6939c"
+    }
+  ],
+  "all_originals": {
+    "files": 1581,
+    "bytes": 22190362,
+    "archive_sha256": "def71941201c4248d17eaa67c6adf5ac9af39635f2a9f66b08fa572f06037a3d",
+    "index_sha256": "f8343b12a96691a70a783778d4678bc5f3865ce3721bc8381258dcb43da7fffa"
+  },
+  "observed_scaling": {
+    "case": "fine1-red1-cache",
+    "profile": "controlled",
+    "method": "hand",
+    "phase": "linear",
+    "runtime_observation_seconds": 10,
+    "complete_phase_distributions": {
+      "128": {
+        "n": 0,
+        "median_seconds": null,
+        "min_seconds": null,
+        "max_seconds": null
+      },
+      "256": {
+        "n": 1,
+        "median_seconds": 73.910338511,
+        "min_seconds": 73.910338511,
+        "max_seconds": 73.910338511
+      }
+    },
+    "pairwise": [],
+    "P128_to_P256_time_ratio": null,
+    "parallel_efficiency": null,
+    "planned_repeats_reached": false
+  }
+}

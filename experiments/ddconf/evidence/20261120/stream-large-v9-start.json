@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_large_stream_execution_start_snapshot",
+  "old_job": {
+    "job_id": "2183085",
+    "campaign": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120",
+    "status": "operator_cancelled_superseded",
+    "native_terminal_state": "FAILED",
+    "native_system_exit_code": 10003,
+    "native_wall_seconds": 3099,
+    "native_total_user_seconds": 2983,
+    "native_total_max_mem": {
+      "value": 1778,
+      "native_field": "totalMaxMem",
+      "scope": "native scheduler aggregate; not per-rank RSS or completed-phase memory bound"
+    },
+    "raw_tet_scan": {
+      "tetrahedra": 37563960,
+      "positive_geometry": true,
+      "min_raw_determinant": 5.354716714345932e-09,
+      "side_refs": 3735240,
+      "per_face_random_connectivity_reads": 0,
+      "scope": "raw generation prefix; full canonical oracle not complete"
+    },
+    "next_observed_stage": "partition-E",
+    "candidate_E_records": 420387550,
+    "all_partial_files_retained": true,
+    "supersession": {
+      "schema_version": 1,
+      "kind": "ns_exo_operator_supersession",
+      "utc": "2026-11-19T18:00:59.076066+00:00",
+      "old_job_id": "2183085",
+      "new_job_id": "2183395",
+      "new_source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+      "small_gate_job": "2183332",
+      "small_gate_sha256": "c40ae7108b40e43c646838b9ad8360ba42959c10a437258d237eb697e4602ed5",
+      "reason": "Superseded after complete small gate 2183332 passed: fast canonical validator + EVP SHA256; retain all v8 files; this is operator cancellation, not a constructor or PDE success.",
+      "old_partial_retained": true,
+      "old_pde_succeeded": false,
+      "old_cache_preparation_succeeded": false,
+      "native_before": "native-before.txt",
+      "oracle.log": {
+        "source": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/stream-proof/prepare-001/oracle.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "controller-progress.jsonl": {
+        "source": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v8-20261120/stream-proof/prepare-001/controller-progress.jsonl",
+        "bytes": 28159,
+        "sha256": "567b645d8cc1795f4e781d143bbad4a7628d357b99973af7b041bc0700d74fc5"
+      },
+      "cancel_command": [
+        "dkill",
+        "-y",
+        "--comment",
+        "Superseded by validated fast v9 job2183395; retain all partial evidence",
+        "2183085"
+      ],
+      "cancel_returncode": 0,
+      "cancel_stdout": "Request to terminate job <2183085> accepted.\n",
+      "cancel_stderr": "",
+      "native_terminal_state": "FAILED",
+      "native_system_exit_code": 10003,
+      "classification": "operator_cancelled_superseded",
+      "cancel_confirmed": true,
+      "source_oracle_complete": false,
+      "fem_complete": false,
+      "linear_complete": false,
+      "transient_complete": false,
+      "all_prior_payload_paths_retained": true
+    }
+  },
+  "new_job": {
+    "job_id": "2183395",
+    "source_commit": "551559f4c0081bad3c69f0ac9b3a7b8e1dd6aade",
+    "campaign": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120",
+    "status_at_snapshot": "running_oracle",
+    "fresh_build_passed": true,
+    "numerical_source_sha256": "5588063cab77e0b554a7490fc58c7bd2bdda61ae1e26f52e9cc5acb2648ac12c",
+    "executable": {
+      "path": "ns_fem",
+      "sha256": "df6b27f7426718b447794a7ffef25f65bd970e7e8c45fdbfeeb73bfe8235f8ce",
+      "bytes": 578200
+    },
+    "small_gate_job": "2183332",
+    "small_gate_sha256": "c40ae7108b40e43c646838b9ad8360ba42959c10a437258d237eb697e4602ed5",
+    "oracle_source_commit": "37b6b6d",
+    "oracle_driver_sha256": "0e01d62311fa2305db73d1d3317f95dc8fb05385637efd597abc2599daab53f9",
+    "cache_source_commit": "b61c3d3c13fb7d684e670a93cc5a84ae2da6f1be",
+    "cache_driver_sha256": "76730a56c06ab5ef57cfef5ed3253b37bd29c3019a625da5b41ddb08563971b4",
+    "source_backend": "indexed",
+    "stream_builtin_key_reuse": true,
+    "sha256_backend": "openssl-evp",
+    "source_sha256": "585d00735179fd10571905bbf3bc0200b178e17a33c5521bfb4f1c92fb1094fe",
+    "resource_guard": {
+      "schema_version": 1,
+      "passed": true,
+      "scope": "allocation request and one-node snapshot only; not whole-job memory admission",
+      "host": "cn12078",
+      "scheduler_job_id": "2183395",
+      "allocation_receipt": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/ns-exo/runs/ddconf/submissions/stream-prepare-001/submission.json",
+        "bytes": 2649,
+        "sha256": "889e3a928b1f0f3e3e73e388de156c98868ae66fb60e42c1d80d812101f4a1b4"
+      },
+      "parent_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "parent_pid": 3219232,
+      "memory_snapshot": {
+        "MemTotal": 606664708096,
+        "MemAvailable": 488420270080
+      },
+      "requested_memory_bytes": 274877906944,
+      "scratch_root": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120",
+      "available_bytes": 327967206764544,
+      "scratch_cap_bytes": 1099511627776,
+      "personal_quota_status": "unknown",
+      "cgroup_memory_limit_status": "unknown",
+      "source_link_allowlist": {
+        "path": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-large-stream-v9-20261120/stream-proof/prepare-001/source-link-allowlist.json",
+        "bytes": 36166,
+        "sha256": "8205a230d8f96ee2f39be67cb3890ff9f7414313c9b9c3dd75078e435edad96f"
+      },
+      "allowed_frozen_source_links": 60
+    },
+    "scheduler_timeout_seconds": 21600,
+    "controller_total_seconds": 21000,
+    "scratch_cap_bytes": 1099511627776,
+    "sort_workers": 1,
+    "actual_free_dofs": null
+  },
+  "completed_gates": {
+    "new_small_correctness": true,
+    "new_large_prepared": false,
+    "new_large_P128_reader": false,
+    "new_large_P128_mesh": false,
+    "new_large_P256_reader": false,
+    "new_large_P256_mesh": false,
+    "new_large_linear": false,
+    "new_large_transient": false
+  },
+  "raw_metadata_archive": {
+    "path": "C:\\Users\\18490\\Documents\\Codex\\2026-11-19\\ns-exo-ddconf\\work\\stream-v9-evidence\\start-and-v8-supersession-001.tar.gz",
+    "bytes": 17347,
+    "sha256": "032b2c76e89fd5378292622ca1177fb1c151b43e0069cc00c26ef9e85a723b17"
+  },
+  "scope": "Historical start snapshot only. Neither raw tet prefix nor resource/build checks establish a complete constructor, cache admission, or PDE success.",
+  "local_archive_received_utc": "2026-11-19T18:02:16.571951+00:00",
+  "observation_time_scope": "Collected after v9 resource guard passed and v8 native terminal cancellation was observed; the archive receipt time is not the exact sample time of every field."
+}

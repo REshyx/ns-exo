@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "coordinator_requested_transport_stop",
+  "requested_utc": "2026-11-19T13:57:57.669204+00:00",
+  "job_id": "2180853",
+  "state_before": "RUNNING",
+  "reason": "Repeated same-node HUCX RoCE UD endpoint timeout in BcDataReadExodus MPI_Bcast before mesh/ready/linear. Coordinator directed stopping this owned job; unfinished methods are not numerical failures.",
+  "source_and_solver_unchanged": true,
+  "methods": [
+    {
+      "method": "ras",
+      "result_exists_at_stop": true,
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np128-r1/e5-strong-pilot-fine1-ras-controlled-linear-np128-rep1",
+      "status": "transport_failed",
+      "passed": false,
+      "execution": {
+        "exit_code": 255,
+        "error": null,
+        "wall_seconds": 344.75938694598153
+      },
+      "result_sha256": "dcc30763a791fb426ae8079410881852f8ca06c3e08a5fb32422340df8bcb165"
+    },
+    {
+      "method": "hand",
+      "result_exists_at_stop": true,
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np128-r1/e5-strong-pilot-fine1-hand-controlled-linear-np128-rep1",
+      "status": "transport_failed",
+      "passed": false,
+      "execution": {
+        "exit_code": 255,
+        "error": null,
+        "wall_seconds": 345.24940307205543
+      },
+      "result_sha256": "4ac31e5c8305b7a5accc975c0b3316890ebbb6fb0316040cece67416d65a07af"
+    },
+    {
+      "method": "centerline",
+      "result_exists_at_stop": true,
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np128-r1/e5-strong-pilot-fine1-centerline-controlled-linear-np128-rep1",
+      "status": "transport_failed",
+      "passed": false,
+      "execution": {
+        "exit_code": 255,
+        "error": null,
+        "wall_seconds": 345.17059643985704
+      },
+      "result_sha256": "6d947142ff12f6c7a5309cb4b9399d34d9a8207b80258c9a8bba8d4e147d9053"
+    },
+    {
+      "method": "parmmg",
+      "result_exists_at_stop": false,
+      "run_directory": "/home/share/nsls_chenrl/ns-exo-port-20261119/campaigns/ddconf-foundation-v3-20261119/ns-exo/runs/ddconf/foundation-v3-szcs-e5-fine1-np128-r1/e5-strong-pilot-fine1-parmmg-controlled-linear-np128-rep1",
+      "status": "interrupted_not_numerically_evaluated"
+    }
+  ],
+  "action": {
+    "argv": [
+      "dkill",
+      "-y",
+      "--comment",
+      "Owned job stopped after repeated HUCX UD transport abort; preserve partial results",
+      "2180853"
+    ],
+    "returncode": 0,
+    "stdout": "Request to terminate job <2180853> accepted.\n",
+    "stderr": ""
+  }
+}
