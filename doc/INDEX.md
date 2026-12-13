@@ -4,6 +4,10 @@
 > 新增文档请在对应组补一行，或重跑生成脚本；`doc/notes/` 是原始对话/笔记，允许保留失效链接。
 > 结论与回执的对应关系见 `experiments/ddconf/evidence/`；按时间的过程记录见 `doc/ddconf-execution-log.md`。
 
+## 历史（1）
+
+- [README-2026-11.md](history/README-2026-11.md) — PETSc Navier–Stokes on Dawn
+
 ## 协议与流程（12）
 
 - [D-protocol.md](audit-20261201/D-protocol.md) — D — 测量口径审计（Liu–Qi–Cai, SISC 46(1):S1–S23, 2024 vs. `ns_exo_overlap_test.cxx`）
