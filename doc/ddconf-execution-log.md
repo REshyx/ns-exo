@@ -815,7 +815,7 @@ SVE 对线性解略好（MatSolve −3.8%、KSPSolve −3.2%），但 FE 装配 
 
 一致性：粗单元归属差 0.011%（`|W|` 53610→53806、reassigned 26645→26747），`owned 647/2213` 逐位一致，
 Newton/KSP 次数不变（2/44）。三个根因：rank 0 单核定位、投票哈希只留 voter 位导致线性探测、并行路径漏 `MeshCopyRoot`。
-开关默认关闭。
+按 szcs 的 run 目录复核（campaigns/coarse2x2-20261210）：8192 的 68.3 s 来自 wb8k-step（该目录没有 setup 行），后续 wb8k-step2 / wb8k-par11 已到 24.4 / 25.4 s；1024 的 12.4 s 来自 wbwrap-par3，此前两次并行尝试是 39.0 / 39.8 s。开关默认关闭。
 
 ### 12-11：粗层子通信域（`-coarse_subcomm`）
 

@@ -57,6 +57,18 @@
     "verdict": "szcs optimum is 1024 ranks; 1920 buys 9% wall time for 71% more node-hours"
   },
   "negative_result": "96 ranks/node cannot substitute for 64: T6 step time 55.8 s -> 90.7 s (1.62x slower); layout effect dominates the N effect, so that point is excluded from R(1920).",
+  "receipt_check": {
+    "host": "szcs",
+    "campaign": "campaigns/rcr-scal-20261210",
+    "checked": "2026-12-13",
+    "observed": {
+      "s256": {"job": "2473429", "rc": 0, "setup_s": 485.95, "coarse_factor_s": 17.24},
+      "s512": {"job": "2473430", "rc": 0, "setup_s": 529.18, "coarse_factor_s": 17.13},
+      "s1024": {"job": "2473431", "rc": 0, "setup_s": 673.30, "coarse_factor_s": 36.88},
+      "s1920": {"job": "2479698", "rc": 0, "setup_s": 796.77, "coarse_factor_s": 96.71}
+    },
+    "note": "setup numbers match the report to 0.1 s; the binary is $P/ns_fem on each run and no full sha256 was captured in the run dirs"
+  },
   "provenance": {
     "source": "promoted from the 2026-12-10 workspace report",
     "report": "20261210-rcr-scalability-results.md",

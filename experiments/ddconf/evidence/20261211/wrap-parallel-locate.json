@@ -52,7 +52,27 @@
     {"stage": "vote aggregation", "detail": "hash key (cell<<32)|voter plus key&mask kept only the voter bits; murmur3 finalizer restores it (1024 rank vote 29.3 s -> 0.2 s)"},
     {"stage": "downstream distribute", "detail": "the parallel path skipped MeshCopyRoot; adding it makes DMPlexDistribute work"}
   ],
-  "runs": ["wb8k-par11", "wb8k-step2", "wb8k-def3", "wb04", "wbwrap-par3"],
+  "runs": ["wb8k-def3", "wb8k-step", "wb8k-step2", "wb8k-par11", "wbwrap-def", "wbwrap-par3"],
+  "receipt_check": {
+    "host": "szcs",
+    "campaign": "campaigns/coarse2x2-20261210",
+    "checked": "2026-12-13",
+    "observed": {
+      "8192_default": {"dir": "wb8k-def3", "majority_owners_s": 1949.7, "setup_s": 2704.50},
+      "8192_parallel_first": {"dir": "wb8k-step", "majority_owners_s": 68.3},
+      "8192_parallel_later": [
+        {"dir": "wb8k-step2", "majority_owners_s": 24.4, "setup_s": 789.27},
+        {"dir": "wb8k-par11", "majority_owners_s": 25.4, "setup_s": 805.81}
+      ],
+      "1024_default": {"dir": "wbwrap-def", "majority_owners_s": 690.9, "setup_s": 1601.80},
+      "1024_parallel": {"dir": "wbwrap-par3", "majority_owners_s": 12.4, "setup_s": 682.35},
+      "1024_parallel_earlier": [
+        {"dir": "wbwrap-par", "majority_owners_s": 39.0},
+        {"dir": "wbwrap-par2", "majority_owners_s": 39.8}
+      ]
+    },
+    "note": "68.3 s comes from wb8k-step (which has no setup line); the quoted setup 789.3/805.8 comes from wb8k-step2 and wb8k-par11, and those later runs are faster than 68.3 s. 12.4 s comes from wbwrap-par3; the two earlier parallel attempts were 39.0/39.8 s."
+  },
   "provenance": {
     "source": "promoted from the 2026-12-11 workspace report",
     "report": "20261211-wrap-parallel.md",

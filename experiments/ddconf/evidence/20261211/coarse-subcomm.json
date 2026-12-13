@@ -60,6 +60,23 @@
   },
   "implementation_bugs_fixed": 7,
   "runs": ["s8192-subc", "s1024-subc", "y30r4"],
+  "receipt_check": {
+    "host": "szcs",
+    "campaign": "campaigns/coarse2x2-20261210",
+    "checked": "2026-12-13",
+    "observed": {
+      "s8192-subc": {
+        "setup_s": 2790.57,
+        "coarse_subcomm_s": [31.79, 26.59],
+        "coarse_factor_s": [31.98, 26.67],
+        "transient_wall_s": 115.85,
+        "solution_norm": 3772362.3314214856
+      },
+      "s1024-subc": {"setup_s": 1065.41, "coarse_subcomm_256_s": 26.95, "coarse_factor_s": 27.53},
+      "s8192-plain": {"setup_s": 2768.54, "majority_owners_s": 1948.7}
+    },
+    "note": "the 1-step subcomm run is s8192-subc (RC not recorded in the dir); the 2-step attempts s8192-subc2/subc3 also completed setup but are not used for the steady number"
+  },
   "provenance": {
     "source": "promoted from the 2026-12-11 workspace report",
     "report": "20261211-subcomm-result.md",
