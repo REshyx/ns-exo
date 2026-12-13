@@ -124,7 +124,7 @@ git update-ref -d refs/heads/incoming-<topic>
 | 运行目录 | szcs `ns-exo/runs/ddconf/` | `<幕>-<主题>-<日期>/`，例如 `act2-medium-20261125/` |
 | campaign | szcs `campaigns/` | 同上；提交脚本放 `<campaign>/submissions/<run-id>/` |
 | 证据 | 本机 `experiments/ddconf/evidence/<YYYYMMDD>/` | 一个结论一个 JSON，带原始哈希 |
-| 文档 | 本机 `doc/ddconf-*.md` | 一个主题一篇，结论+证据链接 |
+| 文档 | 本机 `doc/ddconf-*.md` | 一个主题一篇，结论+证据链接；新增后在 `doc/INDEX.md` 对应组补一行 |
 | 会话脚本 | 工作区（仓外）的会话脚本目录 | 每人自建前缀，别复用别人的；不入库 |
 
 `runs/` 下已有目录**不覆盖、不清空**；失败也保留。

@@ -526,9 +526,9 @@ launch.sh szcs 16384 $P/ns_fem \
 ## 9. 参考
 
 - 补丁恢复与集成分支：提交 `0aef6cc`（`git show 0aef6cc`）
-- 全身算例数据（含 cache 表、16k setup 分解）：[wholebody-simulation-summary.md](wholebody-simulation-summary.md)
-- 性能/通信汇总：[ns-exo-模拟与性能数据汇总.md](ns-exo-模拟与性能数据汇总.md)
-- 12-04～12-06 实测过程（含 32k 三次失败、multistage 不生效、8192/16k/32k 扩分日志）：[_session_digests/20261207-ns-exo 超大规模并行测试规划 (3).md](<_session_digests/20261207-ns-exo 超大规模并行测试规划 (3).md>)
+- 全身算例数据（含 cache 表、16k setup 分解）：`doc/ddconf-wholebody-steady-barrier.md`、`doc/ddconf-large-current-results.md`
+- 性能/通信汇总：`doc/ddconf-comm-tuning.md`、`doc/dawn-szcs-performance-20261119.md`
+- 12-04～12-06 实测过程：`doc/ddconf-execution-log.md` 的 2026-12-04/05 一节与 `experiments/ddconf/evidence/`
 
 ---
 

@@ -15,7 +15,7 @@ cd <repo>\machines
 
 ## Adding or editing a host
 
-One `<name>.env` next to this file. Four keys, nothing else:
+One `<name>.env` next to this file. Three keys, nothing else:
 
 | key | meaning |
 |---|---|

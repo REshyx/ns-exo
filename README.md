@@ -1,5 +1,10 @@
 # PETSc Navier–Stokes on Dawn
 
+> **2026-12-13 注**：仓库现在按四台机器协作，角色、分支、同步与发布看 [`AGENTS.md`](AGENTS.md)，
+> 术语看 [`GLOSSARY.md`](GLOSSARY.md)，文档索引看 [`doc/INDEX.md`](doc/INDEX.md)。
+> 本文正文是 2026-11 的构建与验证历史，保留原样；“从 GitHub 更新”的旧流程已由 `AGENTS.md` §3 取代。
+
+
 `ns_fem` uses the solver and centerline preconditioner from `work7-coarse-benchmark`. `ns_fvm` uses the cell-centered solver from `work5-FVM`. The two builds share the byte-identical `bc_data` sources. See `baseline/application-sources.sha256` for the imported source files.
 
 The shared GitHub repository is [REshyx/ns-exo](https://github.com/REshyx/ns-exo).
