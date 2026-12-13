@@ -743,3 +743,93 @@ shared4527和coarse861明确限制一个去重ASM/default或same-PC alias post�
 "已到周期稳态"，逐周期与同相位统计见 `doc/ddconf-rcr-9cycle.md`。szcs 12-04 的
 `-mesh_cache_read_ranks`／两段式分区实验作业全部 FAILED，改动只留在该机 stash
 （`szcs 12/4 explicit-distribute + cache-read-ranks`），未进入任何提交。
+
+## 2026-12-07 – 12-13（UTC+8）：四机同源、T6/szcs 对齐、RCR 扩展性、wrap 并行化与粗层子通信域
+
+> 这一段的逐日过程稿原先只留在工作区；本节是 2026-12-13 按"结论 + 回执"补记的账本条目。
+> 回执：`experiments/ddconf/evidence/20261208/t6-szcs-aligned.json`、
+> `20261210/rcr-scalability.json`、`20261211/wrap-parallel-locate.json`、`20261211/coarse-subcomm.json`。
+
+### 12-07：仓库规则与四机现状
+
+`AGENTS.md` v2 生效，`machines/` 落地，`verify/check-repo-hygiene.py` 接入提交前检查。
+8192 rank 的 a4 全身算例在 szcs `q_grapes` 完成 20 步（作业 2420273）。
+同日审计确认三个平台缺口：T6 不在 `experiments/ddconf/platforms/`（没有 `launch-evidence.json`）、
+szcs 的环境文件在仓库外、三台机器三套 env 机制。
+
+### 12-08：T6 vs szcs 同布局对齐（2.2× 不是算法）
+
+16 节点 × 64 rank、同 cache（`fine_layout=c8fbd2a9ada87ff1`）、同输入、同迭代数、冷启动、每配置 2 次：
+
+| 分区 | T6 40 步 | szcs 40 步 | 倍数 | KSP |
+|---|---:|---:|---:|---:|
+| ParMETIS | 1945.62 s | 4280.06 s | **2.200×** | 3551 / 3551 |
+| multistage | 1848.23 s | 4017.12 s | **2.174×** | 3474 / 3474 |
+
+迭代数完全相同 → 差距全部落在每次 KSP（T6 0.548 s vs szcs 1.205 s）。6 组 rtol×restart 矩阵里倍数稳定在
+2.15–2.25。机器内部的亲和性优化（szcs packed→spread 1.72×、spread→multistage 1.05×；T6 block→cyclic 1.15×）
+都补不上这 2.2×。结论：单核吞吐、1 KB 小消息延迟（3.7 µs vs 12–14 µs）和 MPI 栈是主项。
+
+### 12-09：SVE / BiSheng 编译器（szcs，16×64，20 步 rcm）
+
+| 构建 | 20 步 | 相对 GCC/NEON |
+|---|---:|---:|
+| GCC/NEON | 1873.0 s | — |
+| GCC/SVE512 | 1921.5 s | +2.6% |
+| BiSheng/SVE512 | 1958.3 s | +4.6% |
+
+SVE 对线性解略好（MatSolve −3.8%、KSPSolve −3.2%），但 FE 装配 +4.4%、残差 +5.2%、`SFBcastEnd` +6.1%，
+净值是负收益。**SVE 不是缩小 2.2× 的方向**；当前默认仍是 GCC/NEON（`-mcpu=tsv110`）。
+
+### 12-10：RCR 强扩展性与粗层定位
+
+20 步冷启动、64 rank/节点、ParMETIS `cache-fine-N`：
+
+| N | szcs 20 步 | T6 20 步 | R(wall) | R(逐步配对) |
+|---:|---:|---:|---:|---:|
+| 256 | 7899.4 s | 4110.9 s | 1.92 | 1.92 |
+| 512 | 4000.2 s | 1949.9 s | 2.05 | 2.03 |
+| 1024 | 2357.0 s | 1088.5 s | 2.17 | 2.13 |
+| 1920 | 2145.5 s | —（配额） | — | — |
+
+- szcs 相邻档 1.98× → 1.68× → **1.10×**，1024 后止步；1024→1920 的 `MatSolve` 778.3→958.5 s（+23%），
+  同期 flops −38%、MPI 消息 +79% → 分布式三角求解的**延迟**主导，不是算术量。
+- T6@1920 被 `GrpTRES=cpu=1920` 卡住（30 节点 = 2880 CPU，作业 39420143 一直 PD）。
+- 生产口径：szcs 最佳规模 1024（720 步 ≈ 23.6 h、378 节点·小时）；1920 只省 9% 墙钟却多花 71% 节点·小时。
+- 负结果：96 rank/节点不能替代 64/节点（T6 55.8→90.7 s，慢 1.62×），该点不进 R(1920)。
+
+### 12-10/11：粗网格嵌套加密（负结果，已否决）
+
+`-mesh_coarse_refine N` 在 y30 上机制正确（fine 8,477→67,816 cells，coarse 1,432 cells / 670 DOF），
+但全身案例 4 个规模都没过：8192 首次粗分解 102 分钟未完成，其余规模被"coarse < fine"保护性检查拒绝。
+开关保留在代码外，补丁未入库；`GLOSSARY.md` 已记为否决项。
+
+### 12-11：wrap 并行定位
+
+| 规模 | 指标 | 默认 | `-wrap_parallel_locate 1` |
+|---:|---|---:|---:|
+| 8192 | `majority owners` | 1949.7 s | **68.3 s（29×）** |
+| 8192 | `setup_s` | 2704.5 s | 789.3 / 805.8 s |
+| 1024 | `majority owners` | 690.9 s | **12.4 s（56×）** |
+| 1024 | `setup_s` | 927 s | 682 s |
+
+一致性：粗单元归属差 0.011%（`|W|` 53610→53806、reassigned 26645→26747），`owned 647/2213` 逐位一致，
+Newton/KSP 次数不变（2/44）。三个根因：rank 0 单核定位、投票哈希只留 voter 位导致线性探测、并行路径漏 `MeshCopyRoot`。
+开关默认关闭。
+
+### 12-11：粗层子通信域（`-coarse_subcomm`）
+
+8192 rank：首次粗分解 **1155.0 → 30.0–38.3 s（30–39×）**，其中 `MatLUFactorSym` 1133.6 s 整段消失；
+稳态每 KSP 5.69 → 2.63 s（2.2×），单步墙钟 258 → 115.9 s。1024 上用 `-coarse_subcomm 256` 与 plain 单步探针
+逐位一致（`solution_norm=3772362.3296395373` vs `…382`）。
+
+**已知缺陷（v1）**：重复 `PCSetUp` 不稳定——1 步（2 次 setup）可重复 RC=0，2 步（4 次）两次都
+`SIGABRT`（RC=134，futex 报错）；因此 2.63 s/KSP 来自 1 步运行内的对比，不是多步实测。
+
+### 12-13：合并与四机
+
+szcs 上的 `14da155` 以补丁重建的方式进入 `main`：`91b16b1`（投票哈希）、`15c7b65`（并行定位）、
+`6c07903`（粗层子通信域）；三条与 `14da155` 无祖先关系，`git merge-base --is-ancestor` 为 false。
+四机同步到 `6c07903`，随后文档提交 `c55b185` 在 12-13 12:07 同步到 t6/szcs/Dawn。
+生产 `ns_fem` 全程未动（`6aa339099c4e1cfb…`）。未完成：新代码只编译未运行；szcs 的 worktree/stash 待清；
+`recipes/act2-t6/` 未建。

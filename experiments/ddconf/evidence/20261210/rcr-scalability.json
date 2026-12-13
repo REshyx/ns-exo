@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_rcr_scalability",
+  "date": "2026-12-10",
+  "platform": "t6+szcs",
+  "source_commit": "5e3820a",
+  "binaries": {
+    "szcs": {"name": "ns_fem", "sha256_prefix": "6aa3390"},
+    "t6": {"name": "ns_fem", "sha256_prefix": "959f570"}
+  },
+  "protocol": {
+    "case": "wholebody RCR 9-cycle, 20 steps",
+    "cold_start": true,
+    "checkpoints": 0,
+    "ranks_per_node": 64,
+    "partitioner": "ParMETIS",
+    "cache": "cache-fine-N",
+    "reference": "szcs campaigns/rcr-scal-20261210/, T6 ~/ns-exo/runs/scal-20261210/"
+  },
+  "question": "Does the T6/szcs step-time ratio R(N) change with scale, and how far can szcs scale?",
+  "wall_20_steps_s": {
+    "szcs": {"256": 7899.4, "512": 4000.2, "1024": 2357.0, "1920": 2145.5},
+    "t6": {"256": 4110.9, "512": 1949.9, "1024": 1088.5, "1920": null},
+    "t6_1920_status": "blocked: GrpTRES=cpu=1920 allows at most 20 nodes; job 39420143 stays pending"
+  },
+  "ratio_R": {
+    "wall": {"256": 1.92, "512": 2.05, "1024": 2.17},
+    "paired_step5_20": {"256": 1.92, "512": 2.03, "1024": 2.13},
+    "trend": "monotonic increase; the same numbers hold per KSP iteration"
+  },
+  "scaling": {
+    "szcs_adjacent_speedup": [1.98, 1.68, 1.10],
+    "t6_adjacent_speedup": [2.11, 1.79],
+    "szcs_1024_to_1920": 1.10,
+    "verdict_szcs": "stops scaling after 1024 ranks",
+    "verdict_t6": "still scaling at 1024; 1920 unmeasured"
+  },
+  "szcs_component_breakdown_s": {
+    "TSStep": {"256": 7899.3, "512": 4000.2, "1024": 2357.0, "1920": 2145.5},
+    "KSPSolve": {"256": 3891.2, "512": 1508.7, "1024": 976.5, "1920": 1060.9},
+    "MatSolve": {"256": 2688.6, "512": 1046.8, "1024": 778.3, "1920": 958.5},
+    "MatLUFactorNum": {"256": 2284.5, "512": 860.9, "1024": 467.0, "1920": 347.1},
+    "SFBcastEnd": {"256": 742.6, "512": 690.8, "1024": 368.5, "1920": 375.5},
+    "MatMult": {"256": 2035.2, "512": 838.2, "1024": 404.9, "1920": 268.7},
+    "VecScatterEnd": {"256": 2584.3, "512": 901.8, "1024": 421.4, "1920": 287.0},
+    "MatLUFactorSym": {"1024": 36.0, "1920": 95.5}
+  },
+  "bottleneck_evidence": {
+    "MatSolve_1024_to_1920": {"time": "+23%", "flops": "-38%", "mpi_messages": "+79%", "mean_message_bytes": "-42%"},
+    "interpretation": "distributed triangular solve is latency-bound; the arithmetic does not grow, the message count does",
+    "fixed_cost_share_at_1920": "coarse layer plus synchronisation = 1333 s = 62% of step time"
+  },
+  "production_projection_720_steps": {
+    "szcs_1024_h": 23.6,
+    "szcs_1920_h": 21.5,
+    "szcs_node_hours": {"1024": 378, "1920": 645},
+    "verdict": "szcs optimum is 1024 ranks; 1920 buys 9% wall time for 71% more node-hours"
+  },
+  "negative_result": "96 ranks/node cannot substitute for 64: T6 step time 55.8 s -> 90.7 s (1.62x slower); layout effect dominates the N effect, so that point is excluded from R(1920).",
+  "provenance": {
+    "source": "promoted from the 2026-12-10 workspace report",
+    "report": "20261210-rcr-scalability-results.md",
+    "raw_receipt": "campaigns/rcr-scal-20261210/submissions/*/launch-evidence.json on szcs; job logs under ~/ns-exo/runs/scal-20261210/ on T6",
+    "hash_completeness": "binary prefixes only; full sha256 is in each run dir"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_t6_szcs_aligned",
+  "date": "2026-12-08",
+  "platform": "t6+szcs",
+  "source_commit": "c2ed463",
+  "binaries": {
+    "t6": {"name": "ns_fem", "sha256_prefix": "959f570"},
+    "szcs": {"name": "ns_fem", "sha256_prefix": "6aa3390"},
+    "note": "same source, different arch builds; full sha256 lives in the run dirs"
+  },
+  "protocol": {
+    "ranks": 1024,
+    "nodes": 16,
+    "ranks_per_node": 64,
+    "steps": 40,
+    "cold_start": true,
+    "restart": false,
+    "cache_fine_layout": "c8fbd2a9ada87ff1",
+    "repeats": 2,
+    "profile": "controlled",
+    "partitioner": "ParMETIS and multistage"
+  },
+  "question": "Under an identical 16x64 layout, cache, input and iteration count, how much faster is T6 than szcs, and is the gap algorithmic?",
+  "conclusion": {
+    "ratio_wall_40_steps": {"parmetis": 2.200, "multistage": 2.174},
+    "ratio_per_ksp": {"parmetis": 2.200, "multistage": 2.173},
+    "iterations": {"parmetis": 3551, "multistage": 3474},
+    "iterations_identical_across_hosts": true,
+    "verdict": "not algorithmic and not a partitioner/tolerance effect: KSP and Newton counts are identical, the whole gap sits in per-KSP hardware/communication cost"
+  },
+  "stage2_40_steps": {
+    "t6_parmetis": {"setup_s": 273.55, "wall_s": [1931.58, 1959.65], "ksp": 3551},
+    "szcs_parmetis": {"setup_s": 682.97, "wall_s": [4285.51, 4274.61], "ksp": 3551},
+    "t6_multistage": {"setup_s": 255.61, "wall_s": [1852.67, 1843.79], "ksp": 3474},
+    "szcs_multistage": {"setup_s": 615.98, "wall_s": [4060.58, 3973.67], "ksp": 3474}
+  },
+  "ksp_matrix_20_steps": {
+    "note": "rtol x restart; T6/szcs ratio stays in 2.15-2.25",
+    "rtol_1e-4_ksp": 1419,
+    "rtol_1e-6_ksp": 2122,
+    "ratios": [2.230, 2.248, 2.189, 2.193, 2.149, 2.178]
+  },
+  "layout_gains_within_host": {
+    "t6_cyclic_vs_block": 1.15,
+    "szcs_spread_vs_packed": 1.72,
+    "szcs_multistage_vs_spread": 1.05
+  },
+  "candidate_causes": [
+    "per-core throughput: T6 Xeon AVX-512 vs szcs Kunpeng 920 NEON at 2.0 GHz",
+    "small-message latency: 1 KB round trip 3.7 us on T6 vs 12-14 us on szcs",
+    "MPI stack: Intel MPI/PSM2 on T6 vs HMPI/UCX rc_verbs on szcs"
+  ],
+  "runs": {
+    "t6_root": "~/ns-exo/runs/align-20261208/",
+    "szcs_root": "campaigns/rcr-9cyc-20261208/align-20261208/",
+    "t6_jobs": ["39392797", "39392798", "39392939", "39392940", "39392941", "39392942", "39392945", "39392947", "39392948", "39392949", "39392950", "39392951"],
+    "szcs_jobs": ["2442821", "2442822", "2442823", "2442824", "2443025", "2443026", "2443027", "2443028", "2443029", "2443030", "2443031", "2443032", "2443033", "2443034"]
+  },
+  "provenance": {
+    "source": "promoted from the 2026-12-08 workspace report",
+    "report": "20261208-t6-szcs-aligned-results.md",
+    "raw_receipt": "job logs and PETSc log_view under the run roots above",
+    "hash_completeness": "binary prefixes only; full sha256 is in each run dir"
+  }
+}

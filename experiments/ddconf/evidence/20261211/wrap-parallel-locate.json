@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "ns_exo_wrap_parallel_locate",
+  "date": "2026-12-11",
+  "platform": "szcs",
+  "queue": "q_grapes",
+  "source_commit": "6c07903",
+  "binaries": {
+    "production": {"name": "ns_fem", "sha256_prefix": "6aa3390", "note": "untouched during the experiment"},
+    "experimental": {"name": "ns_fem_subcomm", "sha256": "not captured in the report", "note": "carries -wrap_parallel_locate and the vote-hash fix"}
+  },
+  "protocol": {
+    "switch": "-mesh_coarse_repart wrap -wrap_parallel_locate 1",
+    "default": "off; when off the behaviour equals the pre-change implementation",
+    "comparison": "same case, same partition, default DMLocatePoints versus parallel locate"
+  },
+  "question": "The coarse-wrap point location runs on rank 0; can it be parallelised without changing coarse ownership?",
+  "results_8192": {
+    "majority_owners_s": {"default": 1949.7, "parallel": 68.3, "speedup": 29},
+    "setup_s": {"default": 2704.5, "parallel": [789.3, 805.8], "speedup": 3.4},
+    "wrap_owners_voted": {"default": 300007, "parallel": 300983}
+  },
+  "results_1024": {
+    "majority_owners_s": {"default": 690.9, "parallel": 12.4, "speedup": 56},
+    "setup_s": {"default": 927, "parallel": 682},
+    "wrap": {"default": "|W|=53610 reassigned=26645 owned 647/2213", "parallel": "|W|=53806 reassigned=26747 owned 647/2213"}
+  },
+  "regression_y30_16ranks": {
+    "W": {"default": 420, "parallel": 420},
+    "owned": {"default": "64/130", "parallel": "65/130"},
+    "note": "one coarse cell differs; the parallel path is opt-in for this reason"
+  },
+  "consistency": {
+    "coarse_ownership_difference": "0.011%",
+    "owned_min_max_identical": true,
+    "newton_linear_identical": "newton 2 / linear 44",
+    "solution_norm": 3772362.3314652741
+  },
+  "single_step_8192": {
+    "setup_s": 789.3,
+    "coarse_factor_s": 1183.1,
+    "linear_solves": [{"iteration": 1, "ksp": 27, "wall_s": 128.5}, {"iteration": 2, "ksp": 17, "wall_s": 79.5}],
+    "transient_wall_s": 1426.3
+  },
+  "end_to_end": {
+    "1024": {"setup_s": 682, "coarse_factor_s": 42, "one_step_s": 842},
+    "8192": {"setup_s": 789, "coarse_factor_s": 1183, "one_step_s": 2215},
+    "8192_with_coarse_subcomm_1024": {"setup_s": 789, "coarse_factor_s": 32, "one_step_s": 937}
+  },
+  "root_causes_fixed": [
+    {"stage": "point location", "detail": "rank 0 searched every interface point; now the coarse geometry is broadcast once and each rank locates its 1/N share, with nearest-tetrahedron fallback outside the coarse mesh"},
+    {"stage": "vote aggregation", "detail": "hash key (cell<<32)|voter plus key&mask kept only the voter bits; murmur3 finalizer restores it (1024 rank vote 29.3 s -> 0.2 s)"},
+    {"stage": "downstream distribute", "detail": "the parallel path skipped MeshCopyRoot; adding it makes DMPlexDistribute work"}
+  ],
+  "runs": ["wb8k-par11", "wb8k-step2", "wb8k-def3", "wb04", "wbwrap-par3"],
+  "provenance": {
+    "source": "promoted from the 2026-12-11 workspace report",
+    "report": "20261211-wrap-parallel.md",
+    "raw_receipt": "szcs run dirs above; the report lists RC=0 for each",
+    "hash_completeness": "experimental binary sha256 not captured; production prefix only"
+  }
+}

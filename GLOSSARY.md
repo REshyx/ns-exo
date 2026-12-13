@@ -35,7 +35,7 @@
 |---|---|---|
 | **`coarse_factor`** | 首次粗层分解的墙钟（`BENCH coarse_factor`）。8192 上 1183 s，其中 1113.6 s 是 `MatLUFactorSym` | `BENCH coarse_factor` |
 | **`-coarse_subcomm N`** | 把粗矩阵 gather 到前 N 个 rank，在子通信域上做 MUMPS，**默认关闭**（0 = 全通信域） | `6c07903` |
-| **`-mesh_coarse_refine N`** | 对已 wrap 的粗 DM 做 N 次均匀加密。**已否决**（4 个规模全跑过，8192 首次分解 102 分钟未完成），补丁归档在 `_recover/coarse-refine-20261210.patch` | 不在 `src/` |
+| **`-mesh_coarse_refine N`** | 对已 wrap 的粗 DM 做 N 次均匀加密。**已否决**（4 个规模全跑过，8192 首次分解 102 分钟未完成），补丁未入库；负结论见 `doc/ddconf-execution-log.md` 的 2026-12-10/11 条 | 不在 `src/` |
 | **子通信域（subcomm）** | 取全通信域前 N 个 rank 组成的 `MPI_Comm`；粗向量用 `VecScatter` 在两个布局间搬运 | `centerline_pc.cxx` `ClCoarseSubcommSetUp()` |
 
 ## 4. 网格缓存与分区指纹
@@ -51,7 +51,7 @@
 | 术语 | 含义 | 出现在 |
 |---|---|---|
 | **P96 / P128** | 每节点 96 rank / 128 rank 的布局。**P96 与 P128 不可直接比较**（同 rank 数下节点数不同，通信域形状不同） | 报告"口径"表 |
-| **`R(N)`** | 同一 rank 数 N 下，T6 与 szcs 的步时之比。1.92 / 2.03 / 2.13（N=256/512/1024） | `_reports/20261210-rcr-scalability-results.md` |
+| **`R(N)`** | 同一 rank 数 N 下，T6 与 szcs 的步时之比。1.92 / 2.03 / 2.13（N=256/512/1024） | `experiments/ddconf/evidence/20261210/rcr-scalability.json` |
 | **真残差（`true_relative`）** | 真正的相对残差。**只认它，不认 KSP 估计残差** | `doc/ddconf-protocol-v1.md` |
 | **幕一/二/三/四** | 论文叙事的四个实验幕。幕二 = fine1 上三方法对照 | `doc/ddconf-act2-fine1.md` |
 

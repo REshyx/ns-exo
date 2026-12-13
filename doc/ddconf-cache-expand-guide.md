@@ -2,7 +2,7 @@
 
 > 适用机群：szcs（深超二期），队列 `q_grapes`（独占整节点）
 > 算例：`wholebodyFine_cm.e`，49,346,093 四面体 / 10,834,774 顶点 / 27,607,588 自由度
-> 代码基线：`baf46b3` + `_recover/szcs-cache-read-20261204.patch`，或集成分支 `integrate/szcs-20261207` 的 `0aef6cc`
+> 代码基线：`baf46b3` + 12-04 cache-read 补丁（内容已并入 `0aef6cc`），或集成分支 `integrate/szcs-20261207` 的 `0aef6cc`
 > 所有时间/数值均为 2026-12-04～12-06 在 szcs 上的实测；整理于 2026-12-07
 
 ---
@@ -101,14 +101,14 @@ git checkout integrate/szcs-20261207
 git log --oneline -1                 # 期望 0aef6cc 或其后
 ```
 
-若分支不在 szcs：从本机的 `_recover/ns-exo-integrate-20261207.bundle` fetch（thin bundle，前提是仓库已有 `7a3a196`），或直接走 B。
+若分支不在 szcs：用 `integrate/szcs-20261207` 的 bundle 中转（thin bundle 的前提是仓库已有 `7a3a196`），或直接走 B。
 
-**B. 打补丁（基线 `baf46b3`，补丁见本机 `_recover/szcs-cache-read-20261204.patch`）**
+**B. 打补丁（基线 `baf46b3`，补丁内容 = `git diff baf46b3 0aef6cc`）**
 
 ```bash
 git worktree add --detach /tmp/nsx baf46b3
 cd /tmp/nsx
-git apply /path/to/_recover/szcs-cache-read-20261204.patch
+git diff baf46b3 0aef6cc | git apply
 sha256sum src/fem/mesh_cache.cxx src/fem/ns_exo_overlap_test.cxx
 # 期望 9a57b592c205… / 1c754325fef5…
 ```
@@ -525,7 +525,7 @@ launch.sh szcs 16384 $P/ns_fem \
 
 ## 9. 参考
 
-- 补丁恢复与集成分支：[_recover/README.md](_recover/README.md)
+- 补丁恢复与集成分支：提交 `0aef6cc`（`git show 0aef6cc`）
 - 全身算例数据（含 cache 表、16k setup 分解）：[wholebody-simulation-summary.md](wholebody-simulation-summary.md)
 - 性能/通信汇总：[ns-exo-模拟与性能数据汇总.md](ns-exo-模拟与性能数据汇总.md)
 - 12-04～12-06 实测过程（含 32k 三次失败、multistage 不生效、8192/16k/32k 扩分日志）：[_session_digests/20261207-ns-exo 超大规模并行测试规划 (3).md](<_session_digests/20261207-ns-exo 超大规模并行测试规划 (3).md>)

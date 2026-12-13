@@ -50,6 +50,8 @@
 - 不在实验运行期间提交（见 §5 的 `source_unchanged`）。
 - 提交前跑 `python3 verify/check-repo-hygiene.py`：它拒绝“被 `.gitignore` 忽略却仍被跟踪”的文件
   和超过 8 MiB 的 tracked blob；失败先修，不绕过。
+- 提交前跑 `python3 verify/check-doc-boundary.py`：仓库文档不得引用仓外路径（`C:\Agent\…`、`_reports/`、
+  `_recover/`、`_split/`、`_probe/`）；要引用就写 commit/tag 或 `experiments/ddconf/evidence/*.json`。
 - 不 force-add 被 `.gitignore` 忽略的文件。需要外部输入时，更新 `.gitignore` 和
   `geometry/wholebody/EXTERNAL_INPUTS.md` 这类清单，并在集群上按 sha256 分发。
 
@@ -123,9 +125,13 @@ git update-ref -d refs/heads/incoming-<topic>
 | campaign | szcs `campaigns/` | 同上；提交脚本放 `<campaign>/submissions/<run-id>/` |
 | 证据 | 本机 `experiments/ddconf/evidence/<YYYYMMDD>/` | 一个结论一个 JSON，带原始哈希 |
 | 文档 | 本机 `doc/ddconf-*.md` | 一个主题一篇，结论+证据链接 |
-| 会话脚本 | `_probe/`（工作区） | 每人自建前缀，别复用别人的 |
+| 会话脚本 | 工作区（仓外）的会话脚本目录 | 每人自建前缀，别复用别人的；不入库 |
 
 `runs/` 下已有目录**不覆盖、不清空**；失败也保留。
+
+**结论的提升路径**：工作区的日报/过程稿不是账本。结论要进仓库时，写成 `doc/ddconf-execution-log.md` 的一节
+（或专题文档），并在 `experiments/ddconf/evidence/<YYYYMMDD>/` 落一个回执；过程稿里标 `promoted: <commit>`。
+仓库文档只引用 commit/tag 与 `evidence/`，不引用仓外路径（`verify/check-doc-boundary.py` 会拒）。
 
 ## 7. 资源与队列
 

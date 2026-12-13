@@ -25,7 +25,7 @@
 91b16b1  Fix the coarse-wrap vote hash, degenerated to…      ns_exo_overlap_test.cxx  +24/−2
 ```
 
-合计 **+969 / −9**，与 `_recover/szcs-wip-20261211-clean.diff` 反向 `git apply -R --check` 退出码 0。
+合计 **+969 / −9**，与 `14da155` 的 diff 反向 `git apply -R --check` 退出码 0（`14da155` 未随快照发布，本地 tag `archive/szcs-wrap-parallel-20261212`）。
 
 ## 2. 已完成的断言（都带证据）
 
@@ -40,7 +40,7 @@
 | 本地僵尸分支已清 | 71 条已合并分支删除；剩 `main`、`github/snapshot`(874ab98)、`szcs/wrap-fix-a4base`(d95a19e) |
 | t6 的 `incoming-*` 已清 | 剩 `main`、`codex/ddconf-rc-integration`(017871b) |
 
-**性能数字（来自 `_reports/20261211-wrap-parallel.md`，不是本轮测的）**：
+**性能数字（来自 `experiments/ddconf/evidence/20261211/wrap-parallel-locate.json`，不是本轮测的）**：
 
 | 指标 | 默认 | 开启后 |
 |---|---:|---:|
@@ -62,7 +62,7 @@
 3. **知识账还欠三笔**：
    - `doc/ddconf-act2-fine1.md` 的 ω 结论已被 `2e06bc8` 之后的复测推翻（最优点 0.3→1.0，1D ω=1 由 21 降到 11），正式表还没改
    - `recipes/act2-t6/` 未建：5 个 `act2-*.job` + `conf-geneo.sh`/`conf-parmmg.sh` + `arch-linux-c-opt-geneo` 摘要只在 t6 `$HOME/soft`
-   - `-mesh_coarse_refine` 的负结论没有入档文档（只有 `_recover/coarse-refine-20261210.patch`）
+   - `-mesh_coarse_refine` 的负结论没有专题文档（记录在 `doc/ddconf-execution-log.md` 的 2026-12-10/11 条；补丁未入库）
 4. **流程自动化未做**：`mx sync`、`mx status --git`、`verify/check-workflow.py`、`AGENTS.md` v3。
 
 ## 4. 本轮发现的坑（别再踩）
@@ -88,7 +88,9 @@
 
 ## 6. 相关文件
 
-- 补丁与归档：`_recover/szcs-wip-20261211.diff`（raw）、`-clean.diff`（可用）、`coarse-refine-20261210.patch`
-- 分段补丁与提交信息：`_split/{A.hash,B.locate,C.subcomm}.patch`、`_split/msg{A,B,C}.txt`
-- 实验报告：`_reports/20261211-wrap-parallel.md`、`_reports/20261210-rcr-scalability-results.md`
+- 提交：`91b16b1`、`15c7b65`、`6c07903`
+- 归档 tag：`archive/szcs-wrap-parallel-20261212` → `14da155`（未随快照发布）
+- 回执：`experiments/ddconf/evidence/20261211/wrap-parallel-locate.json`、`experiments/ddconf/evidence/20261211/coarse-subcomm.json`、`experiments/ddconf/evidence/20261210/rcr-scalability.json`
 - 术语：`GLOSSARY.md`
+
+本文件不引用仓库外路径；逐日过程稿留在工作区，不作为本文件的依赖。
