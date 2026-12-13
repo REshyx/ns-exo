@@ -42,6 +42,17 @@ struct CenterlinePC_t {
   PetscInt    applications;
   Mat         A, Rt, E;
   Vec         ycl, zcl, ywork, fineResidual, fineImage;
+  PetscInt     coarseSubcommSize;
+  PetscInt     subRank;
+  PetscInt     subRows;
+  MPI_Comm     subComm;
+  Mat          subA;
+  KSP          subKSP;
+  Vec          subY, subZ, subYFull, subZFull;
+  PetscInt     subM;
+  PetscBool    subBuilt;
+  PetscInt     dbgRank;
+  PetscInt    *subCounts;
   KSP         ksp;
   PC          inner, post;
   PetscInt    postLevels;
@@ -504,6 +515,295 @@ static PetscErrorCode ClBuildDofs(CenterlinePC *cl)
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
+
+/* ---------------------------------------------------------------------------
+   Coarse solve on a subcommunicator.
+
+   The coarse operator lives on the full communicator, but MUMPS is created on
+   the first `-coarse_subcomm N` ranks only: the distributed symbolic phase of
+   MUMPS costs O(messages) and collapses when every rank owns only a handful of
+   coarse rows.  The matrix is gathered onto those N ranks once per setup and
+   the coarse correction is bridged by two VecScatters on the full communicator
+   (the subcommunicator vector layout has zero rows on the other ranks, so only
+   the local arrays have to be copied between the two views).
+   --------------------------------------------------------------------------- */
+static PetscErrorCode ClCoarseSubcommDestroy(CenterlinePC *cl)
+{
+  PetscFunctionBeginUser;
+  PetscCall(VecDestroy(&cl->subYFull));
+  PetscCall(VecDestroy(&cl->subZFull));
+  PetscCall(VecDestroy(&cl->subY));
+  PetscCall(VecDestroy(&cl->subZ));
+  PetscCall(KSPDestroy(&cl->subKSP));
+  PetscCall(MatDestroy(&cl->subA));
+  if (cl->subComm != MPI_COMM_NULL) PetscCallMPI(MPI_Comm_free(&cl->subComm));
+  cl->subComm = MPI_COMM_NULL;
+  cl->subRank = -1;
+  cl->subRows = 0;
+  cl->subBuilt = PETSC_FALSE;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscInt ClCoarseRowOwner(PetscInt row, PetscInt M, PetscInt nsub)
+{
+  for (PetscInt j = 0; j < nsub; ++j) {
+    const PetscInt s = (PetscInt)(((PetscInt64)M * j) / nsub);
+    const PetscInt e = (PetscInt)(((PetscInt64)M * (j + 1)) / nsub);
+    if (row >= s && row < e) return j;
+  }
+  return nsub - 1;
+}
+
+/* Gather the coarse matrix onto the first `-coarse_subcomm` ranks and factor it there. */
+static PetscErrorCode ClCoarseSubcommSetUp(CenterlinePC *cl)
+{
+  MPI_Comm     comm = cl->comm;
+  PetscMPIInt  rank, size;
+  PetscInt     M = 0, N = 0, astart = 0, aend = 0, nsub, rstart = 0, rend = 0;
+  PetscInt    *counts = NULL, *sendcounts = NULL, *recvcounts = NULL, *sdispls = NULL, *rdispls = NULL, *fill = NULL;
+  PetscInt    *rowOff = NULL, *rowNnz = NULL, *iptr = NULL, *jptr = NULL;
+  PetscScalar *vptr = NULL;
+  char        *sendbuf = NULL, *recvbuf = NULL;
+  PetscLogDouble t0, t1;
+
+  PetscFunctionBeginUser;
+  nsub = cl->coarseSubcommSize;
+  PetscCallMPI(MPI_Comm_rank(comm, &rank));
+  PetscCallMPI(MPI_Comm_size(comm, &size));
+  cl->dbgRank = (PetscInt)rank;
+  if (nsub <= 0 || nsub >= size) PetscFunctionReturn(PETSC_SUCCESS);
+  PetscCall(PetscTime(&t0));
+  if (!cl->subBuilt) {
+    PetscCall(ClCoarseSubcommDestroy(cl));
+    PetscCallMPI(MPI_Comm_split(comm, (rank < nsub) ? 0 : MPI_UNDEFINED, rank, &cl->subComm));
+  }
+  cl->subRank = (rank < nsub) ? (PetscInt)rank : -1;
+  PetscCall(MatGetSize(cl->A, &M, &N));
+  PetscCall(MatGetOwnershipRange(cl->A, &astart, &aend));
+  cl->subM = M;
+  if (cl->subRank >= 0) {
+    rstart = (PetscInt)(((PetscInt64)M * cl->subRank) / nsub);
+    rend   = (PetscInt)(((PetscInt64)M * (cl->subRank + 1)) / nsub);
+  }
+  cl->subRows = rend - rstart;
+  PetscCall(PetscCalloc1(4 * (PetscInt)size + 4, &counts));
+  sendcounts = counts;
+  recvcounts = counts + size;
+  sdispls    = counts + 2 * size;
+  rdispls    = counts + 3 * size;
+  for (PetscInt r = astart; r < aend; ++r) {
+    PetscInt           ncols;
+    const PetscInt    *cols;
+    const PetscScalar *vals;
+    const PetscInt     tgt = ClCoarseRowOwner(r, M, nsub);
+
+    PetscCall(MatGetRow(cl->A, r, &ncols, &cols, &vals));
+    sendcounts[tgt] += (PetscInt)(2 * sizeof(PetscInt) + (size_t)ncols * (sizeof(PetscInt) + sizeof(PetscScalar)));
+    PetscCall(MatRestoreRow(cl->A, r, &ncols, &cols, &vals));
+  }
+  for (PetscInt j = 1; j < size; ++j) sdispls[j] = sdispls[j - 1] + sendcounts[j - 1];
+  PetscCall(PetscMalloc2(PetscMax(sdispls[size - 1] + sendcounts[size - 1], 1), &sendbuf, 1, &fill));
+  fill[0] = 0;
+  {
+    PetscInt          *ff = NULL;
+    const PetscScalar *fa = NULL;
+
+    PetscCall(PetscCalloc1(size, &ff));
+    (void)fa;
+    for (PetscInt r = astart; r < aend; ++r) {
+      PetscInt           ncols;
+      const PetscInt    *cols;
+      const PetscScalar *vals;
+      const PetscInt     tgt = ClCoarseRowOwner(r, M, nsub);
+      char              *q = sendbuf + sdispls[tgt] + ff[tgt];
+
+      PetscCall(MatGetRow(cl->A, r, &ncols, &cols, &vals));
+      memcpy(q, &r, sizeof(PetscInt));
+      memcpy(q + sizeof(PetscInt), &ncols, sizeof(PetscInt));
+      memcpy(q + 2 * sizeof(PetscInt), cols, (size_t)ncols * sizeof(PetscInt));
+      memcpy(q + 2 * sizeof(PetscInt) + (size_t)ncols * sizeof(PetscInt), vals, (size_t)ncols * sizeof(PetscScalar));
+      ff[tgt] += (PetscInt)(2 * sizeof(PetscInt) + (size_t)ncols * (sizeof(PetscInt) + sizeof(PetscScalar)));
+      PetscCall(MatRestoreRow(cl->A, r, &ncols, &cols, &vals));
+    }
+    PetscCall(PetscFree(ff));
+  }
+  PetscCallMPI(MPI_Alltoall(sendcounts, 1, MPIU_INT, recvcounts, 1, MPIU_INT, comm));
+  for (PetscInt j = 1; j < size; ++j) rdispls[j] = rdispls[j - 1] + recvcounts[j - 1];
+  PetscCall(PetscMalloc1(PetscMax(rdispls[size - 1] + recvcounts[size - 1], 1), &recvbuf));
+  PetscCallMPI(MPI_Alltoallv(sendbuf, sendcounts, sdispls, MPI_BYTE, recvbuf, recvcounts, rdispls, MPI_BYTE, comm));
+  PetscCall(PetscFree(sendbuf));
+  if (cl->subRank >= 0) {
+    const PetscInt         nrows = cl->subRows;
+    PetscInt               nnz = 0, k = 0;
+    std::vector<PetscInt>  rowOff(nrows, 0), rowNnz(nrows, 0);
+
+    for (PetscInt j = 0; j < size; ++j) {
+      char *q = recvbuf + rdispls[j];
+      char *endq = q + recvcounts[j];
+
+      while (q < endq) {
+        PetscInt row, ncols;
+
+        memcpy(&row, q, sizeof(PetscInt));
+        memcpy(&ncols, q + sizeof(PetscInt), sizeof(PetscInt));
+        PetscCheck(row >= rstart && row < rend, cl->subComm, PETSC_ERR_ARG_OUTOFRANGE, "coarse row %" PetscInt_FMT " outside [%" PetscInt_FMT ",%" PetscInt_FMT ")", row, rstart, rend);
+        rowOff[row - rstart] = (PetscInt)(q - recvbuf) + 2 * (PetscInt)sizeof(PetscInt);
+        rowNnz[row - rstart] = ncols;
+        nnz += ncols;
+        q += 2 * sizeof(PetscInt) + (size_t)ncols * (sizeof(PetscInt) + sizeof(PetscScalar));
+      }
+    }
+    {
+      std::vector<PetscInt>    iptr(nrows + 1, 0), jptr(nnz, 0);
+      std::vector<PetscScalar> vptr(nnz, 0);
+
+      for (PetscInt r = 0; r < nrows; ++r) {
+        const char    *q = recvbuf + rowOff[r];
+        const PetscInt ncols = rowNnz[r];
+
+        memcpy(jptr.data() + k, q, (size_t)ncols * sizeof(PetscInt));
+        memcpy(vptr.data() + k, q + (size_t)ncols * sizeof(PetscInt), (size_t)ncols * sizeof(PetscScalar));
+        k += ncols;
+        iptr[r + 1] = k;
+      }
+      if (!cl->subBuilt) {
+        PetscCall(MatCreate(cl->subComm, &cl->subA));
+        PetscCall(MatSetSizes(cl->subA, nrows, nrows, M, N));
+        PetscCall(MatSetType(cl->subA, MATAIJ));
+        PetscCall(MatMPIAIJSetPreallocationCSR(cl->subA, iptr.data(), jptr.data(), vptr.data()));
+      } else {
+        PetscCall(MatZeroEntries(cl->subA));
+        for (PetscInt r = 0; r < nrows; ++r) {
+          PetscInt row = rstart + r;
+
+          PetscCall(MatSetValues(cl->subA, 1, &row, rowNnz[r], jptr.data() + iptr[r], vptr.data() + iptr[r], INSERT_VALUES));
+        }
+        PetscCall(MatAssemblyBegin(cl->subA, MAT_FINAL_ASSEMBLY));
+        PetscCall(MatAssemblyEnd(cl->subA, MAT_FINAL_ASSEMBLY));
+      }
+    }
+    if (!cl->subBuilt) {
+      PetscCall(KSPCreate(cl->subComm, &cl->subKSP));
+      PetscCall(KSPSetType(cl->subKSP, KSPPREONLY));
+      PetscCall(KSPSetOptionsPrefix(cl->subKSP, "coarse_"));
+      {
+        PC pc;
+
+        PetscCall(KSPGetPC(cl->subKSP, &pc));
+        PetscCall(PCSetType(pc, PCLU));
+        PetscCall(PCFactorSetMatSolverType(pc, MATSOLVERMUMPS));
+      }
+      PetscCall(KSPSetFromOptions(cl->subKSP));
+      PetscCall(KSPSetOperators(cl->subKSP, cl->subA, cl->subA));
+      PetscCall(MatCreateVecs(cl->subA, &cl->subZ, &cl->subY));
+    }
+    PetscCall(KSPSetUp(cl->subKSP));
+  }
+  PetscCall(PetscFree(recvbuf));
+  PetscCall(PetscFree(counts));
+  if (!cl->subBuilt) {
+    PetscCall(VecCreateMPI(comm, cl->subRows, M, &cl->subYFull));
+    PetscCall(VecCreateMPI(comm, cl->subRows, M, &cl->subZFull));
+    cl->subBuilt = PETSC_TRUE;
+  }
+  PetscCall(PetscTime(&t1));
+  PetscCall(PetscPrintf(comm, "BENCH coarse_subcomm ranks=%" PetscInt_FMT " rows_per_rank=%" PetscInt_FMT " wall_s=%.9f\n", nsub, (PetscInt)(M / nsub), (double)(t1 - t0)));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+/* Move a coarse vector between the full-communicator and subcommunicator layouts. */
+static PetscErrorCode ClVecToSub(CenterlinePC *cl, Vec from, Vec to)
+{
+  MPI_Comm           comm = cl->comm;
+  PetscMPIInt        rank, size;
+  PetscInt           fs, fe, ts, te, j;
+  std::vector<PetscInt>    lo, hi, counts, displs, fill, rcounts, rdispls, all;
+  std::vector<char>        sbuf, rbuf;
+  std::vector<PetscScalar> taStore;
+  const PetscScalar *fa = NULL;
+
+  PetscFunctionBeginUser;
+  PetscCallMPI(MPI_Comm_rank(comm, &rank));
+  PetscCallMPI(MPI_Comm_size(comm, &size));
+  PetscCall(VecGetOwnershipRange(from, &fs, &fe));
+  PetscCall(VecGetOwnershipRange(to, &ts, &te));
+  all.assign(2 * (size_t)size, 0);
+  {
+    PetscInt pair[2];
+
+    pair[0] = ts;
+    pair[1] = te;
+    PetscCallMPI(MPI_Allgather(pair, 2, MPIU_INT, all.data(), 2, MPIU_INT, comm));
+  }
+  lo.assign(size, 0);
+  hi.assign(size, 0);
+  for (j = 0; j < size; ++j) {
+    lo[j] = all[2 * j];
+    hi[j] = all[2 * j + 1];
+  }
+  counts.assign(size, 0);
+  displs.assign(size, 0);
+  for (PetscInt i = fs; i < fe; ++i) {
+    PetscInt tgt = size - 1;
+
+    for (j = 0; j < size; ++j) {
+      if (i >= lo[j] && i < hi[j]) { tgt = j; break; }
+    }
+    counts[tgt] += (PetscInt)(sizeof(PetscInt) + sizeof(double));
+  }
+  for (j = 1; j < size; ++j) displs[j] = displs[j - 1] + counts[j - 1];
+  sbuf.assign((size_t)PetscMax(displs[size - 1] + counts[size - 1], 1), 0);
+  fill.assign(size, 0);
+  PetscCall(VecGetArrayRead(from, &fa));
+  for (PetscInt i = fs; i < fe; ++i) {
+    PetscInt tgt = size - 1;
+    char    *q;
+    PetscInt g;
+    double   v;
+
+    for (j = 0; j < size; ++j) {
+      if (i >= lo[j] && i < hi[j]) { tgt = j; break; }
+    }
+    q = sbuf.data() + displs[tgt] + fill[tgt];
+    g = i;
+    v = (double)PetscRealPart(fa[i - fs]);
+    memcpy(q, &g, sizeof(PetscInt));
+    memcpy(q + sizeof(PetscInt), &v, sizeof(double));
+    fill[tgt] += (PetscInt)(sizeof(PetscInt) + sizeof(double));
+  }
+  PetscCall(VecRestoreArrayRead(from, &fa));
+  rcounts.assign(size, 0);
+  rdispls.assign(size, 0);
+  PetscCallMPI(MPI_Alltoall(counts.data(), 1, MPIU_INT, rcounts.data(), 1, MPIU_INT, comm));
+  for (j = 1; j < size; ++j) rdispls[j] = rdispls[j - 1] + rcounts[j - 1];
+  rbuf.assign((size_t)PetscMax(rdispls[size - 1] + rcounts[size - 1], 1), 0);
+  PetscCallMPI(MPI_Alltoallv(sbuf.data(), counts.data(), displs.data(), MPI_BYTE, rbuf.data(), rcounts.data(), rdispls.data(), MPI_BYTE, comm));
+  if (te > ts) {
+    PetscScalar *ta = NULL;
+
+    PetscCall(VecGetArray(to, &ta));
+    for (j = 0; j < size; ++j) {
+      char *q = rbuf.data() + rdispls[j];
+      char *endq = q + rcounts[j];
+
+      while (q < endq) {
+        PetscInt g;
+        double   v;
+
+        memcpy(&g, q, sizeof(PetscInt));
+        memcpy(&v, q + sizeof(PetscInt), sizeof(double));
+        if (g >= ts && g < te) ta[g - ts] = (PetscScalar)v;
+        q += sizeof(PetscInt) + sizeof(double);
+      }
+    }
+    PetscCall(VecRestoreArray(to, &ta));
+  }
+  PetscCall(VecAssemblyBegin(to));
+  PetscCall(VecAssemblyEnd(to));
+  (void)taStore;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
 static PetscErrorCode ClSetCoarseSolver(CenterlinePC *cl)
 {
   PetscFunctionBegin;
@@ -525,7 +825,11 @@ static PetscErrorCode ClSetCoarseSolver(CenterlinePC *cl)
     PetscCall(MatCreateVecs(cl->A, &cl->zcl, &cl->ycl));
   }
   PetscCall(KSPSetOperators(cl->ksp, cl->A, cl->A));
-  PetscCall(KSPSetUp(cl->ksp));
+  if (cl->coarseSubcommSize > 0) {
+    PetscCall(ClCoarseSubcommSetUp(cl));
+  } else {
+    PetscCall(KSPSetUp(cl->ksp));
+  }
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -543,6 +847,11 @@ PetscErrorCode CoarseMeshPCCreate(DM fine, DM coarse, CenterlinePC **out)
   cl->weight = 1.0;
   PetscCall(PetscOptionsGetReal(NULL, NULL, "-bench_coarse_weight", &cl->weight, NULL));
   PetscCheck(cl->weight > 0.0, cl->comm, PETSC_ERR_ARG_OUTOFRANGE, "bench_coarse_weight must be positive");
+  PetscCall(PetscOptionsGetInt(NULL, NULL, "-coarse_subcomm", &cl->coarseSubcommSize, NULL));
+  cl->subComm = MPI_COMM_NULL;
+  cl->subRank = -1;
+  cl->subRows = 0;
+  cl->subBuilt = PETSC_FALSE;
   PetscCall(PetscTime(&start));
   PetscCall(MeshCreateInterpolation(coarse, fine, &cl->E, NULL));
   PetscCall(MatGetSize(cl->E, &nf, &nc));
@@ -1434,7 +1743,27 @@ static PetscErrorCode ClApplyCoarse(CenterlinePC *cl, Vec r, Vec update, bench_c
     PetscCall(VecAssemblyEnd(cl->ycl));
   }
   if (counts) ++counts->restriction;
-  PetscCall(KSPSolve(cl->ksp, cl->ycl, cl->zcl));
+  if (cl->coarseSubcommSize > 0) {
+    PetscScalar *a, *b;
+
+    PetscCall(ClVecToSub(cl, cl->ycl, cl->subYFull));
+    if (cl->subRank >= 0) {
+      PetscCall(VecGetArray(cl->subYFull, &a));
+      PetscCall(VecGetArray(cl->subY, &b));
+      PetscCall(PetscArraycpy(b, a, cl->subRows));
+      PetscCall(VecRestoreArray(cl->subY, &b));
+      PetscCall(VecRestoreArray(cl->subYFull, &a));
+      PetscCall(KSPSolve(cl->subKSP, cl->subY, cl->subZ));
+      PetscCall(VecGetArray(cl->subZFull, &a));
+      PetscCall(VecGetArray(cl->subZ, &b));
+      PetscCall(PetscArraycpy(a, b, cl->subRows));
+      PetscCall(VecRestoreArray(cl->subZ, &b));
+      PetscCall(VecRestoreArray(cl->subZFull, &a));
+    }
+    PetscCall(ClVecToSub(cl, cl->subZFull, cl->zcl));
+  } else {
+    PetscCall(KSPSolve(cl->ksp, cl->ycl, cl->zcl));
+  }
   if (counts) ++counts->coarseSolve;
   PetscCall(MatMult(cl->E, cl->zcl, update));
   if (counts) ++counts->prolongation;
@@ -1762,7 +2091,15 @@ PetscErrorCode BenchmarkReportASM(PC pc)
     pc = cl->inner;
   }
   PetscCall(PetscObjectTypeCompare((PetscObject)pc, PCASM, &asmType));
-  PetscCheck(asmType, comm, PETSC_ERR_ARG_WRONG, "benchmark requires an ASM local preconditioner");
+  if (!asmType) {
+    /* Algebraic comparisons (PCHPDDM/GenEO, PCMG with a GDSW coarse space)
+       have no PCASM local preconditioner to finger-print.  Report the skip
+       instead of aborting the whole benchmark run. */
+    const char *type;
+    PetscCall(PCGetType(pc, &type));
+    PetscCall(PetscPrintf(comm, "BENCH asm_report skipped pc_type=%s\n", type));
+    PetscFunctionReturn(PETSC_SUCCESS);
+  }
   PetscCall(PCASMGetDMSubdomains(pc, &geometric));
   PetscCheck(geometric, comm, PETSC_ERR_ARG_WRONG, "benchmark requires DMPlex geometric subdomains");
   PetscCall(PCASMGetLocalSubdomains(pc, &n, &outer, &inner));

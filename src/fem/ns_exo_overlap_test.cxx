@@ -3786,7 +3786,18 @@ static PetscErrorCode WrapMajorityOwnersGrid(DM coarse, const PetscReal *allCoor
         continue;
       }
       key  = ((PetscInt64)(cell - cStart)) * (PetscInt64)size + (PetscInt64)voter;
-      slot = (PetscInt)((key + 1) & (PetscInt64)hmask);
+      {
+        /* murmur3 finaliser: key & mask alone keeps only the low 22 bits (the voter),
+           which puts every cell of one voter into a single linear-probe cluster. */
+        unsigned long long hh = (unsigned long long)(key + 1);
+
+        hh ^= hh >> 33;
+        hh *= 0xff51afd7ed558ccdULL;
+        hh ^= hh >> 33;
+        hh *= 0xc4ceb9fe1a85ec53ULL;
+        hh ^= hh >> 33;
+        slot = (PetscInt)(hh & (unsigned long long)hmask);
+      }
       while (hkey[slot] && hkey[slot] != key + 1) slot = (PetscInt)((slot + 1) & (PetscInt64)hmask);
       if (!hkey[slot]) {
         hkey[slot] = key + 1;
@@ -3902,7 +3913,18 @@ static PetscErrorCode WrapMajorityOwnersDM(DM coarse, const PetscReal *allCoords
         continue;
       }
       key  = ((PetscInt64)(cell - cStart)) * (PetscInt64)size + (PetscInt64)voter;
-      slot = (PetscInt)((key + 1) & (PetscInt64)hmask);
+      {
+        /* murmur3 finaliser: key & mask alone keeps only the low 22 bits (the voter),
+           which puts every cell of one voter into a single linear-probe cluster. */
+        unsigned long long hh = (unsigned long long)(key + 1);
+
+        hh ^= hh >> 33;
+        hh *= 0xff51afd7ed558ccdULL;
+        hh ^= hh >> 33;
+        hh *= 0xc4ceb9fe1a85ec53ULL;
+        hh ^= hh >> 33;
+        slot = (PetscInt)(hh & (unsigned long long)hmask);
+      }
       while (hkey[slot] && hkey[slot] != key + 1) slot = (PetscInt)((slot + 1) & (PetscInt64)hmask);
       if (!hkey[slot]) {
         hkey[slot] = key + 1;
@@ -3943,6 +3965,536 @@ static PetscErrorCode WrapMajorityOwnersDM(DM coarse, const PetscReal *allCoords
   *nRe    = re;
   *nMulti = multi;
   *nMiss  = miss;
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+
+/* ------------------------------------------------------------------ */
+/* Parallel coarse-wrap locate (option -wrap_parallel_locate).         */
+/* The serial path copies the 1.86M-cell coarse mesh onto rank 0 and    */
+/* locates every gathered interface point there with DMLocatePoints,    */
+/* which degenerates into an almost global search per point.  Here the  */
+/* cell geometry is broadcast once and every rank searches its own      */
+/* slice with a uniform centroid grid plus an exact point-in-tet test.  */
+/* ------------------------------------------------------------------ */
+
+typedef struct {
+  PetscInt   ncells, cStart, nverts, dim;
+  PetscInt  *cellVerts;
+  PetscReal *vertXYZ;
+  PetscReal *cent;
+  PetscInt   gn[3];
+  PetscReal  gmin[3], span[3], dxmin, maxRadius;
+  PetscInt  *cnt, *off, *items;
+} WrapCoarseGeom;
+
+static PetscErrorCode WrapCoarseGeomDestroy(WrapCoarseGeom *g)
+{
+  PetscFunctionBegin;
+  PetscCall(PetscFree(g->cellVerts));
+  PetscCall(PetscFree(g->vertXYZ));
+  PetscCall(PetscFree(g->cent));
+  PetscCall(PetscFree(g->cnt));
+  PetscCall(PetscFree(g->off));
+  PetscCall(PetscFree(g->items));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static inline PetscBool WrapTetTest(const PetscReal *a, const PetscReal *b, const PetscReal *c, const PetscReal *d, const PetscReal *p, PetscReal *dist)
+{
+  PetscReal v0[3], v1[3], v2[3], r[3], det, l[4], m[3], q[3], dd = 0, tol = 1.0e-10, sum = 0;
+  PetscInt  k, inside;
+
+  for (k = 0; k < 3; ++k) {
+    v0[k] = b[k] - a[k];
+    v1[k] = c[k] - a[k];
+    v2[k] = d[k] - a[k];
+    r[k]  = p[k] - a[k];
+  }
+  det = v0[0] * (v1[1] * v2[2] - v1[2] * v2[1]) - v0[1] * (v1[0] * v2[2] - v1[2] * v2[0]) + v0[2] * (v1[0] * v2[1] - v1[1] * v2[0]);
+  if (PetscAbsReal(det) < 1.0e-300) { *dist = PETSC_MAX_REAL; return PETSC_FALSE; }
+  m[0] = v1[1] * v2[2] - v1[2] * v2[1];
+  m[1] = v1[2] * v2[0] - v1[0] * v2[2];
+  m[2] = v1[0] * v2[1] - v1[1] * v2[0];
+  l[1] = (r[0] * m[0] + r[1] * m[1] + r[2] * m[2]) / det;
+  m[0] = r[1] * v2[2] - r[2] * v2[1];
+  m[1] = r[2] * v2[0] - r[0] * v2[2];
+  m[2] = r[0] * v2[1] - r[1] * v2[0];
+  l[2] = (v0[0] * m[0] + v0[1] * m[1] + v0[2] * m[2]) / det;
+  m[0] = v1[1] * r[2] - v1[2] * r[1];
+  m[1] = v1[2] * r[0] - v1[0] * r[2];
+  m[2] = v1[0] * r[1] - v1[1] * r[0];
+  l[3] = (v0[0] * m[0] + v0[1] * m[1] + v0[2] * m[2]) / det;
+  l[0] = 1.0 - l[1] - l[2] - l[3];
+  inside = (l[0] >= -tol && l[1] >= -tol && l[2] >= -tol && l[3] >= -tol);
+  if (inside) {
+    *dist = 0.0;
+    return PETSC_TRUE;
+  }
+  /* closest point of the (clamped) simplex: clamp the barycentrics, renormalise
+     and evaluate; this is the distance DMLocatePoints NEAREST uses to pick the
+     cell it snaps the point onto. */
+  for (k = 0; k < 4; ++k) {
+    l[k] = PetscMax(l[k], 0.0);
+    sum += l[k];
+  }
+  if (sum <= 0.0) { *dist = PETSC_MAX_REAL; return PETSC_FALSE; }
+  for (k = 0; k < 3; ++k) q[k] = (l[0] * a[k] + l[1] * b[k] + l[2] * c[k] + l[3] * d[k]) / sum;
+  for (k = 0; k < 3; ++k) {
+    const PetscReal t = p[k] - q[k];
+
+    dd += t * t;
+  }
+  *dist = PetscSqrtReal(dd);
+  return PETSC_FALSE;
+}
+
+
+static PetscErrorCode WrapCoarseGeomSetUp(DM coarse, PetscMPIInt rank, PetscMPIInt size, WrapCoarseGeom *g)
+{
+  MPI_Comm       comm;
+  PetscInt       c, i, k, d, pStart, pEnd, vStart, vEnd, cStart, cEnd, b, gtot;
+  PetscInt      *vmap = NULL;
+  PetscLogDouble t0, t1;
+
+  PetscFunctionBegin;
+  PetscCall(PetscObjectGetComm((PetscObject)coarse, &comm));
+  PetscCall(PetscTime(&t0));
+  PetscCall(DMGetCoordinateDim(coarse, &g->dim));
+  PetscCall(DMPlexGetDepthStratum(coarse, 0, &vStart, &vEnd));
+  PetscCall(DMPlexGetHeightStratum(coarse, 0, &cStart, &cEnd));
+  g->ncells = cEnd - cStart;
+  g->cStart = cStart;
+  g->nverts = 0;
+  if (!rank) {
+    Vec                cvec;
+    const PetscScalar *carr = NULL;
+
+    PetscCall(DMGetCoordinatesLocal(coarse, &cvec));
+    PetscCall(VecGetArrayRead(cvec, &carr));
+    PetscCall(DMPlexGetChart(coarse, &pStart, &pEnd));
+    PetscCall(PetscMalloc1(PetscMax(pEnd - pStart, 1), &vmap));
+    for (i = 0; i < pEnd - pStart; ++i) vmap[i] = -1;
+    PetscCall(PetscMalloc1(PetscMax(g->ncells * 4, 1), &g->cellVerts));
+    for (c = 0; c < g->ncells; ++c) {
+      PetscInt  clSize = 0;
+      PetscInt *closure = NULL;
+
+      PetscCall(DMPlexGetTransitiveClosure(coarse, cStart + c, PETSC_TRUE, &clSize, &closure));
+      k = 0;
+      for (i = 0; i < clSize && k < 4; ++i) {
+        const PetscInt pnt = closure[2 * i];
+
+        if (pnt >= vStart && pnt < vEnd) {
+          if (vmap[pnt - pStart] < 0) vmap[pnt - pStart] = g->nverts++;
+          g->cellVerts[c * 4 + k++] = vmap[pnt - pStart];
+        }
+      }
+      PetscCall(DMPlexRestoreTransitiveClosure(coarse, cStart + c, PETSC_TRUE, &clSize, &closure));
+      PetscCheck(k == 4, PETSC_COMM_SELF, PETSC_ERR_ARG_WRONGSTATE, "coarse cell %" PetscInt_FMT " has %" PetscInt_FMT " vertices (non-tet mesh?)", c, k);
+    }
+    PetscCall(PetscMalloc1(PetscMax(g->nverts * g->dim, 1), &g->vertXYZ));
+    {
+      PetscSection cs;
+
+      PetscCall(DMGetCoordinateSection(coarse, &cs));
+      for (i = 0; i < pEnd - pStart; ++i) {
+        PetscScalar *xv = NULL;
+        PetscInt     nv = 0;
+
+        if (vmap[i] < 0) continue;
+        PetscCall(DMPlexVecGetClosure(coarse, cs, cvec, pStart + i, &nv, &xv));
+        for (d = 0; d < g->dim && d < nv; ++d) g->vertXYZ[vmap[i] * g->dim + d] = PetscRealPart(xv[d]);
+        PetscCall(DMPlexVecRestoreClosure(coarse, cs, cvec, pStart + i, &nv, &xv));
+      }
+    }
+    PetscCall(VecRestoreArrayRead(cvec, &carr));
+    PetscCall(PetscFree(vmap));
+  }
+  PetscCallMPI(MPI_Bcast(&g->ncells, 1, MPIU_INT, 0, comm));
+  PetscCallMPI(MPI_Bcast(&g->cStart, 1, MPIU_INT, 0, comm));
+  PetscCallMPI(MPI_Bcast(&g->nverts, 1, MPIU_INT, 0, comm));
+  if (rank) {
+    PetscCall(PetscMalloc1(PetscMax(g->ncells * 4, 1), &g->cellVerts));
+    PetscCall(PetscMalloc1(PetscMax(g->nverts * g->dim, 1), &g->vertXYZ));
+  }
+  PetscCallMPI(MPI_Bcast(g->cellVerts, (PetscMPIInt)(g->ncells * 4), MPIU_INT, 0, comm));
+  PetscCallMPI(MPI_Bcast(g->vertXYZ, (PetscMPIInt)(g->nverts * g->dim), MPIU_REAL, 0, comm));
+  PetscCall(PetscMalloc1(PetscMax(g->ncells * g->dim, 1), &g->cent));
+  for (c = 0; c < g->ncells; ++c) {
+    for (d = 0; d < g->dim; ++d) {
+      PetscReal s = 0;
+
+      for (k = 0; k < 4; ++k) s += g->vertXYZ[g->cellVerts[c * 4 + k] * g->dim + d];
+      g->cent[c * g->dim + d] = s / 4.0;
+    }
+  }
+  for (d = 0; d < 3; ++d) {
+    PetscReal mx = -PETSC_MAX_REAL;
+
+    g->gmin[d] = (d < g->dim) ? PETSC_MAX_REAL : 0.0;
+    for (c = 0; c < g->ncells; ++c) {
+      if (d >= g->dim) break;
+      g->gmin[d] = PetscMin(g->gmin[d], g->cent[c * g->dim + d]);
+      mx         = PetscMax(mx, g->cent[c * g->dim + d]);
+    }
+    g->span[d] = (d < g->dim) ? PetscMax(mx - g->gmin[d], 1.0e-12) : 1.0;
+  }
+  {
+    PetscInt n = (PetscInt)PetscPowReal((PetscReal)PetscMax(g->ncells, 1), 1.0 / (PetscReal)g->dim);
+
+    if (n < 1) n = 1;
+    if (n > 200) n = 200;
+    g->gn[0] = n;
+    g->gn[1] = (g->dim > 1) ? n : 1;
+    g->gn[2] = (g->dim > 2) ? n : 1;
+  }
+  gtot = g->gn[0] * g->gn[1] * g->gn[2];
+  PetscCall(PetscCalloc1(gtot, &g->cnt));
+  for (c = 0; c < g->ncells; ++c) {
+    PetscInt b3[3] = {0, 0, 0}, bid;
+
+    for (d = 0; d < g->dim; ++d) {
+      b = (PetscInt)((g->cent[c * g->dim + d] - g->gmin[d]) / g->span[d] * (PetscReal)g->gn[d]);
+
+      if (b < 0) b = 0;
+      if (b >= g->gn[d]) b = g->gn[d] - 1;
+      b3[d] = b;
+    }
+    bid = b3[0] + g->gn[0] * (b3[1] + g->gn[1] * b3[2]);
+    g->cnt[bid]++;
+  }
+  PetscCall(PetscMalloc1(gtot + 1, &g->off));
+  g->off[0] = 0;
+  for (b = 0; b < gtot; ++b) g->off[b + 1] = g->off[b] + g->cnt[b];
+  PetscCall(PetscMalloc1(PetscMax(g->off[gtot], 1), &g->items));
+  for (b = 0; b < gtot; ++b) g->cnt[b] = g->off[b];
+  for (c = 0; c < g->ncells; ++c) {
+    PetscInt b3[3] = {0, 0, 0}, bid;
+
+    for (d = 0; d < g->dim; ++d) {
+      b = (PetscInt)((g->cent[c * g->dim + d] - g->gmin[d]) / g->span[d] * (PetscReal)g->gn[d]);
+
+      if (b < 0) b = 0;
+      if (b >= g->gn[d]) b = g->gn[d] - 1;
+      b3[d] = b;
+    }
+    bid = b3[0] + g->gn[0] * (b3[1] + g->gn[1] * b3[2]);
+    g->items[g->cnt[bid]++] = c;
+  }
+  g->dxmin = PETSC_MAX_REAL;
+  for (d = 0; d < g->dim; ++d) g->dxmin = PetscMin(g->dxmin, g->span[d] / (PetscReal)g->gn[d]);
+  if (g->dxmin <= 0.0) g->dxmin = 1.0e-12;
+  g->maxRadius = 0.0;
+  for (c = 0; c < g->ncells; ++c) {
+    PetscReal rad = 0;
+
+    for (k = 0; k < 4; ++k) {
+      PetscReal dd = 0;
+
+      for (d = 0; d < g->dim; ++d) {
+        const PetscReal t = g->vertXYZ[g->cellVerts[c * 4 + k] * g->dim + d] - g->cent[c * g->dim + d];
+
+        dd += t * t;
+      }
+      rad = PetscMax(rad, dd);
+    }
+    g->maxRadius = PetscMax(g->maxRadius, PetscSqrtReal(rad));
+  }
+  PetscCall(PetscTime(&t1));
+  if (!rank) PetscCall(PetscPrintf(comm, "  wrap-par: geom %" PetscInt_FMT " cells %" PetscInt_FMT " verts grid %" PetscInt_FMT "x%" PetscInt_FMT "x%" PetscInt_FMT " %.1fs\n", g->ncells, g->nverts, g->gn[0], g->gn[1], g->gn[2], (double)(t1 - t0)));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WrapCoarseFindCells(WrapCoarseGeom *g, const PetscReal *pts, PetscInt npts, PetscInt *cellOf, PetscInt *nFallback, PetscInt *nHit)
+{
+  PetscInt p, d, ring, maxring;
+
+  PetscFunctionBegin;
+  *nFallback = 0;
+  *nHit      = 0;
+  maxring    = 12; /* bounded scan: a handful of rings already covers ~1e5 cells */
+  for (p = 0; p < npts; ++p) {
+    const PetscReal *pt = pts + (size_t)p * g->dim;
+    PetscInt         b3[3] = {0, 0, 0}, found = -1, bestc = -1;
+    PetscReal        bestd = PETSC_MAX_REAL;
+
+    for (d = 0; d < g->dim; ++d) {
+      PetscInt b = (PetscInt)((pt[d] - g->gmin[d]) / g->span[d] * (PetscReal)g->gn[d]);
+
+      if (b < 0) b = 0;
+      if (b >= g->gn[d]) b = g->gn[d] - 1;
+      b3[d] = b;
+    }
+    for (ring = 0; ring <= maxring && found < 0; ++ring) {
+      PetscInt i0[3], i1[3], ix, iy, iz;
+
+      for (d = 0; d < 3; ++d) {
+        PetscInt lo = b3[d] - ring, hi = b3[d] + ring;
+
+        if (lo < 0) lo = 0;
+        if (hi >= g->gn[d]) hi = g->gn[d] - 1;
+        i0[d] = lo;
+        i1[d] = hi;
+      }
+      for (iz = i0[2]; iz <= i1[2] && found < 0; ++iz) {
+        for (iy = i0[1]; iy <= i1[1] && found < 0; ++iy) {
+          for (ix = i0[0]; ix <= i1[0] && found < 0; ++ix) {
+            const PetscInt bid = ix + g->gn[0] * (iy + g->gn[1] * iz);
+            PetscInt       q;
+
+            for (q = g->off[bid]; q < g->off[bid + 1]; ++q) {
+              const PetscInt   c = g->items[q];
+              const PetscReal *a = g->vertXYZ + g->cellVerts[c * 4 + 0] * g->dim;
+              const PetscReal *b2 = g->vertXYZ + g->cellVerts[c * 4 + 1] * g->dim;
+              const PetscReal *c2 = g->vertXYZ + g->cellVerts[c * 4 + 2] * g->dim;
+              const PetscReal *e = g->vertXYZ + g->cellVerts[c * 4 + 3] * g->dim;
+              PetscReal        td = PETSC_MAX_REAL;
+
+              if (WrapTetTest(a, b2, c2, e, pt, &td)) { found = c; break; }
+              if (td < bestd) { bestd = td; bestc = c; }
+            }
+          }
+        }
+      }
+      /* unvisited cells have their centroid at least ring*dxmin away, so no cell
+         beyond ring*dxmin + maxRadius can be closer than the best found so far */
+      if (found < 0 && bestc >= 0 && (PetscReal)ring * g->dxmin > bestd + g->maxRadius) break;
+    }
+    if (found >= 0) {
+      cellOf[p] = g->cStart + found;
+      ++(*nHit);
+    } else if (bestc >= 0) {
+      cellOf[p] = g->cStart + bestc;
+      ++(*nFallback);
+    } else {
+      cellOf[p] = -1;
+    }
+  }
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+
+/* Deliver each rank the slice of the gathered interface points it will locate.
+   Broadcasting the whole set costs ntot*dim*size bytes (311 GB at 8192 ranks);
+   an Alltoallv of the slices costs ntot*dim. */
+static PetscErrorCode WrapScatterPointSlices(MPI_Comm comm, PetscMPIInt rank, PetscMPIInt size, const PetscReal *allXY, const PetscInt *recvcounts, PetscInt ntot, PetscInt dim, PetscReal **slice, PetscInt *i0, PetscInt *nloc)
+{
+  PetscInt  *cnt = NULL, *disp = NULL, *rcnt = NULL, *rdisp = NULL, *pref = NULL;
+  char      *sbuf = NULL, *rbuf = NULL;
+  PetscInt   p, tot = 0, js;
+  PetscInt   pstart = 0, pend = 0;
+
+  PetscFunctionBegin;
+  *i0   = (PetscInt)(((PetscInt64)ntot * rank) / size);
+  *nloc = (PetscInt)(((PetscInt64)ntot * (rank + 1)) / size) - *i0;
+  PetscCall(PetscMalloc1(PetscMax(*nloc * dim, 1), slice));
+  PetscCall(PetscCalloc2(size, &cnt, size, &disp));
+  PetscCall(PetscMalloc1((PetscInt)size + 1, &pref));
+  pref[0] = 0;
+  for (PetscInt r = 0; r < size; ++r) pref[r + 1] = pref[r] + recvcounts[r];
+  /* this rank contributed global points [pstart,pend): work out where each goes */
+  for (PetscInt r = 0; r < size; ++r) {
+    if (r == (PetscInt)rank) {
+      pstart = pref[r];
+      pend   = pref[r + 1];
+      break;
+    }
+  }
+  for (p = pstart; p < pend; ++p) {
+    const PetscInt dst = (PetscInt)(((PetscInt64)p * size) / PetscMax(ntot, 1));
+
+    cnt[dst] += (PetscInt)(3 * sizeof(double) + sizeof(PetscInt));
+  }
+  for (js = 1; js < size; ++js) disp[js] = disp[js - 1] + cnt[js - 1];
+  PetscCall(PetscMalloc1(PetscMax(disp[size - 1] + cnt[size - 1], 1), &sbuf));
+  {
+    PetscInt *fill = NULL;
+
+    PetscCall(PetscCalloc1(size, &fill));
+    for (p = pstart; p < pend; ++p) {
+      const PetscInt dst = (PetscInt)(((PetscInt64)p * size) / PetscMax(ntot, 1));
+      char          *q = sbuf + disp[dst] + fill[dst];
+      PetscInt       idx = p;
+      double         v[3];
+      PetscInt       d;
+
+      for (d = 0; d < 3; ++d) v[d] = (double)allXY[p * dim + d];
+      memcpy(q, &idx, sizeof(PetscInt));
+      memcpy(q + sizeof(PetscInt), v, 3 * sizeof(double));
+      fill[dst] += (PetscInt)(3 * sizeof(double) + sizeof(PetscInt));
+    }
+    PetscCall(PetscFree(fill));
+    (void)js;
+  }
+  PetscCall(PetscCalloc2(size, &rcnt, size, &rdisp));
+  PetscCallMPI(MPI_Alltoall(cnt, 1, MPIU_INT, rcnt, 1, MPIU_INT, comm));
+  for (js = 1; js < size; ++js) rdisp[js] = rdisp[js - 1] + rcnt[js - 1];
+  PetscCall(PetscMalloc1(PetscMax(rdisp[size - 1] + rcnt[size - 1], 1), &rbuf));
+  PetscCallMPI(MPI_Alltoallv(sbuf, cnt, disp, MPI_BYTE, rbuf, rcnt, rdisp, MPI_BYTE, comm));
+  for (js = 0; js < size; ++js) {
+    char *q = rbuf + rdisp[js];
+    char *endq = q + rcnt[js];
+
+    while (q < endq) {
+      PetscInt idx;
+      double   v[3];
+      PetscInt d;
+
+      memcpy(&idx, q, sizeof(PetscInt));
+      memcpy(v, q + sizeof(PetscInt), 3 * sizeof(double));
+      if (idx >= *i0 && idx < *i0 + *nloc) {
+        for (d = 0; d < dim; ++d) (*slice)[(idx - *i0) * dim + d] = (PetscReal)v[d];
+      }
+      q += 3 * sizeof(double) + sizeof(PetscInt);
+    }
+  }
+  tot = rdisp[size - 1] + rcnt[size - 1];
+  (void)tot;
+  PetscCall(PetscFree(sbuf));
+  PetscCall(PetscFree(rbuf));
+  PetscCall(PetscFree(cnt));
+  PetscCall(PetscFree(disp));
+  PetscCall(PetscFree(rcnt));
+  PetscCall(PetscFree(rdisp));
+  PetscCall(PetscFree(pref));
+  PetscFunctionReturn(PETSC_SUCCESS);
+}
+
+static PetscErrorCode WrapMajorityOwnersPar(DM coarse, const PetscReal *xyLoc, PetscInt locI0, PetscInt locN, const PetscInt *recvcounts, PetscInt ntot, PetscInt dim, PetscMPIInt size, const PetscInt *centOwner, PetscInt *owner, PetscInt *nW, PetscInt *nRe, PetscInt *nMulti, PetscInt *nMiss)
+{
+  MPI_Comm        comm;
+  PetscMPIInt     rank;
+  WrapCoarseGeom  g;
+  PetscLogDouble  tg0 = 0.0;
+  PetscInt        i0, i1, nloc, nfb = 0, nhit = 0, nsend = 0, *cellOf = NULL, *sbuf = NULL, *rbuf = NULL, *rcnt = NULL, *rdisp = NULL, *rc2 = NULL;
+  PetscLogDouble  t0, t1;
+
+  PetscFunctionBegin;
+  PetscCall(PetscObjectGetComm((PetscObject)coarse, &comm));
+  PetscCallMPI(MPI_Comm_rank(comm, &rank));
+  PetscCall(PetscMemzero(&g, sizeof(g)));
+  PetscCall(PetscTime(&t0));
+  PetscCall(WrapCoarseGeomSetUp(coarse, rank, size, &g));
+  i0   = locI0;
+  i1   = locI0 + locN;
+  nloc = locN;
+  PetscCall(PetscMalloc1(PetscMax(nloc, 1), &cellOf));
+  PetscCall(WrapCoarseFindCells(&g, xyLoc, nloc, cellOf, &nfb, &nhit));
+  PetscCall(PetscTime(&t1));
+  {
+    PetscReal    tl = (PetscReal)(t1 - t0), tmax = 0, tsum = 0, tmin = PETSC_MAX_REAL;
+
+    PetscCallMPI(MPIU_Allreduce(&tl, &tmax, 1, MPIU_REAL, MPI_MAX, comm));
+    PetscCallMPI(MPIU_Allreduce(&tl, &tsum, 1, MPIU_REAL, MPI_SUM, comm));
+    PetscCallMPI(MPIU_Allreduce(&tl, &tmin, 1, MPIU_REAL, MPI_MIN, comm));
+    PetscCall(PetscPrintf(comm, "  wrap-par: locate rank-min/avg/max %.1f/%.1f/%.1fs (hit %" PetscInt_FMT " fallback %" PetscInt_FMT " on rank 0)\n", (double)tmin, (double)(tsum / size), (double)tmax, nhit, nfb));
+    PetscCall(PetscTime(&tg0));
+  }
+  PetscCall(PetscMalloc1(PetscMax(2 * nloc, 2), &sbuf));
+  for (PetscInt p = 0; p < nloc; ++p) {
+    if (cellOf[p] < 0) continue;
+    sbuf[2 * nsend]     = i0 + p;
+    sbuf[2 * nsend + 1] = cellOf[p];
+    ++nsend;
+  }
+  PetscCall(PetscMalloc3(size, &rcnt, size, &rdisp, size, &rc2));
+  PetscCallMPI(MPI_Gather(&nsend, 1, MPIU_INT, rcnt, 1, MPIU_INT, 0, comm));
+  if (!rank) {
+    PetscInt tot = 0;
+
+    rdisp[0] = 0;
+    for (PetscMPIInt r = 0; r < size; ++r) {
+      rc2[r] = 2 * rcnt[r];
+      if (r + 1 < size) rdisp[r + 1] = rdisp[r] + rc2[r];
+      tot += rc2[r];
+    }
+    PetscCall(PetscMalloc1(PetscMax(tot, 2), &rbuf));
+    PetscCallMPI(MPI_Gatherv(sbuf, 2 * nsend, MPIU_INT, rbuf, rc2, rdisp, MPIU_INT, 0, comm));
+    { PetscLogDouble tg; PetscCall(PetscTime(&tg)); PetscCall(PetscPrintf(comm, "  wrap-par: gather %.1fs pairs=%" PetscInt_FMT "\n", (double)(tg - tg0), (PetscInt)(tot / 2))); }
+    {
+      PetscInt   *bestv = NULL, *best = NULL, *nz = NULL, *pref = NULL;
+      PetscInt64 *hkey = NULL;
+      PetscInt   *hval = NULL, hcap = 0, hmask = 0, slot, c, w = 0, re = 0, multi = 0, miss = 0;
+
+      PetscCall(PetscCalloc3(g.ncells, &bestv, g.ncells, &best, g.ncells, &nz));
+      for (c = 0; c < g.ncells; ++c) best[c] = (PetscInt)size;
+      for (hcap = 16; hcap < 2 * PetscMax(ntot, 1); hcap <<= 1);
+      hmask = hcap - 1;
+      PetscCall(PetscCalloc1(hcap, &hkey));
+      PetscCall(PetscMalloc1(hcap, &hval));
+      for (slot = 0; slot < hcap; ++slot) hval[slot] = -1;
+      PetscCall(PetscMalloc1((PetscInt)size + 1, &pref));
+      pref[0] = 0;
+      for (PetscMPIInt r = 0; r < size; ++r) pref[r + 1] = pref[r] + recvcounts[r];
+      for (PetscInt q = 0; q < tot; q += 2) {
+        const PetscInt pt = rbuf[q], cell = rbuf[q + 1];
+        PetscInt       lo = 0, hi = (PetscInt)size - 1, voter;
+        const PetscInt ci = cell - g.cStart;
+
+        if (ci < 0 || ci >= g.ncells) { ++miss; continue; }
+        while (lo < hi) {
+          const PetscInt mid = (lo + hi) / 2;
+
+          if (pref[mid + 1] > pt) hi = mid;
+          else lo = mid + 1;
+        }
+        voter = lo;
+        if (voter < 0 || voter >= (PetscInt)size) { ++miss; continue; }
+        {
+          const PetscInt64 key = ((PetscInt64)ci << 32) | (PetscInt64)voter;
+
+          {
+            unsigned long long hh = (unsigned long long)key;
+
+            hh ^= hh >> 33;
+            hh *= 0xff51afd7ed558ccdULL;
+            hh ^= hh >> 33;
+            hh *= 0xc4ceb9fe1a85ec53ULL;
+            hh ^= hh >> 33;
+            slot = (PetscInt)(hh & (unsigned long long)hmask);
+          }
+          while (hval[slot] >= 0 && hkey[slot] != key) slot = (slot + 1) & hmask;
+          if (hval[slot] < 0) {
+            hkey[slot] = key;
+            hval[slot] = 0;
+          }
+          ++hval[slot];
+          ++nz[ci];
+          if (hval[slot] > bestv[ci]) {
+            bestv[ci] = hval[slot];
+            best[ci]  = voter;
+          }
+        }
+      }
+      for (c = 0; c < g.ncells; ++c) {
+        if (best[c] >= (PetscInt)size) {
+          owner[c] = centOwner[c];
+        } else {
+          owner[c] = best[c];
+          ++w;
+          if (nz[c] > bestv[c]) ++multi;
+          if (best[c] != centOwner[c]) ++re;
+        }
+      }
+      { PetscLogDouble tt; PetscCall(PetscTime(&tt)); PetscCall(PetscPrintf(comm, "  wrap-par: tally %.1fs\n", (double)(tt - tg0))); }
+      *nW     = w;
+      *nRe    = re;
+      *nMulti = multi;
+      *nMiss  = miss;
+      PetscCall(PetscFree3(bestv, best, nz));
+      PetscCall(PetscFree(hkey));
+      PetscCall(PetscFree(hval));
+      PetscCall(PetscFree(pref));
+    }
+    PetscCall(PetscFree(rbuf));
+  } else {
+    PetscCallMPI(MPI_Gatherv(sbuf, 2 * nsend, MPIU_INT, NULL, NULL, NULL, MPIU_INT, 0, comm));
+  }
+  PetscCall(PetscFree(cellOf));
+  PetscCall(PetscFree(sbuf));
+  PetscCall(PetscFree3(rcnt, rdisp, rc2));
+  PetscCall(WrapCoarseGeomDestroy(&g));
   PetscFunctionReturn(PETSC_SUCCESS);
 }
 
@@ -4019,17 +4571,68 @@ static PetscErrorCode WrapDistributeCoarse(DM *dm)
     PetscCall(PetscTime(&tw1));
     PetscCall(PetscPrintf(comm, "  wrap-phase: gather %.1fs (ntot %" PetscInt_FMT ")\n", (double)(tw1 - tw0), ntot));
     PetscCall(PetscTime(&tw0));
-    if (!rank) {
-      DM localCoarse;
+    {
+      PetscBool parLocate = PETSC_FALSE;
 
-      PetscCall(MeshCopyRoot(coarse, PETSC_COMM_SELF, &localCoarse));
-      PetscCall(WrapMajorityOwners(localCoarse, allXY, recvcounts, ntot, dim, size, centOwner, owner, &nW, &nRe, &nMulti, &nMiss));
-      PetscCall(DMDestroy(&localCoarse));
+      PetscCall(PetscOptionsGetBool(NULL, NULL, "-wrap_parallel_locate", &parLocate, NULL));
+      if (parLocate) {
+        PetscReal *xyAll = NULL;
+        PetscInt  *rcAll = NULL, locI0, locN;
+
+        PetscCall(PetscMalloc1(size, &rcAll));
+        if (!rank) {
+          for (PetscMPIInt r = 0; r < size; ++r) rcAll[r] = recvcounts[r];
+        }
+        PetscCallMPI(MPI_Bcast(&ntot, 1, MPIU_INT, 0, comm));
+        PetscCallMPI(MPI_Bcast(rcAll, size, MPIU_INT, 0, comm));
+        PetscCall(PetscMalloc1(PetscMax(ntot * dim, 1), &xyAll));
+        if (!rank) {
+          for (PetscInt q = 0; q < ntot * dim; ++q) xyAll[q] = allXY[q];
+        }
+        PetscCallMPI(MPI_Bcast(xyAll, (PetscMPIInt)(ntot * dim), MPIU_REAL, 0, comm));
+        locI0 = (PetscInt)(((PetscInt64)ntot * rank) / size);
+        locN  = (PetscInt)(((PetscInt64)ntot * (rank + 1)) / size) - locI0;
+        /* Mirror the serial path: it copies the whole coarse mesh to a sequential DM
+           and destroys it before the wrap vote.  Keep that here so the rank-0 heap and
+           DM state going into DMPlexDistribute match the path that is known to work. */
+        if (!rank) {
+          DM warm = NULL;
+
+          PetscCall(MeshCopyRoot(coarse, PETSC_COMM_SELF, &warm));
+          PetscCall(DMDestroy(&warm));
+        }
+        PetscCall(WrapMajorityOwnersPar(coarse, xyAll + (size_t)locI0 * dim, locI0, locN, rcAll, ntot, dim, size, centOwner, owner, &nW, &nRe, &nMulti, &nMiss));
+        PetscCall(PetscFree(rcAll));
+        PetscCall(PetscFree(xyAll));
+      } else if (!rank) {
+        DM localCoarse;
+
+        PetscCall(MeshCopyRoot(coarse, PETSC_COMM_SELF, &localCoarse));
+        PetscCall(WrapMajorityOwners(localCoarse, allXY, recvcounts, ntot, dim, size, centOwner, owner, &nW, &nRe, &nMulti, &nMiss));
+        PetscCall(DMDestroy(&localCoarse));
+      }
     }
     PetscCall(PetscTime(&tw1));
     PetscCall(PetscPrintf(comm, "  wrap-phase: majority owners %.1fs\n", (double)(tw1 - tw0)));
   }
   PetscCallMPI(MPI_Bcast(owner, (PetscMPIInt)ncells, MPIU_INT, 0, comm));
+  {
+    char      dpath[PETSC_MAX_PATH_LEN] = {0};
+    PetscBool dump = PETSC_FALSE;
+
+    PetscCall(PetscOptionsGetBool(NULL, NULL, "-wrap_dump_owner", &dump, NULL));
+    if (dump) {
+      PetscCall(PetscOptionsGetString(NULL, NULL, "-wrap_dump_owner_file", dpath, sizeof(dpath), NULL));
+      if (!rank && dpath[0]) {
+        FILE *fp = fopen(dpath, "wb");
+
+        if (fp) {
+          fwrite(owner, sizeof(PetscInt), (size_t)ncells, fp);
+          fclose(fp);
+        }
+      }
+    }
+  }
   PetscCallMPI(MPI_Bcast(&nW, 1, MPIU_INT, 0, comm));
   PetscCallMPI(MPI_Bcast(&nRe, 1, MPIU_INT, 0, comm));
   PetscCallMPI(MPI_Bcast(&nMulti, 1, MPIU_INT, 0, comm));
@@ -4052,6 +4655,34 @@ static PetscErrorCode WrapDistributeCoarse(DM *dm)
 
         if (rnk < 0 || rnk >= (PetscInt)size) rnk = 0;
         sizes[rnk]++;
+      }
+      {
+        PetscInt nz = 0;
+
+        for (r = 0; r < size; ++r) {
+          if (!sizes[r]) ++nz;
+        }
+        /* DMPlexDistribute stalls when some rank is given no cells at all: hand every
+           empty rank one cell taken from the currently largest one. */
+        for (r = 0; r < size && nz; ++r) {
+          if (sizes[r]) continue;
+          {
+            PetscInt b = 0, q, c2;
+
+            for (q = 1; q < size; ++q) {
+              if (sizes[q] > sizes[b]) b = q;
+            }
+            for (c2 = 0; c2 < ncells; ++c2) {
+              if (owner[c2] == b) {
+                owner[c2] = r;
+                sizes[b]--;
+                sizes[r]++;
+                --nz;
+                break;
+              }
+            }
+          }
+        }
       }
       off[0] = 0;
       for (r = 1; r < size; ++r) off[r] = off[r - 1] + sizes[r - 1];
